@@ -1709,6 +1709,7 @@ body { overscroll-behavior: none; }
 .pz-year { margin-top: 26px; }
 .pz-year h2 { display: flex; align-items: baseline; gap: 8px; font-size: 1.05rem; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
 .pz-year h2 span { color: var(--text-faint); font-weight: 550; font-size: 13px; }
+.pz-all { margin-top: 22px; }
 .pz-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
 
 .pz-card {
@@ -1721,7 +1722,6 @@ body { overscroll-behavior: none; }
 .pz-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
 .pz-card-text { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px 12px; }
 .pz-card-title { font-weight: 620; font-size: 14px; line-height: 1.3; }
-.pz-card-date { font-size: 12px; color: var(--text-faint); }
 .pz-card.solved .pz-thumb img { opacity: 0.55; }
 .pz-tick {
   position: absolute; top: 8px; right: 8px; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center;
@@ -1743,8 +1743,7 @@ body { overscroll-behavior: none; }
 .pz-figure img { width: 100%; height: auto; max-height: 70vh; object-fit: contain; }
 .pz-noimg { padding: 60px; color: #888; }
 .pz-side { position: sticky; top: 12px; }
-.pz-side h1 { font-size: 1.85rem; margin: 2px 0 2px; }
-.pz-date { margin: 0 0 18px; color: var(--text-faint); font-size: 13.5px; }
+.pz-side h1 { font-size: 1.85rem; margin: 2px 0 14px; }
 .pz-prompt {
   margin: 0 0 20px; padding: 16px 18px; border-radius: 12px; border-left: 4px solid var(--accent);
   background: var(--accent-soft); color: var(--heading); font-size: 1.22rem; line-height: 1.45; font-weight: 550;
@@ -1776,8 +1775,6 @@ body { overscroll-behavior: none; }
 .pz-sol-caret { color: var(--text-faint); font-size: 18px; }
 .pz-sol-body { padding: 4px 20px 20px; border-top: 1px solid var(--line); }
 .pz-sol-techs { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 4px; }
-.pz-credit { margin-top: 26px; font-size: 12.5px; color: var(--text-faint); }
-.pz-credit a { color: inherit; }
 
 .pz-prose { font-size: 16px; line-height: 1.68; color: var(--text); max-width: 70ch; }
 .pz-prose p { margin: 0.9em 0; }

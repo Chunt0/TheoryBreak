@@ -160,16 +160,11 @@ function Gallery({ data, solved }: { data: Data; solved: Solved }) {
       if (show === 'done' && !solved[p.id]) return false;
       if (tech && !p.tech.includes(tech)) return false;
       if (!words.length) return true;
-      const hay = `${p.title} ${p.year} ${p.prompt.replace(/<[^>]+>/g, '')} ${p.tech.map((t) => data.tech.get(t)?.name ?? '').join(' ')}`.toLowerCase();
+      const hay = `${p.title} ${p.prompt.replace(/<[^>]+>/g, '')} ${p.tech.map((t) => data.tech.get(t)?.name ?? '').join(' ')}`.toLowerCase();
       return words.every((w) => hay.includes(w));
     });
   }, [data, q, show, tech, solved]);
   const done = data.puzzles.filter((p) => solved[p.id]).length;
-  const groups = useMemo(() => {
-    const m = new Map<string, Puzzle[]>();
-    for (const p of list) m.set(p.year, [...(m.get(p.year) ?? []), p]);
-    return [...m];
-  }, [list]);
   const techs = data.techniques.filter((t) => t.count > 0).sort((a, b) => a.name.localeCompare(b.name));
 
   return (
@@ -178,7 +173,7 @@ function Gallery({ data, solved }: { data: Data; solved: Solved }) {
         <div>
           <h1>Geometry puzzles</h1>
           <p className="pz-sub">
-            {data.puzzles.length} puzzles by Catriona Agg · {done} solved · <a href={href('puzzles/techniques')}>Techniques</a>
+            {data.puzzles.length} puzzles · {done} solved · <a href={href('puzzles/techniques')}>Techniques</a>
           </p>
         </div>
         <div className="pz-tools">
@@ -197,14 +192,9 @@ function Gallery({ data, solved }: { data: Data; solved: Solved }) {
         </div>
       </header>
       {list.length === 0 ? <p className="pz-empty">No puzzles match.</p> : null}
-      {groups.map(([year, ps]) => (
-        <section key={year} className="pz-year">
-          <h2>{year} <span>{ps.length}</span></h2>
-          <div className="pz-grid">
-            {ps.map((p) => <Card key={p.id} p={p} solved={!!solved[p.id]} />)}
-          </div>
-        </section>
-      ))}
+      <div className="pz-grid pz-all">
+        {list.map((p) => <Card key={p.id} p={p} solved={!!solved[p.id]} />)}
+      </div>
     </div>
   );
 }
@@ -219,7 +209,6 @@ function Card({ p, solved }: { p: Puzzle; solved: boolean }) {
       )}
       <div className="pz-card-text">
         <span className="pz-card-title">{p.title}</span>
-        <span className="pz-card-date">{p.date}</span>
       </div>
       {solved ? <span className="pz-tick" aria-label="Solved">✓</span> : null}
     </a>
@@ -274,7 +263,6 @@ function PuzzlePage({ data, p, solved, onToggle, openTech }: { data: Data; p: Pu
 
         <div className="pz-side">
           <h1>{p.title}</h1>
-          <p className="pz-date">{p.date}</p>
           <blockquote className="pz-prompt" dangerouslySetInnerHTML={{ __html: p.prompt }} />
           <div className="pz-actions">
             <button type="button" className={`btn ${solved ? 'pz-done' : 'primary'}`} onClick={onToggle}>{solved ? '✓ Solved' : 'Mark solved'}</button>
@@ -345,12 +333,6 @@ function PuzzlePage({ data, p, solved, onToggle, openTech }: { data: Data; p: Pu
             ) : null}
           </article>
         ))}
-        {p.made ? (
-          <p className="pz-credit">Made by {p.made} in the style of Catriona Agg’s puzzles</p>
-        ) : <p className="pz-credit">
-          Puzzle by Catriona Agg{p.thread ? <> · <a href={p.thread} target="_blank" rel="noreferrer">original post</a></> : null} · solutions from{' '}
-          <a href={`https://notes.mathforge.org/notes/published/${p.page.replace(/ /g, '+')}`} target="_blank" rel="noreferrer">Andrew Stacey’s notes</a>
-        </p>}
       </section>
     </div>
   );
