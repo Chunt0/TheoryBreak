@@ -1900,24 +1900,5 @@ svg.dg { display: block; width: 100%; height: auto; overflow: visible; }
 .pz-fc-math .katex { font-size: 1.12em; }
 .pz-fc-note { font-size: 12.5px; color: var(--text-faint); }
 
-/* making puzzles */
-.pz-new { position: relative; }
-.pz-new-pop {
-  position: absolute; z-index: 30; top: calc(100% + 8px); left: 0; width: min(340px, 86vw); display: flex; flex-direction: column; gap: 10px;
-  padding: 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg-elev); box-shadow: var(--shadow-pop);
-}
-.pz-new-pop textarea { resize: vertical; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font: 14px var(--font); }
-.pz-new-tech { align-self: stretch; }
-.pz-new-row { display: flex; justify-content: flex-end; gap: 8px; }
-.pz-new-err { margin: 0; font-size: 13px; color: var(--bad); }
-.pz-job .pz-thumb { display: grid; place-items: center; }
-.pz-spin { width: 34px; height: 34px; border-radius: 50%; border: 3px solid var(--line); border-top-color: var(--accent); animation: pz-rot 0.9s linear infinite; }
-@keyframes pz-rot { to { transform: rotate(360deg); } }
-.pz-job.failed .pz-job-x { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--bad-soft); color: var(--bad); font-weight: 800; }
-.pz-job.failed .pz-card-date { color: var(--bad); }
 .pz-answer { margin-top: 14px; padding: 10px 14px; border-radius: 10px; background: var(--good-soft); border: 1px solid color-mix(in oklab, var(--good) 40%, var(--line)); font-size: 15px; }
 .pz-answer span { font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--good); margin-right: 6px; }
-.pz-menu { position: relative; }
-.pz-menu-pop { position: absolute; z-index: 30; top: calc(100% + 4px); right: 0; padding: 4px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg-elev); box-shadow: var(--shadow-pop); }
-.pz-menu-pop button { display: block; width: 100%; padding: 8px 14px; border: 0; border-radius: 7px; background: none; color: var(--bad); font: 600 14px var(--font); text-align: left; white-space: nowrap; cursor: pointer; }
-.pz-menu-pop button:hover { background: var(--bad-soft); }

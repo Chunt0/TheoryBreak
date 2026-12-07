@@ -12,7 +12,6 @@
     "typecheck": "tsc --noEmit -p ."
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "1.17.0",
     "katex": "0.16.11",
     "react": "19.3.1",
     "react-dom": "19.3.1"

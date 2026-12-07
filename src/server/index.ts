@@ -6,7 +6,6 @@
 import { mkdir, rename, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join, normalize, resolve, sep } from 'node:path';
-import { createPuzzleGen } from './puzzleGen';
 
 const PORT = Number(process.env.PORT ?? 7777);
 const HOST = process.env.HOST ?? '0.0.0.0';
@@ -19,7 +18,6 @@ const TLS_CERT = process.env.TLS_CERT_FILE;
 const TLS_KEY = process.env.TLS_KEY_FILE;
 
 await mkdir(DATA_DIR, { recursive: true });
-const puzzleGen = createPuzzleGen(DATA_DIR, DIST);
 
 const SECURITY_HEADERS: Record<string, string> = {
   'x-content-type-options': 'nosniff',
@@ -90,29 +88,6 @@ async function handleState(req: Request): Promise<Response> {
   return json({ error: 'method not allowed' }, 405);
 }
 
-// puzzles Claude makes on request (src/server/puzzleGen.ts)
-async function handlePuzzles(req: Request, rest: string): Promise<Response> {
-  if (rest === '' && req.method === 'GET') return json({ canGenerate: puzzleGen.canGenerate(), jobs: puzzleGen.jobs(), puzzles: await puzzleGen.index() });
-  if (rest === '/generate' && req.method === 'POST') {
-    if (!puzzleGen.canGenerate()) return json({ error: 'Set ANTHROPIC_API_KEY on the server to make puzzles' }, 503);
-    if (puzzleGen.jobs().filter((j) => j.status === 'working').length >= 3) return json({ error: 'Three puzzles are already being made' }, 429);
-    let focus = '';
-    try {
-      focus = String(((await req.json()) as { focus?: unknown }).focus ?? '');
-    } catch {
-      /* no body: any puzzle */
-    }
-    return json(puzzleGen.start(focus));
-  }
-  const id = /^\/([a-z0-9-]+)$/.exec(rest)?.[1];
-  if (id && req.method === 'GET') {
-    const d = await puzzleGen.detail(id);
-    return d ? json(d) : json({ error: 'not found' }, 404);
-  }
-  if (id && req.method === 'DELETE') return json({ ok: await puzzleGen.remove(id) });
-  return json({ error: 'not found' }, 404);
-}
-
 const gzipCache = new Map<string, Uint8Array>();
 
 async function serveStatic(req: Request, pathname: string): Promise<Response> {
@@ -154,7 +129,6 @@ const server = Bun.serve({
     const url = new URL(req.url);
     if (url.pathname === '/api/health') return json({ ok: true });
     if (url.pathname === '/api/state') return handleState(req);
-    if (url.pathname.startsWith('/api/puzzles')) return handlePuzzles(req, url.pathname.slice('/api/puzzles'.length));
     if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('Method not allowed', { status: 405 });
     return serveStatic(req, url.pathname);
   },

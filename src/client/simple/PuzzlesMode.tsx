@@ -38,44 +38,11 @@ function useData(): Data | Error | null {
   return d;
 }
 
-// ---- puzzles Claude made on request (the server keeps them; see src/server/puzzleGen.ts)
-interface Job { id: string; status: 'working' | 'failed'; focus: string; started: string; error?: string }
-interface Made { canGenerate: boolean; jobs: Job[]; puzzles: Puzzle[] }
-let made: Made = { canGenerate: false, jobs: [], puzzles: [] };
-const madeListeners = new Set<() => void>();
-let madeTimer: ReturnType<typeof setTimeout> | null = null;
-async function refreshMade(): Promise<void> {
-  try {
-    const r = await fetch('/api/puzzles');
-    if (!r.ok) return;
-    const d = (await r.json()) as Made;
-    made = { ...d, puzzles: d.puzzles.map((p) => ({ ...p, year: 'Made by Claude' })) };
-    madeListeners.forEach((f) => f());
-  } catch {
-    /* offline: the static puzzles still work */
-  }
-  if (madeTimer) clearTimeout(madeTimer);
-  // while Claude is working, check back every few seconds
-  if (made.jobs.some((j) => j.status === 'working')) madeTimer = setTimeout(() => void refreshMade(), 5000);
-}
-function useMade(): Made {
-  const [, bump] = useState(0);
-  useEffect(() => {
-    const f = () => bump((n) => n + 1);
-    madeListeners.add(f);
-    void refreshMade();
-    return () => {
-      madeListeners.delete(f);
-    };
-  }, []);
-  return made;
-}
-
 const details = new Map<string, Promise<Detail>>();
-const loadDetail = (id: string, byClaude: boolean): Promise<Detail> => {
+const loadDetail = (id: string): Promise<Detail> => {
   let p = details.get(id);
   if (!p) {
-    p = fetch(byClaude ? `/api/puzzles/${encodeURIComponent(id)}` : `/puzzles/p/${encodeURIComponent(id)}.json`).then((r) => {
+    p = fetch(`/puzzles/p/${encodeURIComponent(id)}.json`).then((r) => {
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return r.json() as Promise<Detail>;
     });
@@ -85,18 +52,18 @@ const loadDetail = (id: string, byClaude: boolean): Promise<Detail> => {
   return p;
 };
 
-function useDetail(id: string, byClaude: boolean): Detail | Error | null {
+function useDetail(id: string): Detail | Error | null {
   const [d, setD] = useState<{ id: string; v: Detail | Error } | null>(null);
   useEffect(() => {
     let live = true;
-    loadDetail(id, byClaude).then(
+    loadDetail(id).then(
       (v) => live && setD({ id, v }),
       (e: unknown) => live && setD({ id, v: e instanceof Error ? e : new Error(String(e)) }),
     );
     return () => {
       live = false;
     };
-  }, [id, byClaude]);
+  }, [id]);
   return d && d.id === id ? d.v : null;
 }
 
@@ -116,12 +83,7 @@ const scrollMemo = new Map<string, number>();
 export function PuzzlesMode() {
   const route = useRoute();
   const staticData = useData();
-  const madeNow = useMade();
-  const data = useMemo(() => {
-    if (!staticData || staticData instanceof Error) return staticData;
-    const puzzles = [...madeNow.puzzles, ...staticData.puzzles];
-    return { ...staticData, puzzles, byId: new Map(puzzles.map((p) => [p.id, p])) };
-  }, [staticData, madeNow]);
+  const data = staticData;
   const [solved, setSolved] = usePref<Solved>('puzzles.solved', {});
   const [sheet, setSheet] = useState<string | null>(null);
   const root = useRef<HTMLDivElement>(null);
@@ -176,7 +138,7 @@ export function PuzzlesMode() {
       ) : view === 'techniques' ? (
         <TechniqueIndex data={data} />
       ) : (
-        <Gallery data={data} solved={solved} made={madeNow} />
+        <Gallery data={data} solved={solved} />
       )}
       {sheet && data.tech.get(sheet) ? <TechSheet t={data.tech.get(sheet)!} onClose={() => setSheet(null)} /> : null}
     </div>
@@ -187,7 +149,7 @@ export function PuzzlesMode() {
 
 type Show = 'all' | 'todo' | 'done';
 
-function Gallery({ data, solved, made: m }: { data: Data; solved: Solved; made: Made }) {
+function Gallery({ data, solved }: { data: Data; solved: Solved }) {
   const [q, setQ] = usePref<string>('puzzles.q', '');
   const [show, setShow] = usePref<Show>('puzzles.show', 'all');
   const [tech, setTech] = usePref<string>('puzzles.tech', '');
@@ -220,7 +182,6 @@ function Gallery({ data, solved, made: m }: { data: Data; solved: Solved; made: 
           </p>
         </div>
         <div className="pz-tools">
-          <NewPuzzle made={m} techniques={data.techniques} />
           <input className="pz-search" type="search" placeholder="Search" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search puzzles" />
           <div className="s-seg" role="group" aria-label="Show">
             {([['all', 'All'], ['todo', 'To do'], ['done', 'Solved']] as const).map(([id, label]) => (
@@ -235,22 +196,6 @@ function Gallery({ data, solved, made: m }: { data: Data; solved: Solved; made: 
           </label>
         </div>
       </header>
-      {m.jobs.length ? (
-        <section className="pz-year">
-          <h2>Being made</h2>
-          <div className="pz-grid">
-            {m.jobs.map((j) => (
-              <div key={j.id} className={`pz-card pz-job ${j.status}`}>
-                <div className="pz-thumb drawn">{j.status === 'working' ? <span className="pz-spin" aria-hidden="true" /> : <span className="pz-job-x">!</span>}</div>
-                <div className="pz-card-text">
-                  <span className="pz-card-title">{j.status === 'working' ? 'Claude is making a puzzle…' : 'Couldn’t make a puzzle'}</span>
-                  <span className="pz-card-date">{j.status === 'failed' ? j.error : j.focus || 'Any technique'}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
-      ) : null}
       {list.length === 0 ? <p className="pz-empty">No puzzles match.</p> : null}
       {groups.map(([year, ps]) => (
         <section key={year} className="pz-year">
@@ -284,8 +229,7 @@ function Card({ p, solved }: { p: Puzzle; solved: boolean }) {
 // ------------------------------------------------------------------ one puzzle
 
 function PuzzlePage({ data, p, solved, onToggle, openTech }: { data: Data; p: Puzzle; solved: boolean; onToggle: () => void; openTech: (id: string) => void }) {
-  const byClaude = p.year === 'Made by Claude';
-  const detail = useDetail(p.id, byClaude);
+  const detail = useDetail(p.id);
   const [showAnswer, setShowAnswer] = useState(false);
   const answer = detail && !(detail instanceof Error) ? detail.answer : '';
   const sols = detail && !(detail instanceof Error) ? detail.solutions : [];
@@ -343,7 +287,6 @@ function PuzzlePage({ data, p, solved, onToggle, openTech }: { data: Data; p: Pu
             {answer ? (
               <button type="button" className="btn ghost" onClick={() => setShowAnswer((a) => !a)} aria-expanded={showAnswer}>{showAnswer ? 'Hide answer' : 'Answer'}</button>
             ) : null}
-            {byClaude ? <PuzzleMenu id={p.id} /> : null}
           </div>
           {showAnswer && answer ? <div className="pz-answer"><span>Answer</span> <b dangerouslySetInnerHTML={{ __html: answer }} /></div> : null}
           {card ? (
@@ -480,78 +423,6 @@ function TechniquePage({ data, t, solved }: { data: Data; t: Technique; solved: 
           <h2>Puzzles that use it <span>{ps.length}</span></h2>
           <div className="pz-grid">{ps.map((p) => <Card key={p.id} p={p} solved={!!solved[p.id]} />)}</div>
         </section>
-      ) : null}
-    </div>
-  );
-}
-
-// ------------------------------------------------------------------ making puzzles
-
-function NewPuzzle({ made: m, techniques }: { made: Made; techniques: Technique[] }) {
-  const [open, setOpen] = useState(false);
-  const [focus, setFocus] = useState('');
-  const [tech, setTech] = useState('');
-  const [error, setError] = useState('');
-  const [busy, setBusy] = useState(false);
-  const make = async () => {
-    setBusy(true);
-    setError('');
-    const t = techniques.find((x) => x.id === tech);
-    const ask = [t ? `uses ${t.name}` : '', focus.trim()].filter(Boolean).join('; ');
-    try {
-      const r = await fetch('/api/puzzles/generate', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ focus: ask }) });
-      const d = (await r.json()) as { error?: string };
-      if (!r.ok) throw new Error(d.error ?? `HTTP ${r.status}`);
-      setOpen(false);
-      setFocus('');
-      await refreshMade();
-    } catch (e) {
-      setError(e instanceof Error ? e.message : String(e));
-    } finally {
-      setBusy(false);
-    }
-  };
-  return (
-    <div className="pz-new">
-      <button type="button" className="btn primary" onClick={() => setOpen((o) => !o)} aria-expanded={open} disabled={!m.canGenerate} title={m.canGenerate ? 'Claude makes a new puzzle' : 'Set ANTHROPIC_API_KEY on the server to make puzzles'}>
-        + New puzzle
-      </button>
-      {open ? (
-        <div className="pz-new-pop">
-          <label className="s-pill pz-new-tech">
-            <select value={tech} onChange={(e) => setTech(e.target.value)} aria-label="Technique">
-              <option value="">Any technique</option>
-              {techniques.map((t) => <option key={t.id} value={t.id}>{t.name}</option>)}
-            </select>
-          </label>
-          <textarea value={focus} onChange={(e) => setFocus(e.target.value)} placeholder="Anything else? (e.g. a hexagon and two circles, quite hard)" rows={2} maxLength={250} />
-          {error ? <p className="pz-new-err">{error}</p> : null}
-          <div className="pz-new-row">
-            <button type="button" className="btn ghost" onClick={() => setOpen(false)}>Cancel</button>
-            <button type="button" className="btn primary" onClick={() => void make()} disabled={busy}>{busy ? 'Starting…' : 'Make it'}</button>
-          </div>
-        </div>
-      ) : null}
-    </div>
-  );
-}
-
-function PuzzleMenu({ id }: { id: string }) {
-  const [open, setOpen] = useState(false);
-  const del = async () => {
-    if (!confirm('Delete this puzzle?')) return;
-    await fetch(`/api/puzzles/${encodeURIComponent(id)}`, { method: 'DELETE' });
-    details.delete(id);
-    await refreshMade();
-    location.hash = href('puzzles');
-  };
-  return (
-    <div className="pz-menu">
-      <button type="button" className="btn ghost" onClick={() => setOpen((o) => !o)} aria-label="More" aria-expanded={open}>⋯</button>
-      {open ? (
-        <div className="pz-menu-pop">
-          <button type="button" onClick={() => void del()}>Delete puzzle</button>
-        </div>
       ) : null}
     </div>
   );
