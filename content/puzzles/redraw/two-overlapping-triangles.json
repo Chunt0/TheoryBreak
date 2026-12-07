@@ -1,0 +1,600 @@
+{
+ "diagram": {
+  "points": {
+   "P": [
+    -1,
+    0
+   ],
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "E": [
+    0,
+    1.73205
+   ],
+   "Q": [
+    -0.56976,
+    1.86359
+   ],
+   "C": [
+    1.32904,
+    1.42522
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "P",
+     "B",
+     "E"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "A",
+     "Q",
+     "C"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "P",
+     "B",
+     "E"
+    ]
+   },
+   {
+    "line": [
+     "C",
+     "B"
+    ]
+   },
+   {
+    "ticks": [
+     "P",
+     "A"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "A",
+     "B"
+    ],
+    "n": 2
+   },
+   {
+    "angle": [
+     "A",
+     "C",
+     "B"
+    ],
+    "label": "?",
+    "r": 34
+   }
+  ]
+ },
+ "figures": {
+  "TwoOverlappingTrianglesLabelled": {
+   "points": {
+    "P": [
+     -1,
+     0
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "E": [
+     0,
+     1.73205
+    ],
+    "Q": [
+     -0.56976,
+     1.86359
+    ],
+    "C": [
+     1.32904,
+     1.42522
+    ],
+    "D": [
+     0.37964,
+     1.6444
+    ],
+    "F": [
+     0.0506,
+     0.21919
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "P",
+      "B",
+      "E"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "A",
+      "Q",
+      "C"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "P",
+      "B",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "C",
+      "B"
+     ]
+    },
+    {
+     "ticks": [
+      "P",
+      "A"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "A",
+      "B"
+     ],
+     "n": 2
+    },
+    {
+     "angle": [
+      "A",
+      "C",
+      "B"
+     ],
+     "label": "?",
+     "r": 34
+    },
+    {
+     "line": [
+      "E",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "A",
+      "D",
+      "C"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "A",
+      "F",
+      "B"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "e"
+    }
+   ]
+  },
+  "TwoOverlappingTrianglesCircled": {
+   "points": {
+    "P": [
+     -1,
+     0
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "E": [
+     0,
+     1.73205
+    ],
+    "Q": [
+     -0.56976,
+     1.86359
+    ],
+    "C": [
+     1.32904,
+     1.42522
+    ],
+    "O": [
+     0.5,
+     0.86603
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "P",
+      "B",
+      "E"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "A",
+      "Q",
+      "C"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "P",
+      "B",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "C",
+      "B"
+     ]
+    },
+    {
+     "ticks": [
+      "P",
+      "A"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "A",
+      "B"
+     ],
+     "n": 2
+    },
+    {
+     "angle": [
+      "A",
+      "C",
+      "B"
+     ],
+     "label": "?",
+     "r": 34
+    },
+    {
+     "circle": "O",
+     "r": 1.0,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "w"
+    }
+   ]
+  },
+  "TwoOverlappingTrianglesSpecialCaseOne": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "Q": [
+     -1,
+     1.73205
+    ],
+    "C": [
+     1,
+     1.73205
+    ],
+    "D": [
+     0,
+     1.73205
+    ],
+    "E": [
+     -3,
+     1.73205
+    ],
+    "Y": [
+     -1,
+     -1.73205
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "E",
+      "C",
+      "Y"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "A",
+      "Q",
+      "C"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "E",
+      "C",
+      "Y"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "E",
+      "A",
+      "C"
+     ],
+     "right": true
+    },
+    {
+     "ticks": [
+      "C",
+      "A"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "A",
+      "Y"
+     ],
+     "n": 2
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    }
+   ]
+  },
+  "TwoOverlappingTrianglesSpecialCaseTwo": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "Q": [
+     -1,
+     1.73205
+    ],
+    "C": [
+     1,
+     1.73205
+    ],
+    "D": [
+     0,
+     1.73205
+    ],
+    "P": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "P",
+      "B",
+      "D"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "A",
+      "Q",
+      "C"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "P",
+      "B",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "D",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "ticks": [
+      "P",
+      "A"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "A",
+      "B"
+     ],
+     "n": 2
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "\\triangle EDA \\sim \\triangle AFB \\Rightarrow \\frac{AD}{AE}=\\frac{BF}{BA}"
+  },
+  {
+   "name": "Height of an equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2}s"
+  },
+  {
+   "name": "Angles in the same segment",
+   "tex": "\\text{equal angles on the same chord} \\Rightarrow \\text{concyclic}",
+   "note": "$\\angle ECA = \\angle EBA = 60^\\circ$"
+  },
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle AOB = 2\\,\\angle ACB"
+  },
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle EAB = 90^\\circ \\Rightarrow A \\text{ is on the circle with diameter } EB"
+  }
+ ]
+}

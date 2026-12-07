@@ -1,0 +1,220 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "C": [
+    2,
+    0
+   ],
+   "D": [
+    1.5,
+    0.866
+   ],
+   "E": [
+    1,
+    1.4142
+   ],
+   "T": [
+    1,
+    1.7321
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      0.1835,
+      0
+     ],
+     [
+      1.8165,
+      0
+     ],
+     [
+      1,
+      1.4142
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "arc": [
+     0,
+     0
+    ],
+    "r": 1.7321,
+    "from": 0,
+    "to": 62,
+    "stroke": "bold"
+   },
+   {
+    "arc": [
+     2,
+     0
+    ],
+    "r": 1.7321,
+    "from": 118,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "T"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "ArcsInsideaTriangleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "D": [
+     1.5,
+     0.866
+    ],
+    "E": [
+     1,
+     1.4142
+    ],
+    "T": [
+     1,
+     1.7321
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       0.1835,
+       0
+      ],
+      [
+       1.8165,
+       0
+      ],
+      [
+       1,
+       1.4142
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "arc": [
+      0,
+      0
+     ],
+     "r": 1.7321,
+     "from": 0,
+     "to": 62,
+     "stroke": "bold"
+    },
+    {
+     "arc": [
+      2,
+      0
+     ],
+     "r": 1.7321,
+     "from": 118,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "T"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "AD \\perp CT",
+   "note": "so $D$ is the midpoint and $AD$ is a height: $\\frac{\\sqrt3}{2}x$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$AE^2 = AB^2 + EB^2$"
+  },
+  {
+   "name": "Height of an equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2} a"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\frac{y^2}{x^2} = \\frac23"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "diagram": {
+    "points": { "O": [0, 0], "L": [-4, 0], "A": [4, 0], "B": [1.17157, 2.82843], "C": [-2.82843, 2.82843], "P": [0.30448, 1.53073], "E": [-3.39104, 0] },
+    "items": [
+      { "poly": ["E", "P", "A"], "fill": "purple" },
+      { "poly": ["C", "B", "A"], "fill": "blue" },
+      { "segment": "O", "r": 4, "from": 0, "to": 180 },
+      { "dim": ["E", "P"], "text": "4", "side": "left" }
+    ]
+  },
+  "figures": {
+    "TwoTrianglesinaSemiCircleLabelled": {
+      "points": { "O": [0, 0], "A": [4, 0], "B": [1.17157, 2.82843], "C": [-2.82843, 2.82843], "P": [0.30448, 1.53073], "E": [-3.39104, 0], "D": [0.58579, 1.41421] },
+      "items": [
+        { "poly": ["E", "P", "A"], "fill": "purple" },
+        { "poly": ["C", "B", "A"], "fill": "blue" },
+        { "segment": "O", "r": 4, "from": 0, "to": 180 },
+        { "line": ["B", "O"], "stroke": "dash" },
+        { "dim": ["E", "P"], "text": "4", "side": "left" },
+        { "label": "A", "at": "A", "pos": "se" },
+        { "label": "B", "at": "B", "pos": "ne" },
+        { "label": "C", "at": "C", "pos": "nw" },
+        { "label": "D", "at": "D", "pos": "e" },
+        { "label": "O", "at": "O", "pos": "s" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Perpendicular bisector of a chord", "tex": "\\text{it passes through the centre}", "note": "the bisector of $AC$ goes through $O$ and $B$" },
+    { "name": "Congruent triangles (ASA)", "tex": "\\text{two angles and a side equal} \\Rightarrow \\text{congruent}", "note": "$ADB \\cong ADO$, so $AO = AB = 4$" },
+    { "name": "Area of a semicircle", "tex": "A = \\tfrac12 \\pi r^2" }
+  ]
+}

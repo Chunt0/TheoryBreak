@@ -1,0 +1,289 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    0.26795,
+    0
+   ],
+   "C": [
+    0.5,
+    0
+   ],
+   "D": [
+    0.76795,
+    0
+   ],
+   "E": [
+    1,
+    0
+   ],
+   "F": [
+    0.26795,
+    0.13397
+   ],
+   "G": [
+    1,
+    0.86603
+   ],
+   "H": [
+    1,
+    1
+   ],
+   "I": [
+    0.76795,
+    1.0
+   ],
+   "J": [
+    0.5,
+    1
+   ],
+   "K": [
+    0.26795,
+    1
+   ],
+   "L": [
+    0,
+    1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "K",
+     "L"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "C",
+     "G",
+     "I",
+     "F"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "A",
+     "E",
+     "H",
+     "L"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "angle": [
+     "E",
+     "C",
+     "G"
+    ],
+    "label": "?",
+    "r": 22
+   }
+  ]
+ },
+ "figures": {
+  "TwoCongruentRectanglesinaSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     0.26795,
+     0
+    ],
+    "C": [
+     0.5,
+     0
+    ],
+    "D": [
+     0.76795,
+     0
+    ],
+    "E": [
+     1,
+     0
+    ],
+    "F": [
+     0.26795,
+     0.13397
+    ],
+    "G": [
+     1,
+     0.86603
+    ],
+    "H": [
+     1,
+     1
+    ],
+    "I": [
+     0.76795,
+     1.0
+    ],
+    "J": [
+     0.5,
+     1
+    ],
+    "K": [
+     0.26795,
+     1
+    ],
+    "L": [
+     0,
+     1
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "K",
+      "L"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "C",
+      "G",
+      "I",
+      "F"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "A",
+      "E",
+      "H",
+      "L"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "E",
+      "C",
+      "G"
+     ],
+     "label": "?",
+     "r": 22
+    },
+    {
+     "line": [
+      "A",
+      "K"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "I"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "poly": [
+      "C",
+      "D",
+      "I",
+      "J"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "e"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "ne"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "n"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "n"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "n"
+    },
+    {
+     "label": "L",
+     "at": "L",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Diagonals of congruent rectangles",
+   "tex": "CI = AK",
+   "note": "so $ACIK$ is a parallelogram"
+  },
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "\\text{hypotenuse} = 2 \\times \\text{short side} \\iff 30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ",
+   "note": "$CE = \\tfrac12 CG$"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\text{equal angles} \\Rightarrow \\text{sides in the same ratio}",
+   "note": "$CEG \\sim FBC$, scale factor $a$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$b^2 + c^2 = CG^2 = 1$"
+  }
+ ]
+}

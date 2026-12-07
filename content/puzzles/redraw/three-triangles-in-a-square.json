@@ -1,0 +1,254 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    6.47214,
+    0
+   ],
+   "C": [
+    6.47214,
+    6.47214
+   ],
+   "D": [
+    0,
+    6.47214
+   ],
+   "H": [
+    0,
+    4
+   ],
+   "F": [
+    4,
+    5.52786
+   ],
+   "E": [
+    0,
+    5.52786
+   ],
+   "G": [
+    6.47214,
+    5.52786
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "D",
+     "C",
+     "H"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "A",
+     "F",
+     "H"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "C",
+     "B",
+     "F"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "H",
+     "C"
+    ],
+    "arrow": "both"
+   },
+   {
+    "label": "?",
+    "at": [
+     2.2,
+     4.84033
+    ],
+    "pos": "n",
+    "colour": "red"
+   },
+   {
+    "dim": [
+     "A",
+     "H"
+    ],
+    "text": "4"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeTrianglesinaSquareAnnotated": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     6.47214,
+     0
+    ],
+    "C": [
+     6.47214,
+     6.47214
+    ],
+    "D": [
+     0,
+     6.47214
+    ],
+    "H": [
+     0,
+     4
+    ],
+    "F": [
+     4,
+     5.52786
+    ],
+    "E": [
+     0,
+     5.52786
+    ],
+    "G": [
+     6.47214,
+     5.52786
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "D",
+      "C",
+      "H"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "A",
+      "F",
+      "H"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "C",
+      "B",
+      "F"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "H",
+      "C"
+     ],
+     "arrow": "both"
+    },
+    {
+     "label": "?",
+     "at": [
+      2.2,
+      4.84033
+     ],
+     "pos": "n",
+     "colour": "red"
+    },
+    {
+     "dim": [
+      "A",
+      "H"
+     ],
+     "text": "4"
+    },
+    {
+     "line": [
+      "E",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "w"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "e"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "equal areas on equal bases have equal heights"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $DHC$"
+  },
+  {
+   "name": "Substituting a known combination",
+   "tex": "2x^2 - 8x + 16 = 2(x^2 - 4x) + 16",
+   "note": "no need to solve for $x$"
+  }
+ ]
+}

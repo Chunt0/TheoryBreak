@@ -1,0 +1,268 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    11.3459,
+    0
+   ],
+   "C": [
+    11.3459,
+    11.3459
+   ],
+   "D": [
+    0,
+    11.3459
+   ],
+   "G": [
+    5,
+    11.3459
+   ],
+   "H": [
+    7.44073,
+    6.98209
+   ],
+   "E": [
+    11.3459,
+    9.1663
+   ],
+   "F": [
+    -0.0,
+    2.8204
+   ],
+   "T": [
+    10,
+    11.3459
+   ],
+   "K": [
+    11.3459,
+    8
+   ],
+   "Z": [
+    3.3459,
+    0
+   ]
+  },
+  "items": [
+   {
+    "segment": "G",
+    "r": 5,
+    "from": 180,
+    "to": 360,
+    "fill": "orange"
+   },
+   {
+    "sector": "B",
+    "r": 8,
+    "from": 90,
+    "to": 180,
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "F",
+     "E"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "dim": [
+     "D",
+     "T"
+    ],
+    "text": "10",
+    "offset": 20
+   },
+   {
+    "dim": [
+     "B",
+     "K"
+    ],
+    "text": "8",
+    "offset": 28,
+    "side": "right"
+   }
+  ]
+ },
+ "figures": {
+  "SemiCircleandQuarterCircleinaSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     11.3459,
+     0
+    ],
+    "C": [
+     11.3459,
+     11.3459
+    ],
+    "D": [
+     0,
+     11.3459
+    ],
+    "G": [
+     5,
+     11.3459
+    ],
+    "H": [
+     7.44073,
+     6.98209
+    ],
+    "E": [
+     11.3459,
+     9.1663
+    ],
+    "F": [
+     -0.0,
+     2.8204
+    ],
+    "T": [
+     10,
+     11.3459
+    ],
+    "K": [
+     11.3459,
+     8
+    ],
+    "Z": [
+     3.3459,
+     0
+    ]
+   },
+   "items": [
+    {
+     "segment": "G",
+     "r": 5,
+     "from": 180,
+     "to": 360,
+     "fill": "orange"
+    },
+    {
+     "sector": "B",
+     "r": 8,
+     "from": 90,
+     "to": 180,
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "F",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "dim": [
+      "D",
+      "T"
+     ],
+     "text": "10",
+     "offset": 20
+    },
+    {
+     "dim": [
+      "B",
+      "K"
+     ],
+     "text": "8",
+     "offset": 28,
+     "side": "right"
+    },
+    {
+     "line": [
+      "G",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "F",
+      "H",
+      "B"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "sw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "BH \\perp EF",
+   "note": "$EF$ is tangent to both circles at $H$"
+  },
+  {
+   "name": "Perpendicular lines across a square",
+   "tex": "PQ \\perp RS \\Rightarrow PQ = RS",
+   "note": "each joins a pair of opposite sides; by symmetry"
+  },
+  {
+   "name": "Touching circles",
+   "tex": "\\text{distance between centres} = r_1 + r_2",
+   "note": "$BG = 8 + 5$"
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "diagram": {
+  "points": {
+   "G": [
+    0.0,
+    0.0
+   ],
+   "A": [
+    1.0,
+    0.0
+   ],
+   "C": [
+    -1.0,
+    0.0
+   ],
+   "B": [
+    0.5,
+    0.86603
+   ],
+   "E": [
+    0.0,
+    -1.0
+   ],
+   "D": [
+    -1.73205,
+    0.0
+   ],
+   "F": [
+    0.0,
+    -1.73205
+   ],
+   "H": [
+    0.26795,
+    0.0
+   ],
+   "J": [
+    0.5,
+    -0.5
+   ],
+   "I": [
+    0.21132,
+    -0.21132
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "C",
+     "B",
+     "A"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "D",
+     "G",
+     "E"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "G",
+     "A",
+     "F"
+    ],
+    "fill": "green"
+   },
+   {
+    "line": [
+     "B",
+     "E"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "angle": [
+     "C",
+     "B",
+     "E"
+    ],
+    "r": 18
+   },
+   {
+    "angle": [
+     "E",
+     "B",
+     "A"
+    ],
+    "r": 22
+   },
+   {
+    "angle": [
+     "E",
+     "H",
+     "A"
+    ],
+    "label": "?",
+    "r": 20
+   }
+  ]
+ },
+ "figures": {
+  "ThreeCongruentTrianglesCircled": {
+   "points": {
+    "G": [
+     0.0,
+     0.0
+    ],
+    "A": [
+     1.0,
+     0.0
+    ],
+    "C": [
+     -1.0,
+     0.0
+    ],
+    "B": [
+     0.5,
+     0.86603
+    ],
+    "E": [
+     0.0,
+     -1.0
+    ],
+    "D": [
+     -1.73205,
+     0.0
+    ],
+    "F": [
+     0.0,
+     -1.73205
+    ],
+    "H": [
+     0.26795,
+     0.0
+    ],
+    "J": [
+     0.5,
+     -0.5
+    ],
+    "I": [
+     0.21132,
+     -0.21132
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "C",
+      "B",
+      "A"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "D",
+      "G",
+      "E"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "G",
+      "A",
+      "F"
+     ],
+     "fill": "green"
+    },
+    {
+     "line": [
+      "B",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "C",
+      "B",
+      "E"
+     ],
+     "r": 18
+    },
+    {
+     "angle": [
+      "E",
+      "B",
+      "A"
+     ],
+     "r": 22
+    },
+    {
+     "angle": [
+      "E",
+      "H",
+      "A"
+     ],
+     "label": "?",
+     "r": 20
+    },
+    {
+     "circle": "G",
+     "r": 1,
+     "stroke": "thin"
+    },
+    {
+     "line": [
+      "G",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "C",
+      "G",
+      "E"
+     ],
+     "right": true
+    },
+    {
+     "ticks": [
+      "G",
+      "E"
+     ],
+     "n": 1
+    },
+    {
+     "ticks": [
+      "H",
+      "A"
+     ],
+     "n": 1
+    },
+    {
+     "ticks": [
+      "A",
+      "B"
+     ],
+     "n": 1
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "e"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "n"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "w"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "sw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "s"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "n"
+    }
+   ]
+  },
+  "ThreeCongruentTrianglesSimilar": {
+   "points": {
+    "G": [
+     0.0,
+     0.0
+    ],
+    "A": [
+     1.0,
+     0.0
+    ],
+    "C": [
+     -1.0,
+     0.0
+    ],
+    "B": [
+     0.5,
+     0.86603
+    ],
+    "E": [
+     0.0,
+     -1.0
+    ],
+    "D": [
+     -1.73205,
+     0.0
+    ],
+    "F": [
+     0.0,
+     -1.73205
+    ],
+    "H": [
+     0.26795,
+     0.0
+    ],
+    "J": [
+     0.5,
+     -0.5
+    ],
+    "I": [
+     0.21132,
+     -0.21132
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "C",
+      "B",
+      "A"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "D",
+      "G",
+      "E"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "G",
+      "A",
+      "F"
+     ],
+     "fill": "green"
+    },
+    {
+     "line": [
+      "B",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "C",
+      "B",
+      "E"
+     ],
+     "r": 18
+    },
+    {
+     "angle": [
+      "E",
+      "B",
+      "A"
+     ],
+     "r": 22
+    },
+    {
+     "angle": [
+      "E",
+      "H",
+      "A"
+     ],
+     "label": "?",
+     "r": 20
+    },
+    {
+     "line": [
+      "G",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "G",
+      "J"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "I",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "G",
+      "J",
+      "A"
+     ],
+     "right": true
+    },
+    {
+     "ticks": [
+      "G",
+      "E"
+     ],
+     "n": 1
+    },
+    {
+     "ticks": [
+      "G",
+      "A"
+     ],
+     "n": 1
+    },
+    {
+     "ticks": [
+      "E",
+      "I"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "I",
+      "A"
+     ],
+     "n": 2
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "e"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "n"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "w"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "sw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "s"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "n"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "w"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle EGA = 2\\,\\angle EBA",
+   "note": "so $B$ lies on the circle centred at $G$"
+  },
+  {
+   "name": "Equilateral triangle",
+   "tex": "\\text{all angles } 60^\\circ",
+   "note": "$GA = GB = AB$"
+  },
+  {
+   "name": "Angles in a triangle",
+   "tex": "\\alpha+\\beta+\\gamma=180^\\circ"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{HI}{HA}=\\frac{GH}{HB}",
+   "note": "for the second method"
+  },
+  {
+   "name": "Vertically opposite angles",
+   "tex": "\\angle GHI = \\angle BHA"
+  }
+ ]
+}

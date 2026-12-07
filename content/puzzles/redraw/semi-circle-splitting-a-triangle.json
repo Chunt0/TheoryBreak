@@ -1,0 +1,35 @@
+{
+  "diagram": {
+    "points": {"A": [0, 0], "B": [8.0, 0], "C": [4.0, 6.9282], "O": [4.0, 2.0292], "E": [1.1716, 2.0292], "F": [6.8284, 2.0292], "D": [4.0, 0]},
+    "items": [
+      {"poly": ["A", "B", "F", "E"], "fill": "blue"},
+      {"poly": ["E", "F", "C"], "fill": "yellow"},
+      {"sector": "O", "r": 4.899, "from": 0, "to": 180},
+      {"dim": ["A", "B"], "text": "8", "side": "right", "offset": 24}
+    ]
+  },
+  "figures": {
+    "SemiCircleSplittingaTriangleLabelled": {
+      "points": {"A": [0, 0], "B": [8.0, 0], "C": [4.0, 6.9282], "O": [4.0, 2.0292], "E": [1.1716, 2.0292], "F": [6.8284, 2.0292], "D": [4.0, 0]},
+      "items": [
+        {"poly": ["A", "B", "F", "E"], "fill": "blue"},
+        {"poly": ["E", "F", "C"], "fill": "yellow"},
+        {"sector": "O", "r": 4.899, "from": 0, "to": 180},
+        {"dim": ["A", "B"], "text": "8", "side": "right", "offset": 36},
+        {"line": ["C", "D"], "stroke": "dash"},
+        {"label": "C", "at": "C", "pos": "n"},
+        {"label": "E", "at": "E", "pos": "nw"},
+        {"label": "O", "at": "O", "pos": "ne"},
+        {"label": "F", "at": "F", "pos": "ne"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "D", "at": "D", "pos": "s"},
+        {"label": "B", "at": "B", "pos": "se"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Area scale factor", "tex": "\\text{areas} \\times k^2 \\Rightarrow \\text{lengths} \\times k", "note": "half the area, so $EF = \\tfrac{1}{\\sqrt2} AB$"},
+    {"name": "Height of an equilateral triangle", "tex": "h = \\tfrac{\\sqrt3}{2}s", "note": "the height $OC$ is the radius"},
+    {"name": "Area of a semicircle", "tex": "A = \\tfrac12 \\pi r^2"}
+  ]
+}

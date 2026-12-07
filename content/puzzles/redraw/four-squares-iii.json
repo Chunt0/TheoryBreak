@@ -1,0 +1,470 @@
+{
+ "diagram": {
+  "points": {
+   "P": [
+    0,
+    0
+   ],
+   "A": [
+    4,
+    0
+   ],
+   "C": [
+    4,
+    4
+   ],
+   "F": [
+    0,
+    4
+   ],
+   "G": [
+    2,
+    2
+   ],
+   "H": [
+    4,
+    2
+   ],
+   "B": [
+    3.5,
+    2
+   ],
+   "E": [
+    1.5,
+    2.5
+   ],
+   "D": [
+    2.0,
+    4.5
+   ],
+   "b1": [
+    4.75,
+    1.25
+   ],
+   "b2": [
+    2.75,
+    0.75
+   ],
+   "Y": [
+    -2,
+    2
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "P",
+     "G",
+     "F",
+     "Y"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "C",
+     "D",
+     "E",
+     "B"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "A",
+     "b1",
+     "B",
+     "b2"
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "P",
+     "A",
+     "C",
+     "F"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "?",
+    "at": [
+     2.75,
+     3.25
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "2",
+    "at": [
+     3.75,
+     1.0
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "FourSquaresIIILabelled": {
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "A": [
+     4,
+     0
+    ],
+    "C": [
+     4,
+     4
+    ],
+    "F": [
+     0,
+     4
+    ],
+    "G": [
+     2,
+     2
+    ],
+    "H": [
+     4,
+     2
+    ],
+    "B": [
+     3.5,
+     2
+    ],
+    "E": [
+     1.5,
+     2.5
+    ],
+    "D": [
+     2.0,
+     4.5
+    ],
+    "b1": [
+     4.75,
+     1.25
+    ],
+    "b2": [
+     2.75,
+     0.75
+    ],
+    "Y": [
+     -2,
+     2
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "P",
+      "G",
+      "F",
+      "Y"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "C",
+      "D",
+      "E",
+      "B"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "A",
+      "b1",
+      "B",
+      "b2"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "P",
+      "A",
+      "C",
+      "F"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "G",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "?",
+     "at": [
+      2.75,
+      3.25
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "2",
+     "at": [
+      4.2,
+      1.1125
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "e"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "s"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "se"
+    }
+   ]
+  },
+  "FourSquaresIIISpecialA": {
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "A": [
+     4,
+     0
+    ],
+    "C": [
+     4,
+     4
+    ],
+    "F": [
+     0,
+     4
+    ],
+    "G": [
+     2,
+     2
+    ],
+    "H": [
+     4,
+     2
+    ],
+    "B": [
+     2,
+     2
+    ],
+    "E": [
+     0.0,
+     4.0
+    ],
+    "D": [
+     2.0,
+     6.0
+    ],
+    "b1": [
+     4.0,
+     2.0
+    ],
+    "b2": [
+     2.0,
+     0.0
+    ],
+    "Y": [
+     -2,
+     2
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "P",
+      "G",
+      "F",
+      "Y"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "C",
+      "D",
+      "E",
+      "B"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "A",
+      "b1",
+      "B",
+      "b2"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "P",
+      "A",
+      "C",
+      "F"
+     ],
+     "stroke": "bold"
+    }
+   ]
+  },
+  "FourSquaresIIISpecialB": {
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "A": [
+     4,
+     0
+    ],
+    "C": [
+     4,
+     4
+    ],
+    "F": [
+     0,
+     4
+    ],
+    "G": [
+     2,
+     2
+    ],
+    "H": [
+     4,
+     2
+    ],
+    "B": [
+     4,
+     2
+    ],
+    "E": [
+     2.0,
+     2.0
+    ],
+    "D": [
+     2.0,
+     4.0
+    ],
+    "b1": [
+     5.0,
+     1.0
+    ],
+    "b2": [
+     3.0,
+     1.0
+    ],
+    "Y": [
+     -2,
+     2
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "P",
+      "G",
+      "F",
+      "Y"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "C",
+      "D",
+      "E",
+      "B"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "A",
+      "b1",
+      "B",
+      "b2"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "P",
+      "A",
+      "C",
+      "F"
+     ],
+     "stroke": "bold"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Spiral similarity",
+   "tex": "B = \\text{rotate } E \\text{ by } 45^\\circ,\\ \\text{scale by } \\tfrac{1}{\\sqrt2} \\text{ about } C",
+   "note": "$E$ moves on a line, so $B$ does too"
+  },
+  {
+   "name": "Diagonal of a square",
+   "tex": "d = \\sqrt2\\, s"
+  },
+  {
+   "name": "Area of a square",
+   "tex": "A = s^2 = \\tfrac12 d^2",
+   "note": "$AB$ is the blue diagonal, $BC$ the green side"
+  }
+ ]
+}

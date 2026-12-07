@@ -1,0 +1,263 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    2,
+    0
+   ],
+   "C": [
+    6,
+    0
+   ],
+   "D": [
+    6,
+    3
+   ],
+   "E": [
+    6,
+    6
+   ],
+   "F": [
+    6,
+    8
+   ],
+   "G": [
+    0,
+    8
+   ],
+   "H": [
+    0,
+    6
+   ],
+   "I": [
+    2,
+    6
+   ],
+   "J": [
+    2,
+    3
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "G",
+     "B",
+     "D"
+    ],
+    "fill": "grey"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "I",
+     "H"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "B",
+     "C",
+     "D",
+     "J"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "J",
+     "D",
+     "E",
+     "I"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "H",
+     "E",
+     "F",
+     "G"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "G",
+     "B",
+     "D"
+    ]
+   }
+  ]
+ },
+ "figures": {
+  "TriangleinFourRectanglesLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "C": [
+     6,
+     0
+    ],
+    "D": [
+     6,
+     3
+    ],
+    "E": [
+     6,
+     6
+    ],
+    "F": [
+     6,
+     8
+    ],
+    "G": [
+     0,
+     8
+    ],
+    "H": [
+     0,
+     6
+    ],
+    "I": [
+     2,
+     6
+    ],
+    "J": [
+     2,
+     3
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "G",
+      "B",
+      "D"
+     ],
+     "fill": "grey"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "I",
+      "H"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "B",
+      "C",
+      "D",
+      "J"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "J",
+      "D",
+      "E",
+      "I"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "H",
+      "E",
+      "F",
+      "G"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "G",
+      "B",
+      "D"
+     ]
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "w"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "n"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = l \\times w",
+   "note": "equal areas: same width means same height"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  },
+  {
+   "name": "Subtraction",
+   "tex": "\\text{triangle} = \\text{rectangle} - \\text{three corner triangles}"
+  }
+ ]
+}

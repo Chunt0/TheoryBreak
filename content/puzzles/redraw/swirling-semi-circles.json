@@ -1,0 +1,293 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0.0,
+    0.0
+   ],
+   "A": [
+    0.0,
+    2.08806
+   ],
+   "D": [
+    0.0,
+    -2.08806
+   ],
+   "B": [
+    0.0,
+    0.6
+   ],
+   "C": [
+    0.0,
+    -0.6
+   ],
+   "M1": [
+    0.0,
+    0.74403
+   ],
+   "M2": [
+    0.0,
+    -0.74403
+   ],
+   "E": [
+    -2.0,
+    0.6
+   ]
+  },
+  "items": [
+   {
+    "path": [
+     [
+      "M",
+      "A"
+     ],
+     [
+      "A",
+      "O",
+      "D"
+     ],
+     [
+      "L",
+      "C"
+     ],
+     [
+      "A",
+      "M1",
+      "A",
+      "cw"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "fill": "blue"
+   },
+   {
+    "path": [
+     [
+      "M",
+      "B"
+     ],
+     [
+      "A",
+      "M2",
+      "D",
+      "cw"
+     ],
+     [
+      "L",
+      "C"
+     ],
+     [
+      "A",
+      "O",
+      "B"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "fill": "blue"
+   },
+   {
+    "line": [
+     "A",
+     "D"
+    ]
+   },
+   {
+    "dim": [
+     "E",
+     "B"
+    ],
+    "text": "2",
+    "side": "left",
+    "offset": 0
+   }
+  ]
+ },
+ "figures": {
+  "SwirlingSemiCirclesLabelled": {
+   "points": {
+    "O": [
+     0.0,
+     0.0
+    ],
+    "A": [
+     0.0,
+     2.08806
+    ],
+    "D": [
+     0.0,
+     -2.08806
+    ],
+    "B": [
+     0.0,
+     0.6
+    ],
+    "C": [
+     0.0,
+     -0.6
+    ],
+    "M1": [
+     0.0,
+     0.74403
+    ],
+    "M2": [
+     0.0,
+     -0.74403
+    ],
+    "E": [
+     -2.0,
+     0.6
+    ]
+   },
+   "items": [
+    {
+     "path": [
+      [
+       "M",
+       "A"
+      ],
+      [
+       "A",
+       "O",
+       "D"
+      ],
+      [
+       "L",
+       "C"
+      ],
+      [
+       "A",
+       "M1",
+       "A",
+       "cw"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "blue"
+    },
+    {
+     "path": [
+      [
+       "M",
+       "B"
+      ],
+      [
+       "A",
+       "M2",
+       "D",
+       "cw"
+      ],
+      [
+       "L",
+       "C"
+      ],
+      [
+       "A",
+       "O",
+       "B"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "green"
+    },
+    {
+     "sector": "M1",
+     "r": 1.34403,
+     "from": 90,
+     "to": 270,
+     "fill": "orange",
+     "cut": [
+      {
+       "circle": "O",
+       "r": 0.6
+      }
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "circle": "O",
+     "r": 0.6,
+     "stroke": "thin"
+    },
+    {
+     "line": [
+      "E",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "dim": [
+      "E",
+      "B"
+     ],
+     "text": "2",
+     "side": "left",
+     "offset": 0
+    },
+    {
+     "dot": "O"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "ne"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "w"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a circle",
+   "tex": "A=\\pi r^2",
+   "note": "halve it for each semicircle"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2",
+   "note": "in triangle $OBE$: $a^2+2^2=b^2$"
+  },
+  {
+   "name": "Congruent shapes",
+   "tex": "CA = BD",
+   "note": "so the two middle semicircles are the same size"
+  }
+ ]
+}

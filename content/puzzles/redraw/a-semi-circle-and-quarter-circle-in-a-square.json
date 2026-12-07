@@ -1,0 +1,219 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    2.8284
+   ],
+   "B": [
+    1.4142,
+    1.4142
+   ],
+   "C": [
+    2.8284,
+    1.4142
+   ],
+   "D": [
+    1.4142,
+    0
+   ]
+  },
+  "items": [
+   {
+    "sector": [
+     0,
+     2.8284
+    ],
+    "r": 2,
+    "from": 270,
+    "to": 360,
+    "fill": "green"
+   },
+   {
+    "segment": [
+     1.4142,
+     1.4142
+    ],
+    "r": 1.4142,
+    "from": -135,
+    "to": 45,
+    "fill": "blue",
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      2.8284,
+      0
+     ],
+     [
+      2.8284,
+      2.8284
+     ],
+     [
+      0,
+      2.8284
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "π",
+    "at": [
+     0.6,
+     2.2284
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "π",
+    "at": [
+     1.7642,
+     1.0642
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "ASemiCircleandQuarterCircleinaSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     2.8284
+    ],
+    "B": [
+     1.4142,
+     1.4142
+    ],
+    "C": [
+     2.8284,
+     1.4142
+    ],
+    "D": [
+     1.4142,
+     0
+    ]
+   },
+   "items": [
+    {
+     "sector": [
+      0,
+      2.8284
+     ],
+     "r": 2,
+     "from": 270,
+     "to": 360,
+     "fill": "green"
+    },
+    {
+     "segment": [
+      1.4142,
+      1.4142
+     ],
+     "r": 1.4142,
+     "from": -135,
+     "to": 45,
+     "fill": "blue",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       2.8284,
+       0
+      ],
+      [
+       2.8284,
+       2.8284
+      ],
+      [
+       0,
+       2.8284
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "π",
+     "at": [
+      0.6,
+      2.2284
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "π",
+     "at": [
+      1.7642,
+      1.0642
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "B",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "nw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "n"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2",
+   "note": "quarter: $\\frac14\\pi r^2 = \\pi$ gives $r = 2$; semicircle: $\\frac12\\pi r^2 = \\pi$ gives $r = \\sqrt2$"
+  },
+  {
+   "name": "Diagonal of a square",
+   "tex": "d = s\\sqrt2",
+   "note": "half the diagonal $AB$ is $2$"
+  },
+  {
+   "name": "Area of a square",
+   "tex": "A = s^2 = \\tfrac12 d^2"
+  }
+ ]
+}

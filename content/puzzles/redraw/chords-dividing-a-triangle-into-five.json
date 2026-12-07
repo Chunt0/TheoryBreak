@@ -1,0 +1,316 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -0.4226,
+    -0.9063
+   ],
+   "B": [
+    0.848,
+    -0.5299
+   ],
+   "C": [
+    2.3806,
+    -0.076
+   ],
+   "D": [
+    0.9563,
+    0.2924
+   ],
+   "E": [
+    -0.6947,
+    0.7193
+   ],
+   "F": [
+    0.4144,
+    -0.1787
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "F",
+     "E"
+    ],
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "E",
+     "F",
+     "D"
+    ],
+    "fill": "pink",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "F"
+    ],
+    "fill": "pink",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "F",
+     "D",
+     "B"
+    ],
+    "fill": "yellow",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "B",
+     "C",
+     "D"
+    ],
+    "fill": "green",
+    "stroke": "none"
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1,
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "A",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "D"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "E"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "15",
+    "at": [
+     -0.0721,
+     -0.1361
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "3",
+    "at": [
+     0.7396,
+     -0.1388
+    ],
+    "pos": "c"
+   },
+   {
+    "label": "7",
+    "at": [
+     1.395,
+     -0.1045
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "ChordsDividingaTriangleintoFiveLabelled": {
+   "points": {
+    "A": [
+     -0.4226,
+     -0.9063
+    ],
+    "B": [
+     0.848,
+     -0.5299
+    ],
+    "C": [
+     2.3806,
+     -0.076
+    ],
+    "D": [
+     0.9563,
+     0.2924
+    ],
+    "E": [
+     -0.6947,
+     0.7193
+    ],
+    "F": [
+     0.4144,
+     -0.1787
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "F",
+      "E"
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "E",
+      "F",
+      "D"
+     ],
+     "fill": "pink",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "F"
+     ],
+     "fill": "pink",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "F",
+      "D",
+      "B"
+     ],
+     "fill": "yellow",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "B",
+      "C",
+      "D"
+     ],
+     "fill": "green",
+     "stroke": "none"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "15",
+     "at": [
+      -0.0721,
+      -0.1361
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "3",
+     "at": [
+      0.7396,
+      -0.1388
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "7",
+     "at": [
+      1.395,
+      -0.1045
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Intersecting chords / secants",
+   "tex": "CB \\cdot CA = CD \\cdot CE",
+   "note": "so $CBD \\sim CEA$; likewise $FDB \\sim FAE$"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{length} \\times k \\Rightarrow \\text{area} \\times k^2",
+   "note": "both pairs share the corresponding sides $BD$ and $EA$"
+  }
+ ]
+}

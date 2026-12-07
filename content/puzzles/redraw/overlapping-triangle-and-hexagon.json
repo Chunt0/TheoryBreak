@@ -1,0 +1,165 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "poly": [
+     [
+      0,
+      1
+     ],
+     [
+      -0.866,
+      0.5
+     ],
+     [
+      -0.866,
+      -0.5
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0.866,
+      -0.5
+     ],
+     [
+      0.866,
+      0.5
+     ]
+    ],
+    "fill": "pink",
+    "stroke": "none",
+    "cut": [
+     {
+      "poly": [
+       [
+        0,
+        1
+       ],
+       [
+        -1.1547,
+        -1
+       ],
+       [
+        1.1547,
+        -1
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "poly": [
+     [
+      0,
+      1
+     ],
+     [
+      -1.1547,
+      -1
+     ],
+     [
+      1.1547,
+      -1
+     ]
+    ],
+    "fill": "pink",
+    "stroke": "none",
+    "cut": [
+     {
+      "poly": [
+       [
+        0,
+        1
+       ],
+       [
+        -0.866,
+        0.5
+       ],
+       [
+        -0.866,
+        -0.5
+       ],
+       [
+        0,
+        -1
+       ],
+       [
+        0.866,
+        -0.5
+       ],
+       [
+        0.866,
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "poly": [
+     [
+      0,
+      1
+     ],
+     [
+      -0.866,
+      0.5
+     ],
+     [
+      -0.866,
+      -0.5
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0.866,
+      -0.5
+     ],
+     [
+      0.866,
+      0.5
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0,
+      1
+     ],
+     [
+      -1.1547,
+      -1
+     ],
+     [
+      1.1547,
+      -1
+     ]
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {},
+ "formulas": [
+  {
+   "name": "Lengths in a regular hexagon",
+   "tex": "\\text{vertex to opposite vertex} = 2s",
+   "note": "so the triangle has height $2x$"
+  },
+  {
+   "name": "Equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2} a, \\quad A = \\tfrac{\\sqrt3}{4} a^2"
+  },
+  {
+   "name": "Regular hexagon",
+   "tex": "6 \\text{ equilateral triangles of side } s"
+  }
+ ]
+}

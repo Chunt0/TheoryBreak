@@ -1,0 +1,238 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -3.4641,
+    2
+   ],
+   "B": [
+    2,
+    3.4641
+   ],
+   "C": [
+    -1.4641,
+    5.4641
+   ],
+   "L": [
+    -4.6188,
+    0
+   ],
+   "R": [
+    8,
+    0
+   ],
+   "P": [
+    -4,
+    -1.1
+   ],
+   "Q": [
+    4,
+    -1.1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "C"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "L",
+     "R",
+     "C"
+    ]
+   },
+   {
+    "arc": [
+     0,
+     0
+    ],
+    "r": 4,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "line": [
+     "P",
+     "Q"
+    ],
+    "arrow": "both",
+    "stroke": "thin"
+   },
+   {
+    "label": "8",
+    "at": [
+     0,
+     -1.1
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "angle": [
+     "L",
+     "C",
+     "R"
+    ],
+    "right": true
+   }
+  ]
+ },
+ "figures": {
+  "SemiCircleinaRightAngledTriangleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -3.4641,
+     2
+    ],
+    "B": [
+     2,
+     3.4641
+    ],
+    "C": [
+     -1.4641,
+     5.4641
+    ],
+    "L": [
+     -4.6188,
+     0
+    ],
+    "R": [
+     8,
+     0
+    ],
+    "P": [
+     -4,
+     -1.1
+    ],
+    "Q": [
+     4,
+     -1.1
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "L",
+      "R",
+      "C"
+     ]
+    },
+    {
+     "arc": [
+      0,
+      0
+     ],
+     "r": 4,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      "P",
+      "Q"
+     ],
+     "arrow": "both",
+     "stroke": "thin"
+    },
+    {
+     "label": "8",
+     "at": [
+      0,
+      -1.1
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "A",
+      "O",
+      "B"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "L",
+      "C",
+      "R"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "O",
+      "A",
+      "C"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "C",
+      "B",
+      "O"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "OA \\perp CA, ; OB \\perp CB"
+  },
+  {
+   "name": "Square",
+   "tex": "\\text{four right angles and two equal adjacent sides}",
+   "note": "$OA = OB = 4$, so $AOBC$ is a square"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "triangle $ABC$ is half the square"
+  }
+ ]
+}

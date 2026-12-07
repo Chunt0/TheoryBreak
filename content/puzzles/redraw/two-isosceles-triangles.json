@@ -1,0 +1,246 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "C": [
+    2,
+    0
+   ],
+   "D": [
+    3.7321,
+    0
+   ],
+   "E": [
+    3.7321,
+    1
+   ],
+   "F": [
+    1,
+    1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "C",
+     "F"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "A",
+     "E",
+     "C"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "angle": [
+     "A",
+     "F",
+     "C"
+    ],
+    "right": true
+   },
+   {
+    "ticks": [
+     "A",
+     "F"
+    ],
+    "n": 1
+   },
+   {
+    "ticks": [
+     "F",
+     "C"
+    ],
+    "n": 1
+   },
+   {
+    "ticks": [
+     "A",
+     "C"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "C",
+     "E"
+    ],
+    "n": 2
+   },
+   {
+    "angle": [
+     "C",
+     "E",
+     "A"
+    ],
+    "label": "x",
+    "r": 40
+   }
+  ]
+ },
+ "figures": {
+  "TwoIsoscelesTrianglesLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "D": [
+     3.7321,
+     0
+    ],
+    "E": [
+     3.7321,
+     1
+    ],
+    "F": [
+     1,
+     1
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "C",
+      "F"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "E",
+      "C"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "A",
+      "F",
+      "C"
+     ],
+     "right": true
+    },
+    {
+     "ticks": [
+      "A",
+      "F"
+     ],
+     "n": 1
+    },
+    {
+     "ticks": [
+      "F",
+      "C"
+     ],
+     "n": 1
+    },
+    {
+     "ticks": [
+      "A",
+      "C"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "C",
+      "E"
+     ],
+     "n": 2
+    },
+    {
+     "angle": [
+      "C",
+      "E",
+      "A"
+     ],
+     "label": "x",
+     "r": 40
+    },
+    {
+     "line": [
+      "F",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "D",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Equal areas, same base",
+   "tex": "\\Rightarrow \\text{same height}",
+   "note": "$ED = FB = \\frac12 AC = \\frac12 CE$"
+  },
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "\\text{opp} = \\tfrac12 \\text{hyp} \\Rightarrow 30^\\circ"
+  },
+  {
+   "name": "Base angles of an isosceles triangle",
+   "tex": "\\angle E = \\tfrac12 (180^\\circ - \\angle ECA)"
+  }
+ ]
+}

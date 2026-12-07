@@ -1,0 +1,427 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "L": [
+    6,
+    0
+   ],
+   "A": [
+    5.1962,
+    3
+   ],
+   "B": [
+    3,
+    5.1962
+   ],
+   "C": [
+    0,
+    6
+   ],
+   "D": [
+    -3,
+    5.1962
+   ],
+   "E": [
+    -5.1962,
+    3
+   ],
+   "F": [
+    -6,
+    0
+   ],
+   "G": [
+    -5.1962,
+    -3
+   ],
+   "H": [
+    -3,
+    -5.1962
+   ],
+   "I": [
+    0,
+    -6
+   ],
+   "J": [
+    3,
+    -5.1962
+   ],
+   "K": [
+    5.1962,
+    -3
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "E",
+     "A",
+     "B",
+     "D"
+    ],
+    "fill": "pink"
+   },
+   {
+    "poly": [
+     "G",
+     "K",
+     "J",
+     "H"
+    ],
+    "fill": "pink"
+   },
+   {
+    "poly": [
+     [
+      6,
+      0
+     ],
+     [
+      5.1962,
+      3
+     ],
+     [
+      3,
+      5.1962
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      -3,
+      5.1962
+     ],
+     [
+      -5.1962,
+      3
+     ],
+     [
+      -6,
+      0
+     ],
+     [
+      -5.1962,
+      -3
+     ],
+     [
+      -3,
+      -5.1962
+     ],
+     [
+      0,
+      -6
+     ],
+     [
+      3,
+      -5.1962
+     ],
+     [
+      5.1962,
+      -3
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "G",
+     "A"
+    ],
+    "arrow": "both",
+    "stroke": "thin"
+   },
+   {
+    "label": "12",
+    "at": [
+     -1.2,
+     -0.3
+    ],
+    "pos": "nw"
+   }
+  ]
+ },
+ "figures": {
+  "StripedDodecagonLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "L": [
+     6,
+     0
+    ],
+    "A": [
+     5.1962,
+     3
+    ],
+    "B": [
+     3,
+     5.1962
+    ],
+    "C": [
+     0,
+     6
+    ],
+    "D": [
+     -3,
+     5.1962
+    ],
+    "E": [
+     -5.1962,
+     3
+    ],
+    "F": [
+     -6,
+     0
+    ],
+    "G": [
+     -5.1962,
+     -3
+    ],
+    "H": [
+     -3,
+     -5.1962
+    ],
+    "I": [
+     0,
+     -6
+    ],
+    "J": [
+     3,
+     -5.1962
+    ],
+    "K": [
+     5.1962,
+     -3
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "E",
+      "A",
+      "B",
+      "D"
+     ],
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      "G",
+      "K",
+      "J",
+      "H"
+     ],
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      [
+       6,
+       0
+      ],
+      [
+       5.1962,
+       3
+      ],
+      [
+       3,
+       5.1962
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       -3,
+       5.1962
+      ],
+      [
+       -5.1962,
+       3
+      ],
+      [
+       -6,
+       0
+      ],
+      [
+       -5.1962,
+       -3
+      ],
+      [
+       -3,
+       -5.1962
+      ],
+      [
+       0,
+       -6
+      ],
+      [
+       3,
+       -5.1962
+      ],
+      [
+       5.1962,
+       -3
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "L"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "K"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "K"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "L",
+     "at": "L",
+     "pos": "e"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "ne"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "sw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "sw"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "s"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "se"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "se"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "sliding the apex parallel to the base keeps the area"
+  },
+  {
+   "name": "Regular dodecagon",
+   "tex": "12 \\text{ congruent triangles like } AOL",
+   "note": "circumradius $6$"
+  },
+  {
+   "name": "Equilateral triangle",
+   "tex": "AOK: ; AK = OA",
+   "note": "and $AK$ cuts $OL$ at right angles"
+  },
+  {
+   "name": "Area of a kite",
+   "tex": "A = \\tfrac12 d_1 d_2"
+  }
+ ]
+}

@@ -1,0 +1,721 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    4,
+    0
+   ],
+   "C": [
+    7,
+    0
+   ],
+   "D": [
+    17,
+    0
+   ],
+   "E": [
+    22,
+    0
+   ],
+   "F": [
+    22,
+    5
+   ],
+   "G": [
+    22,
+    10
+   ],
+   "H": [
+    17,
+    10
+   ],
+   "I": [
+    7,
+    10
+   ],
+   "J": [
+    4,
+    10
+   ],
+   "K": [
+    0,
+    10
+   ],
+   "L": [
+    0,
+    7
+   ],
+   "M": [
+    4,
+    7
+   ],
+   "N": [
+    7,
+    7
+   ],
+   "Pp": [
+    17,
+    5
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "M",
+     "H",
+     "F",
+     "C"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "N",
+     "L"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "M",
+     "N",
+     "I",
+     "J"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "C",
+     "D",
+     "H",
+     "I"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "D",
+     "E",
+     "F",
+     "Pp"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "dim": [
+     "K",
+     "A"
+    ],
+    "text": "10",
+    "side": "right",
+    "offset": 26
+   },
+   {
+    "dim": [
+     "A",
+     "E"
+    ],
+    "text": "22",
+    "side": "right",
+    "offset": 24
+   }
+  ]
+ },
+ "figures": {
+  "FourSquaresLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     7,
+     0
+    ],
+    "D": [
+     17,
+     0
+    ],
+    "E": [
+     22,
+     0
+    ],
+    "F": [
+     22,
+     5
+    ],
+    "G": [
+     22,
+     10
+    ],
+    "H": [
+     17,
+     10
+    ],
+    "I": [
+     7,
+     10
+    ],
+    "J": [
+     4,
+     10
+    ],
+    "K": [
+     0,
+     10
+    ],
+    "L": [
+     0,
+     7
+    ],
+    "M": [
+     4,
+     7
+    ],
+    "N": [
+     7,
+     7
+    ],
+    "Pp": [
+     17,
+     5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "M",
+      "H",
+      "F",
+      "C"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "N",
+      "L"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "M",
+      "N",
+      "I",
+      "J"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "C",
+      "D",
+      "H",
+      "I"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "D",
+      "E",
+      "F",
+      "Pp"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "dim": [
+      "K",
+      "A"
+     ],
+     "text": "10",
+     "side": "right",
+     "offset": 26
+    },
+    {
+     "dim": [
+      "A",
+      "E"
+     ],
+     "text": "22",
+     "side": "right",
+     "offset": 24
+    },
+    {
+     "line": [
+      "J",
+      "K",
+      "L"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "H",
+      "G",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "M",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "e"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "n"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "n"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "n"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "nw"
+    },
+    {
+     "label": "L",
+     "at": "L",
+     "pos": "w"
+    },
+    {
+     "label": "M",
+     "at": "M",
+     "pos": "sw"
+    },
+    {
+     "label": "N",
+     "at": "N",
+     "pos": "ne"
+    },
+    {
+     "label": "P",
+     "at": "Pp",
+     "pos": "w"
+    }
+   ]
+  },
+  "FourSquaresSheared": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     7,
+     0
+    ],
+    "D": [
+     17,
+     0
+    ],
+    "E": [
+     22,
+     0
+    ],
+    "F": [
+     22,
+     5
+    ],
+    "G": [
+     22,
+     10
+    ],
+    "H": [
+     17,
+     10
+    ],
+    "I": [
+     7,
+     10
+    ],
+    "J": [
+     4,
+     10
+    ],
+    "K": [
+     0,
+     10
+    ],
+    "L": [
+     0,
+     7
+    ],
+    "M": [
+     4,
+     7
+    ],
+    "N": [
+     7,
+     7
+    ],
+    "Pp": [
+     17,
+     5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "M",
+      "H",
+      "F",
+      "C"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "N",
+      "L"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "M",
+      "N",
+      "I",
+      "J"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "C",
+      "D",
+      "H",
+      "I"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "D",
+      "E",
+      "F",
+      "Pp"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "dim": [
+      "K",
+      "A"
+     ],
+     "text": "10",
+     "side": "right",
+     "offset": 26
+    },
+    {
+     "dim": [
+      "A",
+      "E"
+     ],
+     "text": "22",
+     "side": "right",
+     "offset": 24
+    },
+    {
+     "line": [
+      "C",
+      "H"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "M",
+      "I"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "D",
+      "F"
+     ],
+     "stroke": "bold"
+    }
+   ]
+  },
+  "FourSquaresInvariant": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "C": [
+     6,
+     0
+    ],
+    "D": [
+     16,
+     0
+    ],
+    "E": [
+     22,
+     0
+    ],
+    "F": [
+     22,
+     6
+    ],
+    "G": [
+     22,
+     10
+    ],
+    "H": [
+     16,
+     10
+    ],
+    "I": [
+     6,
+     10
+    ],
+    "J": [
+     2,
+     10
+    ],
+    "K": [
+     0,
+     10
+    ],
+    "L": [
+     0,
+     6
+    ],
+    "M": [
+     2,
+     6
+    ],
+    "N": [
+     6,
+     6
+    ],
+    "Pp": [
+     16,
+     6
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "C",
+      "N",
+      "L"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "M",
+      "N",
+      "I",
+      "J"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "C",
+      "D",
+      "H",
+      "I"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "D",
+      "E",
+      "F",
+      "Pp"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "M",
+      "H",
+      "F",
+      "C"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "M",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "N"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "H",
+      [
+       16,
+       6
+      ]
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "4",
+     "at": [
+      4,
+      6
+     ],
+     "pos": "s"
+    },
+    {
+     "label": "10",
+     "at": [
+      11,
+      6
+     ],
+     "pos": "s"
+    },
+    {
+     "label": "6",
+     "at": [
+      19,
+      6
+     ],
+     "pos": "s"
+    },
+    {
+     "label": "6",
+     "at": [
+      6,
+      3
+     ],
+     "pos": "e"
+    },
+    {
+     "label": "4",
+     "at": [
+      16,
+      8
+     ],
+     "pos": "w"
+    },
+    {
+     "label": "6",
+     "at": [
+      0,
+      3
+     ],
+     "pos": "w"
+    },
+    {
+     "label": "6",
+     "at": [
+      22,
+      3
+     ],
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A=\\tfrac12 \\times \\text{base}\\times\\text{height}"
+  },
+  {
+   "name": "Shearing",
+   "tex": "\\text{apex moves parallel to the base} \\Rightarrow \\text{area unchanged}",
+   "note": "the outer lines are parallel to the diagonal $CH$"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A=wh",
+   "note": "rectangle $BEGJ$ minus four corner triangles"
+  },
+  {
+   "name": "Area of a square",
+   "tex": "A=s^2"
+  }
+ ]
+}

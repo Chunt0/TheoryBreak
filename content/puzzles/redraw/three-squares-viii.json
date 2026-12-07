@@ -1,0 +1,270 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    5,
+    0
+   ],
+   "C": [
+    6,
+    0
+   ],
+   "D": [
+    6,
+    3
+   ],
+   "E": [
+    6,
+    5
+   ],
+   "F": [
+    0,
+    5
+   ],
+   "T1": [
+    10,
+    5
+   ],
+   "T2": [
+    6.6667,
+    5
+   ],
+   "R": [
+    15,
+    0
+   ],
+   "Q": [
+    15,
+    5
+   ],
+   "M": [
+    10,
+    0
+   ],
+   "M5": [
+    5,
+    5
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "M5",
+     "F"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "B",
+     "M",
+     "T1",
+     "M5"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "M",
+     "R",
+     "Q",
+     "T1"
+    ],
+    "fill": "blue"
+   },
+   {
+    "line": [
+     "F",
+     "R"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "T1"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "T2"
+    ]
+   },
+   {
+    "angle": [
+     "B",
+     "D",
+     "R"
+    ],
+    "label": "?"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeSquaresVIIILabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     6,
+     0
+    ],
+    "D": [
+     6,
+     3
+    ],
+    "E": [
+     6,
+     5
+    ],
+    "F": [
+     0,
+     5
+    ],
+    "T1": [
+     10,
+     5
+    ],
+    "T2": [
+     6.6667,
+     5
+    ],
+    "R": [
+     15,
+     0
+    ],
+    "Q": [
+     15,
+     5
+    ],
+    "M": [
+     10,
+     0
+    ],
+    "M5": [
+     5,
+     5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "M5",
+      "F"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "B",
+      "M",
+      "T1",
+      "M5"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "M",
+      "R",
+      "Q",
+      "T1"
+     ],
+     "fill": "blue"
+    },
+    {
+     "line": [
+      "F",
+      "R"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "T1"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "T2"
+     ]
+    },
+    {
+     "angle": [
+      "B",
+      "D",
+      "R"
+     ],
+     "label": "?"
+    },
+    {
+     "line": [
+      "E",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{a}{a'} = \\frac{b}{b'} = \\frac{c}{c'}",
+   "note": "$DC : CA = 1:2$ and $DE : EF = 1:3$"
+  },
+  {
+   "name": "Gradient",
+   "tex": "m = \\frac{\\Delta y}{\\Delta x}"
+  },
+  {
+   "name": "Perpendicular gradients",
+   "tex": "m_1 m_2 = -1"
+  }
+ ]
+}

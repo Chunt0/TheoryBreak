@@ -1,0 +1,341 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "D": [
+    1,
+    0
+   ],
+   "E": [
+    3,
+    0
+   ],
+   "H": [
+    9,
+    0
+   ],
+   "I": [
+    12,
+    0
+   ],
+   "B": [
+    15,
+    0
+   ],
+   "C": [
+    5,
+    10
+   ],
+   "G": [
+    1,
+    2
+   ],
+   "F": [
+    3,
+    2
+   ],
+   "M": [
+    3,
+    6
+   ],
+   "N": [
+    5,
+    6
+   ],
+   "L": [
+    9,
+    6
+   ],
+   "K": [
+    9,
+    3
+   ],
+   "J": [
+    12,
+    3
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "C"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     "D",
+     "E",
+     "F",
+     "G"
+    ],
+    "fill": "white"
+   },
+   {
+    "poly": [
+     "E",
+     "H",
+     "L",
+     "M"
+    ],
+    "fill": "white"
+   },
+   {
+    "poly": [
+     "H",
+     "I",
+     "J",
+     "K"
+    ],
+    "fill": "white"
+   },
+   {
+    "label": "4",
+    "at": [
+     2,
+     1
+    ],
+    "pos": "c"
+   },
+   {
+    "label": "36",
+    "at": [
+     6,
+     3
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "9",
+    "at": [
+     10.5,
+     1.5
+    ],
+    "pos": "c"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeSquaresinaTriangleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     3,
+     0
+    ],
+    "H": [
+     9,
+     0
+    ],
+    "I": [
+     12,
+     0
+    ],
+    "B": [
+     15,
+     0
+    ],
+    "C": [
+     5,
+     10
+    ],
+    "G": [
+     1,
+     2
+    ],
+    "F": [
+     3,
+     2
+    ],
+    "M": [
+     3,
+     6
+    ],
+    "N": [
+     5,
+     6
+    ],
+    "L": [
+     9,
+     6
+    ],
+    "K": [
+     9,
+     3
+    ],
+    "J": [
+     12,
+     3
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "fill": "white"
+    },
+    {
+     "poly": [
+      "E",
+      "H",
+      "L",
+      "M"
+     ],
+     "fill": "white"
+    },
+    {
+     "poly": [
+      "H",
+      "I",
+      "J",
+      "K"
+     ],
+     "fill": "white"
+    },
+    {
+     "label": "4",
+     "at": [
+      2,
+      1
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "36",
+     "at": [
+      6,
+      3
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "9",
+     "at": [
+      10.5,
+      1.5
+     ],
+     "pos": "c"
+    },
+    {
+     "line": [
+      "C",
+      "N"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "s"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "s"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "ne"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "w"
+    },
+    {
+     "label": "L",
+     "at": "L",
+     "pos": "ne"
+    },
+    {
+     "label": "M",
+     "at": "M",
+     "pos": "nw"
+    },
+    {
+     "label": "N",
+     "at": "N",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a square",
+   "tex": "A = s^2",
+   "note": "sides $2$, $6$ and $3$"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\dfrac{a}{b} = \\dfrac{a'}{b'}",
+   "note": "the small triangles along each side share its slope"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 bh"
+  }
+ ]
+}

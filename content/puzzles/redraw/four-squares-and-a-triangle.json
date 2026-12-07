@@ -1,0 +1,36 @@
+{
+  "diagram": {
+    "points": { "F": [0.0, 0.0], "E": [0.0, 3.0], "D": [3.0, 3.0], "C": [3.0, 2.0], "B": [9.0, 2.0], "A": [9.0, 0.0], "G": [7.0, 0.0] },
+    "items": [
+      {"poly": ["E", "G", "A"], "fill": "yellow"},
+      {"poly": ["F", "A", "B", "C", "D", "E"]},
+      {"line": ["C", [3, 0]]},
+      {"line": [[5, 2], [5, 0]]},
+      {"line": [[7, 2], "G"]}
+    ]
+  },
+  "figures": {
+    "FourSquaresandaTriangleLabelled": {
+      "points": { "F": [0.0, 0.0], "E": [0.0, 3.0], "D": [3.0, 3.0], "C": [3.0, 2.0], "B": [9.0, 2.0], "A": [9.0, 0.0], "G": [7.0, 0.0] },
+      "items": [
+        {"poly": ["E", "G", "A"], "fill": "yellow"},
+        {"poly": ["F", "A", "B", "C", "D", "E"]},
+        {"line": ["C", [3, 0]]},
+        {"line": [[5, 2], [5, 0]]},
+        {"line": [[7, 2], "G"]},
+        {"label": "E", "at": "E", "pos": "nw"},
+        {"label": "D", "at": "D", "pos": "ne"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "B", "at": "B", "pos": "ne"},
+        {"label": "A", "at": "A", "pos": "se"},
+        {"label": "G", "at": "G", "pos": "s"},
+        {"label": "F", "at": "F", "pos": "sw"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Similar triangles", "tex": "\\frac{ED}{DC} = \\frac{CB}{BA}", "note": "$ECA$ is a straight line"},
+    {"name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"},
+    {"name": "Area of a square", "tex": "A = s^2"}
+  ]
+}

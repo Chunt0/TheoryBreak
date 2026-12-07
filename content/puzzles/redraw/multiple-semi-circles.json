@@ -1,0 +1,180 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    6,
+    0
+   ],
+   "C": [
+    9,
+    0
+   ],
+   "D": [
+    11,
+    0
+   ]
+  },
+  "items": [
+   {
+    "segment": [
+     5.5,
+     0
+    ],
+    "r": 5.5,
+    "from": 0,
+    "to": 180,
+    "fill": "yellow"
+   },
+   {
+    "segment": [
+     4.5,
+     0
+    ],
+    "r": 4.5,
+    "from": 0,
+    "to": 180,
+    "fill": "teal"
+   },
+   {
+    "segment": [
+     3,
+     0
+    ],
+    "r": 3,
+    "from": 0,
+    "to": 180,
+    "fill": "purple"
+   },
+   {
+    "segment": [
+     7.5,
+     0
+    ],
+    "r": 1.5,
+    "from": 0,
+    "to": 180,
+    "fill": "white"
+   },
+   {
+    "segment": [
+     10,
+     0
+    ],
+    "r": 1,
+    "from": 0,
+    "to": 180,
+    "fill": "white"
+   }
+  ]
+ },
+ "figures": {
+  "MultipleSemiCirclesLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     6,
+     0
+    ],
+    "C": [
+     9,
+     0
+    ],
+    "D": [
+     11,
+     0
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      5.5,
+      0
+     ],
+     "r": 5.5,
+     "from": 0,
+     "to": 180,
+     "fill": "yellow"
+    },
+    {
+     "segment": [
+      4.5,
+      0
+     ],
+     "r": 4.5,
+     "from": 0,
+     "to": 180,
+     "fill": "teal"
+    },
+    {
+     "segment": [
+      3,
+      0
+     ],
+     "r": 3,
+     "from": 0,
+     "to": 180,
+     "fill": "purple"
+    },
+    {
+     "segment": [
+      7.5,
+      0
+     ],
+     "r": 1.5,
+     "from": 0,
+     "to": 180,
+     "fill": "white"
+    },
+    {
+     "segment": [
+      10,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180,
+     "fill": "white"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac18 \\pi d^2",
+   "note": "from its diameter $d$"
+  },
+  {
+   "name": "Expanding brackets",
+   "tex": "(a+b)^2 - a^2 - b^2 = 2ab",
+   "note": "the cyan and yellow regions"
+  }
+ ]
+}

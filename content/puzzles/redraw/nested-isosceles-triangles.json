@@ -1,0 +1,44 @@
+{
+  "diagram": {
+    "points": {"A": [-1.7321, 0.0], "B": [1.7321, 0.0], "C": [0.0, 2.4495], "D": [0.0, 0.0], "E": [-0.5774, 1.633]},
+    "items": [
+      {"poly": ["A", "D", "E"], "fill": "yellow"},
+      {"poly": ["D", "B", "E"], "fill": "pink"},
+      {"poly": ["E", "B", "C"], "fill": "orange"},
+      {"poly": ["A", "B", "C"]},
+      {"ticks": ["A", "C"], "n": 2},
+      {"ticks": ["B", "C"], "n": 2},
+      {"ticks": ["E", "D"], "n": 1},
+      {"ticks": ["D", "B"], "n": 1},
+      {"angle": ["C", "E", "B"], "r": 14},
+      {"label": "?", "at": [-0.3274, 1.683], "pos": "e", "size": "l"}
+    ]
+  },
+  "figures": {
+    "NestedIsoscelesTrianglesLabelled": {
+      "points": {"A": [-1.7321, 0.0], "B": [1.7321, 0.0], "C": [0.0, 2.4495], "D": [0.0, 0.0], "E": [-0.5774, 1.633]},
+      "items": [
+        {"poly": ["A", "D", "E"], "fill": "yellow"},
+        {"poly": ["D", "B", "E"], "fill": "pink"},
+        {"poly": ["E", "B", "C"], "fill": "orange"},
+        {"poly": ["A", "B", "C"]},
+        {"ticks": ["A", "C"], "n": 2},
+        {"ticks": ["B", "C"], "n": 2},
+        {"ticks": ["E", "D"], "n": 1},
+        {"ticks": ["D", "B"], "n": 1},
+        {"angle": ["C", "E", "B"], "r": 14},
+        {"label": "?", "at": [-0.3274, 1.683], "pos": "e", "size": "l"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "C", "at": "C", "pos": "n"},
+        {"label": "D", "at": "D", "pos": "s"},
+        {"label": "E", "at": "E", "pos": "nw"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "equal areas and equal heights give $AD = DB$"},
+    {"name": "Angle in a semicircle", "tex": "\\angle AEB = 90^\\circ", "note": "$DA = DE = DB$, so $E$ is on the circle with diameter $AB$"},
+    {"name": "Angles on a straight line", "tex": "\\alpha + \\beta = 180^\\circ"}
+  ]
+}

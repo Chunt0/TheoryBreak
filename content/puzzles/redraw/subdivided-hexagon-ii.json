@@ -1,0 +1,66 @@
+{
+  "diagram": {
+    "points": { "V0": [0.0, 2.0], "V1": [-1.73205, 1.0], "V2": [-1.73205, -1.0], "V3": [0.0, -2.0], "V4": [1.73205, -1.0], "V5": [1.73205, 1.0], "M0": [-0.86603, 1.5], "M1": [-1.73205, 0.0], "M2": [-0.86603, -1.5], "M3": [0.86603, -1.5], "M4": [1.73205, 0.0], "M5": [0.86603, 1.5], "T": [0.0, 1.0], "B": [0.0, -1.0] },
+    "items": [
+      {"poly": ["V1", "M0", "T", "M1"], "fill": "blue"},
+      {"poly": ["V5", "M5", "T", "M4"], "fill": "yellow"},
+      {"poly": ["V2", "M1", "B", "M2"], "fill": "red"},
+      {"poly": ["V4", "M4", "B", "M3"], "fill": "green"},
+      {"line": ["M0", "M4"]},
+      {"line": ["M5", "M1"]},
+      {"line": ["M1", "M3"]},
+      {"line": ["M4", "M2"]},
+      {"poly": ["V0", "V1", "V2", "V3", "V4", "V5"]},
+      {"ticks": ["V0", "M0"], "n": 2},
+      {"ticks": ["V1", "M1"], "n": 2},
+      {"ticks": ["V2", "M2"], "n": 2},
+      {"ticks": ["V3", "M3"], "n": 2},
+      {"ticks": ["V4", "M4"], "n": 2},
+      {"ticks": ["V5", "M5"], "n": 2},
+      {"ticks": ["M0", "V1"], "n": 2},
+      {"ticks": ["M1", "V2"], "n": 2},
+      {"ticks": ["M2", "V3"], "n": 2},
+      {"ticks": ["M3", "V4"], "n": 2},
+      {"ticks": ["M4", "V5"], "n": 2},
+      {"ticks": ["M5", "V0"], "n": 2}
+    ]
+  },
+  "figures": {
+    "SubdividedHexagonIIAnnotated": {
+      "points": { "V0": [0.0, 2.0], "V1": [-1.73205, 1.0], "V2": [-1.73205, -1.0], "V3": [0.0, -2.0], "V4": [1.73205, -1.0], "V5": [1.73205, 1.0], "M0": [-0.86603, 1.5], "M1": [-1.73205, 0.0], "M2": [-0.86603, -1.5], "M3": [0.86603, -1.5], "M4": [1.73205, 0.0], "M5": [0.86603, 1.5], "T": [0.0, 1.0], "B": [0.0, -1.0] },
+      "items": [
+        {"poly": ["V1", "M0", "T", "M1"], "fill": "blue"},
+        {"poly": ["V5", "M5", "T", "M4"], "fill": "yellow"},
+        {"poly": ["V2", "M1", "B", "M2"], "fill": "red"},
+        {"poly": ["V4", "M4", "B", "M3"], "fill": "green"},
+        {"line": ["M0", "M4"]},
+        {"line": ["M5", "M1"]},
+        {"line": ["M1", "M3"]},
+        {"line": ["M4", "M2"]},
+        {"poly": ["V0", "V1", "V2", "V3", "V4", "V5"]},
+        {"line": ["V0", "V3"], "stroke": "dash"},
+        {"line": ["V1", "V4"], "stroke": "dash"},
+        {"line": ["V2", "V5"], "stroke": "dash"},
+        {"line": ["M0", "M2"], "stroke": "dash"},
+        {"line": ["M5", "M3"], "stroke": "dash"},
+        {"ticks": ["V0", "M0"], "n": 2},
+        {"ticks": ["V1", "M1"], "n": 2},
+        {"ticks": ["V2", "M2"], "n": 2},
+        {"ticks": ["V3", "M3"], "n": 2},
+        {"ticks": ["V4", "M4"], "n": 2},
+        {"ticks": ["V5", "M5"], "n": 2},
+        {"ticks": ["M0", "V1"], "n": 2},
+        {"ticks": ["M1", "V2"], "n": 2},
+        {"ticks": ["M2", "V3"], "n": 2},
+        {"ticks": ["M3", "V4"], "n": 2},
+        {"ticks": ["M4", "V5"], "n": 2},
+        {"ticks": ["M5", "V0"], "n": 2}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Regular hexagon", "tex": "\\text{hexagon} = 6 \\text{ equilateral triangles}", "note": "cut along the three main diagonals"},
+    {"name": "Midpoints of an equilateral triangle", "tex": "\\text{1 triangle} = 4 \\text{ triangles of half the side}"},
+    {"name": "Fraction of an area", "tex": "\\text{fraction} = \\frac{\\text{shaded pieces}}{\\text{total pieces}}", "note": "with all pieces the same size"}
+  ]
+}

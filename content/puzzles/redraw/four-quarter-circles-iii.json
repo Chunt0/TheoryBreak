@@ -1,0 +1,240 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    10,
+    0
+   ],
+   "B": [
+    0,
+    10
+   ],
+   "D": [
+    3,
+    0
+   ],
+   "C": [
+    3,
+    3
+   ],
+   "Q": [
+    5,
+    8
+   ],
+   "E": [
+    13,
+    7
+   ]
+  },
+  "items": [
+   {
+    "sector": "D",
+    "r": 3,
+    "from": 90,
+    "to": 180,
+    "fill": "pink"
+   },
+   {
+    "sector": "Q",
+    "r": 5.38516,
+    "from": 158.19859,
+    "to": 248.19859,
+    "fill": "red"
+   },
+   {
+    "sector": "A",
+    "r": 7.61577,
+    "from": 66.80141,
+    "to": 156.80141,
+    "fill": "orange"
+   },
+   {
+    "line": [
+     "B",
+     "O",
+     "A"
+    ]
+   },
+   {
+    "arc": "O",
+    "r": 10,
+    "from": 0,
+    "to": 90
+   },
+   {
+    "label": "12",
+    "at": [
+     2.2,
+     7.6
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "?",
+    "at": [
+     8.2,
+     4.2
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "FourQuarterCirclesIIILabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     10,
+     0
+    ],
+    "B": [
+     0,
+     10
+    ],
+    "D": [
+     3,
+     0
+    ],
+    "C": [
+     3,
+     3
+    ],
+    "Q": [
+     5,
+     8
+    ],
+    "E": [
+     13,
+     7
+    ]
+   },
+   "items": [
+    {
+     "sector": "D",
+     "r": 3,
+     "from": 90,
+     "to": 180,
+     "fill": "pink"
+    },
+    {
+     "sector": "Q",
+     "r": 5.38516,
+     "from": 158.19859,
+     "to": 248.19859,
+     "fill": "red"
+    },
+    {
+     "sector": "A",
+     "r": 7.61577,
+     "from": 66.80141,
+     "to": 156.80141,
+     "fill": "orange"
+    },
+    {
+     "line": [
+      "B",
+      "O",
+      "A"
+     ]
+    },
+    {
+     "arc": "O",
+     "r": 10,
+     "from": 0,
+     "to": 90
+    },
+    {
+     "line": [
+      "B",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "12",
+     "at": [
+      1.9,
+      7.2
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "?",
+     "at": [
+      8.2,
+      4.2
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "nw"
+    },
+    {
+     "label": "Q",
+     "at": "Q",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "sw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Congruent triangles (SAS)",
+   "tex": "\\text{two sides and the included angle equal} \\Rightarrow \\text{congruent}",
+   "note": "triangles $COA$ and $COB$"
+  },
+  {
+   "name": "Isosceles right triangle",
+   "tex": "\\text{hypotenuse} = \\sqrt{2} \\times \\text{leg}",
+   "note": "$BC = \\sqrt2\\, BQ$"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2"
+  },
+  {
+   "name": "Area of a quarter circle",
+   "tex": "A = \\tfrac14 \\pi r^2"
+  }
+ ]
+}

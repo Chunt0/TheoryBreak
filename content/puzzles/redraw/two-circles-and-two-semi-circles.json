@@ -1,0 +1,279 @@
+{
+ "diagram": {
+  "points": {
+   "T": [
+    0,
+    2.0
+   ],
+   "TL": [
+    -4.47214,
+    2.0
+   ],
+   "TR": [
+    4.47214,
+    2.0
+   ],
+   "BL": [
+    -4.0,
+    0
+   ],
+   "BR": [
+    4.0,
+    0
+   ],
+   "O": [
+    0,
+    0
+   ],
+   "K1": [
+    -2,
+    1.0
+   ],
+   "K2": [
+    2,
+    1.0
+   ]
+  },
+  "items": [
+   {
+    "path": [
+     [
+      "M",
+      "TL"
+     ],
+     [
+      "L",
+      "TR"
+     ],
+     [
+      "A",
+      "T",
+      "BR",
+      "cw"
+     ],
+     [
+      "L",
+      "BL"
+     ],
+     [
+      "A",
+      "T",
+      "TL",
+      "cw"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "fill": "grey"
+   },
+   {
+    "path": [
+     [
+      "M",
+      "BL"
+     ],
+     [
+      "A",
+      "O",
+      "BR"
+     ],
+     [
+      "A",
+      "T",
+      "BL",
+      "cw"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "fill": "yellow"
+   },
+   {
+    "circle": "K1",
+    "r": 1.0,
+    "fill": "white"
+   },
+   {
+    "circle": "K2",
+    "r": 1.0,
+    "fill": "white"
+   }
+  ]
+ },
+ "figures": {
+  "TwoCirclesandTwoSemiCirclesLabelled": {
+   "points": {
+    "T": [
+     0,
+     2.0
+    ],
+    "TL": [
+     -4.47214,
+     2.0
+    ],
+    "TR": [
+     4.47214,
+     2.0
+    ],
+    "BL": [
+     -4.0,
+     0
+    ],
+    "BR": [
+     4.0,
+     0
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "K1": [
+     -2,
+     1.0
+    ],
+    "K2": [
+     2,
+     1.0
+    ],
+    "Bt": [
+     0,
+     -2.47214
+    ]
+   },
+   "items": [
+    {
+     "path": [
+      [
+       "M",
+       "TL"
+      ],
+      [
+       "L",
+       "TR"
+      ],
+      [
+       "A",
+       "T",
+       "BR",
+       "cw"
+      ],
+      [
+       "L",
+       "BL"
+      ],
+      [
+       "A",
+       "T",
+       "TL",
+       "cw"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "grey"
+    },
+    {
+     "path": [
+      [
+       "M",
+       "BL"
+      ],
+      [
+       "A",
+       "O",
+       "BR"
+      ],
+      [
+       "A",
+       "T",
+       "BL",
+       "cw"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "yellow"
+    },
+    {
+     "circle": "K1",
+     "r": 1.0,
+     "fill": "white"
+    },
+    {
+     "circle": "K2",
+     "r": 1.0,
+     "fill": "white"
+    },
+    {
+     "line": [
+      "T",
+      "Bt"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "BR"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "K2",
+      [
+       2,
+       0
+      ]
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "a",
+     "at": [
+      2,
+      0.5
+     ],
+     "pos": "e"
+    },
+    {
+     "label": "b",
+     "at": [
+      2.0,
+      0
+     ],
+     "pos": "s"
+    },
+    {
+     "label": "c",
+     "at": [
+      0,
+      -1.2
+     ],
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2",
+   "note": "triangle with sides $2a$, $b$, $c$"
+  },
+  {
+   "name": "Intersecting chords theorem",
+   "tex": "AP \\cdot PB = CP \\cdot PD",
+   "note": "complete the large semicircle: $b^2=(c-2a)(c+2a)$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A=\\pi r^2",
+   "note": "halve it for each semicircle"
+  }
+ ]
+}

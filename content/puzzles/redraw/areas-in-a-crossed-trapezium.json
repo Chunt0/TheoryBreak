@@ -1,0 +1,89 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    4.6,
+    0
+   ],
+   "C": [
+    2.95,
+    2.5
+   ],
+   "D": [
+    0.65,
+    2.5
+   ],
+   "X": [
+    1.96667,
+    1.66667
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "X"
+    ],
+    "fill": "purple"
+   },
+   {
+    "poly": [
+     "A",
+     "X",
+     "D"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "B",
+     "C",
+     "X"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "D"
+    ]
+   }
+  ]
+ },
+ "figures": {},
+ "formulas": [
+  {
+   "name": "Crossed trapezium: equal side triangles",
+   "tex": "[AXD]=[BXC]"
+  },
+  {
+   "name": "Crossed trapezium: areas",
+   "tex": "[AXD]^2=[DXC]\\cdot[AXB]",
+   "note": "each blue is the geometric mean of the white and the purple"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2"
+  }
+ ]
+}

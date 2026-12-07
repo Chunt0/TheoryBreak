@@ -1,0 +1,362 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "T": [
+    6.26099,
+    3.1305
+   ],
+   "R1": [
+    6.26099,
+    0
+   ],
+   "R2": [
+    0,
+    3.1305
+   ],
+   "P1": [
+    0.89443,
+    0.44721
+   ],
+   "P2": [
+    2.68328,
+    1.34164
+   ],
+   "P3": [
+    1.78885,
+    3.1305
+   ],
+   "P4": [
+    0,
+    2.23607
+   ],
+   "Q1": [
+    3.57771,
+    1.78885
+   ],
+   "Q2": [
+    5.36656,
+    2.68328
+   ],
+   "Q3": [
+    6.26099,
+    0.89443
+   ],
+   "Q4": [
+    4.47214,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "O",
+     "R1",
+     "T",
+     "R2"
+    ]
+   },
+   {
+    "poly": [
+     "P1",
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "fill": "blue"
+   },
+   {
+    "line": [
+     "O",
+     "P1"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "P2",
+     "Q1"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "Q2",
+     "T"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "ticks": [
+     "O",
+     "P1"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "P2",
+     "Q1"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "Q2",
+     "T"
+    ],
+    "n": 2
+   }
+  ]
+ },
+ "figures": {
+  "TwoSquaresDiagonallyInsideaRectangleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "T": [
+     6.26099,
+     3.1305
+    ],
+    "R1": [
+     6.26099,
+     0
+    ],
+    "R2": [
+     0,
+     3.1305
+    ],
+    "P1": [
+     0.89443,
+     0.44721
+    ],
+    "P2": [
+     2.68328,
+     1.34164
+    ],
+    "P3": [
+     1.78885,
+     3.1305
+    ],
+    "P4": [
+     0,
+     2.23607
+    ],
+    "Q1": [
+     3.57771,
+     1.78885
+    ],
+    "Q2": [
+     5.36656,
+     2.68328
+    ],
+    "Q3": [
+     6.26099,
+     0.89443
+    ],
+    "Q4": [
+     4.47214,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "O",
+      "R1",
+      "T",
+      "R2"
+     ]
+    },
+    {
+     "poly": [
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "fill": "blue"
+    },
+    {
+     "line": [
+      "O",
+      "P1"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "P2",
+      "Q1"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "Q2",
+      "T"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "ticks": [
+      "O",
+      "P1"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "P2",
+      "Q1"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "Q2",
+      "T"
+     ],
+     "n": 2
+    },
+    {
+     "label": "A",
+     "at": [
+      0.19721,
+      1.04164
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "B",
+     "at": [
+      3.92492,
+      2.7805
+     ],
+     "pos": "c"
+    }
+   ]
+  },
+  "TwoToOneRATriangle": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     1,
+     2
+    ],
+    "D": [
+     1,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "angle": [
+      "C",
+      "D",
+      "B"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "A",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "angle": [
+      "D",
+      "C",
+      "B"
+     ],
+     "r": 22
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "\\dfrac{a}{b} = \\dfrac{b}{2a+b}",
+   "note": "triangles $A$ and $B$"
+  },
+  {
+   "name": "Altitude of a right-angled triangle",
+   "tex": "CD^2 = AD \\cdot DB",
+   "note": "splits it into two triangles similar to the whole"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = \\text{length} \\times \\text{width}"
+  },
+  {
+   "name": "Area of a square",
+   "tex": "A = s^2"
+  }
+ ]
+}

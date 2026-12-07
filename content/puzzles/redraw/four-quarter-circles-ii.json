@@ -1,0 +1,45 @@
+{
+  "diagram": {
+    "points": { "O": [0, 0], "L": [-5, 0], "R": [5, 0], "T": [0, 5], "A": [0, 4], "B": [3, 4] },
+    "items": [
+      { "sector": "O", "r": 5, "from": 0, "to": 180, "fill": "pink", "stroke": "none",
+        "cut": [ { "sector": "O", "r": 4, "from": 90, "to": 180 }, { "sector": "A", "r": 3, "from": 270, "to": 360 } ] },
+      { "sector": "O", "r": 5, "from": 0, "to": 180 },
+      { "arc": "O", "r": 4, "from": 90, "to": 180 },
+      { "arc": "A", "r": 3, "from": 270, "to": 360 },
+      { "line": ["O", "T"] },
+      { "line": ["A", "B"] }
+    ]
+  },
+  "figures": {
+    "FourQuarterCirclesIILabelled": {
+      "points": { "O": [0, 0], "L": [-5, 0], "R": [5, 0], "T": [0, 5], "A": [0, 4], "B": [3, 4] },
+      "items": [
+        { "sector": "O", "r": 5, "from": 0, "to": 180, "fill": "pink", "stroke": "none",
+          "cut": [ { "sector": "O", "r": 4, "from": 90, "to": 180 }, { "sector": "A", "r": 3, "from": 270, "to": 360 } ] },
+        { "sector": "O", "r": 5, "from": 0, "to": 180 },
+        { "arc": "O", "r": 4, "from": 90, "to": 180 },
+        { "arc": "A", "r": 3, "from": 270, "to": 360 },
+        { "line": ["O", "T"] },
+        { "line": ["A", "B"] },
+        { "line": ["O", "B"], "stroke": "dash" },
+        { "angle": ["O", "A", "B"], "right": true },
+        { "label": "O", "at": "O", "pos": "s" },
+        { "label": "A", "at": "A", "pos": "w" },
+        { "label": "B", "at": "B", "pos": "ne" }
+      ]
+    },
+    "FourQuarterCirclesIIInvariance": {
+      "points": { "O": [0, 0], "L": [-5, 0], "R": [5, 0], "T": [0, 5] },
+      "items": [
+        { "sector": "O", "r": 5, "from": 0, "to": 90, "fill": "purple", "stroke": "none" },
+        { "sector": "O", "r": 5, "from": 0, "to": 180 },
+        { "line": ["O", "T"] }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a circle", "tex": "A = \\pi r^2", "note": "a semicircle is $\\tfrac12$, a quarter circle $\\tfrac14$" },
+    { "name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in right triangle $OAB$: $OB^2 = OA^2 + AB^2$" }
+  ]
+}

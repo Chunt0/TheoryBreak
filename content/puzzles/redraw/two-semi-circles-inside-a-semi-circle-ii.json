@@ -1,0 +1,288 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "E": [
+    5,
+    0
+   ],
+   "M": [
+    2.5,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "P2": [
+    2,
+    0
+   ],
+   "G": [
+    3,
+    1.5
+   ],
+   "C": [
+    3,
+    0
+   ],
+   "F": [
+    4.5,
+    1.5
+   ],
+   "Y1": [
+    1.5,
+    1.5
+   ],
+   "D": [
+    4.5,
+    0
+   ]
+  },
+  "items": [
+   {
+    "sector": "M",
+    "r": 2.5,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "sector": "B",
+    "r": 1,
+    "from": 0,
+    "to": 180,
+    "fill": "pink"
+   },
+   {
+    "sector": "G",
+    "r": 1.5,
+    "from": 180,
+    "to": 360,
+    "fill": "yellow"
+   },
+   {
+    "dim": [
+     "A",
+     "P2"
+    ],
+    "text": "2",
+    "side": "left",
+    "offset": 10
+   },
+   {
+    "dim": [
+     "Y1",
+     "F"
+    ],
+    "text": "3",
+    "offset": 12
+   },
+   {
+    "dim": [
+     "A",
+     "E"
+    ],
+    "text": "?",
+    "side": "right",
+    "offset": 22
+   }
+  ]
+ },
+ "figures": {
+  "TwoSemiCirclesInsideaSemiCircleIILabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "E": [
+     5,
+     0
+    ],
+    "M": [
+     2.5,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "P2": [
+     2,
+     0
+    ],
+    "G": [
+     3,
+     1.5
+    ],
+    "C": [
+     3,
+     0
+    ],
+    "F": [
+     4.5,
+     1.5
+    ],
+    "Y1": [
+     1.5,
+     1.5
+    ],
+    "D": [
+     4.5,
+     0
+    ]
+   },
+   "items": [
+    {
+     "sector": "M",
+     "r": 2.5,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "sector": "B",
+     "r": 1,
+     "from": 0,
+     "to": 180,
+     "fill": "pink"
+    },
+    {
+     "sector": "G",
+     "r": 1.5,
+     "from": 180,
+     "to": 360,
+     "fill": "yellow"
+    },
+    {
+     "dim": [
+      "A",
+      "P2"
+     ],
+     "text": "2",
+     "side": "left",
+     "offset": 10
+    },
+    {
+     "dim": [
+      "Y1",
+      "F"
+     ],
+     "text": "3",
+     "offset": 12
+    },
+    {
+     "dim": [
+      "A",
+      "E"
+     ],
+     "text": "?",
+     "side": "right",
+     "offset": 22
+    },
+    {
+     "line": [
+      "A",
+      "F",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "G",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "A",
+      "F",
+      "E"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "F",
+      "D",
+      "E"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Touching circles",
+   "tex": "BG = r_1 + r_2"
+  },
+  {
+   "name": "Tangent meets radius",
+   "tex": "GC \\perp AE"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $BCG$"
+  },
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle AFE = 90^\\circ"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{DE}{FD} = \\frac{FD}{AD}",
+   "note": "triangles $ADF$ and $FDE$"
+  }
+ ]
+}

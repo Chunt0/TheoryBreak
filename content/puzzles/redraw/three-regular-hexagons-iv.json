@@ -1,0 +1,52 @@
+{
+  "diagram": {
+    "points": {
+      "o1": [1, 0], "o2": [0.5, 0.866025], "E": [-0.5, 0.866025], "o4": [-1, 0], "o5": [-0.5, -0.866025], "o6": [0.5, -0.866025],
+      "C": [2.5, 0.866025], "r2": [2, 1.732051], "r3": [1, 1.732051], "F": [1, 0], "r6": [2, 0],
+      "A": [5.5, -0.866025], "B": [4.5, 0.866025], "p4": [1.5, -0.866025], "p5": [2.5, -2.598076], "p6": [4.5, -2.598076],
+      "G": [1.807692, 0.199852]
+    },
+    "items": [
+      { "poly": ["o1", "o2", "E", "o4", "o5", "o6"], "fill": "orange" },
+      { "poly": ["C", "r2", "r3", "o2", "F", "r6"], "fill": "red" },
+      { "poly": ["A", "B", "C", "p4", "p5", "p6"], "fill": "purple" },
+      { "line": ["E", "A"] },
+      { "line": ["F", "B"] },
+      { "angle": ["B", "G", "E"], "label": "?" }
+    ]
+  },
+  "figures": {
+    "ThreeRegularHexagonsIVLabelled": {
+      "points": {
+        "o1": [1, 0], "o2": [0.5, 0.866025], "E": [-0.5, 0.866025], "o4": [-1, 0], "o5": [-0.5, -0.866025], "o6": [0.5, -0.866025],
+        "C": [2.5, 0.866025], "r2": [2, 1.732051], "r3": [1, 1.732051], "F": [1, 0], "r6": [2, 0],
+        "A": [5.5, -0.866025], "B": [4.5, 0.866025], "p4": [1.5, -0.866025], "p5": [2.5, -2.598076], "p6": [4.5, -2.598076],
+        "G": [1.807692, 0.199852], "D": [-1.5, 2.598076]
+      },
+      "items": [
+        { "poly": ["o1", "o2", "E", "o4", "o5", "o6"], "fill": "orange" },
+        { "poly": ["C", "r2", "r3", "o2", "F", "r6"], "fill": "red" },
+        { "poly": ["A", "B", "C", "p4", "p5", "p6"], "fill": "purple" },
+        { "line": ["E", "A"] },
+        { "line": ["F", "B"] },
+        { "line": ["B", "D", "E", "F", "D"], "stroke": "dash" },
+        { "line": ["F", "C"], "stroke": "dash" },
+        { "angle": ["B", "G", "E"], "label": "?" },
+        { "label": "A", "at": "A", "pos": "e" },
+        { "label": "B", "at": "B", "pos": "ne" },
+        { "label": "C", "at": "C", "pos": "nw" },
+        { "label": "D", "at": "D", "pos": "nw" },
+        { "label": "E", "at": "E", "pos": "w" },
+        { "label": "F", "at": "F", "pos": "sw" },
+        { "label": "G", "at": [1.75, 0], "pos": "s" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Interior angle of a regular hexagon", "tex": "120^\\circ" },
+    { "name": "Parallelogram", "tex": "DE \\parallel BA,\\ DE = BA", "note": "$ABDE$ is a parallelogram" },
+    { "name": "Congruent triangles by rotation", "tex": "\\triangle DEF \\cong \\triangle BCF", "note": "a $120^\\circ$ turn about $F$, so $\\angle BFD = 120^\\circ$" },
+    { "name": "Isosceles triangle", "tex": "FB = FD \\Rightarrow \\angle FBD = \\angle FDB = \\frac{180^\\circ - 120^\\circ}{2}" },
+    { "name": "Co-interior angles", "tex": "\\text{parallel lines} \\Rightarrow \\alpha + \\beta = 180^\\circ" }
+  ]
+}

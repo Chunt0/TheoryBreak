@@ -3,3 +3,4 @@ dist
 data
 certs
 *.log
+.env

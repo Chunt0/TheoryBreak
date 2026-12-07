@@ -1,0 +1,596 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "poly": [
+     [
+      1,
+      0
+     ],
+     [
+      0.5,
+      0.866
+     ],
+     [
+      -0.5,
+      0.866
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      -0.5,
+      -0.866
+     ],
+     [
+      0.5,
+      -0.866
+     ]
+    ],
+    "fill": "orange",
+    "stroke": "none",
+    "cut": [
+     {
+      "circle": [
+       0.75,
+       0.433
+      ],
+      "r": 0.5
+     },
+     {
+      "circle": [
+       0,
+       0.866
+      ],
+      "r": 0.5
+     },
+     {
+      "circle": [
+       -0.75,
+       0.433
+      ],
+      "r": 0.5
+     },
+     {
+      "circle": [
+       -0.75,
+       -0.433
+      ],
+      "r": 0.5
+     },
+     {
+      "circle": [
+       0,
+       -0.866
+      ],
+      "r": 0.5
+     },
+     {
+      "circle": [
+       0.75,
+       -0.433
+      ],
+      "r": 0.5
+     }
+    ]
+   },
+   {
+    "circle": [
+     0.75,
+     0.433
+    ],
+    "r": 0.5,
+    "fill": "orange",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": [
+       0,
+       0.866
+      ],
+      "r": 0.5
+     }
+    ]
+   },
+   {
+    "circle": [
+     0,
+     0.866
+    ],
+    "r": 0.5,
+    "fill": "orange",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": [
+       -0.75,
+       0.433
+      ],
+      "r": 0.5
+     }
+    ]
+   },
+   {
+    "circle": [
+     -0.75,
+     0.433
+    ],
+    "r": 0.5,
+    "fill": "orange",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": [
+       -0.75,
+       -0.433
+      ],
+      "r": 0.5
+     }
+    ]
+   },
+   {
+    "circle": [
+     -0.75,
+     -0.433
+    ],
+    "r": 0.5,
+    "fill": "orange",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": [
+       0,
+       -0.866
+      ],
+      "r": 0.5
+     }
+    ]
+   },
+   {
+    "circle": [
+     0,
+     -0.866
+    ],
+    "r": 0.5,
+    "fill": "orange",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": [
+       0.75,
+       -0.433
+      ],
+      "r": 0.5
+     }
+    ]
+   },
+   {
+    "circle": [
+     0.75,
+     -0.433
+    ],
+    "r": 0.5,
+    "fill": "orange",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": [
+       0.75,
+       0.433
+      ],
+      "r": 0.5
+     }
+    ]
+   },
+   {
+    "poly": [
+     [
+      1,
+      0
+     ],
+     [
+      0.5,
+      0.866
+     ],
+     [
+      -0.5,
+      0.866
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      -0.5,
+      -0.866
+     ],
+     [
+      0.5,
+      -0.866
+     ]
+    ],
+    "stroke": "thin"
+   },
+   {
+    "arc": [
+     0.75,
+     0.433
+    ],
+    "r": 0.5,
+    "from": -240,
+    "to": -60,
+    "stroke": "bold"
+   },
+   {
+    "arc": [
+     0,
+     0.866
+    ],
+    "r": 0.5,
+    "from": -180,
+    "to": 0,
+    "stroke": "bold"
+   },
+   {
+    "arc": [
+     -0.75,
+     0.433
+    ],
+    "r": 0.5,
+    "from": -120,
+    "to": 60,
+    "stroke": "bold"
+   },
+   {
+    "arc": [
+     -0.75,
+     -0.433
+    ],
+    "r": 0.5,
+    "from": -60,
+    "to": 120,
+    "stroke": "bold"
+   },
+   {
+    "arc": [
+     0,
+     -0.866
+    ],
+    "r": 0.5,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "arc": [
+     0.75,
+     -0.433
+    ],
+    "r": 0.5,
+    "from": -300,
+    "to": -120,
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1,
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "SixSemiCirclesinaCircleLabelled": {
+   "points": {},
+   "items": [
+    {
+     "poly": [
+      [
+       1,
+       0
+      ],
+      [
+       0.5,
+       0.866
+      ],
+      [
+       -0.5,
+       0.866
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -0.5,
+       -0.866
+      ],
+      [
+       0.5,
+       -0.866
+      ]
+     ],
+     "fill": "orange",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": [
+        0.75,
+        0.433
+       ],
+       "r": 0.5
+      },
+      {
+       "circle": [
+        0,
+        0.866
+       ],
+       "r": 0.5
+      },
+      {
+       "circle": [
+        -0.75,
+        0.433
+       ],
+       "r": 0.5
+      },
+      {
+       "circle": [
+        -0.75,
+        -0.433
+       ],
+       "r": 0.5
+      },
+      {
+       "circle": [
+        0,
+        -0.866
+       ],
+       "r": 0.5
+      },
+      {
+       "circle": [
+        0.75,
+        -0.433
+       ],
+       "r": 0.5
+      }
+     ]
+    },
+    {
+     "circle": [
+      0.75,
+      0.433
+     ],
+     "r": 0.5,
+     "fill": "orange",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": [
+        0,
+        0.866
+       ],
+       "r": 0.5
+      }
+     ]
+    },
+    {
+     "circle": [
+      0,
+      0.866
+     ],
+     "r": 0.5,
+     "fill": "orange",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": [
+        -0.75,
+        0.433
+       ],
+       "r": 0.5
+      }
+     ]
+    },
+    {
+     "circle": [
+      -0.75,
+      0.433
+     ],
+     "r": 0.5,
+     "fill": "orange",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": [
+        -0.75,
+        -0.433
+       ],
+       "r": 0.5
+      }
+     ]
+    },
+    {
+     "circle": [
+      -0.75,
+      -0.433
+     ],
+     "r": 0.5,
+     "fill": "orange",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": [
+        0,
+        -0.866
+       ],
+       "r": 0.5
+      }
+     ]
+    },
+    {
+     "circle": [
+      0,
+      -0.866
+     ],
+     "r": 0.5,
+     "fill": "orange",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": [
+        0.75,
+        -0.433
+       ],
+       "r": 0.5
+      }
+     ]
+    },
+    {
+     "circle": [
+      0.75,
+      -0.433
+     ],
+     "r": 0.5,
+     "fill": "orange",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": [
+        0.75,
+        0.433
+       ],
+       "r": 0.5
+      }
+     ]
+    },
+    {
+     "poly": [
+      [
+       1,
+       0
+      ],
+      [
+       0.5,
+       0.866
+      ],
+      [
+       -0.5,
+       0.866
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -0.5,
+       -0.866
+      ],
+      [
+       0.5,
+       -0.866
+      ]
+     ],
+     "stroke": "thin"
+    },
+    {
+     "arc": [
+      0.75,
+      0.433
+     ],
+     "r": 0.5,
+     "from": -240,
+     "to": -60,
+     "stroke": "bold"
+    },
+    {
+     "arc": [
+      0,
+      0.866
+     ],
+     "r": 0.5,
+     "from": -180,
+     "to": 0,
+     "stroke": "bold"
+    },
+    {
+     "arc": [
+      -0.75,
+      0.433
+     ],
+     "r": 0.5,
+     "from": -120,
+     "to": 60,
+     "stroke": "bold"
+    },
+    {
+     "arc": [
+      -0.75,
+      -0.433
+     ],
+     "r": 0.5,
+     "from": -60,
+     "to": 120,
+     "stroke": "bold"
+    },
+    {
+     "arc": [
+      0,
+      -0.866
+     ],
+     "r": 0.5,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "arc": [
+      0.75,
+      -0.433
+     ],
+     "r": 0.5,
+     "from": -300,
+     "to": -120,
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1,
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 0.5,
+     "stroke": "dash"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Regular hexagon",
+   "tex": "\\text{side} = \\text{circumradius}",
+   "note": "each semicircle has radius half the outer radius"
+  },
+  {
+   "name": "Dissection",
+   "tex": "\\text{fold each leaf into a gap}",
+   "note": "the shaded parts fill a circle of half the radius"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{length} \\times \\tfrac12 \\Rightarrow \\text{area} \\times \\tfrac14"
+  }
+ ]
+}

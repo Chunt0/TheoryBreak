@@ -1,0 +1,397 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    2.5
+   ],
+   "G": [
+    4.33013,
+    0
+   ],
+   "D": [
+    0,
+    0
+   ],
+   "T": [
+    4.33013,
+    2.5
+   ],
+   "h0": [
+    0.86603,
+    2
+   ],
+   "h1": [
+    1.73205,
+    1.5
+   ],
+   "h2": [
+    1.73205,
+    0.5
+   ],
+   "h3": [
+    0.86603,
+    0
+   ],
+   "h4": [
+    0,
+    0.5
+   ],
+   "h5": [
+    0,
+    1.5
+   ],
+   "k0": [
+    3.4641,
+    0.5
+   ],
+   "k1": [
+    2.59808,
+    1.0
+   ],
+   "k2": [
+    2.59808,
+    2.0
+   ],
+   "k3": [
+    3.4641,
+    2.5
+   ],
+   "k4": [
+    4.33013,
+    2.0
+   ],
+   "k5": [
+    4.33013,
+    1.0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "D",
+     "G"
+    ],
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "A",
+     "G",
+     "T"
+    ],
+    "fill": "teal",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "h0",
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5"
+    ],
+    "fill": "white"
+   },
+   {
+    "poly": [
+     "k0",
+     "k1",
+     "k2",
+     "k3",
+     "k4",
+     "k5"
+    ],
+    "fill": "white"
+   },
+   {
+    "line": [
+     "A",
+     "G"
+    ]
+   },
+   {
+    "poly": [
+     "D",
+     "G",
+     "T",
+     "A"
+    ]
+   }
+  ]
+ },
+ "figures": {
+  "TwoHexagonsinaRectangleIIAnnotated": {
+   "points": {
+    "A": [
+     0,
+     2.5
+    ],
+    "G": [
+     4.33013,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "T": [
+     4.33013,
+     2.5
+    ],
+    "h0": [
+     0.86603,
+     2
+    ],
+    "h1": [
+     1.73205,
+     1.5
+    ],
+    "h2": [
+     1.73205,
+     0.5
+    ],
+    "h3": [
+     0.86603,
+     0
+    ],
+    "h4": [
+     0,
+     0.5
+    ],
+    "h5": [
+     0,
+     1.5
+    ],
+    "k0": [
+     3.4641,
+     0.5
+    ],
+    "k1": [
+     2.59808,
+     1.0
+    ],
+    "k2": [
+     2.59808,
+     2.0
+    ],
+    "k3": [
+     3.4641,
+     2.5
+    ],
+    "k4": [
+     4.33013,
+     2.0
+    ],
+    "k5": [
+     4.33013,
+     1.0
+    ],
+    "B": [
+     0,
+     1.5
+    ],
+    "C": [
+     0,
+     0.5
+    ],
+    "E": [
+     0.86603,
+     0
+    ],
+    "F": [
+     1.73205,
+     0
+    ],
+    "H": [
+     1.73205,
+     1.5
+    ],
+    "I": [
+     0.86603,
+     2
+    ],
+    "O": [
+     0.86603,
+     1
+    ],
+    "J": [
+     1.73205,
+     0.5
+    ],
+    "K": [
+     2.59808,
+     1
+    ],
+    "L": [
+     2.59808,
+     0
+    ],
+    "M": [
+     3.4641,
+     0.5
+    ],
+    "N": [
+     3.4641,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "D",
+      "G"
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "G",
+      "T"
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "h0",
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5"
+     ],
+     "fill": "white"
+    },
+    {
+     "poly": [
+      "k0",
+      "k1",
+      "k2",
+      "k3",
+      "k4",
+      "k5"
+     ],
+     "fill": "white"
+    },
+    {
+     "line": [
+      "A",
+      "G"
+     ]
+    },
+    {
+     "poly": [
+      "D",
+      "G",
+      "T",
+      "A"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "J",
+      "L"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "I",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "nw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "w"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "w"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "sw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "s"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "se"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "ne"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Interior angle of a regular hexagon",
+   "tex": "\\text{interior angle} = 120^\\circ",
+   "note": "extending two sides makes a $60^\\circ$ angle, so $ABI$ is equilateral"
+  },
+  {
+   "name": "Regular hexagon",
+   "tex": "\\text{hexagon} = 6 \\text{ equilateral triangles}"
+  },
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "30^\\circ\\text{–}60^\\circ\\text{–}90^\\circ \\text{ triangle} = \\tfrac12 \\text{ equilateral}"
+  },
+  {
+   "name": "Angles in a triangle",
+   "tex": "a + b + c = 180^\\circ"
+  }
+ ]
+}

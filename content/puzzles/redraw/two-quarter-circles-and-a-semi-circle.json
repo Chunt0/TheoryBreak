@@ -1,0 +1,46 @@
+{
+  "diagram": {
+    "points": { "A": [-4, 0], "B": [0, 0], "C": [8, 0], "D": [0, 8], "E": [0, 4], "M": [0, 6] },
+    "items": [
+      { "path": [["M", "A"], ["A", "B", "E", "cw"], ["A", "M", "D"], ["A", "B", "C", "cw"], ["Z"]], "fill": "blue" },
+      { "line": ["B", "D"] },
+      { "dim": ["A", "C"], "text": "12", "side": "right" }
+    ]
+  },
+  "figures": {
+    "TwoQuarterCirclesandaSemiCircleLabelled": {
+      "points": { "A": [-4, 0], "B": [0, 0], "C": [8, 0], "D": [0, 8], "E": [0, 4], "M": [0, 6] },
+      "items": [
+        { "path": [["M", "A"], ["A", "B", "E", "cw"], ["A", "M", "D"], ["A", "B", "C", "cw"], ["Z"]], "fill": "blue" },
+        { "line": ["B", "D"] },
+        { "dim": ["A", "C"], "text": "12", "side": "right", "offset": 30 },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "s" },
+        { "label": "C", "at": "C", "pos": "se" },
+        { "label": "D", "at": "D", "pos": "nw" },
+        { "label": "E", "at": "E", "pos": "nw" }
+      ]
+    },
+    "TwoQuarterCirclesandaSemiCircleSpecialA": {
+      "points": { "A": [-6, 0], "B": [0, 0], "C": [6, 0], "D": [0, 6] },
+      "items": [
+        { "sector": "B", "r": 6, "from": 0, "to": 180, "fill": "blue" },
+        { "line": ["B", "D"] },
+        { "dim": ["A", "C"], "text": "12", "side": "right" }
+      ]
+    },
+    "TwoQuarterCirclesandaSemiCircleSpecialB": {
+      "points": { "B": [0, 0], "C": [12, 0], "D": [0, 12], "M": [0, 6] },
+      "items": [
+        { "path": [["M", "B"], ["A", "M", "D"], ["A", "B", "C", "cw"], ["Z"]], "fill": "blue" },
+        { "line": ["B", "D"] },
+        { "dim": ["B", "C"], "text": "12", "side": "right" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a circle", "tex": "A = \\pi r^2", "note": "a quarter circle is $\\tfrac14$ of it, a semicircle $\\tfrac12$" },
+    { "name": "Expanding a square", "tex": "(b - a)^2 = a^2 - 2ab + b^2", "note": "the semicircle's diameter is $2c = b - a$" },
+    { "name": "Completing the square", "tex": "\\tfrac12 a^2 + ab + \\tfrac12 b^2 = \\tfrac12 (a+b)^2" }
+  ]
+}

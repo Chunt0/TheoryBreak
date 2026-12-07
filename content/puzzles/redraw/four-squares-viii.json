@@ -1,0 +1,45 @@
+{
+  "diagram": {
+    "points": { "O": [0, 0], "P": [5, 0], "J": [5, 5], "G": [0, 5], "H": [1, 5], "F": [2, 5], "I": [4, 5], "E": [2, 4], "L": [1, 4], "B": [3, 2], "K": [5, 3], "A": [3, 0], "N": [1, 0], "Q": [1, 2] },
+    "items": [
+      { "poly": ["H", "F", "E", "L"], "fill": "yellow" },
+      { "poly": ["N", "A", "B", "Q"], "fill": "yellow" },
+      { "poly": ["B", "K", "I", "E"], "fill": "yellow" },
+      { "line": ["G", "P"], "stroke": "thin" },
+      { "poly": ["O", "P", "J", "G"] }
+    ]
+  },
+  "figures": {
+    "FourSquaresVIIILabelled": {
+      "points": { "O": [0, 0], "P": [5, 0], "J": [5, 5], "G": [0, 5], "H": [1, 5], "F": [2, 5], "I": [4, 5], "E": [2, 4], "L": [1, 4], "B": [3, 2], "K": [5, 3], "A": [3, 0], "N": [1, 0], "Q": [1, 2], "M": [0, 4], "D": [2, 2], "C": [5, 2] },
+      "items": [
+        { "poly": ["H", "F", "E", "L"], "fill": "yellow" },
+        { "poly": ["N", "A", "B", "Q"], "fill": "yellow" },
+        { "poly": ["B", "K", "I", "E"], "fill": "yellow" },
+        { "line": ["G", "P"], "stroke": "thin" },
+        { "poly": ["O", "P", "J", "G"] },
+        { "line": ["M", "L"], "stroke": "dash" },
+        { "line": ["E", "D"], "stroke": "dash" },
+        { "line": ["B", "C"], "stroke": "dash" },
+        { "label": "G", "at": "G", "pos": "nw" },
+        { "label": "H", "at": "H", "pos": "n" },
+        { "label": "F", "at": "F", "pos": "n" },
+        { "label": "I", "at": "I", "pos": "n" },
+        { "label": "J", "at": "J", "pos": "ne" },
+        { "label": "M", "at": "M", "pos": "w" },
+        { "label": "L", "at": "L", "pos": "sw" },
+        { "label": "E", "at": "E", "pos": "e" },
+        { "label": "K", "at": "K", "pos": "e" },
+        { "label": "D", "at": "D", "pos": "nw" },
+        { "label": "B", "at": "B", "pos": "se" },
+        { "label": "C", "at": "C", "pos": "e" },
+        { "label": "A", "at": "A", "pos": "s" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a square", "tex": "A = s^2" },
+    { "name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "the tilted square's side is the hypotenuse" },
+    { "name": "Diagonal of a square", "tex": "\\text{cuts off equal legs: } AB = BC" }
+  ]
+}

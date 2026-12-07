@@ -1,0 +1,195 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    1,
+    0
+   ],
+   "B": [
+    0.5,
+    0.866
+   ],
+   "C": [
+    0.1771,
+    0.7673
+   ],
+   "D": [
+    -0.0698,
+    0.9976
+   ],
+   "E": [
+    -0.8988,
+    0.4384
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "O",
+     "A",
+     "B"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "O",
+     "D",
+     "E"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "E",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "D",
+     "A"
+    ]
+   },
+   {
+    "angle": [
+     "B",
+     "C",
+     "D"
+    ],
+    "label": "?"
+   }
+  ]
+ },
+ "figures": {
+  "TiltedTrianglesLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     0
+    ],
+    "B": [
+     0.5,
+     0.866
+    ],
+    "C": [
+     0.1771,
+     0.7673
+    ],
+    "D": [
+     -0.0698,
+     0.9976
+    ],
+    "E": [
+     -0.8988,
+     0.4384
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "O",
+      "A",
+      "B"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "O",
+      "D",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "D",
+      "A"
+     ]
+    },
+    {
+     "angle": [
+      "B",
+      "C",
+      "D"
+     ],
+     "label": "?"
+    },
+    {
+     "arc": [
+      0,
+      0
+     ],
+     "r": 1,
+     "from": -20,
+     "to": 200,
+     "stroke": "dash"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "se"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Equal radii",
+   "tex": "OA = OB = OD = OE",
+   "note": "all four points lie on a circle centred $O$"
+  },
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle \\text{centre} = 2 \\angle \\text{circumference}"
+  },
+  {
+   "name": "Angles at a point",
+   "tex": "\\textstyle\\sum = 360^\\circ"
+  },
+  {
+   "name": "Angle sum of a triangle",
+   "tex": "a + b + c = 180^\\circ"
+  }
+ ]
+}

@@ -1,0 +1,409 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    3,
+    0
+   ],
+   "B": [
+    3,
+    3
+   ],
+   "C": [
+    0,
+    3
+   ],
+   "D": [
+    0,
+    0
+   ],
+   "E": [
+    1.47,
+    1.2282
+   ],
+   "F": [
+    1.47,
+    2.2282
+   ],
+   "G": [
+    0.47,
+    2.2282
+   ],
+   "H": [
+    0.47,
+    1.2282
+   ],
+   "I": [
+    0.94,
+    3
+   ],
+   "J": [
+    0,
+    1.4563
+   ],
+   "K": [
+    3,
+    1.2282
+   ],
+   "L": [
+    3,
+    2.2282
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "D",
+     "A",
+     "B",
+     "C"
+    ],
+    "fill": "yellow",
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "I",
+     "J",
+     "A"
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "H",
+     "E",
+     "F",
+     "G"
+    ],
+    "fill": "white",
+    "stroke": "bold"
+   },
+   {
+    "dim": [
+     "A",
+     "B"
+    ],
+    "text": "3",
+    "side": "right"
+   },
+   {
+    "line": [
+     [
+      0.55,
+      1.5282
+     ],
+     [
+      1.39,
+      1.5282
+     ]
+    ],
+    "arrow": "both",
+    "stroke": "thin"
+   },
+   {
+    "label": "1",
+    "at": [
+     0.97,
+     1.5282
+    ],
+    "pos": "n"
+   }
+  ]
+ },
+ "figures": {
+  "SquareinaTriangleinaSquareLabelled": {
+   "points": {
+    "A": [
+     3,
+     0
+    ],
+    "B": [
+     3,
+     3
+    ],
+    "C": [
+     0,
+     3
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     1.47,
+     1.2282
+    ],
+    "F": [
+     1.47,
+     2.2282
+    ],
+    "G": [
+     0.47,
+     2.2282
+    ],
+    "H": [
+     0.47,
+     1.2282
+    ],
+    "I": [
+     0.94,
+     3
+    ],
+    "J": [
+     0,
+     1.4563
+    ],
+    "K": [
+     3,
+     1.2282
+    ],
+    "L": [
+     3,
+     2.2282
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "D",
+      "A",
+      "B",
+      "C"
+     ],
+     "fill": "yellow",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "I",
+      "J",
+      "A"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "H",
+      "E",
+      "F",
+      "G"
+     ],
+     "fill": "white",
+     "stroke": "bold"
+    },
+    {
+     "dim": [
+      "A",
+      "B"
+     ],
+     "text": "3",
+     "side": "right"
+    },
+    {
+     "line": [
+      [
+       0.55,
+       1.5282
+      ],
+      [
+       1.39,
+       1.5282
+      ]
+     ],
+     "arrow": "both",
+     "stroke": "thin"
+    },
+    {
+     "label": "1",
+     "at": [
+      0.97,
+      1.5282
+     ],
+     "pos": "n"
+    },
+    {
+     "line": [
+      "I",
+      [
+       0.94,
+       2.2282
+      ],
+      "L"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "K"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "se"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "sw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "sw"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "n"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "w"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "e"
+    },
+    {
+     "label": "L",
+     "at": "L",
+     "pos": "e"
+    }
+   ]
+  },
+  "SquareinaTriangleinaSquareInvariance": {
+   "points": {},
+   "items": [
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "fill": "yellow",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "fill": "white",
+     "stroke": "bold"
+    },
+    {
+     "dim": [
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "text": "3",
+     "side": "right"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "four blue triangles, each on a side of the small square"
+  },
+  {
+   "name": "Heights add up",
+   "tex": "BL + LK + KA = 3",
+   "note": "so the heights of $IGF$ and $AHE$ sum to $2$"
+  },
+  {
+   "name": "Invariance principle",
+   "tex": "\\text{slide the small square to the left edge}"
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    3.6,
+    0
+   ],
+   "B": [
+    0,
+    3.6
+   ],
+   "C": [
+    -1.4,
+    3.3166
+   ],
+   "D": [
+    -1.4,
+    0
+   ]
+  },
+  "items": [
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 3.6,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "poly": [
+     [
+      -1.4,
+      0
+     ],
+     [
+      3.6,
+      0
+     ],
+     [
+      3.6,
+      3.6
+     ],
+     [
+      -1.4,
+      3.6
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "C",
+     "A"
+    ],
+    "arrow": "both"
+   },
+   {
+    "label": "6",
+    "at": [
+     1.1,
+     1.6583
+    ],
+    "pos": "ne",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "OverlappingRectangleandSemiCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     3.6,
+     0
+    ],
+    "B": [
+     0,
+     3.6
+    ],
+    "C": [
+     -1.4,
+     3.3166
+    ],
+    "D": [
+     -1.4,
+     0
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 3.6,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "poly": [
+      [
+       -1.4,
+       0
+      ],
+      [
+       3.6,
+       0
+      ],
+      [
+       3.6,
+       3.6
+      ],
+      [
+       -1.4,
+       3.6
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "C",
+      "A"
+     ],
+     "arrow": "both"
+    },
+    {
+     "label": "6",
+     "at": [
+      1.1,
+      1.6583
+     ],
+     "pos": "ne",
+     "size": "l"
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "se"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "n"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "w"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in $ODC$: $r^2 = a^2 + b^2$; in $CDA$: $6^2 = (a + r)^2 + b^2$"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = l \\times w",
+   "note": "$r(r + a)$"
+  }
+ ]
+}

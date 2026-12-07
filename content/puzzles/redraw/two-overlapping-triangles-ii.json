@@ -1,0 +1,52 @@
+{
+  "diagram": {
+    "points": { "A": [0, 0], "B": [4, 0], "C": [2, 3.46410], "D": [1, 0], "E": [-1.5, 2.59808] },
+    "items": [
+      { "poly": ["E", "C", "B"], "fill": "blue" },
+      { "poly": ["A", "B", "C"] },
+      { "poly": ["D", "C", "E"] }
+    ]
+  },
+  "figures": {
+    "TwoOverlappingTrianglesIILabelled": {
+      "points": { "A": [0, 0], "B": [4, 0], "C": [2, 3.46410], "D": [1, 0], "E": [-1.5, 2.59808], "F": [1.5, 4.33013], "G": [2, 0] },
+      "items": [
+        { "poly": ["E", "C", "B"], "fill": "blue" },
+        { "line": ["C", "F", "E"], "stroke": "dash" },
+        { "line": ["C", "G"], "stroke": "dash" },
+        { "poly": ["A", "B", "C"] },
+        { "poly": ["D", "C", "E"] },
+        { "angle": ["C", "F", "E"], "right": true },
+        { "angle": ["B", "G", "C"], "right": true },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "se" },
+        { "label": "C", "at": "C", "pos": "ne" },
+        { "label": "D", "at": "D", "pos": "s" },
+        { "label": "E", "at": "E", "pos": "w" },
+        { "label": "F", "at": "F", "pos": "ne" },
+        { "label": "G", "at": "G", "pos": "s" }
+      ]
+    },
+    "TwoOverlappingTrianglesIIRotated": {
+      "points": { "A": [0, 0], "B": [4, 0], "C": [2, 3.46410], "D": [1, 0], "E": [-1.5, 2.59808], "F": [-2, 3.46410] },
+      "items": [
+        { "poly": ["E", "C", "B"], "fill": "blue" },
+        { "poly": ["A", "F", "C"], "stroke": "dash" },
+        { "poly": ["A", "B", "C"] },
+        { "poly": ["D", "C", "E"] },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "se" },
+        { "label": "C", "at": "C", "pos": "ne" },
+        { "label": "D", "at": "D", "pos": "ne" },
+        { "label": "E", "at": "E", "pos": "w" },
+        { "label": "F", "at": "F", "pos": "nw" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "same base $BC = AB$, same height" },
+    { "name": "Congruent triangles (AAS)", "tex": "\\text{two angles and a side equal} \\Rightarrow \\text{congruent}", "note": "$EFC$ and $CGD$" },
+    { "name": "Angles of an equilateral triangle", "tex": "60^\\circ, 60^\\circ, 60^\\circ" },
+    { "name": "Rotation", "tex": "\\text{rotating } 60^\\circ \\text{ about } C \\text{ maps } D \\mapsto E", "note": "for the symmetry solution" }
+  ]
+}

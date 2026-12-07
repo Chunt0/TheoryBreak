@@ -1,0 +1,361 @@
+{
+ "diagram": {
+  "points": {
+   "E": [
+    0,
+    0
+   ],
+   "B": [
+    2,
+    0
+   ],
+   "A": [
+    1.0,
+    1.73205
+   ],
+   "C": [
+    3.5,
+    2.59808
+   ],
+   "F": [
+    5,
+    0
+   ],
+   "T": [
+    1.5,
+    4.33013
+   ],
+   "D": [
+    3.5,
+    1.73205
+   ],
+   "G1": [
+    -1,
+    0
+   ],
+   "G2": [
+    6.5,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "E",
+     "B",
+     "A"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "B",
+     "F",
+     "C"
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "T"
+    ],
+    "fill": "pink"
+   },
+   {
+    "line": [
+     "G1",
+     "G2"
+    ]
+   },
+   {
+    "circle": [
+     1.2,
+     -1.0
+    ],
+    "r": 0.22,
+    "fill": "yellow",
+    "stroke": "thin"
+   },
+   {
+    "label": "+",
+    "at": [
+     1.75,
+     -1.0
+    ],
+    "pos": "c"
+   },
+   {
+    "circle": [
+     2.3,
+     -1.0
+    ],
+    "r": 0.22,
+    "fill": "blue",
+    "stroke": "thin"
+   },
+   {
+    "label": "= 100",
+    "at": [
+     2.7,
+     -1.0
+    ],
+    "pos": "e"
+   },
+   {
+    "circle": [
+     1.2,
+     -1.9
+    ],
+    "r": 0.22,
+    "fill": "pink",
+    "stroke": "thin"
+   },
+   {
+    "label": "+",
+    "at": [
+     1.75,
+     -1.9
+    ],
+    "pos": "c"
+   },
+   {
+    "circle": [
+     2.3,
+     -1.9
+    ],
+    "r": 0.22,
+    "fill": "green",
+    "stroke": "thin"
+   },
+   {
+    "label": "= ?",
+    "at": [
+     2.7,
+     -1.9
+    ],
+    "pos": "e"
+   }
+  ]
+ },
+ "figures": {
+  "StackedTrianglesLabelled": {
+   "points": {
+    "E": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "A": [
+     1.0,
+     1.73205
+    ],
+    "C": [
+     3.5,
+     2.59808
+    ],
+    "F": [
+     5,
+     0
+    ],
+    "T": [
+     1.5,
+     4.33013
+    ],
+    "D": [
+     3.5,
+     1.73205
+    ],
+    "G1": [
+     -1,
+     0
+    ],
+    "G2": [
+     6.5,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "E",
+      "B",
+      "A"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "B",
+      "F",
+      "C"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "T"
+     ],
+     "fill": "pink"
+    },
+    {
+     "line": [
+      "G1",
+      "G2"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "D",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "A",
+      "D",
+      "C"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "circle": [
+      1.2,
+      -1.0
+     ],
+     "r": 0.22,
+     "fill": "yellow",
+     "stroke": "thin"
+    },
+    {
+     "label": "+",
+     "at": [
+      1.75,
+      -1.0
+     ],
+     "pos": "c"
+    },
+    {
+     "circle": [
+      2.3,
+      -1.0
+     ],
+     "r": 0.22,
+     "fill": "blue",
+     "stroke": "thin"
+    },
+    {
+     "label": "= 100",
+     "at": [
+      2.7,
+      -1.0
+     ],
+     "pos": "e"
+    },
+    {
+     "circle": [
+      1.2,
+      -1.9
+     ],
+     "r": 0.22,
+     "fill": "pink",
+     "stroke": "thin"
+    },
+    {
+     "label": "+",
+     "at": [
+      1.75,
+      -1.9
+     ],
+     "pos": "c"
+    },
+    {
+     "circle": [
+      2.3,
+      -1.9
+     ],
+     "r": 0.22,
+     "fill": "green",
+     "stroke": "thin"
+    },
+    {
+     "label": "= ?",
+     "at": [
+      2.7,
+      -1.9
+     ],
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of an equilateral triangle",
+   "tex": "A = \\tfrac{\\sqrt3}{4} s^2"
+  },
+  {
+   "name": "Cosine rule",
+   "tex": "b^2 = a^2 + c^2 - 2ac\\cos B",
+   "note": "the green triangle's angle at $B$ is $60^\\circ$"
+  },
+  {
+   "name": "Area of a triangle (sine)",
+   "tex": "A = \\tfrac12 ac \\sin B"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $ADC$"
+  }
+ ]
+}

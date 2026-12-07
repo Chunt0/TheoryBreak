@@ -1,0 +1,162 @@
+{
+  "diagram": {
+    "points": {
+      "O": [0, 0],
+      "A": [0, -2],
+      "B": [2, 0],
+      "C": [0, 2],
+      "D": [-1.364, 1.4627],
+      "P": [2.0987, 2.8267],
+      "Q": [3.4627, -0.636]
+    },
+    "items": [
+      {"poly": ["A", "D", "P", "Q"], "fill": "purple"},
+      {"poly": [[0, 1], [1, 1], [1, 2], [0, 2]], "fill": "pink"},
+      {"poly": [[0, 0], [1, 0], [1, 1], [0, 1]], "fill": "pink"},
+      {"poly": [[1, 0], [2, 0], [2, 1], [1, 1]], "fill": "pink"},
+      {"poly": [[0, -1], [1, -1], [1, 0], [0, 0]], "fill": "pink"},
+      {"poly": [[-1, -1], [0, -1], [0, 0], [-1, 0]], "fill": "pink"},
+      {"poly": [[-1, -2], [0, -2], [0, -1], [-1, -1]], "fill": "pink"},
+      {"line": ["D", "A"]},
+      {"line": ["D", "B"]},
+      {"angle": ["A", "D", "B"], "label": "?", "r": 30}
+    ]
+  },
+  "figures": {
+  "SevenSquaresAnnotatedCircle": {
+      "points": {
+        "O": [0, 0],
+        "A": [0, -2],
+        "B": [2, 0],
+        "C": [0, 2],
+        "D": [-1.364, 1.4627],
+        "P": [2.0987, 2.8267],
+        "Q": [3.4627, -0.636]
+      },
+      "items": [
+        {"poly": ["A", "D", "P", "Q"], "fill": "purple"},
+        {"poly": [[0, 1], [1, 1], [1, 2], [0, 2]], "fill": "pink"},
+        {"poly": [[0, 0], [1, 0], [1, 1], [0, 1]], "fill": "pink"},
+        {"poly": [[1, 0], [2, 0], [2, 1], [1, 1]], "fill": "pink"},
+        {"poly": [[0, -1], [1, -1], [1, 0], [0, 0]], "fill": "pink"},
+        {"poly": [[-1, -1], [0, -1], [0, 0], [-1, 0]], "fill": "pink"},
+        {"poly": [[-1, -2], [0, -2], [0, -1], [-1, -1]], "fill": "pink"},
+        {"line": ["D", "A"]},
+        {"line": ["D", "B"]},
+        {"circle": "O", "r": 2, "stroke": "dash"},
+        {"angle": ["A", "D", "B"], "label": "?", "r": 30},
+        {"label": "A", "at": "A", "pos": "s"},
+        {"label": "B", "at": "B", "pos": "e"},
+        {"label": "C", "at": "C", "pos": "n"},
+        {"label": "D", "at": "D", "pos": "nw"},
+        {"label": "O", "at": "O", "pos": "ne"}
+      ]
+    },
+  "SevenSquaresAnnotatedTriangles": {
+      "points": {
+        "O": [0, 0],
+        "A": [0, -2],
+        "B": [2, 0],
+        "C": [0, 2],
+        "D": [-1.364, 1.4627],
+        "P": [2.0987, 2.8267],
+        "Q": [3.4627, -0.636],
+        "E": [-0.682, -0.2686],
+        "F": [-0.682, 1.7314]
+      },
+      "items": [
+        {"poly": ["A", "D", "P", "Q"], "fill": "purple"},
+        {"poly": [[0, 1], [1, 1], [1, 2], [0, 2]], "fill": "pink"},
+        {"poly": [[0, 0], [1, 0], [1, 1], [0, 1]], "fill": "pink"},
+        {"poly": [[1, 0], [2, 0], [2, 1], [1, 1]], "fill": "pink"},
+        {"poly": [[0, -1], [1, -1], [1, 0], [0, 0]], "fill": "pink"},
+        {"poly": [[-1, -1], [0, -1], [0, 0], [-1, 0]], "fill": "pink"},
+        {"poly": [[-1, -2], [0, -2], [0, -1], [-1, -1]], "fill": "pink"},
+        {"line": ["D", "A"]},
+        {"line": ["D", "B"]},
+        {"line": ["O", "D"], "stroke": "dash"},
+        {"line": ["O", "E"], "stroke": "dash"},
+        {"line": ["O", "F"], "stroke": "dash"},
+        {"angle": ["A", "E", "O"], "right": true},
+        {"angle": ["O", "F", "D"], "right": true},
+        {"angle": ["A", "D", "B"], "label": "?", "r": 30},
+        {"label": "A", "at": "A", "pos": "s"},
+        {"label": "B", "at": "B", "pos": "e"},
+        {"label": "C", "at": "C", "pos": "n"},
+        {"label": "D", "at": "D", "pos": "nw"},
+        {"label": "O", "at": "O", "pos": "ne"},
+        {"label": "E", "at": "E", "pos": "sw"},
+        {"label": "F", "at": "F", "pos": "n"}
+      ]
+    },
+  "SevenSquaresAnnotatedInvarianceA": {
+      "points": {
+        "O": [0, 0],
+        "A": [0, -2],
+        "B": [2, 0],
+        "C": [0, 2],
+        "P": [4.0, 2.0],
+        "Q": [4.0, -2.0]
+      },
+      "items": [
+        {"poly": ["A", "C", "P", "Q"], "fill": "teal"},
+        {"poly": [[0, 1], [1, 1], [1, 2], [0, 2]], "fill": "purple"},
+        {"poly": [[0, 0], [1, 0], [1, 1], [0, 1]], "fill": "purple"},
+        {"poly": [[1, 0], [2, 0], [2, 1], [1, 1]], "fill": "purple"},
+        {"poly": [[0, -1], [1, -1], [1, 0], [0, 0]], "fill": "purple"},
+        {"poly": [[-1, -1], [0, -1], [0, 0], [-1, 0]], "fill": "purple"},
+        {"poly": [[-1, -2], [0, -2], [0, -1], [-1, -1]], "fill": "purple"},
+        {"line": ["C", "B"]},
+        {"angle": ["A", "C", "B"], "r": 30},
+        {"label": "A", "at": "A", "pos": "s"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "C", "at": "C", "pos": "nw"},
+        {"label": "O", "at": "O", "pos": "nw"}
+      ]
+    },
+  "SevenSquaresAnnotatedInvarianceB": {
+      "points": {
+        "O": [0, 0],
+        "A": [0, -2],
+        "B": [2, 0],
+        "C": [0, 2],
+        "D": [-2.0, 0.0]
+      },
+      "items": [
+        {"poly": [[0, 1], [1, 1], [1, 2], [0, 2]], "fill": "purple"},
+        {"poly": [[0, 0], [1, 0], [1, 1], [0, 1]], "fill": "purple"},
+        {"poly": [[1, 0], [2, 0], [2, 1], [1, 1]], "fill": "purple"},
+        {"poly": [[0, -1], [1, -1], [1, 0], [0, 0]], "fill": "purple"},
+        {"poly": [[-1, -1], [0, -1], [0, 0], [-1, 0]], "fill": "purple"},
+        {"poly": [[-1, -2], [0, -2], [0, -1], [-1, -1]], "fill": "purple"},
+        {"poly": ["A", "B", "C", "D"], "fill": "blue", "stroke": "none"},
+        {"poly": [[0, 1], [1, 1], [1, 2], [0, 2]], "fill": "purple", "stroke": "none", "clip": [{"poly": ["A", "B", "C", "D"]}]},
+        {"poly": [[0, 0], [1, 0], [1, 1], [0, 1]], "fill": "purple", "stroke": "none", "clip": [{"poly": ["A", "B", "C", "D"]}]},
+        {"poly": [[1, 0], [2, 0], [2, 1], [1, 1]], "fill": "purple", "stroke": "none", "clip": [{"poly": ["A", "B", "C", "D"]}]},
+        {"poly": [[0, -1], [1, -1], [1, 0], [0, 0]], "fill": "purple", "stroke": "none", "clip": [{"poly": ["A", "B", "C", "D"]}]},
+        {"poly": [[-1, -1], [0, -1], [0, 0], [-1, 0]], "fill": "purple", "stroke": "none", "clip": [{"poly": ["A", "B", "C", "D"]}]},
+        {"poly": [[-1, -2], [0, -2], [0, -1], [-1, -1]], "fill": "purple", "stroke": "none", "clip": [{"poly": ["A", "B", "C", "D"]}]},
+        {"poly": [[0, 1], [1, 1], [1, 2], [0, 2]]},
+        {"poly": [[0, 0], [1, 0], [1, 1], [0, 1]]},
+        {"poly": [[1, 0], [2, 0], [2, 1], [1, 1]]},
+        {"poly": [[0, -1], [1, -1], [1, 0], [0, 0]]},
+        {"poly": [[-1, -1], [0, -1], [0, 0], [-1, 0]]},
+        {"poly": [[-1, -2], [0, -2], [0, -1], [-1, -1]]},
+        {"poly": ["A", "B", "C", "D"]},
+        {"line": ["D", "O"]},
+        {"angle": ["O", "D", "A"], "r": 30},
+        {"label": "A", "at": "A", "pos": "s"},
+        {"label": "B", "at": "B", "pos": "e"},
+        {"label": "C", "at": "C", "pos": "n"},
+        {"label": "D", "at": "D", "pos": "w"},
+        {"label": "O", "at": "O", "pos": "nw"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Angle in a semicircle", "tex": "\\angle ADC = 90^\\circ \\iff D \\text{ is on the circle with diameter } AC"},
+    {"name": "Angle at the centre", "tex": "\\angle ADB = \\tfrac12 \\angle AOB", "note": "$\\angle AOB$ is a square's corner"},
+    {"name": "Isosceles triangle", "tex": "OA = OD \\Rightarrow \\angle OAD = \\angle ODA"},
+    {"name": "Angles in a quadrilateral", "tex": "\\alpha+\\beta+\\gamma+\\delta = 360^\\circ"}
+  ]
+}

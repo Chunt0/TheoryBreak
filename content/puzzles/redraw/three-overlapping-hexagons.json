@@ -1,0 +1,684 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "B1": [
+    1,
+    0
+   ],
+   "S3": [
+    1.5,
+    0.86603
+   ],
+   "T": [
+    1,
+    1.73205
+   ],
+   "S5": [
+    0,
+    1.73205
+   ],
+   "S6": [
+    -0.5,
+    0.86603
+   ],
+   "Mt": [
+    2.5,
+    2.59808
+   ],
+   "Mr": [
+    4,
+    1.73205
+   ],
+   "R": [
+    4,
+    0
+   ],
+   "Dv": [
+    2.5,
+    -0.86603
+   ],
+   "Lt": [
+    3,
+    1.73205
+   ],
+   "Lb1": [
+    1,
+    -1.73205
+   ],
+   "Lb2": [
+    3,
+    -1.73205
+   ],
+   "X": [
+    1.5,
+    -0.86603
+   ],
+   "Bx": [
+    4.5,
+    0.86603
+   ],
+   "Q": [
+    2,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "O",
+     "B1",
+     "Dv",
+     "R",
+     "Lb2",
+     "Lb1"
+    ],
+    "fill": "orange",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "O",
+     "T",
+     "S5",
+     "S6"
+    ],
+    "fill": "red",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "B1",
+     "S3",
+     "T"
+    ],
+    "fill": "red",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "T",
+     "Mt",
+     "Mr",
+     "R",
+     "Lt"
+    ],
+    "fill": "red",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "O",
+     "B1",
+     "S3",
+     "T",
+     "S5",
+     "S6"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "B1",
+     "T",
+     "Mt",
+     "Mr",
+     "R",
+     "Dv"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "O",
+     "T",
+     "Lt",
+     "R",
+     "Lb2",
+     "Lb1"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "12",
+    "at": [
+     2.1,
+     -1.25
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeOverlappingHexagonsDissected": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "B1": [
+     1,
+     0
+    ],
+    "S3": [
+     1.5,
+     0.86603
+    ],
+    "T": [
+     1,
+     1.73205
+    ],
+    "S5": [
+     0,
+     1.73205
+    ],
+    "S6": [
+     -0.5,
+     0.86603
+    ],
+    "Mt": [
+     2.5,
+     2.59808
+    ],
+    "Mr": [
+     4,
+     1.73205
+    ],
+    "R": [
+     4,
+     0
+    ],
+    "Dv": [
+     2.5,
+     -0.86603
+    ],
+    "Lt": [
+     3,
+     1.73205
+    ],
+    "Lb1": [
+     1,
+     -1.73205
+    ],
+    "Lb2": [
+     3,
+     -1.73205
+    ],
+    "X": [
+     1.5,
+     -0.86603
+    ],
+    "Bx": [
+     4.5,
+     0.86603
+    ],
+    "Q": [
+     2,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "O",
+      "B1",
+      "Dv",
+      "R",
+      "Lb2",
+      "Lb1"
+     ],
+     "fill": "orange",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "O",
+      "T",
+      "S5",
+      "S6"
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "B1",
+      "S3",
+      "T"
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "T",
+      "Mt",
+      "Mr",
+      "R",
+      "Lt"
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "O",
+      "B1",
+      "S3",
+      "T",
+      "S5",
+      "S6"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "B1",
+      "T",
+      "Mt",
+      "Mr",
+      "R",
+      "Dv"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "O",
+      "T",
+      "Lt",
+      "R",
+      "Lb2",
+      "Lb1"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "Mt",
+      "Lt",
+      "Mr"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "Mr",
+      "Bx",
+      "R"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B1",
+      "R"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "Q",
+      "Dv"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "12",
+     "at": [
+      2.1,
+      -1.3
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "A",
+     "at": [
+      0.68,
+      0.55
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "A",
+     "at": [
+      2.15,
+      1.88
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "B",
+     "at": [
+      3.15,
+      2.0
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "C",
+     "at": [
+      3.68,
+      1.05
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "B",
+     "at": [
+      4.17,
+      0.87
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "B",
+     "at": [
+      1.85,
+      -0.3
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "C",
+     "at": [
+      2.85,
+      -0.32
+     ],
+     "pos": "c"
+    }
+   ]
+  },
+  "ThreeOverlappingHexagonsDissectedB": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "B1": [
+     1,
+     0
+    ],
+    "S3": [
+     1.5,
+     0.86603
+    ],
+    "T": [
+     1,
+     1.73205
+    ],
+    "S5": [
+     0,
+     1.73205
+    ],
+    "S6": [
+     -0.5,
+     0.86603
+    ],
+    "Mt": [
+     2.5,
+     2.59808
+    ],
+    "Mr": [
+     4,
+     1.73205
+    ],
+    "R": [
+     4,
+     0
+    ],
+    "Dv": [
+     2.5,
+     -0.86603
+    ],
+    "Lt": [
+     3,
+     1.73205
+    ],
+    "Lb1": [
+     1,
+     -1.73205
+    ],
+    "Lb2": [
+     3,
+     -1.73205
+    ],
+    "X": [
+     1.5,
+     -0.86603
+    ],
+    "Bx": [
+     4.5,
+     0.86603
+    ],
+    "Q": [
+     2,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "O",
+      "B1",
+      "Dv",
+      "R",
+      "Lb2",
+      "Lb1"
+     ],
+     "fill": "orange",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "O",
+      "T",
+      "S5",
+      "S6"
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "B1",
+      "S3",
+      "T"
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "T",
+      "Mt",
+      "Mr",
+      "R",
+      "Lt"
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "O",
+      "B1",
+      "S3",
+      "T",
+      "S5",
+      "S6"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "B1",
+      "T",
+      "Mt",
+      "Mr",
+      "R",
+      "Dv"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "O",
+      "T",
+      "Lt",
+      "R",
+      "Lb2",
+      "Lb1"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "Mt",
+      "Lt",
+      "Mr"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B1",
+      "X",
+      "Dv"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "Lb1",
+      "X"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "Lb1",
+      "Dv",
+      "Lb2"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "D",
+     "at": [
+      -0.1,
+      0.95
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "E",
+     "at": [
+      1.17,
+      0.87
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "A",
+     "at": [
+      2.15,
+      1.88
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "B",
+     "at": [
+      3.15,
+      2.0
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "C",
+     "at": [
+      3.68,
+      1.05
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "D",
+     "at": [
+      0.75,
+      -0.75
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "E",
+     "at": [
+      1.65,
+      -0.35
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "B",
+     "at": [
+      1.62,
+      -1.2
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "C",
+     "at": [
+      2.25,
+      -1.5
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "A",
+     "at": [
+      3.1,
+      -0.85
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "12",
+     "at": [
+      2.15,
+      -1.12
+     ],
+     "pos": "c",
+     "size": "m"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Lengths in a regular hexagon",
+   "tex": "\\text{long diagonal} = 2 \\times \\text{side}",
+   "note": "the small hexagon's diagonal is the big one's side, so its side is half"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2",
+   "note": "small hexagon $= \\tfrac14$ of the big one"
+  },
+  {
+   "name": "Regular hexagon",
+   "tex": "\\text{6 equilateral triangles; a long diagonal halves it}"
+  },
+  {
+   "name": "Dissection",
+   "tex": "\\text{cut and rearrange} \\Rightarrow \\text{area unchanged}",
+   "note": "congruent pieces of red fill the yellow"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "diagram": {
+    "points": {"A": [0, 0], "D": [1, 0], "C": [2, 0], "O": [2.5, 0], "B": [5, 0], "E": [1, 2]},
+    "items": [
+      {"poly": [[0, 0], [2, 0], [2, 2], [0, 2]], "fill": "purple"},
+      {"poly": [[2, 0], [5, 0], [5, 3], [2, 3]], "fill": "teal"},
+      {"poly": [[1, 2], [2, 2], [2, 3], [1, 3]], "fill": "pink"},
+      {"arc": "O", "r": 2.5, "from": 0, "to": 180},
+      {"dim": ["A", "B"], "text": "5", "side": "right", "offset": 34}
+    ]
+  },
+  "figures": {
+    "ThreeStackedSquaresLabelled": {
+      "points": {"A": [0, 0], "D": [1, 0], "C": [2, 0], "O": [2.5, 0], "B": [5, 0], "E": [1, 2]},
+      "items": [
+        {"poly": [[0, 0], [2, 0], [2, 2], [0, 2]], "fill": "purple"},
+        {"poly": [[2, 0], [5, 0], [5, 3], [2, 3]], "fill": "teal"},
+        {"poly": [[1, 2], [2, 2], [2, 3], [1, 3]], "fill": "pink"},
+        {"arc": "O", "r": 2.5, "from": 0, "to": 180},
+        {"dim": ["A", "B"], "text": "5", "side": "right", "offset": 34},
+        {"line": [[0, -0.5], [5, -0.5]], "stroke": "none"},
+        {"line": ["D", "E", "O"], "stroke": "dash"},
+        {"angle": ["O", "D", "E"], "right": true},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "D", "at": "D", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "s"},
+        {"label": "O", "at": "O", "pos": "s"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "E", "at": "E", "pos": "nw"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in triangle $ODE$, with $OE$ a radius"},
+    {"name": "Quadratic factorisation", "tex": "px^2 + qx + r = (\\alpha x - \\beta)(\\gamma x - \\delta)", "note": "reject the root that makes a square vanish"},
+    {"name": "Area of a square", "tex": "A = s^2"}
+  ]
+}

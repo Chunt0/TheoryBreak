@@ -1,0 +1,43 @@
+{
+  "diagram": {
+    "points": { "A": [1, 1.73205], "P": [-1, 1.73205], "D": [-2, 0], "Q": [-1, -1.73205], "F": [1, -1.73205], "H": [2, 0], "B": [-0.2, 1.73205], "C": [0, 1.1547], "E": [0.4, 0] },
+    "items": [
+      { "poly": ["B", "A", "C"], "fill": "orange" },
+      { "poly": ["D", "C", "E"], "fill": "orange" },
+      { "poly": ["E", "H", "F"], "fill": "orange" },
+      { "poly": ["A", "P", "D", "Q", "F", "H"] },
+      { "label": "1", "at": [-0.1, 1.44], "pos": "w", "colour": "orange" },
+      { "label": "2", "at": [0.2, 0.58], "pos": "e", "colour": "orange" },
+      { "label": "3", "at": [0.7, -0.87], "pos": "w", "colour": "orange" }
+    ]
+  },
+  "figures": {
+    "SubdividedHexagonIVLabelled": {
+      "points": { "A": [1, 1.73205], "P": [-1, 1.73205], "D": [-2, 0], "Q": [-1, -1.73205], "F": [1, -1.73205], "H": [2, 0], "B": [-0.2, 1.73205], "C": [0, 1.1547], "E": [0.4, 0], "G": [1, 0] },
+      "items": [
+        { "poly": ["B", "A", "C"], "fill": "orange" },
+        { "poly": ["D", "C", "E"], "fill": "orange" },
+        { "poly": ["E", "H", "F"], "fill": "orange" },
+        { "poly": ["A", "P", "D", "Q", "F", "H"] },
+        { "line": ["E", "A", "F"], "stroke": "dash" },
+        { "label": "1", "at": [-0.1, 1.44], "pos": "w", "colour": "orange" },
+        { "label": "2", "at": [0.2, 0.58], "pos": "e", "colour": "orange" },
+        { "label": "3", "at": [0.7, -0.87], "pos": "w", "colour": "orange" },
+        { "label": "A", "at": "A", "pos": "n" },
+        { "label": "B", "at": "B", "pos": "n" },
+        { "label": "C", "at": "C", "pos": "nw" },
+        { "label": "D", "at": "D", "pos": "w" },
+        { "label": "E", "at": "E", "pos": "sw" },
+        { "label": "F", "at": "F", "pos": "s" },
+        { "label": "G", "at": "G", "pos": "ne" },
+        { "label": "H", "at": "H", "pos": "e" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "triangles with the same height have areas in the ratio of their bases" },
+    { "name": "Regular hexagon", "tex": "\\triangle ADH = \\tfrac13 \\text{ hexagon}, \\quad \\triangle AGH = \\tfrac1{12} \\text{ hexagon}" },
+    { "name": "Similar triangles", "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2", "note": "$ABC \\sim DEC$ and $FGE \\sim FAB$, both with $k = 2$" },
+    { "name": "Angles in parallel lines", "tex": "\\text{alternate angles are equal}" }
+  ]
+}

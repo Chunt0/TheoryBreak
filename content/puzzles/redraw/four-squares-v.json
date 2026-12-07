@@ -1,0 +1,62 @@
+{
+  "diagram": {
+    "points": {"A": [0, 0], "B": [4.0, 0], "C": [4.0, 4.0], "D": [0, 4.0], "E": [4.0, -1.4], "G": [1.4, 4.0], "F": [5.4, 2.6], "H": [2.6, 0], "X": [2.6, -1.4], "Q": [5.4, 0], "R": [5.4, -1.4], "L": [4.0, 3.09], "I": [2.6, -0.91], "J": [4.49, 0.0]},
+    "items": [
+      {"poly": ["D", "A", "G"], "fill": "pink", "stroke": "none"},
+      {"poly": ["G", "C", "L"], "fill": "pink", "stroke": "none"},
+      {"poly": ["B", "J", "F", "L"], "fill": "purple", "stroke": "none"},
+      {"poly": ["A", "H", "I"], "fill": "purple", "stroke": "none"},
+      {"poly": ["A", "B", "C", "D"]},
+      {"poly": ["A", "E", "F", "G"]},
+      {"poly": ["H", "B", "E", "X"]},
+      {"poly": ["B", "Q", "R", "E"]}
+    ]
+  },
+  "figures": {
+    "FourSquaresVLabelled": {
+      "points": {"A": [0, 0], "B": [4.0, 0], "C": [4.0, 4.0], "D": [0, 4.0], "E": [4.0, -1.4], "G": [1.4, 4.0], "F": [5.4, 2.6], "H": [2.6, 0], "X": [2.6, -1.4], "Q": [5.4, 0], "R": [5.4, -1.4], "L": [4.0, 3.09], "I": [2.6, -0.91], "J": [4.49, 0.0], "N": [0, 2.6], "M": [0.91, 2.6], "K": [4.0, 2.6]},
+      "items": [
+        {"poly": ["D", "A", "G"], "fill": "pink", "stroke": "none"},
+        {"poly": ["G", "C", "L"], "fill": "pink", "stroke": "none"},
+        {"poly": ["B", "J", "F", "L"], "fill": "purple", "stroke": "none"},
+        {"poly": ["A", "H", "I"], "fill": "purple", "stroke": "none"},
+        {"poly": ["A", "B", "C", "D"]},
+        {"poly": ["A", "E", "F", "G"]},
+        {"poly": ["H", "B", "E", "X"]},
+        {"poly": ["B", "Q", "R", "E"]},
+        {"line": ["N", "F"], "stroke": "dash"},
+        {"label": "D", "at": "D", "pos": "nw"},
+        {"label": "G", "at": "G", "pos": "n"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "L", "at": "L", "pos": "e"},
+        {"label": "N", "at": "N", "pos": "w"},
+        {"label": "M", "at": "M", "pos": "se"},
+        {"label": "K", "at": "K", "pos": "sw"},
+        {"label": "F", "at": "F", "pos": "e"},
+        {"label": "A", "at": "A", "pos": "w"},
+        {"label": "H", "at": "H", "pos": "n"},
+        {"label": "B", "at": "B", "pos": "nw"},
+        {"label": "J", "at": "J", "pos": "ne"},
+        {"label": "I", "at": "I", "pos": "sw"},
+        {"label": "E", "at": "E", "pos": "s"}
+      ]
+    },
+    "FourSquaresVDiagonal": {
+      "points": {"A": [0, 0], "B": [4.0, 0], "C": [4.0, 4.0], "D": [0, 4.0], "E": [4.0, -4.0], "F": [8.0, 0], "X": [0, -4.0], "R": [8.0, -4.0]},
+      "items": [
+        {"poly": ["A", "C", "D"], "fill": "pink", "stroke": "none"},
+        {"poly": ["B", "F", "C"], "fill": "purple", "stroke": "none"},
+        {"poly": ["A", "B", "C", "D"]},
+        {"poly": ["A", "B", "E", "X"]},
+        {"poly": ["B", "F", "R", "E"]},
+        {"poly": ["A", "E", "F", "C"]}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Rotational symmetry", "tex": "\\text{rotate } 90^\\circ \\text{ about the centre of a square}", "note": "maps the purple square onto itself, $A \\to G$, $N \\to C$"},
+    {"name": "Congruent triangles (ASA)", "tex": "\\text{two angles and a side equal} \\Rightarrow \\text{congruent}", "note": "$KFL \\cong BEJ$, $KEF \\cong DAG$, $GCL \\cong AHI$"},
+    {"name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"},
+    {"name": "Invariance principle", "tex": "\\text{answer independent of the tilt} \\Rightarrow \\text{pick a special case}"}
+  ]
+}

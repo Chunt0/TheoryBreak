@@ -1,0 +1,284 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    2,
+    0
+   ],
+   "B": [
+    4,
+    0
+   ],
+   "C": [
+    5,
+    1.73205
+   ],
+   "D": [
+    4,
+    3.4641
+   ],
+   "E": [
+    2,
+    3.4641
+   ],
+   "F": [
+    1,
+    1.73205
+   ],
+   "M": [
+    4.5,
+    2.59808
+   ],
+   "N": [
+    1.5,
+    0.86603
+   ]
+  },
+  "items": [
+   {
+    "sector": "O",
+    "r": 5.2915,
+    "from": 0,
+    "to": 90,
+    "fill": "purple",
+    "cut": [
+     {
+      "poly": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F"
+      ]
+     }
+    ]
+   },
+   {
+    "sector": "O",
+    "r": 5.2915,
+    "from": 0,
+    "to": 90,
+    "stroke": "thin"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "dim": [
+     "F",
+     "E"
+    ],
+    "text": "2",
+    "offset": 20
+   }
+  ]
+ },
+ "figures": {
+  "HexagoninaQuarterCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     2,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     5,
+     1.73205
+    ],
+    "D": [
+     4,
+     3.4641
+    ],
+    "E": [
+     2,
+     3.4641
+    ],
+    "F": [
+     1,
+     1.73205
+    ],
+    "M": [
+     4.5,
+     2.59808
+    ],
+    "N": [
+     1.5,
+     0.86603
+    ]
+   },
+   "items": [
+    {
+     "sector": "O",
+     "r": 5.2915,
+     "from": 0,
+     "to": 90,
+     "fill": "purple",
+     "cut": [
+      {
+       "poly": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      }
+     ]
+    },
+    {
+     "sector": "O",
+     "r": 5.2915,
+     "from": 0,
+     "to": 90,
+     "stroke": "thin"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "dim": [
+      "F",
+      "E"
+     ],
+     "text": "2",
+     "offset": 20
+    },
+    {
+     "line": [
+      "O",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "M"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "D",
+      "B",
+      "O"
+     ],
+     "right": true
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "sw"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "sw"
+    },
+    {
+     "label": "M",
+     "at": "M",
+     "pos": "ne"
+    },
+    {
+     "label": "N",
+     "at": "N",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Perpendicular bisector of a chord",
+   "tex": "\\text{passes through the centre}",
+   "note": "for chord $CD$; it's also a symmetry line of the hexagon"
+  },
+  {
+   "name": "Equilateral triangle",
+   "tex": "\\text{extending two sides of a regular hexagon}",
+   "note": "triangle $OAF$, so $OA = 2$"
+  },
+  {
+   "name": "Height of a regular hexagon",
+   "tex": "h = \\sqrt3\\, s"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $OBD$"
+  },
+  {
+   "name": "Area of a quarter circle",
+   "tex": "A = \\tfrac14 \\pi r^2"
+  }
+ ]
+}

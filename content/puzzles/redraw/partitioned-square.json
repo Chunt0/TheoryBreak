@@ -1,0 +1,356 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    6,
+    0
+   ],
+   "C": [
+    6,
+    6
+   ],
+   "D": [
+    0,
+    6
+   ],
+   "E": [
+    3,
+    6
+   ],
+   "F": [
+    1.5,
+    3
+   ],
+   "G": [
+    3,
+    2
+   ],
+   "H": [
+    1.5,
+    0
+   ],
+   "I": [
+    6,
+    2
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "E",
+     "D"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "E",
+     "C",
+     "G",
+     "F"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "G",
+     "F"
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "G",
+     "B",
+     "C"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "C",
+     "G"
+    ],
+    "arrow": "both",
+    "stroke": "thin"
+   },
+   {
+    "label": "9",
+    "at": [
+     0.9,
+     4.6
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "9",
+    "at": [
+     2.9,
+     4.2
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "9",
+    "at": [
+     2.6,
+     1
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "9",
+    "at": [
+     5.1,
+     2.7
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "?",
+    "at": [
+     4,
+     4.5
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "PartitionedSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     6,
+     0
+    ],
+    "C": [
+     6,
+     6
+    ],
+    "D": [
+     0,
+     6
+    ],
+    "E": [
+     3,
+     6
+    ],
+    "F": [
+     1.5,
+     3
+    ],
+    "G": [
+     3,
+     2
+    ],
+    "H": [
+     1.5,
+     0
+    ],
+    "I": [
+     6,
+     2
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "E",
+      "D"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "E",
+      "C",
+      "G",
+      "F"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "G",
+      "F"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "G",
+      "B",
+      "C"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "C",
+      "G"
+     ],
+     "arrow": "both",
+     "stroke": "thin"
+    },
+    {
+     "label": "9",
+     "at": [
+      0.9,
+      4.6
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "9",
+     "at": [
+      2.9,
+      4.2
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "9",
+     "at": [
+      2.6,
+      1
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "9",
+     "at": [
+      5.1,
+      2.7
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "?",
+     "at": [
+      4,
+      4.5
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "F",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "G",
+      "I"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "sw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "s"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "area $9$ with height $6$ gives base $3$"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{a}{a'} = \\frac{b}{b'}",
+   "note": "$AHF \\sim EDA$, $GIB \\sim BHF$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$3$-$4$-$5$ in triangle $CIG$"
+  }
+ ]
+}

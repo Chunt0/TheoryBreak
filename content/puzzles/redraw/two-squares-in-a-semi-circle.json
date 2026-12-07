@@ -1,0 +1,374 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "C": [
+    -1.6,
+    0
+   ],
+   "A": [
+    -6.4,
+    4.8
+   ],
+   "B": [
+    4.8,
+    6.4
+   ],
+   "D": [
+    -0.8,
+    5.6
+   ],
+   "E": [
+    -0.8,
+    4.8
+   ],
+   "F": [
+    -0.8,
+    0
+   ],
+   "A0": [
+    -6.4,
+    0
+   ],
+   "B0": [
+    4.8,
+    0
+   ],
+   "Bt": [
+    -1.6,
+    6.4
+   ],
+   "W": [
+    -8,
+    0
+   ],
+   "X": [
+    8,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A0",
+     "C",
+     [
+      -1.6,
+      4.8
+     ],
+     "A"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "C",
+     "B0",
+     "B",
+     "Bt"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "arc": "O",
+    "r": 8,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "line": [
+     "W",
+     "X"
+    ]
+   },
+   {
+    "dim": [
+     "W",
+     "X"
+    ],
+    "text": "16",
+    "side": "right",
+    "offset": 26
+   }
+  ]
+ },
+ "figures": {
+  "TwoSquaresinaSemiCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "C": [
+     -1.6,
+     0
+    ],
+    "A": [
+     -6.4,
+     4.8
+    ],
+    "B": [
+     4.8,
+     6.4
+    ],
+    "D": [
+     -0.8,
+     5.6
+    ],
+    "E": [
+     -0.8,
+     4.8
+    ],
+    "F": [
+     -0.8,
+     0
+    ],
+    "A0": [
+     -6.4,
+     0
+    ],
+    "B0": [
+     4.8,
+     0
+    ],
+    "Bt": [
+     -1.6,
+     6.4
+    ],
+    "W": [
+     -8,
+     0
+    ],
+    "X": [
+     8,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A0",
+      "C",
+      [
+       -1.6,
+       4.8
+      ],
+      "A"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "C",
+      "B0",
+      "B",
+      "Bt"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "arc": "O",
+     "r": 8,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      "W",
+      "X"
+     ]
+    },
+    {
+     "dim": [
+      "W",
+      "X"
+     ],
+     "text": "16",
+     "side": "right",
+     "offset": 26
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "nw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "sw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  },
+  "TwoSquaresinaSemiCircleSpecial": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "P1": [
+     -5.65685,
+     -5.65685
+    ],
+    "P2": [
+     5.65685,
+     -5.65685
+    ],
+    "P3": [
+     5.65685,
+     5.65685
+    ],
+    "P4": [
+     -5.65685,
+     5.65685
+    ]
+   },
+   "items": [
+    {
+     "circle": "O",
+     "r": 8
+    },
+    {
+     "poly": [
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+     ]
+    },
+    {
+     "line": [
+      [
+       -8,
+       0
+      ],
+      [
+       8,
+       0
+      ]
+     ]
+    },
+    {
+     "line": [
+      [
+       0,
+       -8
+      ],
+      [
+       0,
+       8
+      ]
+     ]
+    },
+    {
+     "line": [
+      "P1",
+      "P3"
+     ]
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2",
+   "note": "in triangles $AOB$ and $ACB$"
+  },
+  {
+   "name": "Perpendicular bisector of a chord",
+   "tex": "\\text{passes through the centre}"
+  },
+  {
+   "name": "Diagonal of a square",
+   "tex": "d = s\\sqrt2"
+  },
+  {
+   "name": "Area of a square",
+   "tex": "A = s^2"
+  }
+ ]
+}

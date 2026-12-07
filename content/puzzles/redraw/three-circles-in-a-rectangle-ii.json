@@ -1,0 +1,299 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    7.5,
+    0
+   ],
+   "C": [
+    7.5,
+    10
+   ],
+   "D": [
+    0,
+    10
+   ],
+   "E": [
+    2.7,
+    6.4
+   ],
+   "O": [
+    2.5,
+    2.5
+   ],
+   "Y": [
+    3,
+    8.5
+   ],
+   "Q": [
+    5.5,
+    6
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "C"
+    ]
+   },
+   {
+    "circle": "O",
+    "r": 2.5,
+    "fill": "red"
+   },
+   {
+    "circle": "Y",
+    "r": 1.5,
+    "fill": "yellow"
+   },
+   {
+    "circle": "Q",
+    "r": 2,
+    "fill": "blue"
+   },
+   {
+    "dim": [
+     [
+      0,
+      2.5
+     ],
+     [
+      5,
+      2.5
+     ]
+    ],
+    "text": "5",
+    "offset": 0
+   },
+   {
+    "dim": [
+     [
+      1.5,
+      8.5
+     ],
+     [
+      4.5,
+      8.5
+     ]
+    ],
+    "text": "3",
+    "offset": 0
+   },
+   {
+    "dim": [
+     [
+      3.5,
+      6
+     ],
+     [
+      7.5,
+      6
+     ]
+    ],
+    "text": "4",
+    "offset": 0
+   }
+  ]
+ },
+ "figures": {
+  "ThreeCirclesinaRectangleIILabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     7.5,
+     0
+    ],
+    "C": [
+     7.5,
+     10
+    ],
+    "D": [
+     0,
+     10
+    ],
+    "E": [
+     2.7,
+     6.4
+    ],
+    "O": [
+     2.5,
+     2.5
+    ],
+    "Y": [
+     3,
+     8.5
+    ],
+    "Q": [
+     5.5,
+     6
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "C"
+     ]
+    },
+    {
+     "circle": "O",
+     "r": 2.5,
+     "fill": "red"
+    },
+    {
+     "circle": "Y",
+     "r": 1.5,
+     "fill": "yellow"
+    },
+    {
+     "circle": "Q",
+     "r": 2,
+     "fill": "blue"
+    },
+    {
+     "line": [
+      "D",
+      "O",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "dim": [
+      [
+       0,
+       2.5
+      ],
+      [
+       5,
+       2.5
+      ]
+     ],
+     "text": "5",
+     "offset": 0
+    },
+    {
+     "dim": [
+      [
+       1.5,
+       8.5
+      ],
+      [
+       4.5,
+       8.5
+      ]
+     ],
+     "text": "3",
+     "offset": 0
+    },
+    {
+     "dim": [
+      [
+       3.5,
+       6
+      ],
+      [
+       7.5,
+       6
+      ]
+     ],
+     "text": "4",
+     "offset": 0
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "w"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "\\text{lengths} \\times k",
+   "note": "scale factors $\\tfrac45$ and $\\tfrac35$ from the largest triangle"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 bh"
+  },
+  {
+   "name": "Area from the incircle",
+   "tex": "A = \\tfrac12 r\\,(a+b+c)",
+   "note": "split the triangle at the incircle's centre"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = \\text{width} \\times \\text{height}"
+  }
+ ]
+}

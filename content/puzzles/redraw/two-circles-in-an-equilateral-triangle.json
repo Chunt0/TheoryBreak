@@ -1,0 +1,217 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1.7321,
+    0
+   ],
+   "C": [
+    5.7735,
+    0
+   ],
+   "D": [
+    4.3301,
+    2.5
+   ],
+   "E": [
+    1.7321,
+    1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "C",
+     [
+      2.8868,
+      5
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     1.7321,
+     1
+    ],
+    "r": 1,
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     3.4641,
+     2
+    ],
+    "r": 1,
+    "stroke": "bold"
+   },
+   {
+    "label": "3",
+    "at": [
+     1.7321,
+     1
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "3",
+    "at": [
+     3.4641,
+     2
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "dim": [
+     "C",
+     "A"
+    ],
+    "text": "?",
+    "offset": 22
+   }
+  ]
+ },
+ "figures": {
+  "TwoCirclesinanEquilateralTriangleAnnotated": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1.7321,
+     0
+    ],
+    "C": [
+     5.7735,
+     0
+    ],
+    "D": [
+     4.3301,
+     2.5
+    ],
+    "E": [
+     1.7321,
+     1
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "C",
+      [
+       2.8868,
+       5
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      1.7321,
+      1
+     ],
+     "r": 1,
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      3.4641,
+      2
+     ],
+     "r": 1,
+     "stroke": "bold"
+    },
+    {
+     "label": "3",
+     "at": [
+      1.7321,
+      1
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "3",
+     "at": [
+      3.4641,
+      2
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "dim": [
+      "C",
+      "A"
+     ],
+     "text": "?",
+     "offset": 22
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "1 : \\sqrt3 : 2",
+   "note": "$AE = 2\\,EB = 2r$, so the height $AD = 5r$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2",
+   "note": "$r = \\sqrt{3/\\pi}$"
+  },
+  {
+   "name": "Height of an equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2} a"
+  }
+ ]
+}

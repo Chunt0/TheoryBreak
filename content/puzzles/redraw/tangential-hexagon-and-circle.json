@@ -1,0 +1,321 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    2,
+    0
+   ],
+   "G": [
+    3,
+    1.73205
+   ],
+   "T1": [
+    2,
+    3.4641
+   ],
+   "T0": [
+    0,
+    3.4641
+   ],
+   "I": [
+    -1,
+    1.73205
+   ],
+   "D": [
+    3.73205,
+    1
+   ],
+   "C": [
+    3.73205,
+    0
+   ],
+   "E": [
+    5.71577,
+    3.3
+   ],
+   "X": [
+    6.6,
+    0
+   ],
+   "H": [
+    2.86603,
+    1.5
+   ],
+   "F": [
+    3.23205,
+    1.86603
+   ],
+   "R": [
+    4.73205,
+    1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "G",
+     "T1",
+     "T0",
+     "I"
+    ]
+   },
+   {
+    "circle": "D",
+    "r": 1
+   },
+   {
+    "line": [
+     "A",
+     "E"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "A",
+     "X"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "dim": [
+     "T0",
+     "T1"
+    ],
+    "text": "?"
+   },
+   {
+    "dim": [
+     "D",
+     "R"
+    ],
+    "text": "1",
+    "offset": 0
+   },
+   {
+    "dot": "D"
+   }
+  ]
+ },
+ "figures": {
+  "TangentialHexagonandCircleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "G": [
+     3,
+     1.73205
+    ],
+    "T1": [
+     2,
+     3.4641
+    ],
+    "T0": [
+     0,
+     3.4641
+    ],
+    "I": [
+     -1,
+     1.73205
+    ],
+    "D": [
+     3.73205,
+     1
+    ],
+    "C": [
+     3.73205,
+     0
+    ],
+    "E": [
+     5.71577,
+     3.3
+    ],
+    "X": [
+     6.6,
+     0
+    ],
+    "H": [
+     2.86603,
+     1.5
+    ],
+    "F": [
+     3.23205,
+     1.86603
+    ],
+    "R": [
+     4.73205,
+     1
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "G",
+      "T1",
+      "T0",
+      "I"
+     ]
+    },
+    {
+     "circle": "D",
+     "r": 1
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "X"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "D",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "dim": [
+      "T0",
+      "T1"
+     ],
+     "text": "?"
+    },
+    {
+     "dim": [
+      "D",
+      "R"
+     ],
+     "text": "1",
+     "offset": 0
+    },
+    {
+     "angle": [
+      "D",
+      "C",
+      "B"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "w"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Interior angle of a regular hexagon",
+   "tex": "120^\\circ",
+   "note": "exterior angle $60^\\circ$"
+  },
+  {
+   "name": "Tangent meets radius",
+   "tex": "DH \\perp \\text{tangent}"
+  },
+  {
+   "name": "Angles in a triangle",
+   "tex": "\\alpha+\\beta+\\gamma=180^\\circ"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "\\text{equal base angles} \\Leftrightarrow \\text{equal sides}"
+  },
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "\\text{hypotenuse} = 2 \\times \\text{shortest side}",
+   "note": "the $30$-$60$-$90$ triangle $BDH$"
+  }
+ ]
+}

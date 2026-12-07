@@ -1,0 +1,304 @@
+{
+ "diagram": {
+  "points": {
+   "C": [
+    4.33013,
+    2.5
+   ],
+   "D": [
+    0.0,
+    5.0
+   ],
+   "E": [
+    -4.33013,
+    2.5
+   ],
+   "A": [
+    -4.33013,
+    -2.5
+   ],
+   "B": [
+    2.5,
+    -4.33013
+   ],
+   "O": [
+    0,
+    0
+   ],
+   "F": [
+    1.16025,
+    0.66987
+   ]
+  },
+  "items": [
+   {
+    "circle": "O",
+    "r": 5
+   },
+   {
+    "line": [
+     "D",
+     "A"
+    ]
+   },
+   {
+    "line": [
+     "D",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "C"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "dot": "O"
+   },
+   {
+    "angle": [
+     "A",
+     "D",
+     "B"
+    ],
+    "fill": "red"
+   },
+   {
+    "angle": [
+     "C",
+     "E",
+     "B"
+    ],
+    "fill": "red"
+   },
+   {
+    "angle": [
+     "D",
+     "A",
+     "C"
+    ],
+    "fill": "blue"
+   },
+   {
+    "angle": [
+     "E",
+     "C",
+     "A"
+    ],
+    "fill": "blue"
+   },
+   {
+    "angle": [
+     "D",
+     "B",
+     "E"
+    ],
+    "fill": "blue"
+   },
+   {
+    "angle": [
+     "B",
+     "F",
+     "C"
+    ],
+    "label": "?",
+    "fill": "orange"
+   }
+  ]
+ },
+ "figures": {
+  "PentagraminaCircleLabelled": {
+   "points": {
+    "C": [
+     4.33013,
+     2.5
+    ],
+    "D": [
+     0.0,
+     5.0
+    ],
+    "E": [
+     -4.33013,
+     2.5
+    ],
+    "A": [
+     -4.33013,
+     -2.5
+    ],
+    "B": [
+     2.5,
+     -4.33013
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "F": [
+     1.16025,
+     0.66987
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "stroke": "thin"
+    },
+    {
+     "circle": "O",
+     "r": 5
+    },
+    {
+     "line": [
+      "D",
+      "A"
+     ]
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "dot": "O"
+    },
+    {
+     "angle": [
+      "A",
+      "D",
+      "B"
+     ],
+     "fill": "red"
+    },
+    {
+     "angle": [
+      "C",
+      "E",
+      "B"
+     ],
+     "fill": "red"
+    },
+    {
+     "angle": [
+      "D",
+      "A",
+      "C"
+     ],
+     "fill": "blue"
+    },
+    {
+     "angle": [
+      "E",
+      "C",
+      "A"
+     ],
+     "fill": "blue"
+    },
+    {
+     "angle": [
+      "D",
+      "B",
+      "E"
+     ],
+     "fill": "blue"
+    },
+    {
+     "angle": [
+      "B",
+      "F",
+      "C"
+     ],
+     "label": "?",
+     "fill": "orange"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle AEC = 90^\\circ",
+   "note": "$AC$ is a diameter"
+  },
+  {
+   "name": "Angles in the same segment",
+   "tex": "\\angle AEB = \\angle ADB"
+  },
+  {
+   "name": "Angles in a triangle",
+   "tex": "\\alpha+\\beta+\\gamma=180^\\circ"
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    2.44949,
+    0
+   ],
+   "C": [
+    2.44949,
+    1.73205
+   ],
+   "D": [
+    0,
+    1.73205
+   ],
+   "E": [
+    1.63299,
+    1.1547
+   ],
+   "E1": [
+    0.8165,
+    0.57735
+   ],
+   "O": [
+    1.22474,
+    0.86603
+   ]
+  },
+  "items": [
+   {
+    "sector": "B",
+    "r": 1.41421,
+    "from": 90,
+    "to": 180,
+    "fill": "teal",
+    "stroke": "thin"
+   },
+   {
+    "sector": "D",
+    "r": 1.41421,
+    "from": 270,
+    "to": 360,
+    "fill": "teal",
+    "stroke": "thin"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "circle": "O",
+    "r": 1.5
+   },
+   {
+    "line": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "ticks": [
+     "A",
+     "E1"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "E1",
+     "E"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "E",
+     "C"
+    ],
+    "n": 2
+   },
+   {
+    "dot": "E"
+   },
+   {
+    "dot": "E1"
+   }
+  ]
+ },
+ "figures": {
+  "QuarterCirclesinaRectangleinaCircleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2.44949,
+     0
+    ],
+    "C": [
+     2.44949,
+     1.73205
+    ],
+    "D": [
+     0,
+     1.73205
+    ],
+    "E": [
+     1.63299,
+     1.1547
+    ],
+    "E1": [
+     0.8165,
+     0.57735
+    ],
+    "O": [
+     1.22474,
+     0.86603
+    ]
+   },
+   "items": [
+    {
+     "sector": "B",
+     "r": 1.41421,
+     "from": 90,
+     "to": 180,
+     "fill": "teal",
+     "stroke": "thin"
+    },
+    {
+     "sector": "D",
+     "r": 1.41421,
+     "from": 270,
+     "to": 360,
+     "fill": "teal",
+     "stroke": "thin"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "circle": "O",
+     "r": 1.5
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "ticks": [
+      "A",
+      "E1"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "E1",
+      "E"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "E",
+      "C"
+     ],
+     "n": 2
+    },
+    {
+     "dot": "E"
+    },
+    {
+     "dot": "E1"
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "C",
+      "E",
+      "B"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "BE \\perp AC"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{EC}{BE}=\\frac{BE}{AE}",
+   "note": "triangles $BEC$ and $AEB$"
+  },
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle ABC = 90^\\circ \\Rightarrow AC \\text{ is a diameter}"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A=\\pi r^2",
+   "note": "each quarter circle is $\\tfrac14\\pi r^2$"
+  }
+ ]
+}

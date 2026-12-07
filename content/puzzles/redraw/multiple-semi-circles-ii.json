@@ -1,0 +1,628 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "W": [
+    -0.7,
+    0
+   ],
+   "Ch1": [
+    -4.53762,
+    2.1
+   ],
+   "Ch2": [
+    4.53762,
+    2.1
+   ],
+   "B1": [
+    -5,
+    0
+   ],
+   "B2": [
+    5,
+    0
+   ],
+   "M": [
+    0,
+    2.1
+   ],
+   "N": [
+    -0.7,
+    2.1
+   ],
+   "a1": [
+    -2.84243,
+    2.1
+   ],
+   "a2": [
+    1.44243,
+    2.1
+   ]
+  },
+  "items": [
+   {
+    "path": [
+     [
+      "M",
+      "B1"
+     ],
+     [
+      "L",
+      "B2"
+     ],
+     [
+      "A",
+      "O",
+      "Ch2"
+     ],
+     [
+      "L",
+      "Ch1"
+     ],
+     [
+      "A",
+      "O",
+      "B1"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "fill": "red",
+    "stroke": "none",
+    "cut": [
+     {
+      "circle": "W",
+      "r": 3
+     }
+    ]
+   },
+   {
+    "path": [
+     [
+      "M",
+      "Ch2"
+     ],
+     [
+      "A",
+      "M",
+      "Ch1"
+     ],
+     [
+      "A",
+      "O",
+      "Ch2",
+      "cw"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "fill": "yellow",
+    "stroke": "none"
+   },
+   {
+    "path": [
+     [
+      "M",
+      "a2"
+     ],
+     [
+      "A",
+      "N",
+      "a1"
+     ],
+     [
+      "A",
+      "W",
+      "a2",
+      "cw"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "fill": "red",
+    "stroke": "none"
+   },
+   {
+    "arc": "O",
+    "r": 5,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "arc": "W",
+    "r": 3,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "arc": "M",
+    "r": 4.53762,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "arc": "N",
+    "r": 2.14243,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "line": [
+     "Ch1",
+     "Ch2"
+    ]
+   },
+   {
+    "line": [
+     "B1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "figures": {
+  "SemiCircularLune": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     -1,
+     2.75
+    ],
+    "B": [
+     0,
+     2.75
+    ],
+    "A": [
+     4.17582,
+     2.75
+    ],
+    "A2": [
+     -4.17582,
+     2.75
+    ],
+    "E1": [
+     -5,
+     0
+    ],
+    "E2": [
+     5,
+     0
+    ]
+   },
+   "items": [
+    {
+     "path": [
+      [
+       "M",
+       "A"
+      ],
+      [
+       "A",
+       "B",
+       "A2"
+      ],
+      [
+       "A",
+       "O",
+       "A",
+       "cw"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "pink",
+     "stroke": "none"
+    },
+    {
+     "segment": "O",
+     "r": 5,
+     "from": 33.36701,
+     "to": 146.63299,
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "path": [
+      [
+       "M",
+       "E1"
+      ],
+      [
+       "L",
+       "E2"
+      ],
+      [
+       "A",
+       "O",
+       "A"
+      ],
+      [
+       "L",
+       "A2"
+      ],
+      [
+       "A",
+       "O",
+       "E1"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "orange",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": "C",
+       "r": 2.75
+      }
+     ]
+    },
+    {
+     "sector": "C",
+     "r": 2.75,
+     "from": 0,
+     "to": 180,
+     "fill": "green"
+    },
+    {
+     "arc": "O",
+     "r": 5,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "arc": "B",
+     "r": 4.17582,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      "A2",
+      "A"
+     ]
+    },
+    {
+     "line": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "line": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ]
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "ne"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "n"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  },
+  "MultipleSemiCirclesIILabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "W": [
+     -0.7,
+     0
+    ],
+    "Ch1": [
+     -4.53762,
+     2.1
+    ],
+    "Ch2": [
+     4.53762,
+     2.1
+    ],
+    "B1": [
+     -5,
+     0
+    ],
+    "B2": [
+     5,
+     0
+    ],
+    "M": [
+     0,
+     2.1
+    ],
+    "N": [
+     -0.7,
+     2.1
+    ],
+    "a1": [
+     -2.84243,
+     2.1
+    ],
+    "a2": [
+     1.44243,
+     2.1
+    ]
+   },
+   "items": [
+    {
+     "path": [
+      [
+       "M",
+       "B1"
+      ],
+      [
+       "L",
+       "B2"
+      ],
+      [
+       "A",
+       "O",
+       "Ch2"
+      ],
+      [
+       "L",
+       "Ch1"
+      ],
+      [
+       "A",
+       "O",
+       "B1"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "red",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": "W",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "path": [
+      [
+       "M",
+       "Ch2"
+      ],
+      [
+       "A",
+       "M",
+       "Ch1"
+      ],
+      [
+       "A",
+       "O",
+       "Ch2",
+       "cw"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "yellow",
+     "stroke": "none"
+    },
+    {
+     "path": [
+      [
+       "M",
+       "a2"
+      ],
+      [
+       "A",
+       "N",
+       "a1"
+      ],
+      [
+       "A",
+       "W",
+       "a2",
+       "cw"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "circle": "W",
+     "r": 3,
+     "fill": "green",
+     "stroke": "none",
+     "clip": [
+      {
+       "poly": [
+        [
+         -6,
+         0
+        ],
+        [
+         6,
+         0
+        ],
+        [
+         6,
+         2.1
+        ],
+        [
+         -6,
+         2.1
+        ]
+       ]
+      }
+     ],
+     "cut": [
+      {
+       "circle": "W",
+       "r": 2.1
+      }
+     ]
+    },
+    {
+     "arc": "O",
+     "r": 5,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "arc": "W",
+     "r": 3,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "arc": "M",
+     "r": 4.53762,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "arc": "N",
+     "r": 2.14243,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      "Ch1",
+      "Ch2"
+     ]
+    },
+    {
+     "line": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "arc": "W",
+     "r": 2.1,
+     "from": 0,
+     "to": 180,
+     "stroke": "thin"
+    },
+    {
+     "label": "A",
+     "at": [
+      -0.7,
+      3.27834
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "D",
+     "at": [
+      0,
+      5.95698
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "B",
+     "at": [
+      -3.25,
+      0.9
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "C",
+     "at": [
+      1.85,
+      0.9
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "E",
+     "at": [
+      -4.2,
+      0.9
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "F",
+     "at": [
+      3.65,
+      0.9
+     ],
+     "pos": "c"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac12 \\pi r^2"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "radii of three semicircles on parallel diameters"
+  },
+  {
+   "name": "Perpendicular from centre bisects chord",
+   "tex": "OB \\perp \\text{chord} \\Rightarrow B \\text{ is its midpoint}"
+  },
+  {
+   "name": "Semicircular lune",
+   "tex": "\\text{lune} = \\tfrac12\\pi R^2 - \\tfrac12\\pi h^2",
+   "note": "$h$ = distance from the centre to the chord"
+  }
+ ]
+}

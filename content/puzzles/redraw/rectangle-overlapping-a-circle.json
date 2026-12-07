@@ -1,0 +1,49 @@
+{
+  "diagram": {
+    "points": {"O": [1.5, 0], "D": [0.0, 0.86603], "A": [0.0, -0.86603], "P": [1.5, -1.7321], "Q": [3.0, -0.86603], "B": [3.0, 0.86603], "C": [1.1399, 1.6942], "BL": [0, -1.7321], "BR": [3.0, -1.7321]},
+    "items": [
+      {"circle": "O", "r": 1.7321},
+      {"poly": ["BL", "BR", "B", "D"]},
+      {"line": ["C", "D"]},
+      {"line": ["C", "A"]},
+      {"line": ["C", "P"]},
+      {"line": ["C", "Q"]},
+      {"line": ["C", "B"]},
+      {"angle": ["D", "C", "A"], "fill": "orange", "r": 24},
+      {"angle": ["A", "C", "P"], "fill": "orange", "r": 24},
+      {"angle": ["P", "C", "Q"], "fill": "orange", "r": 24},
+      {"angle": ["Q", "C", "B"], "fill": "orange", "r": 24},
+      {"dim": ["BL", "BR"], "text": "3", "side": "right", "offset": 22}
+    ]
+  },
+  "figures": {
+    "RectangleOverlappingaCircleLabelled": {
+      "points": {"O": [1.5, 0], "D": [0.0, 0.86603], "A": [0.0, -0.86603], "P": [1.5, -1.7321], "Q": [3.0, -0.86603], "B": [3.0, 0.86603], "C": [1.1399, 1.6942], "BL": [0, -1.7321], "BR": [3.0, -1.7321]},
+      "items": [
+        {"circle": "O", "r": 1.7321},
+        {"poly": ["BL", "BR", "B", "D"]},
+        {"line": ["C", "D"]},
+        {"line": ["C", "A"]},
+        {"line": ["C", "P"]},
+        {"line": ["C", "Q"]},
+        {"line": ["C", "B"]},
+        {"angle": ["D", "C", "A"], "fill": "orange", "r": 24},
+        {"angle": ["A", "C", "P"], "fill": "orange", "r": 24},
+        {"angle": ["P", "C", "Q"], "fill": "orange", "r": 24},
+        {"angle": ["Q", "C", "B"], "fill": "orange", "r": 24},
+        {"dim": ["BL", "BR"], "text": "3", "side": "right", "offset": 22},
+        {"line": ["A", "B"], "stroke": "dash"},
+        {"label": "D", "at": "D", "pos": "nw"},
+        {"label": "C", "at": "C", "pos": "n"},
+        {"label": "B", "at": "B", "pos": "ne"},
+        {"label": "A", "at": "A", "pos": "w"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Angle in a semicircle", "tex": "\\angle ADB = 90^\\circ \\Leftrightarrow AB \\text{ is a diameter}", "note": "so $\\angle ACB = 90^\\circ$ too, making each marked angle $30^\\circ$"},
+    {"name": "Angles in the same segment", "tex": "\\angle DBA = \\angle DCA"},
+    {"name": "30°-60°-90° triangle", "tex": "\\text{sides } 1 : \\sqrt3 : 2", "note": "half an equilateral triangle"},
+    {"name": "Area of a circle", "tex": "A = \\pi r^2"}
+  ]
+}

@@ -1,0 +1,280 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -3,
+    0
+   ],
+   "B": [
+    -1.5,
+    -2.5981
+   ],
+   "C": [
+    1.5,
+    -2.5981
+   ],
+   "D": [
+    3,
+    0
+   ],
+   "E": [
+    1.5,
+    2.5981
+   ],
+   "F": [
+    -1.5,
+    2.5981
+   ],
+   "G": [
+    -2,
+    -1.7321
+   ],
+   "H": [
+    2,
+    -1.7321
+   ],
+   "I": [
+    2.5,
+    -0.866
+   ],
+   "T": [
+    -0.5,
+    2.5981
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "T",
+     "I",
+     "G"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     [
+      3,
+      0
+     ],
+     [
+      1.5,
+      2.5981
+     ],
+     [
+      -1.5,
+      2.5981
+     ],
+     [
+      -3,
+      0
+     ],
+     [
+      -1.5,
+      -2.5981
+     ],
+     [
+      1.5,
+      -2.5981
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "a",
+    "at": [
+     -1,
+     2.5981
+    ],
+    "pos": "n"
+   },
+   {
+    "label": "2a",
+    "at": [
+     0.5,
+     2.5981
+    ],
+    "pos": "n"
+   }
+  ]
+ },
+ "figures": {
+  "EquilateralTriangleinaHexagonLabelled": {
+   "points": {
+    "A": [
+     -3,
+     0
+    ],
+    "B": [
+     -1.5,
+     -2.5981
+    ],
+    "C": [
+     1.5,
+     -2.5981
+    ],
+    "D": [
+     3,
+     0
+    ],
+    "E": [
+     1.5,
+     2.5981
+    ],
+    "F": [
+     -1.5,
+     2.5981
+    ],
+    "G": [
+     -2,
+     -1.7321
+    ],
+    "H": [
+     2,
+     -1.7321
+    ],
+    "I": [
+     2.5,
+     -0.866
+    ],
+    "T": [
+     -0.5,
+     2.5981
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "T",
+      "I",
+      "G"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      [
+       3,
+       0
+      ],
+      [
+       1.5,
+       2.5981
+      ],
+      [
+       -1.5,
+       2.5981
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -1.5,
+       -2.5981
+      ],
+      [
+       1.5,
+       -2.5981
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "a",
+     "at": [
+      -1,
+      2.5981
+     ],
+     "pos": "n"
+    },
+    {
+     "label": "2a",
+     "at": [
+      0.5,
+      2.5981
+     ],
+     "pos": "n"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "G",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "sw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "w"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "e"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a regular hexagon",
+   "tex": "6 \\times \\tfrac12 \\times \\text{side} \\times h",
+   "note": "$h$ = half the height"
+  },
+  {
+   "name": "Area of a trapezium",
+   "tex": "A = \\tfrac12 (a + b) h"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  },
+  {
+   "name": "Rotational symmetry",
+   "tex": "\\text{three equal unshaded regions}"
+  }
+ ]
+}

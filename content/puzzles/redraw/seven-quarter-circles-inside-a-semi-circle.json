@@ -1,0 +1,306 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    4,
+    2
+   ],
+   "C": [
+    2,
+    1
+   ],
+   "D": [
+    2,
+    0
+   ],
+   "O": [
+    2.5,
+    0
+   ]
+  },
+  "items": [
+   {
+    "arc": "O",
+    "r": 2.5,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "line": [
+     "A",
+     [
+      5,
+      0
+     ]
+    ]
+   },
+   {
+    "sector": [
+     1,
+     0
+    ],
+    "r": 1,
+    "from": 90,
+    "to": 180,
+    "fill": "purple"
+   },
+   {
+    "sector": [
+     1,
+     1
+    ],
+    "r": 1,
+    "from": 270,
+    "to": 360,
+    "fill": "red"
+   },
+   {
+    "sector": [
+     2,
+     1
+    ],
+    "r": 1,
+    "from": 90,
+    "to": 180,
+    "fill": "orange"
+   },
+   {
+    "sector": [
+     2,
+     1
+    ],
+    "r": 1,
+    "from": 0,
+    "to": 90,
+    "fill": "yellow"
+   },
+   {
+    "sector": [
+     3,
+     1
+    ],
+    "r": 1,
+    "from": 180,
+    "to": 270,
+    "fill": "green"
+   },
+   {
+    "sector": [
+     4,
+     1
+    ],
+    "r": 1,
+    "from": 90,
+    "to": 180,
+    "fill": "blue"
+   },
+   {
+    "sector": [
+     3,
+     1
+    ],
+    "r": 1,
+    "from": 270,
+    "to": 360,
+    "fill": "teal"
+   }
+  ]
+ },
+ "figures": {
+  "SevenQuarterCirclesInsideaSemiCircleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4,
+     2
+    ],
+    "C": [
+     2,
+     1
+    ],
+    "D": [
+     2,
+     0
+    ],
+    "O": [
+     2.5,
+     0
+    ]
+   },
+   "items": [
+    {
+     "arc": "O",
+     "r": 2.5,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      "A",
+      [
+       5,
+       0
+      ]
+     ]
+    },
+    {
+     "sector": [
+      1,
+      0
+     ],
+     "r": 1,
+     "from": 90,
+     "to": 180,
+     "fill": "purple"
+    },
+    {
+     "sector": [
+      1,
+      1
+     ],
+     "r": 1,
+     "from": 270,
+     "to": 360,
+     "fill": "red"
+    },
+    {
+     "sector": [
+      2,
+      1
+     ],
+     "r": 1,
+     "from": 90,
+     "to": 180,
+     "fill": "orange"
+    },
+    {
+     "sector": [
+      2,
+      1
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 90,
+     "fill": "yellow"
+    },
+    {
+     "sector": [
+      3,
+      1
+     ],
+     "r": 1,
+     "from": 180,
+     "to": 270,
+     "fill": "green"
+    },
+    {
+     "sector": [
+      4,
+      1
+     ],
+     "r": 1,
+     "from": 90,
+     "to": 180,
+     "fill": "blue"
+    },
+    {
+     "sector": [
+      3,
+      1
+     ],
+     "r": 1,
+     "from": 270,
+     "to": 360,
+     "fill": "teal"
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "C",
+      "O"
+     ]
+    },
+    {
+     "line": [
+      "C",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "A",
+      "C",
+      "O"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "A",
+      "D",
+      "C"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Perpendicular bisector of a chord",
+   "tex": "\\text{passes through the centre}",
+   "note": "the bisector of $AB$ meets the diameter at the centre $O$"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{AD}{DC} = \\frac{CD}{DO}",
+   "note": "triangles $ADC$ and $CDO$"
+  },
+  {
+   "name": "Area of a quarter circle",
+   "tex": "A = \\tfrac14 \\pi r^2"
+  },
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac12 \\pi R^2"
+  }
+ ]
+}

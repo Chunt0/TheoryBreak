@@ -1,0 +1,110 @@
+{
+  "diagram": {
+    "points": {
+      "A": [0, 0],
+      "B": [5.9136, -2.4495],
+      "C": [8.3631, 3.4641],
+      "D": [2.4495, 5.9136],
+      "E": [4.899, 0],
+      "F": [4.899, 4.899],
+      "G": [0, 4.899],
+      "H": [8.3631, 0],
+      "I": [4.899, 3.4641]
+    },
+    "items": [
+      {"poly": ["A", "E", "F", "G"], "fill": "green"},
+      {"poly": ["E", "H", "C", "I"], "fill": "blue"},
+      {"poly": ["A", "B", "C", "D"]},
+      {"label": "?", "at": [2.4495, 2.4495], "pos": "c", "size": "l"},
+      {"label": "12", "at": [6.631, 1.7321], "pos": "c", "size": "l"}
+    ]
+  },
+  "figures": {
+  "TwoSquaresOverlappingaSquareIILabelled": {
+      "points": {
+        "A": [0, 0],
+        "B": [5.9136, -2.4495],
+        "C": [8.3631, 3.4641],
+        "D": [2.4495, 5.9136],
+        "E": [4.899, 0],
+        "F": [4.899, 4.899],
+        "G": [0, 4.899],
+        "H": [8.3631, 0],
+        "I": [4.899, 3.4641],
+        "J": [6.9282, 0.0],
+        "K": [2.0292, 4.899],
+        "L": [6.9282, 3.4641],
+        "M": [0, 3.4641],
+        "N": [1.4349, 3.4641],
+        "P": [4.899, -2.0292]
+      },
+      "items": [
+        {"poly": ["A", "E", "F", "G"], "fill": "green"},
+        {"poly": ["E", "H", "C", "I"], "fill": "blue"},
+        {"poly": ["A", "B", "C", "D"]},
+        {"line": ["M", "I"], "stroke": "dash"},
+        {"line": ["L", "J"], "stroke": "dash"},
+        {"line": ["E", "P"], "stroke": "dash"},
+        {"label": "?", "at": [2.8495, 1.8495], "pos": "c", "size": "l"},
+        {"label": "12", "at": [6.081, 1.7321], "pos": "c", "size": "l"},
+        {"label": "A", "at": "A", "pos": "w"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "e"},
+        {"label": "D", "at": "D", "pos": "n"},
+        {"label": "E", "at": "E", "pos": "sw"},
+        {"label": "F", "at": "F", "pos": "ne"},
+        {"label": "G", "at": "G", "pos": "nw"},
+        {"label": "H", "at": "H", "pos": "se"},
+        {"label": "I", "at": "I", "pos": "nw"},
+        {"label": "J", "at": "J", "pos": "se"},
+        {"label": "K", "at": "K", "pos": "n"},
+        {"label": "L", "at": "L", "pos": "n"},
+        {"label": "M", "at": "M", "pos": "w"},
+        {"label": "N", "at": "N", "pos": "se"},
+        {"label": "P", "at": "P", "pos": "s"}
+      ]
+    },
+  "TwoSquaresOverlappingaSquareIICircled": {
+      "points": {
+        "A": [0, 0],
+        "B": [5.9136, -2.4495],
+        "C": [8.3631, 3.4641],
+        "D": [2.4495, 5.9136],
+        "E": [4.899, 0],
+        "F": [4.899, 4.899],
+        "G": [0, 4.899],
+        "H": [8.3631, 0],
+        "I": [4.899, 3.4641],
+        "J": [6.9282, 0.0],
+        "K": [2.0292, 4.899]
+      },
+      "items": [
+        {"poly": ["A", "E", "F", "G"], "fill": "green"},
+        {"poly": ["E", "H", "C", "I"], "fill": "blue"},
+        {"poly": ["A", "B", "C", "D"]},
+        {"circle": "E", "r": 4.899, "stroke": "dash"},
+        {"line": ["A", "C"], "stroke": "dash"},
+        {"line": ["E", "C"], "stroke": "dash"},
+        {"label": "?", "at": [2.4495, 3.0495], "pos": "c", "size": "l"},
+        {"label": "12", "at": [6.631, 1.7321], "pos": "c", "size": "l"},
+        {"label": "A", "at": "A", "pos": "w"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "e"},
+        {"label": "D", "at": "D", "pos": "n"},
+        {"label": "E", "at": "E", "pos": "sw"},
+        {"label": "F", "at": "F", "pos": "ne"},
+        {"label": "G", "at": "G", "pos": "nw"},
+        {"label": "H", "at": "H", "pos": "se"},
+        {"label": "I", "at": "I", "pos": "nw"},
+        {"label": "J", "at": "J", "pos": "se"},
+        {"label": "K", "at": "K", "pos": "n"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Angle at the centre", "tex": "\\angle AEF = 2\\,\\angle ACF", "note": "$C$ lies on the circle centred $E$ through $A$ and $F$"},
+    {"name": "Diagonal of a square", "tex": "d=s\\sqrt2 \\;\\Rightarrow\\; d^2 = 2s^2"},
+    {"name": "Similar triangles", "tex": "\\frac{AM}{MN}=\\frac{AG}{GK}"},
+    {"name": "Area of a rectangle", "tex": "A=\\text{width}\\times\\text{height}"}
+  ]
+}

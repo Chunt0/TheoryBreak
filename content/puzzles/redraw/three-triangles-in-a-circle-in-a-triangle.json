@@ -1,0 +1,362 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -0.9777,
+    0.21
+   ],
+   "B": [
+    -0.30699,
+    -0.95171
+   ],
+   "C": [
+    0.81749,
+    -0.57594
+   ],
+   "D": [
+    0.9777,
+    0.21
+   ],
+   "G": [
+    0.36373,
+    0.21
+   ],
+   "O": [
+    0,
+    0
+   ],
+   "E": [
+    -0.09003,
+    0.99594
+   ],
+   "F": [
+    -0.67072,
+    0.74171
+   ],
+   "Y": [
+    -0.09003,
+    -0.57594
+   ],
+   "R": [
+    0.67072,
+    -0.32171
+   ],
+   "T1": [
+    0,
+    2
+   ],
+   "T2": [
+    -1.73205,
+    -1
+   ],
+   "T3": [
+    1.73205,
+    -1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "T1",
+     "T2",
+     "T3"
+    ]
+   },
+   {
+    "circle": "O",
+    "r": 1,
+    "stroke": "thin"
+   },
+   {
+    "poly": [
+     "A",
+     "G",
+     "B"
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "G",
+     "D",
+     "R"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     "G",
+     "C",
+     "Y"
+    ],
+    "fill": "yellow"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeTrianglesinaCircleinaTriangleLabelled": {
+   "points": {
+    "A": [
+     -0.9777,
+     0.21
+    ],
+    "B": [
+     -0.30699,
+     -0.95171
+    ],
+    "C": [
+     0.81749,
+     -0.57594
+    ],
+    "D": [
+     0.9777,
+     0.21
+    ],
+    "G": [
+     0.36373,
+     0.21
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "E": [
+     -0.09003,
+     0.99594
+    ],
+    "F": [
+     -0.67072,
+     0.74171
+    ],
+    "Y": [
+     -0.09003,
+     -0.57594
+    ],
+    "R": [
+     0.67072,
+     -0.32171
+    ],
+    "T1": [
+     0,
+     2
+    ],
+    "T2": [
+     -1.73205,
+     -1
+    ],
+    "T3": [
+     1.73205,
+     -1
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "T1",
+      "T2",
+      "T3"
+     ]
+    },
+    {
+     "circle": "O",
+     "r": 1,
+     "stroke": "thin"
+    },
+    {
+     "poly": [
+      "A",
+      "G",
+      "B"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "G",
+      "D",
+      "R"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "G",
+      "C",
+      "Y"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "line": [
+      "F",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      [
+       -1.08253,
+       -0.625
+      ],
+      [
+       1.16913,
+       0.675
+      ]
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "w"
+    }
+   ]
+  },
+  "QuarteredEquilateralTriangle": {
+   "points": {
+    "T1": [
+     0,
+     2
+    ],
+    "T2": [
+     -1.73205,
+     -1
+    ],
+    "T3": [
+     1.73205,
+     -1
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "M": [
+     0,
+     -1
+    ],
+    "P": [
+     -0.86603,
+     0.5
+    ],
+    "Q": [
+     0.86603,
+     0.5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "T1",
+      "T2",
+      "T3"
+     ],
+     "fill": "grey"
+    },
+    {
+     "circle": "O",
+     "r": 1,
+     "fill": "white"
+    },
+    {
+     "poly": [
+      "P",
+      "Q",
+      "M"
+     ],
+     "fill": "grey"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angles in the same segment",
+   "tex": "\\angle BAG = \\angle BFD",
+   "note": "so the isosceles triangle $BFD$ is equilateral"
+  },
+  {
+   "name": "Cosine rule",
+   "tex": "c^2 = a^2 + b^2 - 2ab\\cos C",
+   "note": "with $C = 120^\\circ$, $\\cos C = -\\tfrac12$"
+  },
+  {
+   "name": "Intersecting chords theorem",
+   "tex": "AX \\cdot XD = EX \\cdot XC"
+  },
+  {
+   "name": "Area of an equilateral triangle",
+   "tex": "A = \\tfrac{\\sqrt3}{4}s^2"
+  }
+ ]
+}

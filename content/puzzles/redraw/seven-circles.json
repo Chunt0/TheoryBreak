@@ -1,0 +1,300 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -3,
+    0
+   ],
+   "A2": [
+    3,
+    0
+   ],
+   "B": [
+    0,
+    4
+   ],
+   "B2": [
+    0,
+    -4
+   ],
+   "C": [
+    -6,
+    0
+   ],
+   "D": [
+    0,
+    6
+   ],
+   "R1": [
+    2.54414,
+    1.58976
+   ],
+   "R2": [
+    3.39219,
+    2.11968
+   ]
+  },
+  "items": [
+   {
+    "circle": "O",
+    "r": 4,
+    "fill": "pink",
+    "cut": [
+     {
+      "circle": "O",
+      "r": 3
+     }
+    ],
+    "stroke": "none"
+   },
+   {
+    "circle": "O",
+    "r": 6
+   },
+   {
+    "circle": "O",
+    "r": 4
+   },
+   {
+    "circle": "O",
+    "r": 3
+   },
+   {
+    "circle": "A",
+    "r": 3
+   },
+   {
+    "circle": "A2",
+    "r": 3
+   },
+   {
+    "circle": "B",
+    "r": 2
+   },
+   {
+    "circle": "B2",
+    "r": 2
+   },
+   {
+    "dot": "O"
+   },
+   {
+    "dot": "A"
+   },
+   {
+    "dot": "A2"
+   },
+   {
+    "dot": "B"
+   },
+   {
+    "dot": "B2"
+   },
+   {
+    "line": [
+     "R1",
+     "R2"
+    ],
+    "arrow": "both"
+   },
+   {
+    "label": "1",
+    "at": [
+     2.96817,
+     1.85472
+    ],
+    "pos": "n",
+    "size": "s"
+   }
+  ]
+ },
+ "figures": {
+  "SevenCirclesLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -3,
+     0
+    ],
+    "A2": [
+     3,
+     0
+    ],
+    "B": [
+     0,
+     4
+    ],
+    "B2": [
+     0,
+     -4
+    ],
+    "C": [
+     -6,
+     0
+    ],
+    "D": [
+     0,
+     6
+    ],
+    "R1": [
+     2.54414,
+     1.58976
+    ],
+    "R2": [
+     3.39219,
+     2.11968
+    ]
+   },
+   "items": [
+    {
+     "circle": "O",
+     "r": 4,
+     "fill": "pink",
+     "cut": [
+      {
+       "circle": "O",
+       "r": 3
+      }
+     ],
+     "stroke": "none"
+    },
+    {
+     "circle": "O",
+     "r": 6
+    },
+    {
+     "circle": "O",
+     "r": 4
+    },
+    {
+     "circle": "O",
+     "r": 3
+    },
+    {
+     "circle": "A",
+     "r": 3
+    },
+    {
+     "circle": "A2",
+     "r": 3
+    },
+    {
+     "circle": "B",
+     "r": 2
+    },
+    {
+     "circle": "B2",
+     "r": 2
+    },
+    {
+     "dot": "O"
+    },
+    {
+     "dot": "A"
+    },
+    {
+     "dot": "A2"
+    },
+    {
+     "dot": "B"
+    },
+    {
+     "dot": "B2"
+    },
+    {
+     "line": [
+      "R1",
+      "R2"
+     ],
+     "arrow": "both"
+    },
+    {
+     "label": "1",
+     "at": [
+      2.96817,
+      1.85472
+     ],
+     "pos": "n",
+     "size": "s"
+    },
+    {
+     "line": [
+      "C",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "A",
+      "O",
+      "B"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "w"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Touching circles",
+   "tex": "d = r_1 + r_2",
+   "note": "$AB = a + b$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $OAB$"
+  },
+  {
+   "name": "Area of a ring",
+   "tex": "A = \\pi R^2 - \\pi r^2"
+  }
+ ]
+}

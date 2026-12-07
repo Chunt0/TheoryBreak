@@ -1,0 +1,51 @@
+{
+  "diagram": {
+    "points": {"A": [0.0, 0.0], "B": [10.0711, 0.0], "C": [13.9239, 0.0], "D": [13.9239, 6.2292], "E": [13.9239, 8.6122], "F": [10.0711, 8.6122], "G": [0.0, 8.6122], "H": [0.0, 6.2292], "P": [10.0711, 6.2292], "O": [6.962, 0.0], "Q": [11.2605, 8.6122]},
+    "items": [
+      {"poly": ["H", "P", "F", "G"], "fill": "blue"},
+      {"poly": ["B", "C", "D", "P"], "fill": "teal"},
+      {"arc": "O", "r": 6.962, "from": 0, "to": 180},
+      {"arc": "Q", "r": 2.6634, "from": 180, "to": 360},
+      {"poly": ["A", "C", "E", "G"]},
+      {"line": ["H", "D"]},
+      {"line": ["F", "B"]},
+      {"label": "?", "at": [5.0355, 7.4207], "pos": "c", "size": "l"},
+      {"label": "24", "at": [11.9975, 3.1146], "pos": "c", "size": "l"}
+    ]
+  },
+  "figures": {
+    "RectangleQuarteredbySemiCirclesLabelled": {
+      "points": {"A": [0.0, 0.0], "B": [10.0711, 0.0], "C": [13.9239, 0.0], "D": [13.9239, 6.2292], "E": [13.9239, 8.6122], "F": [10.0711, 8.6122], "G": [0.0, 8.6122], "H": [0.0, 6.2292], "P": [10.0711, 6.2292], "O": [6.962, 0.0], "Q": [11.2605, 8.6122]},
+      "items": [
+        {"poly": ["H", "P", "F", "G"], "fill": "blue"},
+        {"poly": ["B", "C", "D", "P"], "fill": "teal"},
+        {"arc": "O", "r": 6.962, "from": 0, "to": 180},
+        {"arc": "Q", "r": 2.6634, "from": 180, "to": 360},
+        {"poly": ["A", "C", "E", "G"]},
+        {"line": ["H", "D"]},
+        {"line": ["F", "B"]},
+        {"label": "?", "at": [5.0355, 7.4207], "pos": "c", "size": "l"},
+        {"label": "24", "at": [11.9975, 3.1146], "pos": "c", "size": "l"},
+        {"line": ["O", "Q"], "stroke": "dash"},
+        {"line": [[6.0448, 8.2388], [13.1132, 4.7108]], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "se"},
+        {"label": "D", "at": "D", "pos": "e"},
+        {"label": "E", "at": "E", "pos": "ne"},
+        {"label": "F", "at": "F", "pos": "n"},
+        {"label": "G", "at": "G", "pos": "nw"},
+        {"label": "H", "at": "H", "pos": "w"},
+        {"label": "O", "at": "O", "pos": "s"},
+        {"label": "Q", "at": "Q", "pos": "n"},
+        {"label": "P", "at": "P", "pos": "sw"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Touching circles", "tex": "O,\\ P,\\ Q \\text{ are collinear}", "note": "the line of centres passes through the point of contact"},
+    {"name": "Alternate angles", "tex": "\\angle POB = \\angle FQP", "note": "$AC \\parallel GE$"},
+    {"name": "Similar triangles", "tex": "\\frac{OP}{QP} = \\frac{BP}{FP}", "note": "triangles $OBP$ and $QFP$; $OP = OA$, $QP = QE$"},
+    {"name": "Area of a rectangle", "tex": "A = \\text{length} \\times \\text{width}"}
+  ]
+}

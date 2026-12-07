@@ -1,0 +1,286 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -0.5,
+    -0.866
+   ],
+   "B": [
+    0.5,
+    -0.866
+   ],
+   "C": [
+    1,
+    0
+   ],
+   "D": [
+    0.75,
+    0.433
+   ],
+   "E": [
+    0.5,
+    0.866
+   ],
+   "F": [
+    0,
+    0.866
+   ],
+   "G": [
+    -0.5,
+    0.866
+   ],
+   "H": [
+    -1,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "F",
+     "G",
+     "H"
+    ],
+    "fill": "yellow",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "A",
+     "D",
+     "E",
+     "F"
+    ],
+    "fill": "teal",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "fill": "pink",
+    "stroke": "none"
+   },
+   {
+    "line": [
+     "A",
+     "F"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "D"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "E",
+     "G",
+     "H"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "angle": [
+     "D",
+     "A",
+     "F"
+    ],
+    "label": "?",
+    "r": 40
+   }
+  ]
+ },
+ "figures": {
+  "TrisectedHexagonAnnotated": {
+   "points": {
+    "A": [
+     -0.5,
+     -0.866
+    ],
+    "B": [
+     0.5,
+     -0.866
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     0.75,
+     0.433
+    ],
+    "E": [
+     0.5,
+     0.866
+    ],
+    "F": [
+     0,
+     0.866
+    ],
+    "G": [
+     -0.5,
+     0.866
+    ],
+    "H": [
+     -1,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "F",
+      "G",
+      "H"
+     ],
+     "fill": "yellow",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "D",
+      "E",
+      "F"
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "fill": "pink",
+     "stroke": "none"
+    },
+    {
+     "line": [
+      "A",
+      "F"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "G",
+      "H"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "D",
+      "A",
+      "F"
+     ],
+     "label": "?",
+     "r": 40
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Regions of a regular hexagon",
+   "tex": "\\triangle ABC = \\tfrac16 \\text{ of the hexagon}",
+   "note": "a triangle cut off by a short diagonal"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "equal areas and equal heights mean equal bases, so $GF = FE$"
+  },
+  {
+   "name": "Short diagonal of a hexagon",
+   "tex": "AG = \\sqrt3 \\, s"
+  },
+  {
+   "name": "Tangent ratio",
+   "tex": "\\tan\\theta = \\frac{\\text{opp}}{\\text{adj}}",
+   "note": "$\\angle FAG = \\tan^{-1}\\frac{1}{2\\sqrt3}$"
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0.0,
+    0.0
+   ],
+   "A": [
+    -0.86603,
+    0.0
+   ],
+   "B": [
+    0.86603,
+    0.0
+   ],
+   "C": [
+    0.86603,
+    1.0
+   ],
+   "D": [
+    -0.86603,
+    1.0
+   ],
+   "X": [
+    0.13397,
+    1.0
+   ]
+  },
+  "items": [
+   {
+    "segment": "O",
+    "r": 1.32288,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "sector": "D",
+    "r": 1,
+    "from": 270,
+    "to": 360,
+    "fill": "blue"
+   },
+   {
+    "sector": "B",
+    "r": 1,
+    "from": 90,
+    "to": 180,
+    "fill": "blue"
+   },
+   {
+    "line": [
+     "X",
+     "C"
+    ],
+    "stroke": "dash"
+   }
+  ]
+ },
+ "figures": {
+  "TwoQuarterCirclesinaRectinaSemiCircleLabelled": {
+   "points": {
+    "O": [
+     0.0,
+     0.0
+    ],
+    "A": [
+     -0.86603,
+     0.0
+    ],
+    "B": [
+     0.86603,
+     0.0
+    ],
+    "C": [
+     0.86603,
+     1.0
+    ],
+    "D": [
+     -0.86603,
+     1.0
+    ],
+    "X": [
+     0.13397,
+     1.0
+    ]
+   },
+   "items": [
+    {
+     "segment": "O",
+     "r": 1.32288,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "sector": "D",
+     "r": 1,
+     "from": 270,
+     "to": 360,
+     "fill": "blue"
+    },
+    {
+     "sector": "B",
+     "r": 1,
+     "from": 90,
+     "to": 180,
+     "fill": "blue"
+    },
+    {
+     "line": [
+      "X",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2",
+   "note": "in $DAB$ ($DB=2r$), then in $OAD$"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A=\\pi r^2",
+   "note": "two quarter circles make a semicircle"
+  }
+ ]
+}

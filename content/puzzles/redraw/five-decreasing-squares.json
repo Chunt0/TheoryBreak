@@ -1,0 +1,237 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      0.5,
+      1.5
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1.5,
+      -0.5
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0.6,
+      1.2
+     ],
+     [
+      0.8,
+      0.6
+     ],
+     [
+      0.2,
+      0.4
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0.84,
+      0.88
+     ],
+     [
+      0.52,
+      0.64
+     ],
+     [
+      0.28,
+      0.96
+     ],
+     [
+      0.6,
+      1.2
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0.696,
+      0.672
+     ],
+     [
+      0.488,
+      0.816
+     ],
+     [
+      0.632,
+      1.024
+     ],
+     [
+      0.84,
+      0.88
+     ]
+    ],
+    "stroke": "bold",
+    "fill": "blue"
+   }
+  ]
+ },
+ "figures": {
+  "FiveDecreasingSquaresLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     0.5,
+     0.5
+    ],
+    "F": [
+     0.5,
+     1.5
+    ],
+    "G": [
+     0.5,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "D",
+      "F",
+      "C"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "D",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "w"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$AF^2 = (\\frac12 b)^2 + (\\frac32 b)^2$ and $b^2 = 2c^2$"
+  },
+  {
+   "name": "Area ratio",
+   "tex": "a^2 = 5c^2",
+   "note": "every second square is $\\frac15$ of the area"
+  },
+  {
+   "name": "Dissection",
+   "tex": "\\text{cut and rearrange into squares}"
+  }
+ ]
+}

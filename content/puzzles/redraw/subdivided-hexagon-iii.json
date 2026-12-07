@@ -1,0 +1,478 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -0.5,
+    0.86603
+   ],
+   "F": [
+    0.5,
+    0.86603
+   ],
+   "E": [
+    1,
+    0
+   ],
+   "D": [
+    0.5,
+    -0.86603
+   ],
+   "C": [
+    -0.5,
+    -0.86603
+   ],
+   "B": [
+    -1,
+    0
+   ],
+   "H": [
+    -0.25,
+    0.43301
+   ],
+   "G": [
+    -0.16667,
+    0.86603
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "B",
+     "H",
+     "C"
+    ],
+    "fill": "purple"
+   },
+   {
+    "poly": [
+     "G",
+     "F",
+     "H"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "F"
+    ]
+   },
+   {
+    "line": [
+     "C",
+     "G"
+    ]
+   },
+   {
+    "label": "3",
+    "at": [
+     -0.58333,
+     -0.14434
+    ],
+    "size": "l"
+   },
+   {
+    "label": "1",
+    "at": [
+     0.03,
+     0.71
+    ],
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "SubdividedHexagonIIILabelled": {
+   "points": {
+    "A": [
+     -0.5,
+     0.86603
+    ],
+    "F": [
+     0.5,
+     0.86603
+    ],
+    "E": [
+     1,
+     0
+    ],
+    "D": [
+     0.5,
+     -0.86603
+    ],
+    "C": [
+     -0.5,
+     -0.86603
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "H": [
+     -0.25,
+     0.43301
+    ],
+    "G": [
+     -0.16667,
+     0.86603
+    ],
+    "I": [
+     0,
+     0.57735
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "B",
+      "H",
+      "C"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "G",
+      "F",
+      "H"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "F"
+     ]
+    },
+    {
+     "line": [
+      "C",
+      "G"
+     ]
+    },
+    {
+     "line": [
+      "G",
+      "I"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "G",
+      "I",
+      "F"
+     ],
+     "right": true,
+     "r": 8
+    },
+    {
+     "dot": "O"
+    },
+    {
+     "label": "3",
+     "at": [
+      -0.58333,
+      -0.14434
+     ],
+     "size": "l"
+    },
+    {
+     "label": "1",
+     "at": [
+      0.12,
+      0.79
+     ]
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "nw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "w"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "sw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "se"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "se"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "se"
+    }
+   ]
+  },
+  "SubdividedHexagonIIIRotated": {
+   "points": {
+    "A": [
+     0,
+     1
+    ],
+    "F": [
+     0.86603,
+     0.5
+    ],
+    "E": [
+     0.86603,
+     -0.5
+    ],
+    "D": [
+     0,
+     -1
+    ],
+    "C": [
+     -0.86603,
+     -0.5
+    ],
+    "B": [
+     -0.86603,
+     0.5
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "H": [
+     0,
+     0.5
+    ],
+    "G": [
+     0.28868,
+     0.83333
+    ],
+    "I": [
+     0.28868,
+     0.5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "B",
+      "H",
+      "C"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "G",
+      "F",
+      "H"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "F"
+     ]
+    },
+    {
+     "line": [
+      "C",
+      "G"
+     ]
+    },
+    {
+     "line": [
+      "G",
+      "I"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "G",
+      "I",
+      "F"
+     ],
+     "right": true,
+     "r": 8
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ],
+     "stroke": "thin",
+     "arrow": "end"
+    },
+    {
+     "line": [
+      "O",
+      [
+       1.12,
+       0
+      ]
+     ],
+     "stroke": "thin",
+     "arrow": "end"
+    },
+    {
+     "label": "3",
+     "at": [
+      -0.57735,
+      0.16667
+     ],
+     "size": "l"
+    },
+    {
+     "label": "1",
+     "at": [
+      0.43,
+      0.62
+     ]
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "nw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "sw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "se"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "sw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a regular hexagon",
+   "tex": "A = \\tfrac{3\\sqrt3}{2}a^2",
+   "note": "six equilateral triangles of side $a$"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{a}{a'} = \\frac{b}{b'} = \\frac{c}{c'}",
+   "note": "$HBC$ and $HIG$"
+  },
+  {
+   "name": "Equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2}s",
+   "note": "so $BF = \\sqrt3\\,a$"
+  },
+  {
+   "name": "Quadratic formula",
+   "tex": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a}"
+  },
+  {
+   "name": "Straight line through two points",
+   "tex": "\\frac{y-y_1}{x-x_1} = \\frac{y_2-y_1}{x_2-x_1}",
+   "note": "for the coordinate method"
+  }
+ ]
+}

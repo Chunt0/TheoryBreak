@@ -1,0 +1,64 @@
+{
+  "diagram": {
+    "points": {"SW": [0, 0], "SE": [5.4641, 0], "F": [5.4641, 5.4641], "NW": [0, 5.4641], "A": [1.0, 1.7321], "M": [2.7321, 2.7321], "C": [4.4641, 3.7321], "R1": [1.1547, 4.3094], "R2": [4.3094, 1.1547], "U0": [0.0, 2.3094], "L1": [5.4641, 3.1547]},
+    "items": [
+      {"circle": "R1", "r": 1.1547, "fill": "red"},
+      {"circle": "R2", "r": 1.1547, "fill": "red"},
+      {"circle": "A", "r": 1, "fill": "orange"},
+      {"circle": "M", "r": 1, "fill": "orange"},
+      {"circle": "C", "r": 1, "fill": "orange"},
+      {"poly": ["SW", "SE", "F", "NW"]},
+      {"line": ["U0", "F"]},
+      {"line": ["SW", "L1"]}
+    ]
+  },
+  "figures": {
+    "FiveCirclesinaSquareLabelled": {
+      "points": {"SW": [0, 0], "SE": [5.4641, 0], "F": [5.4641, 5.4641], "NW": [0, 5.4641], "A": [1.0, 1.7321], "M": [2.7321, 2.7321], "C": [4.4641, 3.7321], "R1": [1.1547, 4.3094], "R2": [4.3094, 1.1547], "U0": [0.0, 2.3094], "L1": [5.4641, 3.1547], "B": [4.4641, 1.7321], "D": [5.4641, 3.7321], "E": [5.4641, 4.3094], "G": [4.4641, 5.4641], "H": [3.9641, 4.5981]},
+      "items": [
+        {"circle": "R1", "r": 1.1547, "fill": "red"},
+        {"circle": "R2", "r": 1.1547, "fill": "red"},
+        {"circle": "A", "r": 1, "fill": "orange"},
+        {"circle": "M", "r": 1, "fill": "orange"},
+        {"circle": "C", "r": 1, "fill": "orange"},
+        {"poly": ["SW", "SE", "F", "NW"]},
+        {"line": ["U0", "F"]},
+        {"line": ["SW", "L1"]},
+        {"line": ["A", "B", "G"], "stroke": "dash"},
+        {"line": ["A", "E"], "stroke": "dash"},
+        {"line": ["C", "D"], "stroke": "dash"},
+        {"line": ["C", "H"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "w"},
+        {"label": "D", "at": "D", "pos": "e"},
+        {"label": "E", "at": "E", "pos": "e"},
+        {"label": "F", "at": "F", "pos": "ne"},
+        {"label": "G", "at": "G", "pos": "n"},
+        {"label": "H", "at": "H", "pos": "nw"}
+      ]
+    },
+    "FiveCirclesinaSquareDivided": {
+      "points": {"SW": [0, 0], "SE": [5.4641, 0], "F": [5.4641, 5.4641], "NW": [0, 5.4641], "A": [1.0, 1.7321], "M": [2.7321, 2.7321], "C": [4.4641, 3.7321], "R1": [1.1547, 4.3094], "R2": [4.3094, 1.1547], "U0": [0.0, 2.3094], "L1": [5.4641, 3.1547], "P1": [3.1547, 0.0], "P2": [2.3094, 5.4641]},
+      "items": [
+        {"circle": "R1", "r": 1.1547, "fill": "red"},
+        {"circle": "R2", "r": 1.1547, "fill": "red"},
+        {"circle": "A", "r": 1, "fill": "orange"},
+        {"circle": "M", "r": 1, "fill": "orange"},
+        {"circle": "C", "r": 1, "fill": "orange"},
+        {"poly": ["SW", "SE", "F", "NW"]},
+        {"line": ["U0", "F"]},
+        {"line": ["SW", "L1"]},
+        {"line": ["NW", "P1"], "stroke": "dash"},
+        {"line": ["SE", "P2"], "stroke": "dash"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Right-angled trigonometry", "tex": "\\text{opp} = h\\sin\\alpha,\\ \\text{adj} = h\\cos\\alpha,\\ \\text{opp} = \\text{adj}\\tan\\alpha", "note": "width $2r + 4r\\cos\\alpha$ equals height $2r\\sec\\alpha + 2r\\tan\\alpha + 4r\\sin\\alpha$"},
+    {"name": "Compound angle formula", "tex": "\\sin(A - B) = \\sin A\\cos B - \\cos A\\sin B", "note": "gives $\\alpha = 30^\\circ$"},
+    {"name": "Double angle formulas", "tex": "\\sin 2\\alpha = 2\\sin\\alpha\\cos\\alpha,\\ \\cos 2\\alpha = 2\\cos^2\\alpha - 1"},
+    {"name": "30°-60°-90° triangle", "tex": "\\text{sides } 1 : \\sqrt3 : 2"},
+    {"name": "Area scale factor", "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2", "note": "$k = \\tfrac{\\sqrt3}{2}$ from red circle to orange"}
+  ]
+}

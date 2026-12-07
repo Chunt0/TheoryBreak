@@ -1,0 +1,255 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -2,
+    0
+   ],
+   "B": [
+    4,
+    0
+   ],
+   "C": [
+    -2,
+    3.4641
+   ],
+   "D": [
+    1,
+    0
+   ],
+   "E": [
+    1,
+    1.73205
+   ],
+   "F": [
+    -0.5,
+    0.86603
+   ],
+   "L": [
+    -4,
+    0
+   ]
+  },
+  "items": [
+   {
+    "sector": "O",
+    "r": 4,
+    "from": 0,
+    "to": 180,
+    "fill": "yellow"
+   },
+   {
+    "sector": "O",
+    "r": 2,
+    "from": 0,
+    "to": 180,
+    "fill": "white"
+   },
+   {
+    "sector": "O",
+    "r": 1,
+    "from": 0,
+    "to": 180,
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C"
+    ],
+    "fill": "none",
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "D",
+     "E"
+    ]
+   }
+  ]
+ },
+ "figures": {
+  "TwoTriThreeConSemiCirclesLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -2,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     -2,
+     3.4641
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     1,
+     1.73205
+    ],
+    "F": [
+     -0.5,
+     0.86603
+    ],
+    "L": [
+     -4,
+     0
+    ]
+   },
+   "items": [
+    {
+     "sector": "O",
+     "r": 4,
+     "from": 0,
+     "to": 180,
+     "fill": "yellow"
+    },
+    {
+     "sector": "O",
+     "r": 2,
+     "from": 0,
+     "to": 180,
+     "fill": "white"
+    },
+    {
+     "sector": "O",
+     "r": 1,
+     "from": 0,
+     "to": 180,
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ],
+     "fill": "none",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "C",
+      "O",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    }
+   ]
+  },
+  "TwoTriThreeConSemiCirclesReflected": {
+   "points": {
+    "O": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "circle": "O",
+     "r": 2
+    },
+    {
+     "circle": "O",
+     "r": 1
+    },
+    {
+     "poly": [
+      [
+       -2.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.73205
+      ],
+      [
+       1.0,
+       -1.73205
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "OF \\perp AE"
+  },
+  {
+   "name": "Congruent right triangles (RHS)",
+   "tex": "\\triangle ODE \\cong \\triangle OFE \\cong \\triangle OFA"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\triangle OFA \\sim \\triangle EDA",
+   "note": "so each radius is double the one inside it"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2"
+  },
+  {
+   "name": "Equilateral triangle: circumradius and inradius",
+   "tex": "R = 2r",
+   "note": "reflect to make whole circles"
+  }
+ ]
+}

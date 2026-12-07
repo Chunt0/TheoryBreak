@@ -1,0 +1,285 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    7.0,
+    0
+   ],
+   "B": [
+    7.0,
+    5.0
+   ],
+   "C": [
+    0,
+    5.0
+   ],
+   "D": [
+    -5.9161,
+    0
+   ],
+   "E": [
+    -5.9161,
+    -5.9161
+   ],
+   "F": [
+    0,
+    -5.9161
+   ],
+   "Q": [
+    1.0,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "O",
+     "A",
+     "B",
+     "C"
+    ],
+    "fill": "orange",
+    "stroke": "none",
+    "cut": [
+     {
+      "circle": "O",
+      "r": 5.0
+     }
+    ]
+   },
+   {
+    "poly": [
+     "D",
+     "E",
+     "F",
+     "O"
+    ],
+    "fill": "pink",
+    "stroke": "none",
+    "cut": [
+     {
+      "circle": "Q",
+      "r": 6.0
+     }
+    ]
+   },
+   {
+    "arc": "O",
+    "r": 5.0,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "arc": "Q",
+    "r": 6.0,
+    "from": 180,
+    "to": 360
+   },
+   {
+    "poly": [
+     "O",
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "poly": [
+     "D",
+     "E",
+     "F",
+     "O"
+    ]
+   },
+   {
+    "line": [
+     [
+      -5.0,
+      0
+     ],
+     "A"
+    ]
+   }
+  ]
+ },
+ "figures": {
+  "SquareRectangleandTwoSemiCirclesLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     7.0,
+     0
+    ],
+    "B": [
+     7.0,
+     5.0
+    ],
+    "C": [
+     0,
+     5.0
+    ],
+    "D": [
+     -5.9161,
+     0
+    ],
+    "E": [
+     -5.9161,
+     -5.9161
+    ],
+    "F": [
+     0,
+     -5.9161
+    ],
+    "Q": [
+     1.0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "O",
+      "A",
+      "B",
+      "C"
+     ],
+     "fill": "orange",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": "O",
+       "r": 5.0
+      }
+     ]
+    },
+    {
+     "poly": [
+      "D",
+      "E",
+      "F",
+      "O"
+     ],
+     "fill": "pink",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": "Q",
+       "r": 6.0
+      }
+     ]
+    },
+    {
+     "arc": "O",
+     "r": 5.0,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "arc": "Q",
+     "r": 6.0,
+     "from": 180,
+     "to": 360
+    },
+    {
+     "poly": [
+      "O",
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "poly": [
+      "D",
+      "E",
+      "F",
+      "O"
+     ]
+    },
+    {
+     "line": [
+      [
+       -5.0,
+       0
+      ],
+      "A"
+     ]
+    },
+    {
+     "circle": "O",
+     "r": 5.0,
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "Q",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "e"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "sw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "sw"
+    },
+    {
+     "label": "Q",
+     "at": "Q",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $QOF$: $b^2 = (b-a)^2 + c^2$"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = w \\times h"
+  },
+  {
+   "name": "Area of a quarter circle",
+   "tex": "A = \\tfrac14 \\pi r^2"
+  }
+ ]
+}

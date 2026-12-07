@@ -1,0 +1,422 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    2,
+    0
+   ],
+   "B": [
+    1,
+    1.73205
+   ],
+   "C": [
+    -1,
+    1.73205
+   ],
+   "D": [
+    -2,
+    0
+   ],
+   "E": [
+    -1,
+    -1.73205
+   ],
+   "O": [
+    1,
+    -1.73205
+   ],
+   "F": [
+    0.7,
+    0
+   ],
+   "G": [
+    -0.65,
+    1.12583
+   ],
+   "P": [
+    2.35,
+    -0.60622
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "G",
+     "D",
+     "E"
+    ],
+    "fill": "purple"
+   },
+   {
+    "poly": [
+     "G",
+     "B",
+     "F"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     "F",
+     "O",
+     "P"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "O"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "6",
+    "at": [
+     -1.21667,
+     -0.20207
+    ],
+    "pos": "c",
+    "colour": "purple",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeTrianglesinaHexagonLabelled": {
+   "points": {
+    "A": [
+     2,
+     0
+    ],
+    "B": [
+     1,
+     1.73205
+    ],
+    "C": [
+     -1,
+     1.73205
+    ],
+    "D": [
+     -2,
+     0
+    ],
+    "E": [
+     -1,
+     -1.73205
+    ],
+    "O": [
+     1,
+     -1.73205
+    ],
+    "F": [
+     0.7,
+     0
+    ],
+    "G": [
+     -0.65,
+     1.12583
+    ],
+    "P": [
+     2.35,
+     -0.60622
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "G",
+      "D",
+      "E"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "G",
+      "B",
+      "F"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "F",
+      "O",
+      "P"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "O"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "D",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "6",
+     "at": [
+      -1.21667,
+      -0.20207
+     ],
+     "pos": "c",
+     "colour": "purple",
+     "size": "l"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "e"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "w"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "sw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    }
+   ]
+  },
+  "ThreeTrianglesinaHexagonFirstCase": {
+   "points": {
+    "A": [
+     2,
+     0
+    ],
+    "B": [
+     1,
+     1.73205
+    ],
+    "C": [
+     -1,
+     1.73205
+    ],
+    "D": [
+     -2,
+     0
+    ],
+    "E": [
+     -1,
+     -1.73205
+    ],
+    "O": [
+     1,
+     -1.73205
+    ],
+    "F": [
+     0.0,
+     0
+    ],
+    "G": [
+     -1.0,
+     1.73205
+    ],
+    "P": [
+     2.0,
+     0.0
+    ],
+    "M": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "O"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "G",
+      "D",
+      "E"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "G",
+      "B",
+      "F"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "F",
+      "O",
+      "P"
+     ],
+     "fill": "red"
+    },
+    {
+     "line": [
+      "C",
+      "E"
+     ]
+    }
+   ]
+  },
+  "ThreeTrianglesinaHexagonSecondCase": {
+   "points": {
+    "A": [
+     2,
+     0
+    ],
+    "B": [
+     1,
+     1.73205
+    ],
+    "C": [
+     -1,
+     1.73205
+    ],
+    "D": [
+     -2,
+     0
+    ],
+    "E": [
+     -1,
+     -1.73205
+    ],
+    "O": [
+     1,
+     -1.73205
+    ],
+    "F": [
+     2.0,
+     0
+    ],
+    "G": [
+     0.0,
+     -0.0
+    ],
+    "P": [
+     3.0,
+     -1.73205
+    ],
+    "M": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "O"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "G",
+      "D",
+      "E"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "G",
+      "B",
+      "F"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "F",
+      "O",
+      "P"
+     ],
+     "fill": "red"
+    },
+    {
+     "line": [
+      "D",
+      "A"
+     ]
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Rotation",
+   "tex": "G = \\text{rotate } F \\text{ by } 60^\\circ \\text{ about } B",
+   "note": "as $F$ slides along $DA$, $G$ slides along a straight line"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "$G$ moves parallel to $DE$, so the height is fixed"
+  },
+  {
+   "name": "Regular hexagon",
+   "tex": "\\text{hexagon} = 6 \\times \\text{equilateral triangle}"
+  }
+ ]
+}

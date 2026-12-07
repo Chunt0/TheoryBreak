@@ -1,0 +1,51 @@
+{
+  "diagram": {
+    "points": { "A": [5, 8.66025], "B": [0, 0], "C": [10, 0], "O": [4.38786, 0], "Q": [6.50708, 6.04991], "P": [5.64412, 3.58634], "D": [5.20191, 8.31053], "H": [0.58786, 0] },
+    "items": [
+      { "segment": "O", "r": 3.8, "from": 0, "to": 180, "fill": "blue", "stroke": "thin" },
+      { "segment": "Q", "r": 2.61034, "from": 120, "to": 300, "fill": "blue", "stroke": "thin" },
+      { "poly": ["A", "B", "C"] },
+      { "line": ["D", "P", "H"], "stroke": "bold" },
+      { "angle": ["D", "P", "H"], "r": 22 },
+        { "label": "?", "at": [4.95, 4.25], "pos": "c", "size": "l" }
+    ]
+  },
+  "figures": {
+    "TwoSemiCirclesInanEquilateralTriangleLabelled": {
+      "points": { "A": [5, 8.66025], "B": [0, 0], "C": [10, 0], "O": [4.38786, 0], "Q": [6.50708, 6.04991], "P": [5.64412, 3.58634], "D": [5.20191, 8.31053], "K": [7.81225, 3.78929], "H": [0.58786, 0], "I": [8.18786, 0], "E": [4.24646, 7.35508], "G": [1.09697, 1.9], "F": [2.67171, 4.62754], "J": [8.50877, 2.58288] },
+      "items": [
+        { "segment": "O", "r": 3.8, "from": 0, "to": 180, "fill": "blue", "stroke": "thin" },
+        { "segment": "Q", "r": 2.61034, "from": 120, "to": 300, "fill": "blue", "stroke": "thin" },
+        { "poly": ["A", "B", "C"] },
+        { "line": ["D", "E", "Q", "P", "E"], "stroke": "dash" },
+        { "line": ["H", "G", "O", "P", "G"], "stroke": "dash" },
+        { "line": ["F", "J"], "stroke": "dash" },
+        { "line": ["P", "K"], "stroke": "dash" },
+        { "line": ["P", "I"], "stroke": "dash" },
+        { "line": ["D", "P", "H"], "stroke": "bold" },
+        { "angle": ["D", "P", "H"], "r": 22 },
+        { "label": "?", "at": [4.95, 4.25], "pos": "c", "size": "l" },
+        { "label": "A", "at": "A", "pos": "n" },
+        { "label": "B", "at": "B", "pos": "sw" },
+        { "label": "C", "at": "C", "pos": "se" },
+        { "label": "D", "at": "D", "pos": "ne" },
+        { "label": "E", "at": "E", "pos": "nw" },
+        { "label": "F", "at": "F", "pos": "nw" },
+        { "label": "G", "at": "G", "pos": "nw" },
+        { "label": "H", "at": "H", "pos": "s" },
+        { "label": "I", "at": "I", "pos": "s" },
+        { "label": "J", "at": "J", "pos": "e" },
+        { "label": "K", "at": "K", "pos": "e" },
+        { "label": "O", "at": "O", "pos": "s" },
+        { "label": "P", "at": "P", "pos": "ne" },
+        { "label": "Q", "at": "Q", "pos": "ne" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Tangent meets radius", "tex": "OT \\perp \\text{tangent}", "note": "at $E$, $G$ and the common tangent at $P$" },
+    { "name": "Angles in a triangle", "tex": "a + b + c = 180^\\circ", "note": "each angle of the equilateral triangle is $60^\\circ$" },
+    { "name": "Angle at the centre", "tex": "\\angle \\text{centre} = 2 \\times \\angle \\text{circumference}" },
+    { "name": "Equal tangents", "tex": "FE = FP", "note": "tangents from one point to a circle are equal, so $\\triangle FEP$ is isosceles" }
+  ]
+}

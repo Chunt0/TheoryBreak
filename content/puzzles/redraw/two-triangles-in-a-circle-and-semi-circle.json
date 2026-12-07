@@ -1,0 +1,233 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -1,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "F": [
+    -0.16024,
+    0.98708
+   ],
+   "C": [
+    0.95601,
+    0.29335
+   ],
+   "E": [
+    0.18002,
+    1.38703
+   ],
+   "D": [
+    0.79198,
+    1.38703
+   ],
+   "G": [
+    0.37213,
+    1.06206
+   ],
+   "K": [
+    0.486,
+    0.782
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "E",
+     "G"
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "B",
+     "D",
+     "G"
+    ],
+    "fill": "green"
+   },
+   {
+    "arc": [
+     0,
+     0
+    ],
+    "r": 1,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "line": [
+     "A",
+     "B"
+    ]
+   },
+   {
+    "circle": "K",
+    "r": 0.678
+   }
+  ]
+ },
+ "figures": {
+  "TwoTrianglesinaCircleandSemiCircleLabelled": {
+   "points": {
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "F": [
+     -0.16024,
+     0.98708
+    ],
+    "C": [
+     0.95601,
+     0.29335
+    ],
+    "E": [
+     0.18002,
+     1.38703
+    ],
+    "D": [
+     0.79198,
+     1.38703
+    ],
+    "G": [
+     0.37213,
+     1.06206
+    ],
+    "K": [
+     0.486,
+     0.782
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "E",
+      "G"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "B",
+      "D",
+      "G"
+     ],
+     "fill": "green"
+    },
+    {
+     "arc": [
+      0,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "circle": "K",
+     "r": 0.678
+    },
+    {
+     "line": [
+      "F",
+      "C"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "E",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "dot": "E"
+    },
+    {
+     "dot": "D"
+    },
+    {
+     "dot": "F"
+    },
+    {
+     "dot": "C"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Cyclic quadrilateral",
+   "tex": "\\angle A + \\angle C = 180^\\circ",
+   "note": "opposite angles of $ABCF$ and of $CDEF$"
+  },
+  {
+   "name": "Angles on a straight line",
+   "tex": "\\alpha + \\beta = 180^\\circ",
+   "note": "at $F$, on the line $AE$"
+  },
+  {
+   "name": "Co-interior angles",
+   "tex": "\\alpha + \\beta = 180^\\circ \\Rightarrow \\text{lines are parallel}",
+   "note": "so $ED \\parallel AB$"
+  },
+  {
+   "name": "Crossed trapezium",
+   "tex": "[AEG] = [BDG]",
+   "note": "triangles $ABE$ and $ABD$ share base $AB$ and height; remove $ABG$ from both"
+  }
+ ]
+}

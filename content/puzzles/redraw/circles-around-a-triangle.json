@@ -1,0 +1,468 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "segment": [
+     2,
+     1.5
+    ],
+    "r": 2.5,
+    "from": 36.87,
+    "to": 216.87,
+    "fill": "blue",
+    "stroke": "none",
+    "cut": [
+     {
+      "circle": [
+       2,
+       0
+      ],
+      "r": 2
+     },
+     {
+      "circle": [
+       4,
+       1.5
+      ],
+      "r": 1.5
+     }
+    ]
+   },
+   {
+    "segment": [
+     2,
+     0
+    ],
+    "r": 2,
+    "from": 180,
+    "to": 360,
+    "fill": "blue",
+    "stroke": "none",
+    "cut": [
+     {
+      "circle": [
+       2,
+       1.5
+      ],
+      "r": 2.5
+     }
+    ]
+   },
+   {
+    "segment": [
+     4,
+     1.5
+    ],
+    "r": 1.5,
+    "from": -90,
+    "to": 90,
+    "fill": "blue",
+    "stroke": "none",
+    "cut": [
+     {
+      "circle": [
+       2,
+       1.5
+      ],
+      "r": 2.5
+     }
+    ]
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "fill": "blue",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": [
+       2,
+       0
+      ],
+      "r": 2
+     }
+    ],
+    "cut": [
+     {
+      "circle": [
+       4,
+       1.5
+      ],
+      "r": 1.5
+     }
+    ]
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "fill": "blue",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": [
+       4,
+       1.5
+      ],
+      "r": 1.5
+     }
+    ],
+    "cut": [
+     {
+      "circle": [
+       2,
+       0
+      ],
+      "r": 2
+     }
+    ]
+   },
+   {
+    "circle": [
+     2,
+     1.5
+    ],
+    "r": 2.5
+   },
+   {
+    "circle": [
+     2,
+     0
+    ],
+    "r": 2
+   },
+   {
+    "circle": [
+     4,
+     1.5
+    ],
+    "r": 1.5
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "CirclesAroundaTriangleLabelled": {
+   "points": {},
+   "items": [
+    {
+     "segment": [
+      2,
+      1.5
+     ],
+     "r": 2.5,
+     "from": 36.87,
+     "to": 216.87,
+     "fill": "blue",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": [
+        2,
+        0
+       ],
+       "r": 2
+      },
+      {
+       "circle": [
+        4,
+        1.5
+       ],
+       "r": 1.5
+      }
+     ]
+    },
+    {
+     "segment": [
+      2,
+      0
+     ],
+     "r": 2,
+     "from": 180,
+     "to": 360,
+     "fill": "blue",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": [
+        2,
+        1.5
+       ],
+       "r": 2.5
+      }
+     ]
+    },
+    {
+     "segment": [
+      4,
+      1.5
+     ],
+     "r": 1.5,
+     "from": -90,
+     "to": 90,
+     "fill": "blue",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": [
+        2,
+        1.5
+       ],
+       "r": 2.5
+      }
+     ]
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       3
+      ]
+     ],
+     "fill": "blue",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": [
+        2,
+        0
+       ],
+       "r": 2
+      }
+     ],
+     "cut": [
+      {
+       "circle": [
+        4,
+        1.5
+       ],
+       "r": 1.5
+      }
+     ]
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       3
+      ]
+     ],
+     "fill": "blue",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": [
+        4,
+        1.5
+       ],
+       "r": 1.5
+      }
+     ],
+     "cut": [
+      {
+       "circle": [
+        2,
+        0
+       ],
+       "r": 2
+      }
+     ]
+    },
+    {
+     "circle": [
+      2,
+      1.5
+     ],
+     "r": 2.5
+    },
+    {
+     "circle": [
+      2,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "circle": [
+      4,
+      1.5
+     ],
+     "r": 1.5
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       3
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "A",
+     "at": [
+      1,
+      3
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "B",
+     "at": [
+      1.1,
+      1.2
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "C",
+     "at": [
+      3.05,
+      2.6
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "D",
+     "at": [
+      2,
+      -0.4
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "E",
+     "at": [
+      2.4,
+      0.55
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "F",
+     "at": [
+      3.3,
+      0.9
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "G",
+     "at": [
+      3.65,
+      1.95
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "H",
+     "at": [
+      4.25,
+      1.4
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "I",
+     "at": [
+      5,
+      1.5
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "J",
+     "at": [
+      2,
+      -1.4
+     ],
+     "pos": "c"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac12 \\pi r^2"
+  },
+  {
+   "name": "Semicircles on a right triangle",
+   "tex": "L = M + S",
+   "note": "by Pythagoras, the big semicircle equals the other two"
+  },
+  {
+   "name": "Inclusion–exclusion",
+   "tex": "\\text{add the pieces, subtract the overlaps}"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "$3$-$4$-$5$ triangle: area $6$"
+  }
+ ]
+}

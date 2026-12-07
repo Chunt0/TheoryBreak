@@ -1,0 +1,281 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "C": [
+    1,
+    0.5774
+   ],
+   "D": [
+    1,
+    1.1547
+   ],
+   "E": [
+    0.6667,
+    1.1547
+   ],
+   "F": [
+    0.3333,
+    1.1547
+   ],
+   "G": [
+    0,
+    1.1547
+   ],
+   "H": [
+    0,
+    0.5774
+   ],
+   "I": [
+    0.5,
+    0.866
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "I"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "I",
+     "D",
+     "C"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "I",
+     "G",
+     "H"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "I",
+     "F",
+     "E"
+    ],
+    "fill": "red"
+   },
+   {
+    "line": [
+     "A",
+     "E"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "F"
+    ]
+   },
+   {
+    "line": [
+     "G",
+     "C"
+    ]
+   },
+   {
+    "line": [
+     "D",
+     "H"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "D",
+     "G"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "InverseStarinaRectangleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0.5774
+    ],
+    "D": [
+     1,
+     1.1547
+    ],
+    "E": [
+     0.6667,
+     1.1547
+    ],
+    "F": [
+     0.3333,
+     1.1547
+    ],
+    "G": [
+     0,
+     1.1547
+    ],
+    "H": [
+     0,
+     0.5774
+    ],
+    "I": [
+     0.5,
+     0.866
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "I"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "I",
+      "D",
+      "C"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "I",
+      "G",
+      "H"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "I",
+      "F",
+      "E"
+     ],
+     "fill": "red"
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "F"
+     ]
+    },
+    {
+     "line": [
+      "G",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "D",
+      "H"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "D",
+      "G"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "w"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Height of an equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2} a"
+  },
+  {
+   "name": "Area of an equilateral triangle",
+   "tex": "A = \\tfrac{\\sqrt3}{4} a^2"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "\\angle ICB = 120^\\circ, \\angle CBI = 30^\\circ \\Rightarrow IC = CB"
+  },
+  {
+   "name": "Area of a trapezium",
+   "tex": "A = \\tfrac12(a + b)h"
+  }
+ ]
+}

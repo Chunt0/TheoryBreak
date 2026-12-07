@@ -1,0 +1,56 @@
+{
+  "diagram": {
+    "points": { "A": [0, 0], "P": [6, 0], "Q": [6, 4.5], "S": [0, 4.5], "E": [0, 1.5], "D": [2, 1.5], "F": [3, 1.5], "M": [6, 1.5], "O": [4.5, 1.5] },
+    "items": [
+      { "poly": ["E", "D", "Q", "S"], "fill": "yellow", "stroke": "none" },
+      { "poly": ["A", "E", "D"], "fill": "purple", "stroke": "none" },
+      { "poly": ["D", "M", "Q"], "fill": "teal", "stroke": "none", "cut": [ { "circle": "O", "r": 1.5 } ] },
+      { "poly": ["A", "P", "M", "D"], "fill": "pink", "stroke": "none", "cut": [ { "circle": "O", "r": 1.5 } ] },
+      { "segment": "O", "r": 1.5, "from": 0, "to": 180, "fill": "green", "stroke": "none" },
+      { "segment": "O", "r": 1.5, "from": 180, "to": 360, "fill": "red", "stroke": "none" },
+      { "poly": ["A", "P", "Q", "S"] },
+      { "circle": "O", "r": 1.5 },
+      { "line": ["A", "Q"] },
+      { "line": ["E", "M"] },
+      { "dot": "O" },
+      { "dim": ["E", "D"], "text": "2", "side": "left", "offset": 14 },
+      { "dim": ["D", "F"], "text": "1", "side": "right", "offset": 14 }
+    ]
+  },
+  "figures": {
+    "ACircleinaRectangleLabelled": {
+      "points": { "A": [0, 0], "P": [6, 0], "Q": [6, 4.5], "S": [0, 4.5], "E": [0, 1.5], "D": [2, 1.5], "F": [3, 1.5], "M": [6, 1.5], "O": [4.5, 1.5], "B": [4.5, 0], "C": [3.6, 2.7] },
+      "items": [
+        { "poly": ["E", "D", "Q", "S"], "fill": "yellow", "stroke": "none" },
+        { "poly": ["A", "E", "D"], "fill": "purple", "stroke": "none" },
+        { "poly": ["D", "M", "Q"], "fill": "teal", "stroke": "none", "cut": [ { "circle": "O", "r": 1.5 } ] },
+        { "poly": ["A", "P", "M", "D"], "fill": "pink", "stroke": "none", "cut": [ { "circle": "O", "r": 1.5 } ] },
+        { "segment": "O", "r": 1.5, "from": 0, "to": 180, "fill": "green", "stroke": "none" },
+        { "segment": "O", "r": 1.5, "from": 180, "to": 360, "fill": "red", "stroke": "none" },
+        { "poly": ["A", "P", "Q", "S"] },
+        { "circle": "O", "r": 1.5 },
+        { "line": ["A", "Q"] },
+        { "line": ["E", "M"] },
+        { "line": ["O", "C"], "stroke": "dash" },
+        { "line": ["O", "B"], "stroke": "dash" },
+        { "angle": ["O", "C", "D"], "right": true },
+        { "dot": "O" },
+        { "dim": ["E", "D"], "text": "2", "side": "left", "offset": 14 },
+        { "dim": ["D", "F"], "text": "1", "side": "right", "offset": 14 },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "s" },
+        { "label": "C", "at": "C", "pos": "nw" },
+        { "label": "D", "at": "D", "pos": "ne" },
+        { "label": "E", "at": "E", "pos": "w" },
+        { "label": "O", "at": "O", "pos": "ne" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Tangent meets radius", "tex": "OT \\perp \\text{tangent}", "note": "so $OB$ is vertical and $OC \\perp AD$" },
+    { "name": "Congruent triangles", "tex": "\\triangle AED \\cong \\triangle OCD", "note": "vertically opposite angles at $D$, and $AE = OC = r$" },
+    { "name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in $\\triangle OCD$: $(r+1)^2 = r^2 + 2^2$" },
+    { "name": "Similar triangles", "tex": "\\frac{a}{a'} = \\frac{b}{b'}", "note": "the rectangle's diagonal triangle is similar to $\\triangle AED$" },
+    { "name": "Area of a rectangle", "tex": "A = w \\times h" }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "diagram": {
+    "points": { "A": [0, 0], "P": [7, 0], "B": [7, 6], "D": [0, 6], "E": [0, 5.5], "C": [3.28046, 6], "F": [4.17592, 3.57936], "G": [7, 2.28046], "H": [5.5, 0] },
+    "items": [
+      { "sector": "A", "r": 5.5, "from": 0, "to": 90, "fill": "red" },
+      { "sector": "B", "r": 3.71954, "from": 180, "to": 270, "fill": "blue" },
+      { "poly": ["A", "P", "B", "D"] },
+      { "line": ["E", "F", "C"] },
+      { "angle": ["A", "E", "F"], "r": 20 },
+      { "angle": ["B", "C", "F"], "r": 20 }
+    ]
+  },
+  "figures": {
+    "TwoQuarterCirclesinaRectangleAnnotated": {
+      "points": { "A": [0, 0], "P": [7, 0], "B": [7, 6], "D": [0, 6], "E": [0, 5.5], "C": [3.28046, 6], "F": [4.17592, 3.57936] },
+      "items": [
+        { "sector": "A", "r": 5.5, "from": 0, "to": 90, "fill": "red" },
+        { "sector": "B", "r": 3.71954, "from": 180, "to": 270, "fill": "blue" },
+        { "poly": ["A", "P", "B", "D"] },
+        { "line": ["E", "F", "C"] },
+        { "line": ["A", "B"], "stroke": "dash" },
+        { "angle": ["A", "E", "F"], "r": 20 },
+        { "angle": ["B", "C", "F"], "r": 20 },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "ne" },
+        { "label": "C", "at": "C", "pos": "n" },
+        { "label": "D", "at": "D", "pos": "nw" },
+        { "label": "E", "at": "E", "pos": "w" },
+        { "label": "F", "at": "F", "pos": "se" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Touching circles", "tex": "\\text{the touch point lies on the line of centres}", "note": "so $A$, $F$, $B$ are collinear: the rectangle's diagonal" },
+    { "name": "Isosceles triangle", "tex": "AE = AF \\Rightarrow \\angle AEF = \\angle AFE", "note": "both are radii; likewise $BC = BF$" },
+    { "name": "Angles in a triangle", "tex": "\\alpha + \\beta + \\gamma = 180^\\circ", "note": "in $\\triangle AFE$, $\\triangle BCF$ and $\\triangle ABD$" }
+  ]
+}

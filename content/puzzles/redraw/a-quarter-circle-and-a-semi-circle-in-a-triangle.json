@@ -1,0 +1,201 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "C": [
+    -4.89898,
+    0
+   ],
+   "A": [
+    0,
+    3.4641
+   ],
+   "T": [
+    -3.26599,
+    1.1547
+   ],
+   "B": [
+    -1.63299,
+    2.3094
+   ],
+   "Pc": [
+    -2.44949,
+    0
+   ]
+  },
+  "items": [
+   {
+    "sector": "O",
+    "r": 2.82843,
+    "from": 90,
+    "to": 180,
+    "fill": "red"
+   },
+   {
+    "arc": "Pc",
+    "r": 1.41421,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "poly": [
+     "C",
+     "O",
+     "A"
+    ]
+   },
+   {
+    "dim": [
+     "C",
+     "T"
+    ],
+    "text": "2"
+   },
+   {
+    "dim": [
+     "T",
+     "B"
+    ],
+    "text": "2"
+   },
+   {
+    "dim": [
+     "B",
+     "A"
+    ],
+    "text": "2"
+   }
+  ]
+ },
+ "figures": {
+  "AQCircleandaSCircleinaTriangleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "C": [
+     -4.89898,
+     0
+    ],
+    "A": [
+     0,
+     3.4641
+    ],
+    "T": [
+     -3.26599,
+     1.1547
+    ],
+    "B": [
+     -1.63299,
+     2.3094
+    ],
+    "Pc": [
+     -2.44949,
+     0
+    ]
+   },
+   "items": [
+    {
+     "sector": "O",
+     "r": 2.82843,
+     "from": 90,
+     "to": 180,
+     "fill": "red"
+    },
+    {
+     "arc": "Pc",
+     "r": 1.41421,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "poly": [
+      "C",
+      "O",
+      "A"
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "C",
+      "B",
+      "O"
+     ],
+     "right": true
+    },
+    {
+     "dim": [
+      "C",
+      "T"
+     ],
+     "text": "2"
+    },
+    {
+     "dim": [
+      "T",
+      "B"
+     ],
+     "text": "2"
+    },
+    {
+     "dim": [
+      "B",
+      "A"
+     ],
+     "text": "2"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "ne"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "sw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "OB\\perp CA"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2",
+   "note": "in triangles $OAC$, $OBA$ and $OBC$"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\dfrac{CB}{OB}=\\dfrac{OB}{BA}",
+   "note": "triangles $OBC$ and $ABO$"
+  },
+  {
+   "name": "Area of a quarter circle",
+   "tex": "A=\\tfrac14\\pi r^2"
+  }
+ ]
+}

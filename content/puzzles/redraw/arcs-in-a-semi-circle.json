@@ -1,0 +1,38 @@
+{
+  "diagram": {
+    "points": {"O": [0.0, 0.0], "A": [-1.0, 0.0], "B": [1.0, 0.0], "C": [0.5, 0.866], "D": [0.1045, 0.9945], "E": [-0.809, 0.5878]},
+    "items": [
+      {"path": [["M", "A"], ["L", "C"], ["A", "O", "D"], ["L", "E"], ["A", "O", "A"], ["Z"]], "fill": "yellow"},
+      {"path": [["M", "B"], ["A", "O", "A"], ["Z"]]},
+      {"path": [["M", [1.015, 0.0]], ["A", "O", [0.5075, 0.879]], ["L", [0.4925, 0.853]], ["A", "O", [0.985, 0.0], "cw"], ["Z"]], "fill": "red", "stroke": "none"},
+      {"path": [["M", [0.1061, 1.0094]], ["A", "O", [-0.8212, 0.5966]], ["L", [-0.7969, 0.579]], ["A", "O", [0.103, 0.9796], "cw"], ["Z"]], "fill": "red", "stroke": "none"},
+      {"angle": ["B", "A", "C"], "label": "30°", "r": 38}
+    ]
+  },
+  "figures": {
+    "ArcsinaSemiCircleLabelled": {
+      "points": {"O": [0.0, 0.0], "A": [-1.0, 0.0], "B": [1.0, 0.0], "C": [0.5, 0.866], "D": [0.1045, 0.9945], "E": [-0.809, 0.5878]},
+      "items": [
+        {"path": [["M", "A"], ["L", "C"], ["A", "O", "D"], ["L", "E"], ["A", "O", "A"], ["Z"]], "fill": "yellow"},
+        {"path": [["M", "B"], ["A", "O", "A"], ["Z"]]},
+        {"path": [["M", [1.015, 0.0]], ["A", "O", [0.5075, 0.879]], ["L", [0.4925, 0.853]], ["A", "O", [0.985, 0.0], "cw"], ["Z"]], "fill": "red", "stroke": "none"},
+        {"path": [["M", [0.1061, 1.0094]], ["A", "O", [-0.8212, 0.5966]], ["L", [-0.7969, 0.579]], ["A", "O", [0.103, 0.9796], "cw"], ["Z"]], "fill": "red", "stroke": "none"},
+        {"angle": ["B", "A", "C"], "label": "30°", "r": 38},
+        {"line": ["E", "O", "D"], "stroke": "dash"},
+        {"line": ["O", "C", "B"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "D", "at": "D", "pos": "n"},
+        {"label": "E", "at": "E", "pos": "nw"},
+        {"label": "O", "at": "O", "pos": "s"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Angle at the centre", "tex": "\\angle BOC = 2\\,\\angle BAC"},
+    {"name": "Equal arcs, equal angles", "tex": "\\text{arc } ED = \\text{arc } CB \\Rightarrow \\angle DOE = \\angle BOC", "note": "so the segments on $ED$ and $CB$ are congruent"},
+    {"name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "$AOC$ and $OBC$ share height and equal bases"},
+    {"name": "Area of a sector", "tex": "A = \\frac{\\theta}{360^\\circ}\\pi r^2"}
+  ]
+}

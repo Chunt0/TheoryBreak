@@ -1,0 +1,50 @@
+{
+  "diagram": {
+    "points": { "A": [0, 1], "B": [0, 0], "C": [2, 0], "D": [4, 0], "E": [5, 0], "F": [5, 2], "G": [4, 2], "H": [5, 4], "I": [3, 4], "J": [2.64706, 2.58824] },
+    "items": [
+      { "poly": ["B", "C", [2, 1], "A"], "fill": "orange" },
+      { "poly": ["C", "D", [4, 1], [2, 1]], "fill": "orange" },
+      { "poly": [[2, 1], [4, 1], "G", [2, 2]], "fill": "orange" },
+      { "poly": ["D", "E", "F", "G"], "fill": "orange" },
+      { "poly": [[3, 2], "F", [5, 3], [3, 3]], "fill": "orange" },
+      { "poly": [[3, 3], [5, 3], "H", "I"], "fill": "orange" },
+      { "line": ["A", "H"] },
+      { "line": ["I", "C"] },
+      { "angle": ["I", "J", "A"], "label": "?", "r": 14 }
+    ]
+  },
+  "figures": {
+    "SixRectanglesLabelled": {
+      "points": { "A": [0, 1], "B": [0, 0], "C": [2, 0], "D": [4, 0], "E": [5, 0], "F": [5, 2], "G": [4, 2], "H": [5, 4], "I": [3, 4], "J": [2.64706, 2.58824] },
+      "items": [
+        { "poly": ["B", "C", [2, 1], "A"], "fill": "orange" },
+        { "poly": ["C", "D", [4, 1], [2, 1]], "fill": "orange" },
+        { "poly": [[2, 1], [4, 1], "G", [2, 2]], "fill": "orange" },
+        { "poly": ["D", "E", "F", "G"], "fill": "orange" },
+        { "poly": [[3, 2], "F", [5, 3], [3, 3]], "fill": "orange" },
+        { "poly": [[3, 3], [5, 3], "H", "I"], "fill": "orange" },
+        { "line": ["A", "H"] },
+        { "line": ["I", "C"] },
+        { "line": ["A", "D", "H"], "stroke": "dash" },
+        { "angle": ["I", "J", "A"], "label": "?", "r": 14 },
+        { "label": "A", "at": "A", "pos": "w" },
+        { "label": "B", "at": "B", "pos": "sw" },
+        { "label": "C", "at": "C", "pos": "s" },
+        { "label": "D", "at": "D", "pos": "s" },
+        { "label": "E", "at": "E", "pos": "se" },
+        { "label": "F", "at": "F", "pos": "e" },
+        { "label": "G", "at": "G", "pos": "n" },
+        { "label": "H", "at": "H", "pos": "ne" },
+        { "label": "I", "at": "I", "pos": "n" },
+        { "label": "J", "at": "J", "pos": "se" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Congruent rectangles", "tex": "\\text{length} = 2 \\times \\text{width}", "note": "rectangle $DEFG$ is two widths tall" },
+    { "name": "Rotation by 90°", "tex": "\\triangle ABD \\to \\triangle DEH \\Rightarrow \\angle ADH = 90^\\circ" },
+    { "name": "Isosceles right-angled triangle", "tex": "\\text{angles } 45^\\circ, 45^\\circ, 90^\\circ" },
+    { "name": "Corresponding angles", "tex": "\\text{parallel lines} \\Rightarrow \\text{equal angles}", "note": "$IC \\parallel HD$" },
+    { "name": "Angles on a straight line", "tex": "\\alpha + \\beta = 180^\\circ" }
+  ]
+}

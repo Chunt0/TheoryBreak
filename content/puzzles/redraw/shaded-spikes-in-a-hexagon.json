@@ -1,0 +1,410 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -1,
+    -1.7321
+   ],
+   "B": [
+    0,
+    -1.7321
+   ],
+   "C": [
+    1,
+    -1.7321
+   ],
+   "D": [
+    1.5,
+    -0.866
+   ],
+   "E": [
+    2,
+    0
+   ],
+   "F": [
+    1.5,
+    0.866
+   ],
+   "G": [
+    1,
+    1.7321
+   ],
+   "H": [
+    0,
+    1.7321
+   ],
+   "I": [
+    -1,
+    1.7321
+   ],
+   "J": [
+    -1.5,
+    0.866
+   ],
+   "K": [
+    -2,
+    0
+   ],
+   "L": [
+    -1.5,
+    -0.866
+   ],
+   "O": [
+    0,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "K",
+     "H",
+     "J"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "L",
+     "F",
+     "K"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "A",
+     "D",
+     "L"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     [
+      -1,
+      -1.7321
+     ],
+     [
+      1,
+      -1.7321
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      1,
+      1.7321
+     ],
+     [
+      -1,
+      1.7321
+     ],
+     [
+      -2,
+      0
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "dot": "A"
+   },
+   {
+    "dot": "B"
+   },
+   {
+    "dot": "C"
+   },
+   {
+    "dot": "D"
+   },
+   {
+    "dot": "E"
+   },
+   {
+    "dot": "F"
+   },
+   {
+    "dot": "G"
+   },
+   {
+    "dot": "H"
+   },
+   {
+    "dot": "I"
+   },
+   {
+    "dot": "J"
+   },
+   {
+    "dot": "K"
+   },
+   {
+    "dot": "L"
+   }
+  ]
+ },
+ "figures": {
+  "ShadedSpikesinaHexagonLabelled": {
+   "points": {
+    "A": [
+     -1,
+     -1.7321
+    ],
+    "B": [
+     0,
+     -1.7321
+    ],
+    "C": [
+     1,
+     -1.7321
+    ],
+    "D": [
+     1.5,
+     -0.866
+    ],
+    "E": [
+     2,
+     0
+    ],
+    "F": [
+     1.5,
+     0.866
+    ],
+    "G": [
+     1,
+     1.7321
+    ],
+    "H": [
+     0,
+     1.7321
+    ],
+    "I": [
+     -1,
+     1.7321
+    ],
+    "J": [
+     -1.5,
+     0.866
+    ],
+    "K": [
+     -2,
+     0
+    ],
+    "L": [
+     -1.5,
+     -0.866
+    ],
+    "O": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "K",
+      "H",
+      "J"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "L",
+      "F",
+      "K"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "A",
+      "D",
+      "L"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      [
+       -1,
+       -1.7321
+      ],
+      [
+       1,
+       -1.7321
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1.7321
+      ],
+      [
+       -1,
+       1.7321
+      ],
+      [
+       -2,
+       0
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "dot": "A"
+    },
+    {
+     "dot": "B"
+    },
+    {
+     "dot": "C"
+    },
+    {
+     "dot": "D"
+    },
+    {
+     "dot": "E"
+    },
+    {
+     "dot": "F"
+    },
+    {
+     "dot": "G"
+    },
+    {
+     "dot": "H"
+    },
+    {
+     "dot": "I"
+    },
+    {
+     "dot": "J"
+    },
+    {
+     "dot": "K"
+    },
+    {
+     "dot": "L"
+    },
+    {
+     "line": [
+      "K",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "I",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "G",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "H",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "n"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "nw"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "nw"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "w"
+    },
+    {
+     "label": "L",
+     "at": "L",
+     "pos": "sw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Regular hexagon",
+   "tex": "6 \\text{ equilateral triangles}",
+   "note": "area $3bh$"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  },
+  {
+   "name": "Midpoint line of a trapezium",
+   "tex": "LD = \\tfrac12 (AC + KE)"
+  },
+  {
+   "name": "Dissection",
+   "tex": "\\text{rearrange into parallelogram } KACO"
+  }
+ ]
+}

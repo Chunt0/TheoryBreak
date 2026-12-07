@@ -1,0 +1,212 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1.1547,
+    0
+   ],
+   "C": [
+    1.73205,
+    0
+   ],
+   "D": [
+    1.73205,
+    1
+   ],
+   "E": [
+    0,
+    1
+   ],
+   "F": [
+    0.86603,
+    0.5
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "D"
+    ],
+    "fill": "pink",
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "D",
+     "E"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "angle": [
+     "E",
+     "D",
+     "A"
+    ],
+    "r": 26
+   },
+   {
+    "angle": [
+     "A",
+     "D",
+     "B"
+    ],
+    "r": 34
+   },
+   {
+    "angle": [
+     "B",
+     "D",
+     "C"
+    ],
+    "r": 26
+   }
+  ]
+ },
+ "figures": {
+  "ThreeEqualAnglesinaRectangleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1.1547,
+     0
+    ],
+    "C": [
+     1.73205,
+     0
+    ],
+    "D": [
+     1.73205,
+     1
+    ],
+    "E": [
+     0,
+     1
+    ],
+    "F": [
+     0.86603,
+     0.5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "D"
+     ],
+     "fill": "pink",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "D",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "E",
+      "D",
+      "A"
+     ],
+     "r": 26
+    },
+    {
+     "angle": [
+      "A",
+      "D",
+      "B"
+     ],
+     "r": 34
+    },
+    {
+     "angle": [
+      "B",
+      "D",
+      "C"
+     ],
+     "r": 26
+    },
+    {
+     "line": [
+      "F",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "B",
+      "F",
+      "D"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angles in a rectangle",
+   "tex": "\\text{each corner} = 90^\\circ",
+   "note": "so each marked angle is $30^\\circ$"
+  },
+  {
+   "name": "Alternate angles",
+   "tex": "\\angle CAD = \\angle EDA"
+  },
+  {
+   "name": "Congruent triangles",
+   "tex": "\\triangle AFB \\cong \\triangle DFB \\cong \\triangle DCB"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  }
+ ]
+}

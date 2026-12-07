@@ -1,0 +1,271 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -1.2817,
+    0.59767
+   ],
+   "B": [
+    0.59767,
+    1.2817
+   ],
+   "O": [
+    -0.34202,
+    0.93969
+   ],
+   "P": [
+    0,
+    0
+   ],
+   "T": [
+    -0.52238,
+    1.4352
+   ],
+   "S": [
+    0.068404,
+    -0.18794
+   ]
+  },
+  "items": [
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 1.4142,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "arc": "O",
+    "r": 1,
+    "from": 200.0,
+    "to": 380.0
+   },
+   {
+    "line": [
+     "A",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "P"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "angle": [
+     "A",
+     "B",
+     "P"
+    ],
+    "label": "?",
+    "r": 30
+   }
+  ]
+ },
+ "figures": {
+  "TwoOverlappingSemiCirclesLabelled": {
+   "points": {
+    "A": [
+     -1.2817,
+     0.59767
+    ],
+    "B": [
+     0.59767,
+     1.2817
+    ],
+    "O": [
+     -0.34202,
+     0.93969
+    ],
+    "P": [
+     0,
+     0
+    ],
+    "T": [
+     -0.52238,
+     1.4352
+    ],
+    "S": [
+     0.068404,
+     -0.18794
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 1.4142,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "arc": "O",
+     "r": 1,
+     "from": 200.0,
+     "to": 380.0
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "P"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "A",
+      "B",
+      "P"
+     ],
+     "label": "?",
+     "r": 30
+    },
+    {
+     "line": [
+      "T",
+      "S"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "ne"
+    },
+    {
+     "label": "Q",
+     "at": "P",
+     "pos": "se"
+    }
+   ]
+  },
+  "TwoOverlappingSemiCirclesSimplified": {
+   "points": {
+    "A": [
+     -1.2817,
+     0.59767
+    ],
+    "B": [
+     0.59767,
+     1.2817
+    ],
+    "O": [
+     -0.34202,
+     0.93969
+    ],
+    "P": [
+     0,
+     0
+    ],
+    "T": [
+     -0.52238,
+     1.4352
+    ],
+    "S": [
+     0.068404,
+     -0.18794
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 1.4142,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "P"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "T",
+      "P"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "B",
+      "O",
+      "P"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "ne"
+    },
+    {
+     "label": "P",
+     "at": "P",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac12 \\pi r^2",
+   "note": "twice the area gives $c^2 = 2a^2$"
+  },
+  {
+   "name": "Perpendicular bisector of a chord",
+   "tex": "\\text{centre to chord midpoint} \\perp \\text{chord}"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2"
+  },
+  {
+   "name": "Isosceles right triangle",
+   "tex": "45^\\circ\\text{–}45^\\circ\\text{–}90^\\circ"
+  }
+ ]
+}

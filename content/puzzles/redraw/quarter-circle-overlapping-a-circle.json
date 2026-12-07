@@ -1,0 +1,58 @@
+{
+  "diagram": {
+    "points": {"A": [0.0, 0.0], "B": [0.64, 0.0], "C": [1.0, 0.0], "D": [0.9081, 0.4188], "E": [0.0, 1.0], "O": [0.32, 0.5]},
+    "items": [
+      {"poly": ["E", "A", "B"], "fill": "orange", "stroke": "none"},
+      {"poly": ["E", "C", "D"], "fill": "orange", "stroke": "none"},
+      {"circle": "O", "r": 0.5936},
+      {"line": ["E", "B"]},
+      {"line": ["E", "C"]},
+      {"line": ["E", "D"]},
+      {"path": [["M", "E"], ["L", "A"], ["L", "C"], ["A", "A", "E"]]},
+      {"angle": ["A", "E", "B"], "fill": "orange", "r": 20},
+      {"angle": ["C", "E", "D"], "fill": "orange", "r": 26}
+    ]
+  },
+  "figures": {
+    "AnglesInCircleQCircleSolution": {
+      "points": {"A": [0.0, 0.0], "B": [0.64, 0.0], "C": [1.0, 0.0], "D": [0.9081, 0.4188], "E": [0.0, 1.0], "O": [0.32, 0.5]},
+      "items": [
+        {"poly": ["E", "A", "B"], "fill": "orange", "stroke": "none"},
+        {"poly": ["E", "C", "D"], "fill": "orange", "stroke": "none"},
+        {"circle": "O", "r": 0.5936},
+        {"line": ["E", "B"]},
+        {"line": ["E", "C"]},
+        {"line": ["E", "D"]},
+        {"path": [["M", "E"], ["L", "A"], ["L", "C"], ["A", "A", "E"]]},
+        {"line": ["A", "D"], "stroke": "dash"},
+        {"angle": ["A", "E", "B"], "fill": "orange", "r": 20},
+        {"angle": ["C", "E", "D"], "fill": "orange", "r": 26},
+        {"angle": ["E", "B", "A"], "r": 16},
+        {"angle": ["E", "D", "A"], "r": 16},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "se"},
+        {"label": "D", "at": "D", "pos": "ne"},
+        {"label": "E", "at": "E", "pos": "nw"}
+      ]
+    },
+    "AnglesInCircleQCircleSolutionII": {
+      "points": {"A": [0.0, 0.0], "C": [1.0, 0.0], "E": [0.0, 1.0], "O": [0.5, 0.5]},
+      "items": [
+        {"circle": "O", "r": 0.7071},
+        {"line": ["E", "C"]},
+        {"path": [["M", "E"], ["L", "A"], ["L", "C"], ["A", "A", "E"]]},
+        {"angle": ["A", "E", "C"], "fill": "orange", "r": 24},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B, C, D", "at": "C", "pos": "se"},
+        {"label": "E", "at": "E", "pos": "nw"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Angles in the same segment", "tex": "\\angle ABE = \\angle ADE", "note": "both stand on chord $AE$ of the circle"},
+    {"name": "Base angles of an isosceles triangle", "tex": "AD = AE \\Rightarrow \\angle ADE = \\angle AED", "note": "$AD$, $AE$ are radii of the quarter circle"},
+    {"name": "Angles in a triangle", "tex": "\\alpha + \\beta + \\gamma = 180^\\circ"},
+    {"name": "Isosceles right triangle", "tex": "\\text{angles } 45^\\circ, 45^\\circ, 90^\\circ", "note": "triangle $ACE$"}
+  ]
+}

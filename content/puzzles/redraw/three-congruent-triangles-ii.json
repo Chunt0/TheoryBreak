@@ -1,0 +1,187 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -5,
+    0
+   ],
+   "B": [
+    0,
+    0
+   ],
+   "C": [
+    5,
+    0
+   ],
+   "E": [
+    -2.5,
+    4.3301
+   ],
+   "D": [
+    2,
+    3.4641
+   ],
+   "F": [
+    -2,
+    3.4641
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "F"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     "E",
+     "B",
+     "D"
+    ],
+    "fill": "pink"
+   },
+   {
+    "poly": [
+     "C",
+     "D",
+     "B"
+    ],
+    "fill": "purple"
+   },
+   {
+    "line": [
+     "E",
+     "C"
+    ]
+   },
+   {
+    "angle": [
+     "B",
+     "C",
+     "E"
+    ],
+    "label": "?",
+    "r": 30
+   }
+  ]
+ },
+ "figures": {
+  "ThreeCongruentTrianglesIILabelled": {
+   "points": {
+    "A": [
+     -5,
+     0
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     5,
+     0
+    ],
+    "E": [
+     -2.5,
+     4.3301
+    ],
+    "D": [
+     2,
+     3.4641
+    ],
+    "F": [
+     -2,
+     3.4641
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "F"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "E",
+      "B",
+      "D"
+     ],
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      "C",
+      "D",
+      "B"
+     ],
+     "fill": "purple"
+    },
+    {
+     "line": [
+      "E",
+      "C"
+     ]
+    },
+    {
+     "angle": [
+      "B",
+      "C",
+      "E"
+     ],
+     "label": "?",
+     "r": 30
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angles on a straight line",
+   "tex": "\\alpha + \\beta + \\gamma = 180^\\circ",
+   "note": "the three equal angles at $B$ are $60^\\circ$ each"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "BE = BC \\Rightarrow \\angle BEC = \\angle BCE"
+  },
+  {
+   "name": "Angles in a triangle",
+   "tex": "\\alpha + \\beta + \\gamma = 180^\\circ"
+  }
+ ]
+}

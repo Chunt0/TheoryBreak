@@ -1,0 +1,361 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    6.0,
+    0.0
+   ],
+   "B": [
+    5.19615,
+    3.0
+   ],
+   "C": [
+    3.0,
+    5.19615
+   ],
+   "D": [
+    0.0,
+    6.0
+   ],
+   "E": [
+    -3.0,
+    5.19615
+   ],
+   "F": [
+    -5.19615,
+    3.0
+   ],
+   "G": [
+    -6.0,
+    0.0
+   ]
+  },
+  "items": [
+   {
+    "path": [
+     [
+      "M",
+      "A"
+     ],
+     [
+      "A",
+      "O",
+      "C"
+     ],
+     [
+      "L",
+      "E"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "fill": "pink",
+    "stroke": "none"
+   },
+   {
+    "path": [
+     [
+      "M",
+      "F"
+     ],
+     [
+      "A",
+      "O",
+      "G"
+     ],
+     [
+      "L",
+      "A"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "fill": "pink",
+    "stroke": "none"
+   },
+   {
+    "segment": "O",
+    "r": 6,
+    "from": 60,
+    "to": 90,
+    "fill": "pink",
+    "stroke": "none"
+   },
+   {
+    "segment": "O",
+    "r": 6,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "line": [
+     "E",
+     "C"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "A"
+    ]
+   },
+   {
+    "line": [
+     "F",
+     "A"
+    ]
+   },
+   {
+    "line": [
+     "C",
+     "D"
+    ]
+   },
+   {
+    "dot": "A"
+   },
+   {
+    "dot": "B"
+   },
+   {
+    "dot": "C"
+   },
+   {
+    "dot": "D"
+   },
+   {
+    "dot": "E"
+   },
+   {
+    "dot": "F"
+   },
+   {
+    "dot": "G"
+   }
+  ]
+ },
+ "figures": {
+  "SubdividedSemiCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     6.0,
+     0.0
+    ],
+    "B": [
+     5.19615,
+     3.0
+    ],
+    "C": [
+     3.0,
+     5.19615
+    ],
+    "D": [
+     0.0,
+     6.0
+    ],
+    "E": [
+     -3.0,
+     5.19615
+    ],
+    "F": [
+     -5.19615,
+     3.0
+    ],
+    "G": [
+     -6.0,
+     0.0
+    ]
+   },
+   "items": [
+    {
+     "path": [
+      [
+       "M",
+       "A"
+      ],
+      [
+       "A",
+       "O",
+       "C"
+      ],
+      [
+       "L",
+       "E"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "pink",
+     "stroke": "none"
+    },
+    {
+     "path": [
+      [
+       "M",
+       "F"
+      ],
+      [
+       "A",
+       "O",
+       "G"
+      ],
+      [
+       "L",
+       "A"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "pink",
+     "stroke": "none"
+    },
+    {
+     "segment": "O",
+     "r": 6,
+     "from": 60,
+     "to": 90,
+     "fill": "pink",
+     "stroke": "none"
+    },
+    {
+     "segment": "O",
+     "r": 6,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      "E",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "A"
+     ]
+    },
+    {
+     "line": [
+      "F",
+      "A"
+     ]
+    },
+    {
+     "line": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "dot": "A"
+    },
+    {
+     "dot": "B"
+    },
+    {
+     "dot": "C"
+    },
+    {
+     "dot": "D"
+    },
+    {
+     "dot": "E"
+    },
+    {
+     "dot": "F"
+    },
+    {
+     "dot": "G"
+    },
+    {
+     "line": [
+      "G",
+      "F",
+      "E",
+      "O",
+      "C",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "se"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "sw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Regular hexagon",
+   "tex": "\\text{side} = \\text{radius},\\ \\text{opposite sides parallel}",
+   "note": "$A, C, E, G$ are vertices of a regular hexagon centred at $O$, so $OE \\parallel AC$"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "same base and same height give the same area"
+  },
+  {
+   "name": "Area of a sector",
+   "tex": "A = \\frac{\\theta}{360^\\circ} \\pi r^2",
+   "note": "each $60^\\circ$ sector is $\\tfrac13$ of the semicircle"
+  }
+ ]
+}

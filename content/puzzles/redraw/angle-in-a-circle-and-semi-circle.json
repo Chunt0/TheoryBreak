@@ -1,0 +1,290 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -1,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "Q": [
+    0.3971,
+    0.9178
+   ],
+   "C": [
+    -0.2099,
+    0.9777
+   ],
+   "D": [
+    0.8564,
+    0.5163
+   ],
+   "E": [
+    0.2111,
+    1.4987
+   ],
+   "F": [
+    0.5832,
+    1.4987
+   ],
+   "G": [
+    0.3233,
+    1.3279
+   ]
+  },
+  "items": [
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 1,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "circle": [
+     0.3971,
+     0.9178
+    ],
+    "r": 0.61,
+    "stroke": "bold"
+   },
+   {
+    "dot": "Q"
+   },
+   {
+    "line": [
+     "A",
+     "E"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "F"
+    ]
+   },
+   {
+    "line": [
+     "C",
+     "F"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "D"
+    ]
+   },
+   {
+    "angle": [
+     "E",
+     "G",
+     "F"
+    ],
+    "label": "?"
+   }
+  ]
+ },
+ "figures": {
+  "AngleinaCircleandSemiCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "Q": [
+     0.3971,
+     0.9178
+    ],
+    "C": [
+     -0.2099,
+     0.9777
+    ],
+    "D": [
+     0.8564,
+     0.5163
+    ],
+    "E": [
+     0.2111,
+     1.4987
+    ],
+    "F": [
+     0.5832,
+     1.4987
+    ],
+    "G": [
+     0.3233,
+     1.3279
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "circle": [
+      0.3971,
+      0.9178
+     ],
+     "r": 0.61,
+     "stroke": "bold"
+    },
+    {
+     "dot": "Q"
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "F"
+     ]
+    },
+    {
+     "line": [
+      "C",
+      "F"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "D"
+     ]
+    },
+    {
+     "angle": [
+      "E",
+      "G",
+      "F"
+     ],
+     "label": "?"
+    },
+    {
+     "line": [
+      "C",
+      "O",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "Q",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "Q",
+     "at": "Q",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "w"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Cyclic quadrilateral",
+   "tex": "\\text{opposite angles sum to } 180^\\circ"
+  },
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle \\text{centre} = 2 \\angle \\text{circumference}"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "\\angle COA = 180^\\circ - 2a",
+   "note": "$OA = OC$ are radii"
+  },
+  {
+   "name": "Angles on a straight line",
+   "tex": "a + b = 180^\\circ"
+  },
+  {
+   "name": "Vertically opposite angles",
+   "tex": "\\text{are equal}"
+  }
+ ]
+}

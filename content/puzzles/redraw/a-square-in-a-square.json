@@ -1,0 +1,280 @@
+{
+ "diagram": {
+  "points": {
+   "o0": [
+    0,
+    0
+   ],
+   "q0": [
+    0.93301,
+    0.25
+   ],
+   "o1": [
+    1,
+    0
+   ],
+   "q1": [
+    0.75,
+    0.93301
+   ],
+   "o2": [
+    1,
+    1
+   ],
+   "q2": [
+    0.06699,
+    0.75
+   ],
+   "o3": [
+    0,
+    1
+   ],
+   "q3": [
+    0.25,
+    0.06699
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "q0",
+     "q1",
+     "q2",
+     "q3"
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "o0",
+     "o1",
+     "o2",
+     "o3"
+    ]
+   },
+   {
+    "line": [
+     "o0",
+     "q0"
+    ]
+   },
+   {
+    "line": [
+     "o1",
+     "q1"
+    ]
+   },
+   {
+    "line": [
+     "o2",
+     "q2"
+    ]
+   },
+   {
+    "line": [
+     "o3",
+     "q3"
+    ]
+   },
+   {
+    "angle": [
+     "o1",
+     "o0",
+     "q0"
+    ],
+    "r": 60
+   },
+   {
+    "label": "?",
+    "at": [
+     0.265,
+     0.029
+    ],
+    "pos": "c"
+   }
+  ]
+ },
+ "figures": {
+  "ASquareinaSquareAnnotated": {
+   "points": {
+    "o0": [
+     0,
+     0
+    ],
+    "q0": [
+     0.93301,
+     0.25
+    ],
+    "o1": [
+     1,
+     0
+    ],
+    "q1": [
+     0.75,
+     0.93301
+    ],
+    "o2": [
+     1,
+     1
+    ],
+    "q2": [
+     0.06699,
+     0.75
+    ],
+    "o3": [
+     0,
+     1
+    ],
+    "q3": [
+     0.25,
+     0.06699
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     0.93301,
+     0.25
+    ],
+    "D": [
+     0.86603,
+     0.5
+    ],
+    "E": [
+     0.86603,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "q0",
+      "q1",
+      "q2",
+      "q3"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "o0",
+      "o1",
+      "o2",
+      "o3"
+     ]
+    },
+    {
+     "line": [
+      "o0",
+      "q0"
+     ]
+    },
+    {
+     "line": [
+      "o1",
+      "q1"
+     ]
+    },
+    {
+     "line": [
+      "o2",
+      "q2"
+     ]
+    },
+    {
+     "line": [
+      "o3",
+      "q3"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "D",
+      "E"
+     ]
+    },
+    {
+     "angle": [
+      "B",
+      "A",
+      "C"
+     ],
+     "r": 60
+    },
+    {
+     "label": "?",
+     "at": [
+      0.265,
+      0.029
+     ],
+     "pos": "c"
+    },
+    {
+     "angle": [
+      "C",
+      "A",
+      "D"
+     ],
+     "r": 45
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "for $ACB$ ($\\tfrac12 ab$) and $ADB$ ($\\tfrac12 ch$)"
+  },
+  {
+   "name": "Area of a square",
+   "tex": "A = s^2",
+   "note": "four triangles fill half the square: $2ab = \\tfrac12 c^2$"
+  },
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "\\text{opposite} = \\tfrac12\\,\\text{hypotenuse} \\Rightarrow 30^\\circ"
+  },
+  {
+   "name": "Double angle formula",
+   "tex": "\\sin 2x = 2\\sin x \\cos x",
+   "note": "with $\\sin x = \\frac ac$, $\\cos x = \\frac bc$"
+  }
+ ]
+}

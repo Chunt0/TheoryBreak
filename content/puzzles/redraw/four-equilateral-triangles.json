@@ -1,0 +1,354 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "C": [
+    3,
+    0
+   ],
+   "D": [
+    3.5,
+    0.866
+   ],
+   "E": [
+    4,
+    1.7321
+   ],
+   "F": [
+    3,
+    1.7321
+   ],
+   "G": [
+    2,
+    1.7321
+   ],
+   "H": [
+    2.5,
+    0.866
+   ],
+   "I": [
+    1,
+    1.7321
+   ],
+   "J": [
+    -1,
+    1.7321
+   ],
+   "K": [
+    1,
+    0.866
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "J",
+     "I",
+     "A"
+    ],
+    "fill": "purple"
+   },
+   {
+    "poly": [
+     "I",
+     "B",
+     "H"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     "H",
+     "D",
+     "C"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      1.5,
+      2.5981
+     ]
+    ]
+   },
+   {
+    "line": [
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      0
+     ]
+    ]
+   },
+   {
+    "label": "20",
+    "at": [
+     0,
+     1.1547
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "?",
+    "at": [
+     1.5,
+     0.866
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "5",
+    "at": [
+     3,
+     0.5774
+    ],
+    "pos": "c"
+   }
+  ]
+ },
+ "figures": {
+  "FourEquilateralTrianglesLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     3,
+     0
+    ],
+    "D": [
+     3.5,
+     0.866
+    ],
+    "E": [
+     4,
+     1.7321
+    ],
+    "F": [
+     3,
+     1.7321
+    ],
+    "G": [
+     2,
+     1.7321
+    ],
+    "H": [
+     2.5,
+     0.866
+    ],
+    "I": [
+     1,
+     1.7321
+    ],
+    "J": [
+     -1,
+     1.7321
+    ],
+    "K": [
+     1,
+     0.866
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "J",
+      "I",
+      "A"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "I",
+      "B",
+      "H"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "H",
+      "D",
+      "C"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       1.5,
+       2.5981
+      ]
+     ]
+    },
+    {
+     "line": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "label": "20",
+     "at": [
+      0,
+      1.1547
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "?",
+     "at": [
+      1.5,
+      0.866
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "5",
+     "at": [
+      3,
+      0.5774
+     ],
+     "pos": "c"
+    },
+    {
+     "poly": [
+      "C",
+      "E",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "poly": [
+      "H",
+      "F",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "K",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "se"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "n"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "nw"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Equilateral triangles from four copies",
+   "tex": "\\text{side} \\times 2 \\Rightarrow \\text{area} \\times 4",
+   "note": "$CEG$ is $4 \\times 5 = 20$, congruent to $AIJ$"
+  },
+  {
+   "name": "Height of an equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2} a",
+   "note": "$IB$ is the height of $AIJ$"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\left(\\tfrac{\\sqrt3}{2}\\right)^2 = \\tfrac34"
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0.0,
+    0.0
+   ],
+   "B": [
+    3.23607,
+    0.0
+   ],
+   "C": [
+    3.23607,
+    2.0
+   ],
+   "D": [
+    0.0,
+    2.0
+   ],
+   "E": [
+    1.61803,
+    0.0
+   ],
+   "F": [
+    1.61803,
+    2.0
+   ],
+   "G": [
+    0.61803,
+    2.0
+   ],
+   "T": [
+    2.23607,
+    2.0
+   ],
+   "L": [
+    0.0,
+    1.0
+   ],
+   "Rr": [
+    3.23607,
+    1.0
+   ]
+  },
+  "items": [
+   {
+    "segment": "L",
+    "r": 1,
+    "from": 90,
+    "to": 270,
+    "fill": "teal"
+   },
+   {
+    "segment": "Rr",
+    "r": 1,
+    "from": 270,
+    "to": 450,
+    "fill": "teal"
+   },
+   {
+    "segment": "T",
+    "r": 1,
+    "from": 0,
+    "to": 180,
+    "fill": "teal"
+   },
+   {
+    "segment": "E",
+    "r": 1.61803,
+    "from": 0,
+    "to": 180,
+    "fill": "blue"
+   },
+   {
+    "segment": "G",
+    "r": 0.61803,
+    "from": 180,
+    "to": 360,
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "36",
+    "at": [
+     -0.5,
+     1
+    ],
+    "pos": "c"
+   },
+   {
+    "label": "36",
+    "at": [
+     3.73607,
+     1
+    ],
+    "pos": "c"
+   },
+   {
+    "label": "36",
+    "at": [
+     2.23607,
+     2.5
+    ],
+    "pos": "c"
+   }
+  ]
+ },
+ "figures": {
+  "FiveSemiCirclesAroundaRectangleLabelled": {
+   "points": {
+    "A": [
+     0.0,
+     0.0
+    ],
+    "B": [
+     3.23607,
+     0.0
+    ],
+    "C": [
+     3.23607,
+     2.0
+    ],
+    "D": [
+     0.0,
+     2.0
+    ],
+    "E": [
+     1.61803,
+     0.0
+    ],
+    "F": [
+     1.61803,
+     2.0
+    ],
+    "G": [
+     0.61803,
+     2.0
+    ],
+    "T": [
+     2.23607,
+     2.0
+    ],
+    "L": [
+     0.0,
+     1.0
+    ],
+    "Rr": [
+     3.23607,
+     1.0
+    ]
+   },
+   "items": [
+    {
+     "segment": "L",
+     "r": 1,
+     "from": 90,
+     "to": 270,
+     "fill": "teal"
+    },
+    {
+     "segment": "Rr",
+     "r": 1,
+     "from": 270,
+     "to": 450,
+     "fill": "teal"
+    },
+    {
+     "segment": "T",
+     "r": 1,
+     "from": 0,
+     "to": 180,
+     "fill": "teal"
+    },
+    {
+     "segment": "E",
+     "r": 1.61803,
+     "from": 0,
+     "to": 180,
+     "fill": "blue"
+    },
+    {
+     "segment": "G",
+     "r": 0.61803,
+     "from": 180,
+     "to": 360,
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "36",
+     "at": [
+      -0.5,
+      1
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "36",
+     "at": [
+      3.73607,
+      1
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "36",
+     "at": [
+      2.23607,
+      2.5
+     ],
+     "pos": "c"
+    },
+    {
+     "line": [
+      "G",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "F",
+      "E"
+     ]
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a semicircle",
+   "tex": "A=\\tfrac12\\pi r^2"
+  },
+  {
+   "name": "Tangent circles",
+   "tex": "d = r_1 + r_2",
+   "note": "$GE = a + b$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2",
+   "note": "in triangle $EFG$"
+  },
+  {
+   "name": "Sum of squares",
+   "tex": "(a+b)^2+(a-b)^2 = 2a^2+2b^2"
+  }
+ ]
+}

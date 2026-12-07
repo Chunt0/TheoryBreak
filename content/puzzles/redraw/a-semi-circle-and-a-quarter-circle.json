@@ -1,0 +1,41 @@
+{
+  "diagram": {
+    "points": { "O": [0, 0], "B": [0, 2], "D": [-2, 0], "A": [0.88295, 1.46947], "C": [-1.83677, 0.79137] },
+    "items": [
+      { "sector": "O", "r": 2, "from": 90, "to": 180, "fill": "orange" },
+      { "segment": [0, 1], "r": 1, "from": -90, "to": 90, "fill": "yellow" },
+      { "line": ["D", "C", "A", "B", "C"] },
+      { "line": ["A", "O"] },
+      { "angle": ["A", "B", "C"], "fill": "blue" },
+      { "angle": ["A", "C", "D"], "fill": "blue" },
+      { "angle": ["O", "A", "C"], "fill": "orange", "r": 22 },
+      { "label": "?", "at": [0.52, 1.2], "colour": "orange" }
+    ]
+  },
+  "figures": {
+    "ASemiCircleandaQuarterCircleLabelled": {
+      "points": { "O": [0, 0], "B": [0, 2], "D": [-2, 0], "A": [0.88295, 1.46947], "C": [-1.83677, 0.79137] },
+      "items": [
+        { "sector": "O", "r": 2, "from": 90, "to": 180, "fill": "orange" },
+        { "segment": [0, 1], "r": 1, "from": -90, "to": 90, "fill": "yellow" },
+        { "line": ["D", "C", "A", "B", "C"] },
+        { "line": ["A", "O"] },
+        { "line": ["C", "O"], "stroke": "dash" },
+        { "angle": ["A", "B", "C"], "fill": "blue" },
+        { "angle": ["A", "C", "D"], "fill": "blue" },
+        { "angle": ["O", "A", "C"], "fill": "orange", "r": 22 },
+      { "label": "?", "at": [0.52, 1.2], "colour": "orange" },
+        { "label": "A", "at": "A", "pos": "e" },
+        { "label": "B", "at": "B", "pos": "n" },
+        { "label": "C", "at": "C", "pos": "w" },
+        { "label": "D", "at": "D", "pos": "sw" },
+        { "label": "O", "at": "O", "pos": "s" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Angle at the centre", "tex": "\\angle \\text{centre} = 2 \\times \\angle \\text{circumference}", "note": "reflex $B\\hat{O}D = 270^\\circ$ gives $B\\hat{C}D = 135^\\circ$" },
+    { "name": "Angles in a triangle", "tex": "a + b + c = 180^\\circ", "note": "in triangle $ABC$" },
+    { "name": "Angle in a semicircle", "tex": "\\angle OAB = 90^\\circ", "note": "$OB$ is the diameter" }
+  ]
+}

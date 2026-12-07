@@ -1,0 +1,227 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    1.8,
+    2.4
+   ],
+   "B": [
+    1.2,
+    1.6
+   ],
+   "C": [
+    0,
+    0
+   ],
+   "D": [
+    2,
+    0
+   ],
+   "E": [
+    5,
+    0
+   ],
+   "F": [
+    2.6,
+    1.8
+   ],
+   "O": [
+    2,
+    1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "O",
+     "B",
+     "A",
+     "F"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     [
+      1.35,
+      0
+     ],
+     [
+      2.35,
+      0
+     ],
+     [
+      2.35,
+      1
+     ],
+     [
+      1.35,
+      1
+     ]
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "C",
+     "E",
+     "A"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "TwoSquaresinaTriangleLabelled": {
+   "points": {
+    "A": [
+     1.8,
+     2.4
+    ],
+    "B": [
+     1.2,
+     1.6
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     2,
+     0
+    ],
+    "E": [
+     5,
+     0
+    ],
+    "F": [
+     2.6,
+     1.8
+    ],
+    "O": [
+     2,
+     1
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "O",
+      "B",
+      "A",
+      "F"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      [
+       1.35,
+       0
+      ],
+      [
+       2.35,
+       0
+      ],
+      [
+       2.35,
+       1
+      ],
+      [
+       1.35,
+       1
+      ]
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "C",
+      "E",
+      "A"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "nw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "sw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  },
+  {
+   "name": "Area from the inradius",
+   "tex": "A = \\tfrac12 \\, r \\times \\text{perimeter}",
+   "note": "split at $O$ into three triangles of height $x$"
+  },
+  {
+   "name": "Perimeter of a square",
+   "tex": "P = 4s",
+   "note": "so the triangle's perimeter is $12x$"
+  }
+ ]
+}

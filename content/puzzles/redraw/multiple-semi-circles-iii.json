@@ -1,0 +1,305 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    6,
+    0
+   ],
+   "C": [
+    2,
+    2.82843
+   ],
+   "D": [
+    0,
+    4.24264
+   ],
+   "O": [
+    3,
+    0
+   ],
+   "M": [
+    3,
+    2.12132
+   ],
+   "N": [
+    4,
+    1.41421
+   ],
+   "K": [
+    1,
+    3.53553
+   ]
+  },
+  "items": [
+   {
+    "path": [
+     [
+      "M",
+      "D"
+     ],
+     [
+      "A",
+      "M",
+      "B"
+     ],
+     [
+      "A",
+      "N",
+      "C"
+     ],
+     [
+      "A",
+      "K",
+      "D",
+      "cw"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "fill": "blue"
+   },
+   {
+    "arc": "O",
+    "r": 3,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "line": [
+     "A",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "D",
+     "B"
+    ]
+   },
+   {
+    "label": "6",
+    "at": [
+     3,
+     0
+    ],
+    "pos": "s",
+    "colour": "red"
+   }
+  ]
+ },
+ "figures": {
+  "MultipleSemiCirclesIIILabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     6,
+     0
+    ],
+    "C": [
+     2,
+     2.82843
+    ],
+    "D": [
+     0,
+     4.24264
+    ],
+    "O": [
+     3,
+     0
+    ],
+    "M": [
+     3,
+     2.12132
+    ],
+    "N": [
+     4,
+     1.41421
+    ],
+    "K": [
+     1,
+     3.53553
+    ]
+   },
+   "items": [
+    {
+     "path": [
+      [
+       "M",
+       "D"
+      ],
+      [
+       "A",
+       "M",
+       "B"
+      ],
+      [
+       "A",
+       "N",
+       "C"
+      ],
+      [
+       "A",
+       "K",
+       "D",
+       "cw"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "blue"
+    },
+    {
+     "arc": "O",
+     "r": 3,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ]
+    },
+    {
+     "label": "6",
+     "at": [
+      3,
+      0
+     ],
+     "pos": "s",
+     "colour": "red"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "a",
+     "at": [
+      4,
+      1.41421
+     ],
+     "pos": "sw",
+     "colour": "red"
+    },
+    {
+     "label": "b",
+     "at": [
+      1,
+      3.53553
+     ],
+     "pos": "ne",
+     "colour": "red"
+    }
+   ]
+  },
+  "MultipleSemiCirclesIIISpecial": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "L": [
+     -3,
+     0
+    ],
+    "R": [
+     3,
+     0
+    ]
+   },
+   "items": [
+    {
+     "circle": "O",
+     "r": 3,
+     "fill": "blue"
+    },
+    {
+     "line": [
+      "L",
+      "R"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "6",
+     "at": "O",
+     "pos": "s",
+     "colour": "red"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac18 \\pi d^2",
+   "note": "for diameters $a+b$, $a$ and $b$"
+  },
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle ACB = 90^\\circ",
+   "note": "also $\\angle DAB$ in the big semicircle"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{AB}{BC} = \\frac{DB}{BA}",
+   "note": "$ABC$ and $DBA$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "alternative to similar triangles"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2",
+   "note": "special case: slide $C$ to $A$"
+  }
+ ]
+}

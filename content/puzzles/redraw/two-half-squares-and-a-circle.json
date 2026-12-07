@@ -1,0 +1,371 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -0.85,
+    -0.52678
+   ],
+   "B": [
+    0.85,
+    -0.52678
+   ],
+   "C": [
+    0.85,
+    1.17322
+   ],
+   "D": [
+    0.52678,
+    0.85
+   ],
+   "E": [
+    -0.52678,
+    0.85
+   ],
+   "F": [
+    -0.52678,
+    -0.20357
+   ],
+   "O": [
+    0,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "C"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "E",
+     "D",
+     "F"
+    ],
+    "fill": "red"
+   },
+   {
+    "circle": "O",
+    "r": 1
+   }
+  ]
+ },
+ "figures": {
+  "TwoHalfSquaresandaCircleLabelled": {
+   "points": {
+    "A": [
+     -0.85,
+     -0.52678
+    ],
+    "B": [
+     0.85,
+     -0.52678
+    ],
+    "C": [
+     0.85,
+     1.17322
+    ],
+    "D": [
+     0.52678,
+     0.85
+    ],
+    "E": [
+     -0.52678,
+     0.85
+    ],
+    "F": [
+     -0.52678,
+     -0.20357
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "I": [
+     0,
+     0.85
+    ],
+    "H": [
+     0,
+     -0.52678
+    ],
+    "G": [
+     -0.52678,
+     -0.52678
+    ],
+    "K": [
+     0.85,
+     0.85
+    ],
+    "J": [
+     0.85,
+     0.52678
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "E",
+      "D",
+      "F"
+     ],
+     "fill": "red"
+    },
+    {
+     "circle": "O",
+     "r": 1
+    },
+    {
+     "line": [
+      "I",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "J"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "J"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "K"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "dot": "O"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "s"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "s"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "n"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "e"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "e"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "e"
+    }
+   ]
+  },
+  "TwoHalfSquaresandaCircleEqual": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -0.70711,
+     -0.70711
+    ],
+    "B": [
+     0.70711,
+     -0.70711
+    ],
+    "C": [
+     0.70711,
+     0.70711
+    ],
+    "E": [
+     -0.70711,
+     0.70711
+    ]
+   },
+   "items": [
+    {
+     "circle": "O",
+     "r": 1
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    }
+   ]
+  },
+  "TwoHalfSquaresandaCircleVanish": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     2
+    ],
+    "D": [
+     0,
+     1
+    ]
+   },
+   "items": [
+    {
+     "circle": "O",
+     "r": 1
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Perpendicular bisector of a chord",
+   "tex": "\\text{it passes through the centre}",
+   "note": "so $ED$ sits symmetrically over $AB$"
+  },
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle ABJ = 90^\\circ \\Rightarrow AJ \\text{ is a diameter}"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $ABJ$ with hypotenuse $2$"
+  },
+  {
+   "name": "Area of a half-square",
+   "tex": "A = \\tfrac12 s^2"
+  }
+ ]
+}

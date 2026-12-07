@@ -1,0 +1,200 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -1,
+    0
+   ],
+   "B": [
+    0.73205,
+    0
+   ],
+   "C": [
+    -1,
+    1
+   ],
+   "D": [
+    1.7321,
+    0
+   ],
+   "E": [
+    -0.29289,
+    1.7071
+   ],
+   "F": [
+    -1.7071,
+    0.29289
+   ],
+   "L": [
+    -1.7321,
+    0
+   ]
+  },
+  "items": [
+   {
+    "segment": "O",
+    "r": 1.7321,
+    "from": 0,
+    "to": 180,
+    "stroke": "thin"
+   },
+   {
+    "segment": "C",
+    "r": 1,
+    "from": 225,
+    "to": 405,
+    "fill": "purple"
+   },
+   {
+    "segment": "B",
+    "r": 1,
+    "from": 0,
+    "to": 180,
+    "fill": "purple"
+   }
+  ]
+ },
+ "figures": {
+  "TwoSemiCirclesInsideaSemiCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     0.73205,
+     0
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     1.7321,
+     0
+    ],
+    "E": [
+     -0.29289,
+     1.7071
+    ],
+    "F": [
+     -1.7071,
+     0.29289
+    ],
+    "L": [
+     -1.7321,
+     0
+    ]
+   },
+   "items": [
+    {
+     "segment": "O",
+     "r": 1.7321,
+     "from": 0,
+     "to": 180,
+     "stroke": "thin"
+    },
+    {
+     "segment": "C",
+     "r": 1,
+     "from": 225,
+     "to": 405,
+     "fill": "purple"
+    },
+    {
+     "segment": "B",
+     "r": 1,
+     "from": 0,
+     "to": 180,
+     "fill": "purple"
+    },
+    {
+     "line": [
+      "A",
+      "C",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "OT \\perp \\text{tangent}",
+   "note": "$\\angle BAC = 90^\\circ$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in $CAB$, $CAO$ and $ECO$"
+  },
+  {
+   "name": "Perpendicular bisector of a chord",
+   "tex": "\\text{centre to chord midpoint} \\perp \\text{chord}",
+   "note": "$CO \\perp EF$"
+  },
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac12 \\pi r^2"
+  }
+ ]
+}

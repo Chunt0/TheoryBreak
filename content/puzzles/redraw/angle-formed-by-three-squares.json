@@ -1,0 +1,43 @@
+{
+  "diagram": {
+    "points": {"A": [0, 0], "C": [1.7321, 1.0], "G": [1.2321, 1.866], "P4": [-0.5, 0.86603], "M1": [0.86603, 0.5], "M2": [0.36603, 1.366], "B": [1.7321, 0], "D": [2.7321, 0], "I": [2.7321, 1.0], "H": [1.9282, 1.0], "E": [1.2321, 0], "F": [1.2321, 1.0], "g0": [-0.9, 0], "g1": [2.9821, 0]},
+    "items": [
+      {"line": ["g0", "g1"]},
+      {"poly": ["A", "C", "G", "P4"], "fill": "green"},
+      {"line": ["M1", "M2"]},
+      {"poly": ["B", "D", "I", "C"], "fill": "green"},
+      {"line": ["G", "D"]},
+      {"angle": ["G", "H", "I"], "label": "?", "r": 16}
+    ]
+  },
+  "figures": {
+    "AngleFormedbyThreeSquaresLabelled": {
+      "points": {"A": [0, 0], "C": [1.7321, 1.0], "G": [1.2321, 1.866], "P4": [-0.5, 0.86603], "M1": [0.86603, 0.5], "M2": [0.36603, 1.366], "B": [1.7321, 0], "D": [2.7321, 0], "I": [2.7321, 1.0], "H": [1.9282, 1.0], "E": [1.2321, 0], "F": [1.2321, 1.0], "g0": [-0.9, 0], "g1": [2.9821, 0]},
+      "items": [
+        {"line": ["g0", "g1"]},
+        {"poly": ["A", "C", "G", "P4"], "fill": "green"},
+        {"line": ["M1", "M2"]},
+        {"poly": ["B", "D", "I", "C"], "fill": "green"},
+        {"line": ["G", "E"], "stroke": "dash"},
+        {"line": ["F", "C"], "stroke": "dash"},
+        {"line": ["G", "D"]},
+        {"angle": ["G", "H", "I"], "label": "?", "r": 16},
+        {"label": "G", "at": "G", "pos": "n"},
+        {"label": "F", "at": "F", "pos": "w"},
+        {"label": "C", "at": "C", "pos": "nw"},
+        {"label": "H", "at": "H", "pos": "sw"},
+        {"label": "I", "at": "I", "pos": "ne"},
+        {"label": "A", "at": "A", "pos": "s"},
+        {"label": "E", "at": "E", "pos": "s"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "D", "at": "D", "pos": "s"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "30°-60°-90° triangle", "tex": "\\text{sides } 1 : \\sqrt3 : 2", "note": "$AC = 2BC$, so $ABC$ and $GFC$ are half equilateral triangles"},
+    {"name": "Tangent ratio", "tex": "\\tan\\theta = \\dfrac{\\text{opp}}{\\text{adj}}", "note": "in triangle $GED$"},
+    {"name": "Angles on a straight line", "tex": "a + b = 180^\\circ"},
+    {"name": "Corresponding angles", "tex": "\\angle IHG = 180^\\circ - \\angle GDE", "note": "$HI \\parallel DE$"}
+  ]
+}

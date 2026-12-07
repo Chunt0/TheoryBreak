@@ -1,0 +1,422 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -0.5,
+    0.86603
+   ],
+   "F": [
+    0.5,
+    0.86603
+   ],
+   "E": [
+    1,
+    0
+   ],
+   "D": [
+    0.5,
+    -0.86603
+   ],
+   "C": [
+    -0.5,
+    -0.86603
+   ],
+   "B": [
+    -1,
+    0
+   ],
+   "O": [
+    0,
+    0
+   ],
+   "G": [
+    -0.6,
+    0
+   ],
+   "H": [
+    0.2,
+    0.34641
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "B",
+     "E",
+     "F",
+     "A"
+    ],
+    "fill": "green",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "fill": "teal",
+    "stroke": "none"
+   },
+   {
+    "line": [
+     "B",
+     "E"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "G",
+     "H"
+    ],
+    "fill": "purple"
+   },
+   {
+    "line": [
+     "H",
+     "F"
+    ],
+    "stroke": "thin"
+   },
+   {
+    "angle": [
+     "H",
+     "F",
+     "E"
+    ],
+    "label": "?",
+    "r": 24
+   }
+  ]
+ },
+ "figures": {
+  "ATriangleInsideAHexagonAnnotated": {
+   "points": {
+    "A": [
+     -0.5,
+     0.86603
+    ],
+    "F": [
+     0.5,
+     0.86603
+    ],
+    "E": [
+     1,
+     0
+    ],
+    "D": [
+     0.5,
+     -0.86603
+    ],
+    "C": [
+     -0.5,
+     -0.86603
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "G": [
+     -0.6,
+     0
+    ],
+    "H": [
+     0.2,
+     0.34641
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "B",
+      "E",
+      "F",
+      "A"
+     ],
+     "fill": "green",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "line": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "G",
+      "H"
+     ],
+     "fill": "purple"
+    },
+    {
+     "line": [
+      "A",
+      "O"
+     ]
+    },
+    {
+     "line": [
+      "C",
+      "F"
+     ]
+    },
+    {
+     "angle": [
+      "H",
+      "F",
+      "E"
+     ],
+     "label": "?",
+     "r": 24
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "w"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "e"
+    }
+   ]
+  },
+  "ATriangleInsideAHexagonInvariance": {
+   "points": {
+    "A": [
+     -0.5,
+     0.86603
+    ],
+    "F": [
+     0.5,
+     0.86603
+    ],
+    "E": [
+     1,
+     0
+    ],
+    "D": [
+     0.5,
+     -0.86603
+    ],
+    "C": [
+     -0.5,
+     -0.86603
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "G": [
+     -0.6,
+     0
+    ],
+    "H": [
+     0.2,
+     0.34641
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "O",
+      "F"
+     ],
+     "fill": "green",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "F",
+      "O",
+      "E"
+     ],
+     "fill": "green",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "O"
+     ],
+     "fill": "purple",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "O",
+      "F"
+     ]
+    },
+    {
+     "label": "G = B",
+     "at": [
+      -1.2,
+      0
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "O = H",
+     "at": [
+      0,
+      -0.12
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Interior angle of a regular hexagon",
+   "tex": "120^\\circ",
+   "note": "a regular hexagon is six equilateral triangles about its centre $O$"
+  },
+  {
+   "name": "Angles in an equilateral triangle",
+   "tex": "60^\\circ"
+  },
+  {
+   "name": "Congruent triangles (SAS)",
+   "tex": "\\text{two sides and the included angle equal}",
+   "note": "$AGO$ and $AHF$"
+  },
+  {
+   "name": "Rotation",
+   "tex": "\\text{a }60^\\circ\\text{ turn about }A\\text{ maps }G\\mapsto H,\\ B\\mapsto O",
+   "note": "lines map to lines, so $H$ lies on $OF$"
+  }
+ ]
+}

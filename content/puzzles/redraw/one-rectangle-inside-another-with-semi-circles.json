@@ -1,0 +1,303 @@
+{
+ "diagram": {
+  "points": {
+   "B": [
+    0,
+    0
+   ],
+   "A": [
+    0,
+    5
+   ],
+   "C": [
+    4,
+    0
+   ],
+   "D": [
+    10,
+    0
+   ],
+   "E": [
+    10,
+    8
+   ],
+   "F": [
+    4,
+    8
+   ],
+   "G": [
+    4,
+    5
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      4,
+      2
+     ],
+     [
+      16,
+      2
+     ],
+     [
+      16,
+      8
+     ],
+     [
+      4,
+      8
+     ]
+    ],
+    "fill": "yellow"
+   },
+   {
+    "arc": [
+     0,
+     5
+    ],
+    "r": 5,
+    "from": -90,
+    "to": 90
+   },
+   {
+    "arc": [
+     20,
+     5
+    ],
+    "r": 5,
+    "from": 90,
+    "to": 270
+   },
+   {
+    "arc": [
+     10,
+     0
+    ],
+    "r": 10,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "arc": [
+     10,
+     10
+    ],
+    "r": 10,
+    "from": 180,
+    "to": 360
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      20,
+      0
+     ],
+     [
+      20,
+      10
+     ],
+     [
+      0,
+      10
+     ]
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "OneRectangleInAnotherWithSemiCirclesLabelled": {
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     5
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     10,
+     0
+    ],
+    "E": [
+     10,
+     8
+    ],
+    "F": [
+     4,
+     8
+    ],
+    "G": [
+     4,
+     5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       4,
+       2
+      ],
+      [
+       16,
+       2
+      ],
+      [
+       16,
+       8
+      ],
+      [
+       4,
+       8
+      ]
+     ],
+     "fill": "yellow"
+    },
+    {
+     "arc": [
+      0,
+      5
+     ],
+     "r": 5,
+     "from": -90,
+     "to": 90
+    },
+    {
+     "arc": [
+      20,
+      5
+     ],
+     "r": 5,
+     "from": 90,
+     "to": 270
+    },
+    {
+     "arc": [
+      10,
+      0
+     ],
+     "r": 10,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "arc": [
+      10,
+      10
+     ],
+     "r": 10,
+     "from": 180,
+     "to": 360
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       0
+      ],
+      [
+       20,
+       10
+      ],
+      [
+       0,
+       10
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "F",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "F",
+      "D",
+      "A",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "sw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangles $AGF$ and $FCD$"
+  },
+  {
+   "name": "Simultaneous equations",
+   "tex": "x^2+y^2 = 2yr = 4rx \\Rightarrow y = 2x"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = w \\times h"
+  }
+ ]
+}

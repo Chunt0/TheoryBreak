@@ -1,0 +1,340 @@
+{
+ "diagram": {
+  "points": {
+   "P": [
+    0,
+    0
+   ],
+   "A": [
+    1.7,
+    1.7
+   ],
+   "B": [
+    -2.34,
+    -2.34
+   ],
+   "C": [
+    -1.5129,
+    1.5129
+   ],
+   "D": [
+    2.62939,
+    -2.62939
+   ],
+   "Y": [
+    0,
+    1.7
+   ],
+   "Bl": [
+    -1.5129,
+    0
+   ],
+   "Pu": [
+    0,
+    -2.34
+   ],
+   "Rd": [
+    2.62939,
+    0
+   ],
+   "O": [
+    0.23824,
+    -0.87824
+   ]
+  },
+  "items": [
+   {
+    "sector": "Y",
+    "r": 1.7,
+    "from": -90,
+    "to": 0,
+    "fill": "yellow"
+   },
+   {
+    "sector": "Bl",
+    "r": 1.5129,
+    "from": 0,
+    "to": 90,
+    "fill": "blue"
+   },
+   {
+    "sector": "Pu",
+    "r": 2.34,
+    "from": 90,
+    "to": 180,
+    "fill": "purple"
+   },
+   {
+    "sector": "Rd",
+    "r": 2.62939,
+    "from": 180,
+    "to": 270,
+    "fill": "red"
+   },
+   {
+    "circle": "O",
+    "r": 2.96379
+   }
+  ]
+ },
+ "figures": {
+  "FourQuarterCirclesinaCircleLabelled": {
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "A": [
+     1.7,
+     1.7
+    ],
+    "B": [
+     -2.34,
+     -2.34
+    ],
+    "C": [
+     -1.5129,
+     1.5129
+    ],
+    "D": [
+     2.62939,
+     -2.62939
+    ],
+    "Y": [
+     0,
+     1.7
+    ],
+    "Bl": [
+     -1.5129,
+     0
+    ],
+    "Pu": [
+     0,
+     -2.34
+    ],
+    "Rd": [
+     2.62939,
+     0
+    ],
+    "O": [
+     0.23824,
+     -0.87824
+    ],
+    "M": [
+     -0.32,
+     -0.32
+    ],
+    "N": [
+     0.55824,
+     -0.55824
+    ]
+   },
+   "items": [
+    {
+     "sector": "Y",
+     "r": 1.7,
+     "from": -90,
+     "to": 0,
+     "fill": "yellow"
+    },
+    {
+     "sector": "Bl",
+     "r": 1.5129,
+     "from": 0,
+     "to": 90,
+     "fill": "blue"
+    },
+    {
+     "sector": "Pu",
+     "r": 2.34,
+     "from": 90,
+     "to": 180,
+     "fill": "purple"
+    },
+    {
+     "sector": "Rd",
+     "r": 2.62939,
+     "from": 180,
+     "to": 270,
+     "fill": "red"
+    },
+    {
+     "circle": "O",
+     "r": 2.96379
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "C",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "B",
+      "O",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "M"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "N"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "P",
+      "M",
+      "O"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "P",
+      "N",
+      "O"
+     ],
+     "right": true
+    },
+    {
+     "dot": "P"
+    },
+    {
+     "dot": "O"
+    },
+    {
+     "dot": "M"
+    },
+    {
+     "dot": "N"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "ne"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "sw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "P",
+     "at": "P",
+     "pos": "e"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "M",
+     "at": "M",
+     "pos": "w"
+    },
+    {
+     "label": "N",
+     "at": "N",
+     "pos": "e"
+    },
+    {
+     "label": "a",
+     "at": [
+      0.85,
+      0.85
+     ],
+     "pos": "nw"
+    },
+    {
+     "label": "b",
+     "at": [
+      -1.17,
+      -1.17
+     ],
+     "pos": "se"
+    },
+    {
+     "label": "c",
+     "at": [
+      -0.75645,
+      0.75645
+     ],
+     "pos": "sw"
+    },
+    {
+     "label": "d",
+     "at": [
+      1.31469,
+      -1.31469
+     ],
+     "pos": "ne"
+    },
+    {
+     "label": "r",
+     "at": [
+      -1.05088,
+      -1.60912
+     ],
+     "pos": "s"
+    },
+    {
+     "label": "r",
+     "at": [
+      1.43382,
+      -1.75382
+     ],
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2",
+   "note": "in triangles $OND$ and $OMB$"
+  },
+  {
+   "name": "Perpendicular bisector of a chord",
+   "tex": "OM \\perp AB \\text{ when } M \\text{ is the midpoint}"
+  },
+  {
+   "name": "Intersecting chords theorem",
+   "tex": "PA \\cdot PB = PC \\cdot PD"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A=\\pi r^2",
+   "note": "a quarter circle with chord $a$ has radius $a/\\sqrt2$"
+  }
+ ]
+}

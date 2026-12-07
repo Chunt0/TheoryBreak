@@ -1,0 +1,233 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "C": [
+    2,
+    0
+   ],
+   "D": [
+    2,
+    1
+   ],
+   "E": [
+    0.8,
+    0.4
+   ],
+   "F": [
+    0,
+    2
+   ],
+   "G": [
+    0.8,
+    0
+   ],
+   "Tr": [
+    2,
+    2
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "E",
+     "F"
+    ],
+    "fill": "orange",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "E",
+     "B",
+     "C",
+     "D"
+    ],
+    "fill": "orange",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "Tr",
+     "F"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "F",
+     "B"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "A",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "dot": "B"
+   },
+   {
+    "dot": "D"
+   }
+  ]
+ },
+ "figures": {
+  "SquarewithMidpointsLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "D": [
+     2,
+     1
+    ],
+    "E": [
+     0.8,
+     0.4
+    ],
+    "F": [
+     0,
+     2
+    ],
+    "G": [
+     0.8,
+     0
+    ],
+    "Tr": [
+     2,
+     2
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "E",
+      "F"
+     ],
+     "fill": "orange",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "E",
+      "B",
+      "C",
+      "D"
+     ],
+     "fill": "orange",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "Tr",
+      "F"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "F",
+      "B"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "dot": "B"
+    },
+    {
+     "dot": "D"
+    },
+    {
+     "line": [
+      "E",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{a}{a'} = \\frac{b}{b'}",
+   "note": "$AEG \\sim ADC$ and $GBE \\sim ABF$"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  },
+  {
+   "name": "Overlapping regions",
+   "tex": "\\text{shaded} = \\triangle ADC + \\triangle ABF - 2\\,\\triangle AEB"
+  }
+ ]
+}

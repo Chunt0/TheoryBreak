@@ -1,0 +1,39 @@
+{
+  "diagram": {
+    "points": { "D": [0, 0], "A": [-3, -3], "B": [0, -4.24264], "C": [3, 3], "E": [-4.24264, 6], "F": [-7.24264, -1.24264] },
+    "items": [
+      { "poly": [[-3, -3], [0, -3], [0, 0], [-3, 0]], "fill": "yellow" },
+      { "poly": [[0, 0], [3, 0], [3, 3], [0, 3]], "fill": "yellow" },
+      { "poly": [[0, -4.24264], [4.24264, -4.24264], [4.24264, 0], [0, 0]], "fill": "blue" },
+      { "poly": ["B", "C", "E", "F"] },
+      { "label": "9", "at": [-1.5, -1.5], "pos": "c", "size": "l" },
+      { "label": "9", "at": [1.5, 1.5], "pos": "c", "size": "l" },
+      { "label": "?", "at": [2.9, -2.4], "pos": "c", "size": "l" }
+    ]
+  },
+  "figures": {
+    "FourSquaresXLabelled": {
+      "points": { "D": [0, 0], "A": [-3, -3], "B": [0, -4.24264], "C": [3, 3], "E": [-4.24264, 6], "F": [-7.24264, -1.24264] },
+      "items": [
+        { "poly": [[-3, -3], [0, -3], [0, 0], [-3, 0]], "fill": "yellow" },
+        { "poly": [[0, 0], [3, 0], [3, 3], [0, 3]], "fill": "yellow" },
+        { "poly": [[0, -4.24264], [4.24264, -4.24264], [4.24264, 0], [0, 0]], "fill": "blue" },
+        { "poly": ["B", "C", "E", "F"] },
+        { "line": ["A", "C"], "stroke": "bold" },
+        { "angle": ["C", "B", "A"], "right": true },
+        { "label": "9", "at": [-1.8, -1.2], "pos": "c", "size": "l" },
+        { "label": "9", "at": [1.2, 1.8], "pos": "c", "size": "l" },
+        { "label": "?", "at": [2.9, -2.4], "pos": "c", "size": "l" },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "s" },
+        { "label": "C", "at": "C", "pos": "ne" },
+        { "label": "D", "at": "D", "pos": "nw" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Midpoint of the hypotenuse", "tex": "BD = AD = CD", "note": "$D$ is the midpoint of hypotenuse $AC$ of right triangle $ABC$" },
+    { "name": "Diagonal of a square", "tex": "d = s\\sqrt{2}", "note": "$AD$ is a yellow square's diagonal" },
+    { "name": "Area of a square", "tex": "A = s^2" }
+  ]
+}

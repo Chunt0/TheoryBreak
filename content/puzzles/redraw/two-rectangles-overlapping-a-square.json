@@ -1,0 +1,309 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -12,
+    0
+   ],
+   "B": [
+    0,
+    0
+   ],
+   "C": [
+    20,
+    0
+   ],
+   "D": [
+    20,
+    8.94427
+   ],
+   "E": [
+    20,
+    24
+   ],
+   "F": [
+    20,
+    28.94427
+   ],
+   "G": [
+    11.05573,
+    28.94427
+   ],
+   "H": [
+    0,
+    24
+   ],
+   "I": [
+    0,
+    20
+   ],
+   "J": [
+    -8.94427,
+    20
+   ],
+   "K": [
+    -12,
+    20
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "I",
+     "K"
+    ],
+    "fill": "red",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "B",
+     "C",
+     "E",
+     "H"
+    ],
+    "fill": "green",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "B",
+     "D",
+     "G",
+     "J"
+    ],
+    "fill": "yellow",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "I",
+     "K"
+    ]
+   },
+   {
+    "poly": [
+     "B",
+     "C",
+     "E",
+     "H"
+    ]
+   },
+   {
+    "dim": [
+     "A",
+     "B"
+    ],
+    "text": "12",
+    "side": "right"
+   },
+   {
+    "dim": [
+     "C",
+     "E"
+    ],
+    "text": "?",
+    "side": "right",
+    "offset": 34
+   }
+  ]
+ },
+ "figures": {
+  "TwoRectanglesOverlappingaSquareLabelled": {
+   "points": {
+    "A": [
+     -12,
+     0
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     20,
+     0
+    ],
+    "D": [
+     20,
+     8.94427
+    ],
+    "E": [
+     20,
+     24
+    ],
+    "F": [
+     20,
+     28.94427
+    ],
+    "G": [
+     11.05573,
+     28.94427
+    ],
+    "H": [
+     0,
+     24
+    ],
+    "I": [
+     0,
+     20
+    ],
+    "J": [
+     -8.94427,
+     20
+    ],
+    "K": [
+     -12,
+     20
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "I",
+      "K"
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "B",
+      "C",
+      "E",
+      "H"
+     ],
+     "fill": "green",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "B",
+      "D",
+      "G",
+      "J"
+     ],
+     "fill": "yellow",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "I",
+      "K"
+     ]
+    },
+    {
+     "poly": [
+      "B",
+      "C",
+      "E",
+      "H"
+     ]
+    },
+    {
+     "dim": [
+      "A",
+      "B"
+     ],
+     "text": "12",
+     "side": "right"
+    },
+    {
+     "dim": [
+      "C",
+      "E"
+     ],
+     "text": "?",
+     "side": "right",
+     "offset": 34
+    },
+    {
+     "line": [
+      "G",
+      "F",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "n"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "ne"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "n"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = \\text{width} \\times \\text{height}"
+  },
+  {
+   "name": "Congruent triangles",
+   "tex": "\\triangle JHB \\cong \\triangle GFD,\\ \\triangle HFE \\cong \\triangle BDC",
+   "note": "so the green rectangle and the square have equal area"
+  },
+  {
+   "name": "Shear",
+   "tex": "\\text{area is unchanged by a shear}",
+   "note": "another way to see the same equality"
+  }
+ ]
+}

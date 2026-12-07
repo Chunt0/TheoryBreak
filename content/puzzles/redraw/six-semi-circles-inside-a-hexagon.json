@@ -1,0 +1,296 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 2.3094
+   },
+   {
+    "poly": [
+     [
+      2.3094,
+      0
+     ],
+     [
+      1.1547,
+      2.0
+     ],
+     [
+      -1.1547,
+      2.0
+     ],
+     [
+      -2.3094,
+      0
+     ],
+     [
+      -1.1547,
+      -2.0
+     ],
+     [
+      1.1547,
+      -2.0
+     ]
+    ]
+   },
+   {
+    "segment": [
+     1.7321,
+     1.0
+    ],
+    "r": 1,
+    "from": 120,
+    "to": 300,
+    "fill": "orange"
+   },
+   {
+    "segment": [
+     0,
+     2.0
+    ],
+    "r": 1,
+    "from": 180,
+    "to": 360,
+    "fill": "orange"
+   },
+   {
+    "segment": [
+     -1.7321,
+     1.0
+    ],
+    "r": 1,
+    "from": 240,
+    "to": 420,
+    "fill": "orange"
+   },
+   {
+    "segment": [
+     -1.7321,
+     -1.0
+    ],
+    "r": 1,
+    "from": 300,
+    "to": 480,
+    "fill": "orange"
+   },
+   {
+    "segment": [
+     0,
+     -2.0
+    ],
+    "r": 1,
+    "from": 360,
+    "to": 540,
+    "fill": "orange"
+   },
+   {
+    "segment": [
+     1.7321,
+     -1.0
+    ],
+    "r": 1,
+    "from": 420,
+    "to": 600,
+    "fill": "orange"
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1,
+    "fill": "orange"
+   }
+  ]
+ },
+ "figures": {
+  "SixSemiCirclesInsideaHexagonLabelled": {
+   "points": {
+    "A": [
+     -1.1547,
+     -2.0
+    ],
+    "B": [
+     1.1547,
+     2.0
+    ],
+    "C": [
+     0,
+     -2
+    ],
+    "D": [
+     0,
+     2
+    ],
+    "O": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 2.3094
+    },
+    {
+     "poly": [
+      [
+       2.3094,
+       0
+      ],
+      [
+       1.1547,
+       2.0
+      ],
+      [
+       -1.1547,
+       2.0
+      ],
+      [
+       -2.3094,
+       0
+      ],
+      [
+       -1.1547,
+       -2.0
+      ],
+      [
+       1.1547,
+       -2.0
+      ]
+     ]
+    },
+    {
+     "segment": [
+      1.7321,
+      1.0
+     ],
+     "r": 1,
+     "from": 120,
+     "to": 300,
+     "fill": "orange"
+    },
+    {
+     "segment": [
+      0,
+      2.0
+     ],
+     "r": 1,
+     "from": 180,
+     "to": 360,
+     "fill": "orange"
+    },
+    {
+     "segment": [
+      -1.7321,
+      1.0
+     ],
+     "r": 1,
+     "from": 240,
+     "to": 420,
+     "fill": "orange"
+    },
+    {
+     "segment": [
+      -1.7321,
+      -1.0
+     ],
+     "r": 1,
+     "from": 300,
+     "to": 480,
+     "fill": "orange"
+    },
+    {
+     "segment": [
+      0,
+      -2.0
+     ],
+     "r": 1,
+     "from": 360,
+     "to": 540,
+     "fill": "orange"
+    },
+    {
+     "segment": [
+      1.7321,
+      -1.0
+     ],
+     "r": 1,
+     "from": 420,
+     "to": 600,
+     "fill": "orange"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1,
+     "fill": "orange"
+    },
+    {
+     "line": [
+      "C",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Regular hexagon",
+   "tex": "\\text{width across flats} = \\tfrac{\\sqrt3}{2} \\times \\text{width across corners}",
+   "note": "$CD = \\tfrac{\\sqrt3}{2} AB$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2",
+   "note": "six semicircles and the circle make four circles"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2"
+  }
+ ]
+}

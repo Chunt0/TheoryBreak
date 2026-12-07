@@ -1,0 +1,207 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1
+   },
+   {
+    "poly": [
+     [
+      0,
+      1.0
+     ],
+     [
+      -0.86603,
+      0.5
+     ],
+     [
+      -0.86603,
+      -0.5
+     ],
+     [
+      0,
+      -1.0
+     ],
+     [
+      0.86603,
+      -0.5
+     ],
+     [
+      0.86603,
+      0.5
+     ]
+    ]
+   },
+   {
+    "circle": [
+     0,
+     0.5
+    ],
+    "r": 0.43301,
+    "fill": "green"
+   },
+   {
+    "circle": [
+     -0.43301,
+     -0.25
+    ],
+    "r": 0.43301,
+    "fill": "green"
+   },
+   {
+    "circle": [
+     0.43301,
+     -0.25
+    ],
+    "r": 0.43301,
+    "fill": "green"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeCirclesinaHexagoninaCircleLabelled": {
+   "points": {
+    "A": [
+     -0.86603,
+     -0.25
+    ],
+    "B": [
+     0,
+     -0.25
+    ],
+    "C": [
+     0.86603,
+     -0.25
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     0,
+     -1
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "poly": [
+      [
+       0,
+       1.0
+      ],
+      [
+       -0.86603,
+       0.5
+      ],
+      [
+       -0.86603,
+       -0.5
+      ],
+      [
+       0,
+       -1.0
+      ],
+      [
+       0.86603,
+       -0.5
+      ],
+      [
+       0.86603,
+       0.5
+      ]
+     ]
+    },
+    {
+     "circle": [
+      0,
+      0.5
+     ],
+     "r": 0.43301,
+     "fill": "green"
+    },
+    {
+     "circle": [
+      -0.43301,
+      -0.25
+     ],
+     "r": 0.43301,
+     "fill": "green"
+    },
+    {
+     "circle": [
+      0.43301,
+      -0.25
+     ],
+     "r": 0.43301,
+     "fill": "green"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "ne"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Regular hexagon",
+   "tex": "\\text{width across flats} = \\tfrac{\\sqrt3}{2} \\times \\text{width across corners}",
+   "note": "$AC = \\tfrac{\\sqrt3}{2} ED$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2"
+  }
+ ]
+}

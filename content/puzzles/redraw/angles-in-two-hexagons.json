@@ -1,0 +1,51 @@
+{
+  "diagram": {
+    "points": {"O": [0, 0], "A": [-3.4641, 0], "B": [-1.73205, 3], "C": [1.03923, 1.8], "D": [2.07846, 0], "P": [-3.4641, 2], "Q": [2.07846, 1.2], "E": [0.21209, 1.46939]},
+    "items": [
+      {"poly": [[0.0, 2.0], [-1.73205, 3.0], [-3.4641, 2.0], [-3.4641, 0.0], [-1.73205, -1.0], [0.0, 0.0]], "fill": "none"},
+      {"poly": [[2.07846, 1.2], [1.03923, 1.8], [0.0, 1.2], [0.0, 0.0], [1.03923, -0.6], [2.07846, 0.0]]},
+      {"line": ["A", "C"], "stroke": "bold"},
+      {"line": ["B", "D"], "stroke": "bold"},
+      {"angle": ["C", "A", "P"], "fill": "blue"},
+      {"angle": ["Q", "D", "B"], "fill": "blue"}
+    ]
+  },
+  "figures": {
+    "AnglesinTwoHexagonsLabelled": {
+      "points": {"O": [0, 0], "A": [-3.4641, 0], "B": [-1.73205, 3], "C": [1.03923, 1.8], "D": [2.07846, 0], "P": [-3.4641, 2], "Q": [2.07846, 1.2], "E": [0.21209, 1.46939]},
+      "items": [
+        {"poly": [[0.0, 2.0], [-1.73205, 3.0], [-3.4641, 2.0], [-3.4641, 0.0], [-1.73205, -1.0], [0.0, 0.0]], "fill": "none"},
+        {"poly": [[2.07846, 1.2], [1.03923, 1.8], [0.0, 1.2], [0.0, 0.0], [1.03923, -0.6], [2.07846, 0.0]]},
+        {"line": ["A", "C"], "stroke": "bold"},
+        {"line": ["B", "D"], "stroke": "bold"},
+        {"angle": ["C", "A", "P"], "fill": "blue"},
+        {"angle": ["Q", "D", "B"], "fill": "blue"},
+        {"line": ["B", "O", "C"], "stroke": "dash"},
+        {"line": ["A", "D"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "n"},
+        {"label": "C", "at": "C", "pos": "n"},
+        {"label": "D", "at": "D", "pos": "se"},
+        {"label": "O", "at": "O", "pos": "s"},
+        {"label": "E", "at": "E", "pos": "n"}
+      ]
+    },
+    "AnglesinTwoHexagonsSpecial": {
+      "points": {"O": [0, 0], "A": [-3.4641, 0], "B": [-1.73205, 3], "C": [1.73205, 3.0], "D": [3.4641, 0], "P": [-3.4641, 2], "Q": [3.4641, 2], "E": [0.0, 2.0]},
+      "items": [
+        {"poly": [[0.0, 2.0], [-1.73205, 3.0], [-3.4641, 2.0], [-3.4641, 0.0], [-1.73205, -1.0], [0.0, 0.0]], "fill": "none"},
+        {"poly": [[3.4641, 2.0], [1.73205, 3.0], [0.0, 2.0], [0.0, 0.0], [1.73205, -1.0], [3.4641, 0.0]]},
+        {"line": ["A", "C"], "stroke": "bold"},
+        {"line": ["B", "D"], "stroke": "bold"},
+        {"angle": ["C", "A", "P"], "fill": "blue"},
+        {"angle": ["Q", "D", "B"], "fill": "blue"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Rotation", "tex": "\\text{rotating a segment by } \\theta \\text{ turns it through } \\theta", "note": "$60^\\circ$ about $O$ takes $A \\to B$ and $C \\to D$"},
+    {"name": "Equilateral triangles in a hexagon", "tex": "OA = OB,\\ \\angle AOB = 60^\\circ"},
+    {"name": "Angles in a triangle", "tex": "a + b + c = 180^\\circ"},
+    {"name": "Interior angle of a regular hexagon", "tex": "120^\\circ"}
+  ]
+}

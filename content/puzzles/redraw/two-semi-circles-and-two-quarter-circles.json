@@ -1,0 +1,685 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -0.62,
+    0
+   ],
+   "B": [
+    0.62,
+    0
+   ],
+   "C": [
+    -0.15643,
+    0.98769
+   ]
+  },
+  "items": [
+   {
+    "segment": "O",
+    "r": 1.0,
+    "from": 0,
+    "to": 180,
+    "fill": "blue",
+    "stroke": "none",
+    "cut": [
+     {
+      "sector": "C",
+      "r": 1.09106,
+      "from": -205.14273,
+      "to": -115.14273
+     },
+     {
+      "sector": "C",
+      "r": 1.25634,
+      "from": -51.82866,
+      "to": 38.17134
+     }
+    ]
+   },
+   {
+    "segment": "O",
+    "r": 0.62,
+    "from": 180,
+    "to": 360,
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "sector": "C",
+    "r": 1.09106,
+    "from": -205.14273,
+    "to": -115.14273,
+    "fill": "yellow",
+    "stroke": "none",
+    "cut": [
+     {
+      "segment": "O",
+      "r": 1.0,
+      "from": 0,
+      "to": 180
+     }
+    ]
+   },
+   {
+    "sector": "C",
+    "r": 1.25634,
+    "from": -51.82866,
+    "to": 38.17134,
+    "fill": "yellow",
+    "stroke": "none",
+    "cut": [
+     {
+      "segment": "O",
+      "r": 1.0,
+      "from": 0,
+      "to": 180
+     }
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C"
+    ],
+    "fill": "blue"
+   },
+   {
+    "sector": "C",
+    "r": 1.09106,
+    "from": -205.14273,
+    "to": -115.14273
+   },
+   {
+    "sector": "C",
+    "r": 1.25634,
+    "from": -51.82866,
+    "to": 38.17134
+   },
+   {
+    "arc": "O",
+    "r": 1.0,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "line": [
+     [
+      -1.0,
+      0
+     ],
+     [
+      1.0,
+      0
+     ]
+    ]
+   },
+   {
+    "arc": "O",
+    "r": 0.62,
+    "from": 180,
+    "to": 360
+   },
+   {
+    "ticks": [
+     [
+      -1.0,
+      0
+     ],
+     [
+      -0.62,
+      0
+     ]
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     [
+      0.62,
+      0
+     ],
+     [
+      1.0,
+      0
+     ]
+    ],
+    "n": 2
+   }
+  ]
+ },
+ "figures": {
+  "TwoSemiCirclesandTwoQuarterCirclesLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -0.62,
+     0
+    ],
+    "B": [
+     0.62,
+     0
+    ],
+    "C": [
+     -0.15643,
+     0.98769
+    ],
+    "D": [
+     -0.15643,
+     0
+    ]
+   },
+   "items": [
+    {
+     "segment": "O",
+     "r": 1.0,
+     "from": 0,
+     "to": 180,
+     "fill": "blue",
+     "stroke": "none",
+     "cut": [
+      {
+       "sector": "C",
+       "r": 1.09106,
+       "from": -205.14273,
+       "to": -115.14273
+      },
+      {
+       "sector": "C",
+       "r": 1.25634,
+       "from": -51.82866,
+       "to": 38.17134
+      }
+     ]
+    },
+    {
+     "segment": "O",
+     "r": 0.62,
+     "from": 180,
+     "to": 360,
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "sector": "C",
+     "r": 1.09106,
+     "from": -205.14273,
+     "to": -115.14273,
+     "fill": "yellow",
+     "stroke": "none",
+     "cut": [
+      {
+       "segment": "O",
+       "r": 1.0,
+       "from": 0,
+       "to": 180
+      }
+     ]
+    },
+    {
+     "sector": "C",
+     "r": 1.25634,
+     "from": -51.82866,
+     "to": 38.17134,
+     "fill": "yellow",
+     "stroke": "none",
+     "cut": [
+      {
+       "segment": "O",
+       "r": 1.0,
+       "from": 0,
+       "to": 180
+      }
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ],
+     "fill": "blue"
+    },
+    {
+     "sector": "C",
+     "r": 1.09106,
+     "from": -205.14273,
+     "to": -115.14273
+    },
+    {
+     "sector": "C",
+     "r": 1.25634,
+     "from": -51.82866,
+     "to": 38.17134
+    },
+    {
+     "arc": "O",
+     "r": 1.0,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      [
+       -1.0,
+       0
+      ],
+      [
+       1.0,
+       0
+      ]
+     ]
+    },
+    {
+     "arc": "O",
+     "r": 0.62,
+     "from": 180,
+     "to": 360
+    },
+    {
+     "ticks": [
+      [
+       -1.0,
+       0
+      ],
+      [
+       -0.62,
+       0
+      ]
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      [
+       0.62,
+       0
+      ],
+      [
+       1.0,
+       0
+      ]
+     ],
+     "n": 2
+    },
+    {
+     "line": [
+      "C",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "C",
+      "D",
+      "O"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  },
+  "TwoSemiCirclesandTwoQuarterCirclesInvarianceA": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     0.0,
+     1.0
+    ]
+   },
+   "items": [
+    {
+     "segment": "O",
+     "r": 1.0,
+     "from": 0,
+     "to": 180,
+     "fill": "blue",
+     "stroke": "none",
+     "cut": [
+      {
+       "sector": "C",
+       "r": 1.41421,
+       "from": -225.0,
+       "to": -135.0
+      },
+      {
+       "sector": "C",
+       "r": 1.41421,
+       "from": -45.0,
+       "to": 45.0
+      }
+     ]
+    },
+    {
+     "segment": "O",
+     "r": 1,
+     "from": 180,
+     "to": 360,
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "sector": "C",
+     "r": 1.41421,
+     "from": -225.0,
+     "to": -135.0,
+     "fill": "yellow",
+     "stroke": "none",
+     "cut": [
+      {
+       "segment": "O",
+       "r": 1.0,
+       "from": 0,
+       "to": 180
+      }
+     ]
+    },
+    {
+     "sector": "C",
+     "r": 1.41421,
+     "from": -45.0,
+     "to": 45.0,
+     "fill": "yellow",
+     "stroke": "none",
+     "cut": [
+      {
+       "segment": "O",
+       "r": 1.0,
+       "from": 0,
+       "to": 180
+      }
+     ]
+    },
+    {
+     "segment": "O",
+     "r": 1.0,
+     "from": 0,
+     "to": 180,
+     "fill": "green",
+     "stroke": "none",
+     "clip": [
+      {
+       "sector": "C",
+       "r": 1.41421,
+       "from": -225.0,
+       "to": -135.0
+      }
+     ]
+    },
+    {
+     "segment": "O",
+     "r": 1.0,
+     "from": 0,
+     "to": 180,
+     "fill": "green",
+     "stroke": "none",
+     "clip": [
+      {
+       "sector": "C",
+       "r": 1.41421,
+       "from": -45.0,
+       "to": 45.0
+      }
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ],
+     "fill": "blue"
+    },
+    {
+     "sector": "C",
+     "r": 1.41421,
+     "from": -225.0,
+     "to": -135.0
+    },
+    {
+     "sector": "C",
+     "r": 1.41421,
+     "from": -45.0,
+     "to": 45.0
+    },
+    {
+     "arc": "O",
+     "r": 1.0,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      [
+       -1.0,
+       0
+      ],
+      [
+       1.0,
+       0
+      ]
+     ]
+    },
+    {
+     "arc": "O",
+     "r": 1,
+     "from": 180,
+     "to": 360
+    }
+   ]
+  },
+  "TwoSemiCirclesandTwoQuarterCirclesInvarianceB": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     0.0,
+     1.0
+    ]
+   },
+   "items": [
+    {
+     "segment": "O",
+     "r": 1.0,
+     "from": 0,
+     "to": 180,
+     "fill": "blue",
+     "stroke": "none",
+     "cut": [
+      {
+       "sector": "C",
+       "r": 1.0,
+       "from": -180.0,
+       "to": -90.0
+      },
+      {
+       "sector": "C",
+       "r": 1.0,
+       "from": -90.0,
+       "to": 0.0
+      }
+     ]
+    },
+    {
+     "sector": "C",
+     "r": 1.0,
+     "from": -180.0,
+     "to": -90.0,
+     "fill": "yellow",
+     "stroke": "none",
+     "cut": [
+      {
+       "segment": "O",
+       "r": 1.0,
+       "from": 0,
+       "to": 180
+      }
+     ]
+    },
+    {
+     "sector": "C",
+     "r": 1.0,
+     "from": -90.0,
+     "to": 0.0,
+     "fill": "yellow",
+     "stroke": "none",
+     "cut": [
+      {
+       "segment": "O",
+       "r": 1.0,
+       "from": 0,
+       "to": 180
+      }
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ]
+    },
+    {
+     "sector": "C",
+     "r": 1.0,
+     "from": -180.0,
+     "to": -90.0
+    },
+    {
+     "sector": "C",
+     "r": 1.0,
+     "from": -90.0,
+     "to": 0.0
+    },
+    {
+     "arc": "O",
+     "r": 1.0,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      [
+       -1.0,
+       0
+      ],
+      [
+       1.0,
+       0
+      ]
+     ]
+    },
+    {
+     "ticks": [
+      [
+       -1.0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      [
+       0,
+       0
+      ],
+      [
+       1.0,
+       0
+      ]
+     ],
+     "n": 2
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2",
+   "note": "a semicircle is $\\tfrac12$, a quarter circle $\\tfrac14$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangles $CDA$, $CDB$ and $CDO$"
+  },
+  {
+   "name": "Cosine rule",
+   "tex": "a^2 = b^2 + c^2 - 2bc\\cos A"
+  },
+  {
+   "name": "Parallelogram identity",
+   "tex": "2p^2 + 2q^2 = d_1^2 + d_2^2"
+  },
+  {
+   "name": "Supplementary angles",
+   "tex": "\\cos(180^\\circ - \\theta) = -\\cos\\theta"
+  }
+ ]
+}

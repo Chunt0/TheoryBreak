@@ -1,0 +1,255 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -2.23607,
+    0
+   ],
+   "B": [
+    2.23607,
+    0
+   ],
+   "C": [
+    1.34164,
+    1.78885
+   ],
+   "D": [
+    1.78885,
+    0.89443
+   ],
+   "E": [
+    0.89443,
+    0.44721
+   ],
+   "F": [
+    -0.44721,
+    0.89443
+   ]
+  },
+  "items": [
+   {
+    "sector": "O",
+    "r": 2.23607,
+    "from": 0,
+    "to": 180,
+    "fill": "none"
+   },
+   {
+    "sector": "O",
+    "r": 1,
+    "from": 0,
+    "to": 180,
+    "fill": "green"
+   },
+   {
+    "sector": "D",
+    "r": 1,
+    "from": 116.56505,
+    "to": 296.56505,
+    "fill": "green"
+   },
+   {
+    "line": [
+     "A",
+     "C"
+    ],
+    "stroke": "thin"
+   },
+   {
+    "label": "4",
+    "at": [
+     0,
+     0.45
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "4",
+    "at": [
+     1.34164,
+     0.67082
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "TwoSemiCirclesinaSemiCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -2.23607,
+     0
+    ],
+    "B": [
+     2.23607,
+     0
+    ],
+    "C": [
+     1.34164,
+     1.78885
+    ],
+    "D": [
+     1.78885,
+     0.89443
+    ],
+    "E": [
+     0.89443,
+     0.44721
+    ],
+    "F": [
+     -0.44721,
+     0.89443
+    ]
+   },
+   "items": [
+    {
+     "sector": "O",
+     "r": 2.23607,
+     "from": 0,
+     "to": 180,
+     "fill": "none"
+    },
+    {
+     "sector": "O",
+     "r": 1,
+     "from": 0,
+     "to": 180,
+     "fill": "green"
+    },
+    {
+     "sector": "D",
+     "r": 1,
+     "from": 116.56505,
+     "to": 296.56505,
+     "fill": "green"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ],
+     "stroke": "thin"
+    },
+    {
+     "label": "4",
+     "at": [
+      0,
+      0.45
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "4",
+     "at": [
+      1.34164,
+      0.67082
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "F",
+      "O",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "O",
+      "F",
+      "A"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "O",
+      "D",
+      "B"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "A",
+      "C",
+      "B"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle ACB = 90^\\circ"
+  },
+  {
+   "name": "Tangent meets radius",
+   "tex": "OF \\perp AC"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{OB}{AB} = \\frac{DB}{CB}",
+   "note": "$OD \\parallel AC$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $ODB$"
+  },
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac12 \\pi r^2"
+  }
+ ]
+}

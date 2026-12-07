@@ -1,0 +1,52 @@
+{
+  "diagram": {
+    "points": { "A": [0, 0], "B": [12, 0], "C": [17, 0], "D": [17, 5], "E": [12, 5], "F": [12, 12], "G": [0, 12] },
+    "items": [
+      { "poly": ["A", "D", "E"], "fill": "purple" },
+      { "poly": ["G", "F", "D", "E"], "fill": "purple" },
+      { "poly": ["A", "B", "F", "G"] },
+      { "poly": ["B", "C", "D", "E"] },
+      { "dim": ["A", "G"], "text": "12", "side": "left", "offset": 22 }
+    ]
+  },
+  "figures": {
+    "TwoSquaresIIAnnotated": {
+      "points": { "A": [0, 0], "B": [12, 0], "C": [17, 0], "D": [17, 5], "E": [12, 5], "F": [12, 12], "G": [0, 12] },
+      "items": [
+        { "poly": ["A", "D", "E"], "fill": "purple" },
+        { "poly": ["G", "F", "D", "E"], "fill": "purple" },
+        { "poly": ["A", "B", "F", "G"] },
+        { "poly": ["B", "C", "D", "E"] },
+        { "dim": ["A", "G"], "text": "12", "side": "left", "offset": 22 },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "s" },
+        { "label": "C", "at": "C", "pos": "se" },
+        { "label": "D", "at": "D", "pos": "ne" },
+        { "label": "E", "at": "E", "pos": "nw" },
+        { "label": "F", "at": "F", "pos": "n" },
+        { "label": "G", "at": "G", "pos": "nw" }
+      ]
+    },
+    "TwoSquaresIIInvarianceA": {
+      "points": { "A": [0, 0], "B": [12, 0], "F": [12, 12], "G": [0, 12] },
+      "items": [
+        { "poly": ["G", "F", "B"], "fill": "purple" },
+        { "poly": ["A", "B", "F", "G"] }
+      ]
+    },
+    "TwoSquaresIIInvarianceB": {
+      "points": { "A": [0, 0], "B": [12, 0], "C": [24, 0], "D": [24, 12], "F": [12, 12], "G": [0, 12] },
+      "items": [
+        { "poly": ["A", "D", "F"], "fill": "purple" },
+        { "poly": ["A", "B", "F", "G"] },
+        { "poly": ["B", "C", "D", "F"] }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "triangle $EDA$ has base and height $h$" },
+    { "name": "Area of a trapezium", "tex": "A = \\tfrac12 (a + b) h", "note": "for $GFED$" },
+    { "name": "Difference of two squares", "tex": "(a + b)(a - b) = a^2 - b^2" },
+    { "name": "Invariance principle", "tex": "h \\to 0 \\text{ or } h \\to 12", "note": "the answer can't depend on the small square's size" }
+  ]
+}

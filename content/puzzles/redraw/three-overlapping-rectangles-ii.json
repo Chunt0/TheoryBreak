@@ -1,0 +1,414 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    2.4,
+    0
+   ],
+   "C": [
+    5,
+    0
+   ],
+   "D": [
+    7.4,
+    0
+   ],
+   "E": [
+    7.4,
+    2.4
+   ],
+   "F": [
+    2.4,
+    7.4
+   ],
+   "G": [
+    0,
+    5
+   ],
+   "H": [
+    2.4,
+    5
+   ],
+   "I": [
+    2.4,
+    2.4
+   ],
+   "J": [
+    2.6,
+    2.4
+   ],
+   "K": [
+    2.4,
+    2.6
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "H",
+     "G"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "B",
+     "D",
+     "E",
+     "I"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "G",
+     "C",
+     "E",
+     "F"
+    ],
+    "fill": "pink"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "H",
+     "G"
+    ]
+   },
+   {
+    "poly": [
+     "B",
+     "D",
+     "E",
+     "I"
+    ]
+   },
+   {
+    "poly": [
+     "G",
+     "C",
+     "E",
+     "F"
+    ]
+   }
+  ]
+ },
+ "figures": {
+  "ThreeOverlappingRectanglesIILabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2.4,
+     0
+    ],
+    "C": [
+     5,
+     0
+    ],
+    "D": [
+     7.4,
+     0
+    ],
+    "E": [
+     7.4,
+     2.4
+    ],
+    "F": [
+     2.4,
+     7.4
+    ],
+    "G": [
+     0,
+     5
+    ],
+    "H": [
+     2.4,
+     5
+    ],
+    "I": [
+     2.4,
+     2.4
+    ],
+    "J": [
+     2.6,
+     2.4
+    ],
+    "K": [
+     2.4,
+     2.6
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "H",
+      "G"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "B",
+      "D",
+      "E",
+      "I"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "G",
+      "C",
+      "E",
+      "F"
+     ],
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "H",
+      "G"
+     ]
+    },
+    {
+     "poly": [
+      "B",
+      "D",
+      "E",
+      "I"
+     ]
+    },
+    {
+     "poly": [
+      "G",
+      "C",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "poly": [
+      [
+       2.46,
+       7.4
+      ],
+      [
+       2.46,
+       5
+      ],
+      [
+       2.34,
+       5
+      ],
+      [
+       2.34,
+       7.4
+      ]
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw",
+     "colour": "blue"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s",
+     "colour": "blue"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s",
+     "colour": "blue"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se",
+     "colour": "blue"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne",
+     "colour": "blue"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n",
+     "colour": "blue"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw",
+     "colour": "blue"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "ne",
+     "colour": "blue"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "w",
+     "colour": "blue"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "ne",
+     "colour": "blue"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "ne",
+     "colour": "blue"
+    }
+   ]
+  },
+  "ThreeOverlappingRectanglesIISquares": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     2,
+     0
+    ],
+    "E": [
+     2,
+     1
+    ],
+    "F": [
+     1,
+     2
+    ],
+    "G": [
+     0,
+     1
+    ],
+    "H": [
+     1,
+     1
+    ],
+    "I": [
+     1,
+     1
+    ],
+    "J": [
+     0,
+     1
+    ],
+    "K": [
+     1,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "H",
+      "G"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "B",
+      "D",
+      "E",
+      "I"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "G",
+      "C",
+      "E",
+      "F"
+     ],
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "H",
+      "G"
+     ]
+    },
+    {
+     "poly": [
+      "B",
+      "D",
+      "E",
+      "I"
+     ]
+    },
+    {
+     "poly": [
+      "G",
+      "C",
+      "E",
+      "F"
+     ]
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{a}{c} = \\frac{d}{b}",
+   "note": "triangles $GAC$ and $CDE$"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = \\text{length} \\times \\text{width}"
+  },
+  {
+   "name": "Isosceles right triangle",
+   "tex": "\\text{hypotenuse} = \\sqrt2 \\times \\text{leg}"
+  },
+  {
+   "name": "Invariance",
+   "tex": "\\text{make the small rectangles squares}"
+  }
+ ]
+}

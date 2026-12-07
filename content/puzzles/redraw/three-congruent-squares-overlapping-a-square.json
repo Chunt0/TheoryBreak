@@ -1,0 +1,308 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    1.7321
+   ],
+   "E": [
+    1.7321,
+    1.7321
+   ],
+   "C": [
+    1.7321,
+    0
+   ],
+   "I": [
+    0,
+    0
+   ],
+   "F": [
+    0.866,
+    1.2321
+   ],
+   "B": [
+    1.366,
+    0.366
+   ],
+   "D": [
+    2.2321,
+    0.866
+   ],
+   "T": [
+    0.5,
+    2.5981
+   ],
+   "G": [
+    1.366,
+    2.0981
+   ],
+   "C2": [
+    2.5981,
+    -0.5
+   ],
+   "D2": [
+    3.0981,
+    0.366
+   ],
+   "H": [
+    0.866,
+    0.866
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "T",
+     "G",
+     "F"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "E",
+     "F",
+     "B",
+     "D"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "D",
+     "C",
+     "C2",
+     "D2"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "I",
+     "C",
+     "E",
+     "A"
+    ],
+    "fill": "none"
+   },
+   {
+    "line": [
+     "I",
+     "B"
+    ],
+    "stroke": "thin"
+   },
+   {
+    "angle": [
+     "B",
+     "I",
+     "A"
+    ],
+    "label": "?"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeCongruentSquaresOveraSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     1.7321
+    ],
+    "E": [
+     1.7321,
+     1.7321
+    ],
+    "C": [
+     1.7321,
+     0
+    ],
+    "I": [
+     0,
+     0
+    ],
+    "F": [
+     0.866,
+     1.2321
+    ],
+    "B": [
+     1.366,
+     0.366
+    ],
+    "D": [
+     2.2321,
+     0.866
+    ],
+    "T": [
+     0.5,
+     2.5981
+    ],
+    "G": [
+     1.366,
+     2.0981
+    ],
+    "C2": [
+     2.5981,
+     -0.5
+    ],
+    "D2": [
+     3.0981,
+     0.366
+    ],
+    "H": [
+     0.866,
+     0.866
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "T",
+      "G",
+      "F"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "E",
+      "F",
+      "B",
+      "D"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "D",
+      "C",
+      "C2",
+      "D2"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "I",
+      "C",
+      "E",
+      "A"
+     ],
+     "fill": "none"
+    },
+    {
+     "line": [
+      "I",
+      "B"
+     ],
+     "stroke": "thin"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "I",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "G",
+      "E"
+     ]
+    },
+    {
+     "angle": [
+      "B",
+      "I",
+      "A"
+     ],
+     "label": "?"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "sw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{area} \\times k^2 \\iff \\text{length} \\times k",
+   "note": "big square $= 3\\times$ small, so sides are in ratio $\\sqrt3 : 1$"
+  },
+  {
+   "name": "Angles at a point",
+   "tex": "\\textstyle\\sum = 360^\\circ",
+   "note": "around $F$"
+  },
+  {
+   "name": "Base angles of an isosceles triangle",
+   "tex": "AB = AC \\Rightarrow \\angle B = \\angle C"
+  },
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "1 : \\sqrt3 : 2",
+   "note": "angles $30^\\circ, 60^\\circ, 90^\\circ$"
+  },
+  {
+   "name": "Angle sum of a triangle",
+   "tex": "a + b + c = 180^\\circ"
+  }
+ ]
+}

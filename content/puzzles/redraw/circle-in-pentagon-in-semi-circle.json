@@ -1,0 +1,32 @@
+{
+  "diagram": {
+    "points": {"O": [0, 1.0], "A": [0, 0], "B": [0.0, 2.2361], "V4": [1.1756, 1.382], "M": [0.95106, 0.69098], "v0": [0.0, 2.2361], "v1": [-1.1756, 1.382], "v2": [-0.72654, 0.0], "v3": [0.72654, 0.0], "v4": [1.1756, 1.382]},
+    "items": [
+      {"sector": "A", "r": 2.2361, "from": 0, "to": 180},
+      {"poly": ["v0", "v1", "v2", "v3", "v4"]},
+      {"circle": "O", "r": 1, "fill": "orange"}
+    ]
+  },
+  "figures": {
+    "CircleInPentagoninSemiCircleLabelled": {
+      "points": {"O": [0, 1.0], "A": [0, 0], "B": [0.0, 2.2361], "V4": [1.1756, 1.382], "M": [0.95106, 0.69098], "v0": [0.0, 2.2361], "v1": [-1.1756, 1.382], "v2": [-0.72654, 0.0], "v3": [0.72654, 0.0], "v4": [1.1756, 1.382]},
+      "items": [
+        {"sector": "A", "r": 2.2361, "from": 0, "to": 180},
+        {"poly": ["v0", "v1", "v2", "v3", "v4"]},
+        {"circle": "O", "r": 1, "fill": "orange"},
+        {"circle": "O", "r": 1.2361, "stroke": "dash"},
+        {"line": ["A", "B"], "stroke": "dash"},
+        {"line": ["O", "V4"], "stroke": "dash"},
+        {"line": ["O", "M"], "stroke": "dash"},
+        {"label": "B", "at": "B", "pos": "n"},
+        {"label": "O", "at": "O", "pos": "w"},
+        {"label": "A", "at": "A", "pos": "s"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Regular pentagon radii", "tex": "2r = \\phi R", "note": "$r$ the incircle radius, $R$ the circumcircle radius"},
+    {"name": "Golden ratio", "tex": "\\phi = \\tfrac{1+\\sqrt5}{2},\\quad \\phi^2 = \\phi + 1"},
+    {"name": "Area of a circle", "tex": "A = \\pi r^2", "note": "the semicircle's radius is $r + R$"}
+  ]
+}

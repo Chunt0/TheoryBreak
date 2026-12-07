@@ -1,0 +1,63 @@
+{
+  "diagram": {
+    "points": { "O": [0, 0], "A": [9.21576, 9.81427], "B": [0.15268, 5.58808], "C": [-4.37886, 3.47499], "D": [-13.44194, -0.75119] },
+    "items": [
+      { "circle": "O", "r": 13.46291, "fill": "orange", "stroke": "none", "cut": [{ "circle": "O", "r": 5.59017 }] },
+      { "circle": "O", "r": 13.46291 },
+      { "circle": "O", "r": 5.59017 },
+      { "line": ["D", "A"], "stroke": "thin" },
+      { "label": "10", "at": [-9.33, 2.27], "pos": "c" },
+      { "label": "10", "at": [4.26, 8.61], "pos": "c" },
+      { "label": "5", "at": [-1.65, 3.4], "pos": "c" }
+    ]
+  },
+  "figures": {
+    "TwoConcetricCirclesPythagoras": {
+      "points": { "O": [0, 0], "A": [9.21576, 9.81427], "B": [0.15268, 5.58808], "C": [-4.37886, 3.47499], "D": [-13.44194, -0.75119], "E": [-2.11309, 4.53154] },
+      "items": [
+        { "circle": "O", "r": 13.46291, "fill": "orange", "stroke": "none", "cut": [{ "circle": "O", "r": 5.59017 }] },
+        { "circle": "O", "r": 13.46291 },
+        { "circle": "O", "r": 5.59017 },
+        { "line": ["D", "A"], "stroke": "thin" },
+        { "line": ["C", "O", "A"], "stroke": "dash" },
+        { "line": ["O", "E"], "stroke": "dash" },
+        { "angle": ["B", "E", "O"], "right": true },
+        { "label": "10", "at": [-9.33, 2.27], "pos": "c" },
+        { "label": "10", "at": [4.26, 8.61], "pos": "c" },
+        { "label": "5", "at": [-0.6, 2.7], "pos": "c" },
+        { "label": "A", "at": "A", "pos": "ne" },
+        { "label": "B", "at": "B", "pos": "n" },
+        { "label": "C", "at": "C", "pos": "nw" },
+        { "label": "D", "at": "D", "pos": "w" },
+        { "label": "E", "at": "E", "pos": "n" },
+        { "label": "O", "at": "O", "pos": "s" }
+      ]
+    },
+    "TwoConcetricCirclesChords": {
+      "points": { "O": [0, 0], "A": [9.21576, 9.81427], "B": [0.15268, 5.58808], "C": [-4.37886, 3.47499], "D": [-13.44194, -0.75119], "F": [-10.54569, 8.36889], "G": [10.54569, -8.36889] },
+      "items": [
+        { "circle": "O", "r": 13.46291, "fill": "orange", "stroke": "none", "cut": [{ "circle": "O", "r": 5.59017 }] },
+        { "circle": "O", "r": 13.46291 },
+        { "circle": "O", "r": 5.59017 },
+        { "line": ["D", "A"], "stroke": "thin" },
+        { "line": ["F", "G"], "stroke": "dash" },
+        { "label": "10", "at": [-9.33, 2.27], "pos": "c" },
+        { "label": "10", "at": [4.26, 8.61], "pos": "c" },
+        { "label": "5", "at": [-1.65, 3.4], "pos": "c" },
+        { "label": "A", "at": "A", "pos": "ne" },
+        { "label": "B", "at": "B", "pos": "n" },
+        { "label": "C", "at": "C", "pos": "n" },
+        { "label": "D", "at": "D", "pos": "w" },
+        { "label": "F", "at": "F", "pos": "nw" },
+        { "label": "G", "at": "G", "pos": "se" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a circle", "tex": "A = \\pi r^2", "note": "shaded area $= \\pi R^2 - \\pi r^2$" },
+    { "name": "Perpendicular bisects a chord", "tex": "OE \\perp BC \\Rightarrow BE = EC" },
+    { "name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2" },
+    { "name": "Difference of two squares", "tex": "a^2 - b^2 = (a + b)(a - b)" },
+    { "name": "Intersecting chords theorem", "tex": "AC \\times CD = FC \\times CG" }
+  ]
+}

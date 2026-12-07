@@ -1,0 +1,225 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -1,
+    -1.7321
+   ],
+   "B": [
+    0,
+    -1.7321
+   ],
+   "C": [
+    1,
+    -1.7321
+   ],
+   "D": [
+    2,
+    0
+   ],
+   "E": [
+    1,
+    1.7321
+   ],
+   "T": [
+    -2.5,
+    0.866
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "E",
+     "B",
+     "T"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     [
+      2,
+      0
+     ],
+     [
+      1,
+      1.7321
+     ],
+     [
+      -1,
+      1.7321
+     ],
+     [
+      -2,
+      0
+     ],
+     [
+      -1,
+      -1.7321
+     ],
+     [
+      1,
+      -1.7321
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "ticks": [
+     "A",
+     "B"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "B",
+     "C"
+    ],
+    "n": 2
+   }
+  ]
+ },
+ "figures": {
+  "TriangleOverlappingaHexagonLabelled": {
+   "points": {
+    "A": [
+     -1,
+     -1.7321
+    ],
+    "B": [
+     0,
+     -1.7321
+    ],
+    "C": [
+     1,
+     -1.7321
+    ],
+    "D": [
+     2,
+     0
+    ],
+    "E": [
+     1,
+     1.7321
+    ],
+    "T": [
+     -2.5,
+     0.866
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "E",
+      "B",
+      "T"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1.7321
+      ],
+      [
+       -1,
+       1.7321
+      ],
+      [
+       -2,
+       0
+      ],
+      [
+       -1,
+       -1.7321
+      ],
+      [
+       1,
+       -1.7321
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "ticks": [
+      "A",
+      "B"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "B",
+      "C"
+     ],
+     "n": 2
+    },
+    {
+     "line": [
+      "E",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "E",
+      "C",
+      "B"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Lengths in a regular hexagon",
+   "tex": "EC = \\sqrt3 \\, x"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$y^2 = (\\frac12 x)^2 + (\\sqrt3 x)^2$"
+  },
+  {
+   "name": "Area of a regular hexagon",
+   "tex": "A = \\tfrac{3\\sqrt3}{2} x^2"
+  },
+  {
+   "name": "Area of an equilateral triangle",
+   "tex": "A = \\tfrac{\\sqrt3}{4} y^2"
+  }
+ ]
+}

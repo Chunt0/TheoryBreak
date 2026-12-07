@@ -1,0 +1,387 @@
+{
+  "diagram": {
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        1,
+        0.93969
+      ],
+      "D": [
+        0,
+        0.93969
+      ],
+      "E": [
+        0.34202,
+        0.93969
+      ],
+      "F": [
+        0.67101,
+        0.46985
+      ]
+    },
+    "items": [
+      {
+        "poly": [
+          "A",
+          "B",
+          "F"
+        ],
+        "fill": "purple"
+      },
+      {
+        "poly": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "line": [
+          "A",
+          "E",
+          "B"
+        ]
+      },
+      {
+        "line": [
+          "A",
+          "F"
+        ]
+      },
+      {
+        "angle": [
+          "A",
+          "E",
+          "B"
+        ],
+        "r": 22
+      },
+      {
+        "angle": [
+          "B",
+          "E",
+          "C"
+        ],
+        "r": 22
+      },
+      {
+        "angle": [
+          "D",
+          "A",
+          "F"
+        ],
+        "r": 22
+      }
+    ]
+  },
+  "figures": {
+    "TriangleinaRectangleLabelled": {
+      "points": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          1,
+          0
+        ],
+        "C": [
+          1,
+          0.93969
+        ],
+        "D": [
+          0,
+          0.93969
+        ],
+        "E": [
+          0.34202,
+          0.93969
+        ],
+        "F": [
+          0.67101,
+          0.46985
+        ]
+      },
+      "items": [
+        {
+          "poly": [
+            "A",
+            "B",
+            "F"
+          ],
+          "fill": "purple"
+        },
+        {
+          "poly": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "line": [
+            "A",
+            "E",
+            "B"
+          ]
+        },
+        {
+          "line": [
+            "A",
+            "F"
+          ]
+        },
+        {
+          "angle": [
+            "A",
+            "E",
+            "B"
+          ],
+          "r": 22
+        },
+        {
+          "angle": [
+            "B",
+            "E",
+            "C"
+          ],
+          "r": 22
+        },
+        {
+          "angle": [
+            "D",
+            "A",
+            "F"
+          ],
+          "r": 22
+        },
+        {
+          "label": "A",
+          "at": "A",
+          "pos": "sw"
+        },
+        {
+          "label": "B",
+          "at": "B",
+          "pos": "se"
+        },
+        {
+          "label": "C",
+          "at": "C",
+          "pos": "ne"
+        },
+        {
+          "label": "D",
+          "at": "D",
+          "pos": "nw"
+        },
+        {
+          "label": "E",
+          "at": "E",
+          "pos": "n"
+        },
+        {
+          "label": "F",
+          "at": "F",
+          "pos": "ne"
+        }
+      ]
+    },
+    "TriangleinaRectangle90": {
+      "points": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          1,
+          0
+        ],
+        "C": [
+          1,
+          1.0
+        ],
+        "D": [
+          0,
+          1.0
+        ],
+        "E": [
+          0.0,
+          1.0
+        ],
+        "F": [
+          0.5,
+          0.5
+        ]
+      },
+      "items": [
+        {
+          "poly": [
+            "A",
+            "B",
+            "F"
+          ],
+          "fill": "purple"
+        },
+        {
+          "poly": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "line": [
+            "A",
+            "E",
+            "B"
+          ]
+        },
+        {
+          "line": [
+            "A",
+            "F"
+          ]
+        },
+        {
+          "angle": [
+            "A",
+            "E",
+            "B"
+          ],
+          "r": 22
+        },
+        {
+          "angle": [
+            "B",
+            "E",
+            "C"
+          ],
+          "r": 22
+        },
+        {
+          "angle": [
+            "D",
+            "A",
+            "F"
+          ],
+          "r": 22
+        }
+      ]
+    },
+    "TriangleinaRectangle120": {
+      "points": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          1,
+          0
+        ],
+        "C": [
+          1,
+          0.86603
+        ],
+        "D": [
+          0,
+          0.86603
+        ],
+        "E": [
+          0.5,
+          0.86603
+        ],
+        "F": [
+          0.75,
+          0.43301
+        ]
+      },
+      "items": [
+        {
+          "poly": [
+            "A",
+            "B",
+            "F"
+          ],
+          "fill": "purple"
+        },
+        {
+          "poly": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "line": [
+            "A",
+            "E",
+            "B"
+          ]
+        },
+        {
+          "line": [
+            "A",
+            "F"
+          ]
+        },
+        {
+          "angle": [
+            "A",
+            "E",
+            "B"
+          ],
+          "r": 22
+        },
+        {
+          "angle": [
+            "B",
+            "E",
+            "C"
+          ],
+          "r": 22
+        },
+        {
+          "angle": [
+            "D",
+            "A",
+            "F"
+          ],
+          "r": 22
+        }
+      ]
+    }
+  },
+  "formulas": [
+    {
+      "name": "Alternate angles",
+      "tex": "\\text{parallel lines} \\Rightarrow \\text{equal alternate angles}",
+      "note": "$E\\hat BA = B\\hat EC$, so triangle $ABE$ is isosceles"
+    },
+    {
+      "name": "Angles in a triangle",
+      "tex": "\\alpha + \\beta + \\gamma = 180^\\circ",
+      "note": "gives $A\\hat FB = 90^\\circ$"
+    },
+    {
+      "name": "Isosceles triangle",
+      "tex": "\\text{the altitude from the apex bisects the base}",
+      "note": "$F$ is the midpoint of $EB$"
+    },
+    {
+      "name": "Area of a triangle",
+      "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+    }
+  ]
+}

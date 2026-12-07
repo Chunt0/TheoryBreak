@@ -1,0 +1,515 @@
+{
+  "diagram": {
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -3.4641,
+        -2
+      ],
+      "C": [
+        -1.73205,
+        -3
+      ],
+      "D": [
+        0,
+        -4
+      ],
+      "E": [
+        0,
+        -3
+      ],
+      "F": [
+        1.29904,
+        -2.25
+      ],
+      "G": [
+        2.59808,
+        -1.5
+      ],
+      "H": [
+        -0.79941,
+        -2.76923
+      ]
+    },
+    "items": [
+      {
+        "poly": [
+          "A",
+          "B",
+          "D"
+        ],
+        "fill": "blue"
+      },
+      {
+        "poly": [
+          "A",
+          "E",
+          "G"
+        ],
+        "fill": "green"
+      },
+      {
+        "ticks": [
+          "B",
+          "C"
+        ],
+        "n": 1
+      },
+      {
+        "ticks": [
+          "C",
+          "D"
+        ],
+        "n": 1
+      },
+      {
+        "ticks": [
+          "E",
+          "F"
+        ],
+        "n": 2
+      },
+      {
+        "ticks": [
+          "F",
+          "G"
+        ],
+        "n": 2
+      },
+      {
+        "line": [
+          "B",
+          "E"
+        ],
+        "stroke": "bold"
+      },
+      {
+        "line": [
+          "C",
+          "F"
+        ],
+        "stroke": "bold"
+      },
+      {
+        "dot": "C"
+      },
+      {
+        "dot": "F"
+      },
+      {
+        "angle": [
+          "B",
+          "H",
+          "F"
+        ],
+        "label": "?",
+        "r": 16
+      }
+    ]
+  },
+  "figures": {
+    "TwoEquilateralTrianglesIIAnnotated": {
+      "points": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          -3.4641,
+          -2
+        ],
+        "C": [
+          -1.73205,
+          -3
+        ],
+        "D": [
+          0,
+          -4
+        ],
+        "E": [
+          0,
+          -3
+        ],
+        "F": [
+          1.29904,
+          -2.25
+        ],
+        "G": [
+          2.59808,
+          -1.5
+        ],
+        "H": [
+          -0.79941,
+          -2.76923
+        ]
+      },
+      "items": [
+        {
+          "poly": [
+            "A",
+            "B",
+            "D"
+          ],
+          "fill": "blue"
+        },
+        {
+          "poly": [
+            "A",
+            "E",
+            "G"
+          ],
+          "fill": "green"
+        },
+        {
+          "ticks": [
+            "B",
+            "C"
+          ],
+          "n": 1
+        },
+        {
+          "ticks": [
+            "C",
+            "D"
+          ],
+          "n": 1
+        },
+        {
+          "ticks": [
+            "E",
+            "F"
+          ],
+          "n": 2
+        },
+        {
+          "ticks": [
+            "F",
+            "G"
+          ],
+          "n": 2
+        },
+        {
+          "line": [
+            "C",
+            "A",
+            "F"
+          ],
+          "stroke": "dash"
+        },
+        {
+          "line": [
+            "B",
+            "E"
+          ],
+          "stroke": "bold"
+        },
+        {
+          "line": [
+            "C",
+            "F"
+          ],
+          "stroke": "bold"
+        },
+        {
+          "angle": [
+            "B",
+            "H",
+            "F"
+          ],
+          "label": "?",
+          "r": 16
+        },
+        {
+          "label": "A",
+          "at": "A",
+          "pos": "n"
+        },
+        {
+          "label": "B",
+          "at": "B",
+          "pos": "w"
+        },
+        {
+          "label": "C",
+          "at": "C",
+          "pos": "sw"
+        },
+        {
+          "label": "D",
+          "at": "D",
+          "pos": "s"
+        },
+        {
+          "label": "E",
+          "at": "E",
+          "pos": "se"
+        },
+        {
+          "label": "F",
+          "at": "F",
+          "pos": "se"
+        },
+        {
+          "label": "G",
+          "at": "G",
+          "pos": "e"
+        },
+        {
+          "label": "H",
+          "at": "H",
+          "pos": "s"
+        }
+      ]
+    },
+    "TwoEquilateralTrianglesIIInvariantA": {
+      "points": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          -3.4641,
+          -2
+        ],
+        "C": [
+          -1.73205,
+          -3
+        ],
+        "D": [
+          0,
+          -4
+        ],
+        "F": [
+          1.73205,
+          -3
+        ],
+        "G": [
+          3.4641,
+          -2
+        ]
+      },
+      "items": [
+        {
+          "poly": [
+            "A",
+            "B",
+            "D"
+          ]
+        },
+        {
+          "poly": [
+            "A",
+            "D",
+            "G"
+          ]
+        },
+        {
+          "line": [
+            "C",
+            "F"
+          ]
+        },
+        {
+          "line": [
+            "C",
+            "A",
+            "F"
+          ],
+          "stroke": "dash"
+        },
+        {
+          "ticks": [
+            "B",
+            "C"
+          ],
+          "n": 1
+        },
+        {
+          "ticks": [
+            "C",
+            "D"
+          ],
+          "n": 1
+        },
+        {
+          "ticks": [
+            "D",
+            "F"
+          ],
+          "n": 2
+        },
+        {
+          "ticks": [
+            "F",
+            "G"
+          ],
+          "n": 2
+        },
+        {
+          "angle": [
+            "B",
+            "C",
+            "F"
+          ],
+          "label": "?",
+          "r": 18
+        },
+        {
+          "label": "A",
+          "at": "A",
+          "pos": "n"
+        },
+        {
+          "label": "B",
+          "at": "B",
+          "pos": "w"
+        },
+        {
+          "label": "C = H",
+          "at": "C",
+          "pos": "sw"
+        },
+        {
+          "label": "D = E",
+          "at": "D",
+          "pos": "s"
+        },
+        {
+          "label": "F",
+          "at": "F",
+          "pos": "se"
+        },
+        {
+          "label": "G",
+          "at": "G",
+          "pos": "e"
+        }
+      ]
+    },
+    "TwoEquilateralTrianglesIIInvariantB": {
+      "points": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          -3.4641,
+          -2
+        ],
+        "C": [
+          -1.73205,
+          -3
+        ],
+        "D": [
+          0,
+          -4
+        ],
+        "P": [
+          1.0392,
+          0.6
+        ],
+        "Q": [
+          0.69282,
+          1.2
+        ]
+      },
+      "items": [
+        {
+          "poly": [
+            "A",
+            "B",
+            "D"
+          ]
+        },
+        {
+          "line": [
+            "B",
+            "P"
+          ]
+        },
+        {
+          "line": [
+            "C",
+            "Q"
+          ]
+        },
+        {
+          "angle": [
+            "B",
+            "A",
+            "Q"
+          ],
+          "label": "?",
+          "r": 22
+        },
+        {
+          "label": "A = E",
+          "at": "A",
+          "pos": "e"
+        },
+        {
+          "label": "= F",
+          "at": [
+            0.2,
+            -0.45
+          ],
+          "pos": "e"
+        },
+        {
+          "label": "= G",
+          "at": [
+            0.2,
+            -0.85
+          ],
+          "pos": "e"
+        },
+        {
+          "label": "= H",
+          "at": [
+            0.2,
+            -1.25
+          ],
+          "pos": "e"
+        },
+        {
+          "label": "B",
+          "at": "B",
+          "pos": "w"
+        },
+        {
+          "label": "C",
+          "at": "C",
+          "pos": "sw"
+        },
+        {
+          "label": "D",
+          "at": "D",
+          "pos": "s"
+        }
+      ]
+    }
+  },
+  "formulas": [
+    {
+      "name": "Equilateral triangle",
+      "tex": "\\text{all angles } 60^\\circ, \\ \\text{height} = \\tfrac{\\sqrt3}{2}s",
+      "note": "the median $AC$ bisects the $60^\\circ$ angle"
+    },
+    {
+      "name": "Rotation and enlargement",
+      "tex": "\\triangle ABE \\xrightarrow{\\ 30^\\circ,\\ \\times\\frac{\\sqrt3}{2}\\ } \\triangle ACF",
+      "note": "so $CF$ meets $BE$ at $30^\\circ$"
+    },
+    {
+      "name": "Angles on a straight line",
+      "tex": "\\alpha + \\beta = 180^\\circ"
+    },
+    {
+      "name": "Invariance principle",
+      "tex": "\\text{answer unchanged as the triangles' sizes vary}"
+    }
+  ]
+}

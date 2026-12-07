@@ -1,0 +1,57 @@
+{
+  "diagram": {
+    "points": { "A": [0, 0], "B": [6, 0], "C": [6, 6], "D": [0, 6], "E": [4, 2], "F": [2, 6], "G": [-2, 4], "I": [0, 5] },
+    "items": [
+      { "poly": ["A", "G", "I"], "fill": "orange", "stroke": "none" },
+      { "poly": ["A", "I", "F", "E"], "fill": "pink", "stroke": "none" },
+      { "poly": ["A", "E", "F", "C", "B"], "fill": "blue", "stroke": "none" },
+      { "poly": ["A", "B", "C", "D"] },
+      { "poly": ["A", "E", "F", "G"] },
+      { "label": "1", "at": [-0.7, 3], "pos": "c", "size": "l", "colour": "orange" },
+      { "label": "3", "at": [1.5, 3.5], "pos": "c", "size": "l", "colour": "pink" },
+      { "label": "?", "at": [4.5, 3.9], "pos": "c", "size": "l", "colour": "blue" }
+    ]
+  },
+  "figures": {
+    "TwoSquaresIIILabelled": {
+      "points": { "A": [0, 0], "B": [6, 0], "C": [6, 6], "D": [0, 6], "E": [4, 2], "F": [2, 6], "G": [-2, 4], "H": [0, 4], "I": [0, 5], "J": [2, 1], "K": [5, 0], "L": [6, 2], "M": [5, 2], "N": [4, 6], "P": [4, 0] },
+      "items": [
+        { "poly": ["A", "G", "I"], "fill": "orange", "stroke": "none" },
+        { "poly": ["A", "I", "F", "E"], "fill": "pink", "stroke": "none" },
+        { "poly": ["A", "E", "F", "C", "B"], "fill": "blue", "stroke": "none" },
+        { "poly": ["A", "B", "C", "D"] },
+        { "poly": ["A", "E", "F", "G"] },
+        { "line": ["G", "H"], "stroke": "dash" },
+        { "line": ["I", "J", "F"], "stroke": "dash" },
+        { "line": ["N", "P"], "stroke": "dash" },
+        { "line": ["E", "C"], "stroke": "dash" },
+        { "line": ["E", "L", "K", "E"], "stroke": "dash" },
+        { "line": ["M", "K"], "stroke": "dash" },
+        { "label": "1", "at": [-0.7, 2.6], "pos": "c", "size": "l", "colour": "orange" },
+        { "label": "3", "at": [1.2, 3.2], "pos": "c", "size": "l", "colour": "pink" },
+        { "label": "?", "at": [4.6, 3.8], "pos": "c", "size": "l", "colour": "blue" },
+        { "label": "A", "at": "A", "pos": "s" },
+        { "label": "B", "at": "B", "pos": "se" },
+        { "label": "C", "at": "C", "pos": "ne" },
+        { "label": "D", "at": "D", "pos": "nw" },
+        { "label": "E", "at": "E", "pos": "w" },
+        { "label": "F", "at": "F", "pos": "n" },
+        { "label": "G", "at": "G", "pos": "w" },
+        { "label": "H", "at": "H", "pos": "se" },
+        { "label": "I", "at": "I", "pos": "nw" },
+        { "label": "J", "at": "J", "pos": "se" },
+        { "label": "K", "at": "K", "pos": "s" },
+        { "label": "L", "at": "L", "pos": "e" },
+        { "label": "M", "at": "M", "pos": "n" },
+        { "label": "N", "at": "N", "pos": "n" },
+        { "label": "P", "at": "P", "pos": "s" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a square", "tex": "A = s^2", "note": "area 4 gives side 2" },
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "area 1 with leg 2 gives the other leg 1" },
+    { "name": "Congruent triangles", "tex": "\\text{ASA: equal angles and side} \\Rightarrow \\text{equal areas}" },
+    { "name": "Midpoint and parallel lines", "tex": "\\text{a line through a midpoint parallel to a side bisects the other side}" }
+  ]
+}

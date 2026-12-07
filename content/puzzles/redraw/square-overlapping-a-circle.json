@@ -1,0 +1,247 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    1.4142,
+    1.4142
+   ],
+   "B": [
+    0,
+    1.4142
+   ],
+   "C": [
+    -1.4142,
+    1.4142
+   ],
+   "D": [
+    -2,
+    1.4142
+   ],
+   "E": [
+    -2,
+    0
+   ],
+   "BL": [
+    -2,
+    -2
+   ],
+   "BR": [
+    1.4142,
+    -2
+   ],
+   "Rq": [
+    1.4142,
+    -1.4142
+   ],
+   "Bb": [
+    0,
+    -2
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "C",
+     "D",
+     "BL"
+    ],
+    "fill": "orange",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "BL",
+     "BR",
+     "Rq"
+    ],
+    "fill": "orange",
+    "stroke": "none"
+   },
+   {
+    "line": [
+     "C",
+     "BL",
+     "Rq"
+    ]
+   },
+   {
+    "poly": [
+     "BL",
+     "BR",
+     "A",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 2,
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "SquareOverlappingaCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1.4142,
+     1.4142
+    ],
+    "B": [
+     0,
+     1.4142
+    ],
+    "C": [
+     -1.4142,
+     1.4142
+    ],
+    "D": [
+     -2,
+     1.4142
+    ],
+    "E": [
+     -2,
+     0
+    ],
+    "BL": [
+     -2,
+     -2
+    ],
+    "BR": [
+     1.4142,
+     -2
+    ],
+    "Rq": [
+     1.4142,
+     -1.4142
+    ],
+    "Bb": [
+     0,
+     -2
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "C",
+      "D",
+      "BL"
+     ],
+     "fill": "orange",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "BL",
+      "BR",
+      "Rq"
+     ],
+     "fill": "orange",
+     "stroke": "none"
+    },
+    {
+     "line": [
+      "C",
+      "BL",
+      "Rq"
+     ]
+    },
+    {
+     "poly": [
+      "BL",
+      "BR",
+      "A",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 2,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "Bb"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "ne"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "n"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "w"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Intersecting chords theorem",
+   "tex": "CD \\times AD = ED^2",
+   "note": "(tangent–secant from $D$)"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "each shaded triangle is $\\frac12 \\times$ side $\\times CD$"
+  },
+  {
+   "name": "Isosceles right-angled triangle",
+   "tex": "OB^2 = \\tfrac12 OA^2"
+  }
+ ]
+}

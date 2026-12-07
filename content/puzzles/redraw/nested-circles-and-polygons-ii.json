@@ -1,0 +1,90 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1.4142,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      1,
+      0
+     ],
+     [
+      0.5,
+      0.866
+     ],
+     [
+      -0.5,
+      0.866
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      -0.5,
+      -0.866
+     ],
+     [
+      0.5,
+      -0.866
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 0.866,
+    "fill": "teal",
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {},
+ "formulas": [
+  {
+   "name": "Lengths in a regular hexagon",
+   "tex": "\\text{flat-to-flat} = \\sqrt3 x, \\quad \\text{vertex-to-vertex} = 2x"
+  },
+  {
+   "name": "Diagonal of a square",
+   "tex": "d = s\\sqrt2",
+   "note": "the outer circle's diameter"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2"
+  }
+ ]
+}

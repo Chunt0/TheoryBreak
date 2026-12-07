@@ -1,0 +1,219 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    4
+   ],
+   "B": [
+    0,
+    0
+   ],
+   "C": [
+    4,
+    0
+   ],
+   "D": [
+    10,
+    0
+   ],
+   "E": [
+    10,
+    6
+   ],
+   "F": [
+    2.7586,
+    2.8966
+   ],
+   "G": [
+    7,
+    3
+   ]
+  },
+  "items": [
+   {
+    "sector": "B",
+    "r": 4,
+    "from": 0,
+    "to": 90,
+    "fill": "yellow"
+   },
+   {
+    "sector": "D",
+    "r": 6,
+    "from": 90,
+    "to": 180,
+    "fill": "orange"
+   },
+   {
+    "line": [
+     "A",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "F",
+     "E"
+    ]
+   },
+   {
+    "angle": [
+     "D",
+     "F",
+     "E"
+    ],
+    "label": "?",
+    "r": 30
+   }
+  ]
+ },
+ "figures": {
+  "TwoQuarterCirclesLabelled": {
+   "points": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     10,
+     0
+    ],
+    "E": [
+     10,
+     6
+    ],
+    "F": [
+     2.7586,
+     2.8966
+    ],
+    "G": [
+     7,
+     3
+    ]
+   },
+   "items": [
+    {
+     "sector": "B",
+     "r": 4,
+     "from": 0,
+     "to": 90,
+     "fill": "yellow"
+    },
+    {
+     "sector": "D",
+     "r": 6,
+     "from": 90,
+     "to": 180,
+     "fill": "orange"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "F",
+      "E"
+     ]
+    },
+    {
+     "angle": [
+      "D",
+      "F",
+      "E"
+     ],
+     "label": "?",
+     "r": 30
+    },
+    {
+     "circle": "G",
+     "r": 4.2426,
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "G",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "nw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "sw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle_{\\text{centre}} = 2\\,\\angle_{\\text{circumference}}",
+   "note": "reflex $\\angle ABC = 270^\\circ$ gives $\\angle AFC = 135^\\circ$"
+  },
+  {
+   "name": "Angles on a straight line",
+   "tex": "\\alpha + \\beta = 180^\\circ"
+  },
+  {
+   "name": "Angles in the same segment",
+   "tex": "\\angle CFD = \\angle CED \\iff F \\text{ on the circle}",
+   "note": "used both ways: to put $F$ on the circle, then to find the angle"
+  }
+ ]
+}

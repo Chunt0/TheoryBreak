@@ -1,0 +1,46 @@
+{
+  "diagram": {
+    "points": {"A": [0, 0], "B": [2.3094, 0], "C": [2.3094, 2.0], "D": [0, 2.0], "E": [0.57735, 0], "F": [1.7321, 0], "H": [2.3094, 1.5], "G": [2.3094, 0.5], "K": [2.3094, 0.16667], "J": [1.1547, 0], "I": [0.86603, 0], "EH": [0.57735, 1.5], "EK": [0.57735, 0.16667], "FG": [1.7321, 0.5], "FK": [1.7321, 0.16667], "JK": [1.1547, 0.16667], "TT": [1.1547, 1.8333], "TH": [1.1547, 1.5], "a0": [0.86603, 2.0], "a1": [-0.0, 1.5], "a2": [0.0, 0.5], "a3": [0.86603, 0.0], "a4": [1.7321, 0.5], "a5": [1.7321, 1.5], "b0": [1.4434, 2.0], "b1": [0.57735, 1.5], "b2": [0.57735, 0.5], "b3": [1.4434, 0.0], "b4": [2.3094, 0.5], "b5": [2.3094, 1.5]},
+    "items": [
+      {"poly": ["a0", "a1", "a2", "a3", "a4", "a5"], "fill": "green", "stroke": "none", "clip": [{"poly": ["b0", "b1", "b2", "b3", "b4", "b5"]}]},
+      {"poly": ["A", "B", "C", "D"]},
+      {"line": ["D", "B"], "stroke": "thin"},
+      {"poly": ["a0", "a1", "a2", "a3", "a4", "a5"], "stroke": "bold"},
+      {"poly": ["b0", "b1", "b2", "b3", "b4", "b5"], "stroke": "bold"}
+    ]
+  },
+  "figures": {
+    "TwoOverlappingHexagonsandaRectangleLabelled": {
+      "points": {"A": [0, 0], "B": [2.3094, 0], "C": [2.3094, 2.0], "D": [0, 2.0], "E": [0.57735, 0], "F": [1.7321, 0], "H": [2.3094, 1.5], "G": [2.3094, 0.5], "K": [2.3094, 0.16667], "J": [1.1547, 0], "I": [0.86603, 0], "EH": [0.57735, 1.5], "EK": [0.57735, 0.16667], "FG": [1.7321, 0.5], "FK": [1.7321, 0.16667], "JK": [1.1547, 0.16667], "TT": [1.1547, 1.8333], "TH": [1.1547, 1.5], "a0": [0.86603, 2.0], "a1": [-0.0, 1.5], "a2": [0.0, 0.5], "a3": [0.86603, 0.0], "a4": [1.7321, 0.5], "a5": [1.7321, 1.5], "b0": [1.4434, 2.0], "b1": [0.57735, 1.5], "b2": [0.57735, 0.5], "b3": [1.4434, 0.0], "b4": [2.3094, 0.5], "b5": [2.3094, 1.5]},
+      "items": [
+        {"poly": ["a0", "a1", "a2", "a3", "a4", "a5"], "fill": "green", "stroke": "none", "clip": [{"poly": ["b0", "b1", "b2", "b3", "b4", "b5"]}]},
+        {"poly": ["A", "B", "C", "D"]},
+        {"line": ["D", "B"], "stroke": "thin"},
+        {"poly": ["a0", "a1", "a2", "a3", "a4", "a5"], "stroke": "bold"},
+        {"poly": ["b0", "b1", "b2", "b3", "b4", "b5"], "stroke": "bold"},
+        {"line": ["E", "EH", "H"], "stroke": "dash"},
+        {"line": ["EK", "K"], "stroke": "dash"},
+        {"line": ["F", "FG", "G"], "stroke": "dash"},
+        {"line": ["J", "JK"], "stroke": "dash"},
+        {"line": ["TT", "TH"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "D", "at": "D", "pos": "nw"},
+        {"label": "E", "at": "E", "pos": "s"},
+        {"label": "I", "at": "I", "pos": "s"},
+        {"label": "J", "at": "J", "pos": "s"},
+        {"label": "F", "at": "F", "pos": "s"},
+        {"label": "H", "at": "H", "pos": "e"},
+        {"label": "G", "at": "G", "pos": "e"},
+        {"label": "K", "at": "K", "pos": "e"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Regular hexagon", "tex": "\\text{long diagonal} = 2s,\\ \\text{width} = \\sqrt3\\,s", "note": "the rectangle's height is $2s$"},
+    {"name": "Similar triangles", "tex": "\\text{points on a line divide it in proportion}", "note": "along the diagonal $DB$, heights match positions along $AB$"},
+    {"name": "Congruent triangles", "tex": "\\text{swap two top triangles for two bottom ones}", "note": "turns the shaded region into a rectangle"},
+    {"name": "Area of a rectangle", "tex": "A = \\text{width} \\times \\text{height}"}
+  ]
+}

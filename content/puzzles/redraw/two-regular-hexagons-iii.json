@@ -1,0 +1,119 @@
+{
+ "diagram": {
+  "points": {
+   "T": [
+    0.86603,
+    1.5
+   ],
+   "R": [
+    1.73205,
+    0.0
+   ],
+   "V": [
+    0.86603,
+    0.5
+   ],
+   "L": [
+    -0.86603,
+    1.5
+   ],
+   "W": [
+    1.73206,
+    2.0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      1.73205,
+      0.0
+     ],
+     [
+      0.86603,
+      1.5
+     ],
+     [
+      -0.86603,
+      1.5
+     ],
+     [
+      -1.73205,
+      0.0
+     ],
+     [
+      -0.86603,
+      -1.5
+     ],
+     [
+      0.86603,
+      -1.5
+     ]
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     [
+      0.86603,
+      1.5
+     ],
+     [
+      0.86603,
+      0.5
+     ],
+     [
+      1.73206,
+      0.0
+     ],
+     [
+      2.59808,
+      0.5
+     ],
+     [
+      2.59808,
+      1.5
+     ],
+     [
+      1.73206,
+      2.0
+     ]
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "T",
+     "V",
+     "R"
+    ],
+    "fill": "green"
+   },
+   {
+    "angle": [
+     "W",
+     "T",
+     "L"
+    ],
+    "label": "?",
+    "r": 22
+   }
+  ]
+ },
+ "figures": {},
+ "formulas": [
+  {
+   "name": "Interior angle of a regular hexagon",
+   "tex": "\\frac{(n-2)\\times 180^\\circ}{n} = 120^\\circ \\quad (n = 6)"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "\\text{base angles} = \\tfrac12(180^\\circ - \\text{apex})",
+   "note": "the green triangle has apex $120^\\circ$, so base angles $30^\\circ$"
+  },
+  {
+   "name": "Angles around a point",
+   "tex": "\\textstyle\\sum = 360^\\circ"
+  }
+ ]
+}

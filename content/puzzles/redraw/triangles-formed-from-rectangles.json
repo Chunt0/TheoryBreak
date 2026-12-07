@@ -1,0 +1,313 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0.0,
+    0.0
+   ],
+   "F": [
+    4.31617,
+    5.38172
+   ],
+   "E": [
+    7.55329,
+    5.38172
+   ],
+   "D": [
+    7.55329,
+    9.41801
+   ],
+   "C": [
+    13.21826,
+    9.41801
+   ],
+   "B": [
+    13.21826,
+    0.0
+   ],
+   "G": [
+    4.31617,
+    0.0
+   ],
+   "H": [
+    7.55329,
+    0.0
+   ],
+   "X": [
+    6.0674,
+    4.32302
+   ],
+   "Y": [
+    9.25279,
+    6.59261
+   ],
+   "L": [
+    -0.75533,
+    0.0
+   ],
+   "Rr": [
+    13.97359,
+    0.0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "F",
+     "X"
+    ],
+    "fill": "orange",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "D",
+     "C",
+     "Y"
+    ],
+    "fill": "orange",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "X",
+     "Y",
+     "B"
+    ],
+    "fill": "yellow",
+    "stroke": "none"
+   },
+   {
+    "line": [
+     "A",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "line": [
+     "F",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "D",
+     "B"
+    ]
+   },
+   {
+    "poly": [
+     "G",
+     "F",
+     "E",
+     "H"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "H",
+     "D",
+     "C",
+     "B"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "L",
+     "Rr"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "TrianglesFormedfromRectanglesLabelled": {
+   "points": {
+    "A": [
+     0.0,
+     0.0
+    ],
+    "F": [
+     4.31617,
+     5.38172
+    ],
+    "E": [
+     7.55329,
+     5.38172
+    ],
+    "D": [
+     7.55329,
+     9.41801
+    ],
+    "C": [
+     13.21826,
+     9.41801
+    ],
+    "B": [
+     13.21826,
+     0.0
+    ],
+    "G": [
+     4.31617,
+     0.0
+    ],
+    "H": [
+     7.55329,
+     0.0
+    ],
+    "X": [
+     6.0674,
+     4.32302
+    ],
+    "Y": [
+     9.25279,
+     6.59261
+    ],
+    "L": [
+     -0.75533,
+     0.0
+    ],
+    "Rr": [
+     13.97359,
+     0.0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "F",
+      "X"
+     ],
+     "fill": "orange",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "D",
+      "C",
+      "Y"
+     ],
+     "fill": "orange",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "X",
+      "Y",
+      "B"
+     ],
+     "fill": "yellow",
+     "stroke": "none"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "F",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ]
+    },
+    {
+     "poly": [
+      "G",
+      "F",
+      "E",
+      "H"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "H",
+      "D",
+      "C",
+      "B"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "L",
+      "Rr"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Crossed trapezium",
+   "tex": "\\text{the two side triangles have equal area}",
+   "note": "in trapeziums $ABEF$ and $BCDE$"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "triangles on the same base between parallels have equal area"
+  }
+ ]
+}

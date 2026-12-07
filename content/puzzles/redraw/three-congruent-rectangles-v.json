@@ -1,0 +1,47 @@
+{
+  "diagram": {
+    "points": {
+      "A": [1, 0],
+      "D": [2, 3],
+      "E": [0, 2],
+      "L": [-2, 1]
+    },
+    "items": [
+      {"poly": [[-2, 0], [0, 0], [0, 1], [-2, 1]], "fill": "orange"},
+      {"poly": [[0, 0], [1, 0], [1, 2], [0, 2]], "fill": "orange"},
+      {"poly": [[0, 2], [2, 2], [2, 3], [0, 3]], "fill": "orange"},
+      {"line": ["L", "D", "A"], "stroke": "bold"},
+      {"angle": ["L", "D", "A"], "label": "?", "r": 34}
+    ]
+  },
+  "figures": {
+  "ThreeCongruentRectanglesVAnnotated": {
+      "points": {
+        "A": [1, 0],
+        "D": [2, 3],
+        "E": [0, 2],
+        "L": [-2, 1],
+        "B": [1, 2],
+        "C": [2, 2]
+      },
+      "items": [
+        {"poly": [[-2, 0], [0, 0], [0, 1], [-2, 1]], "fill": "orange"},
+        {"poly": [[0, 0], [1, 0], [1, 2], [0, 2]], "fill": "orange"},
+        {"poly": [[0, 2], [2, 2], [2, 3], [0, 3]], "fill": "orange"},
+        {"line": ["L", "D", "A"], "stroke": "bold"},
+        {"angle": ["L", "D", "A"], "label": "?", "r": 34},
+        {"line": ["E", "A"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "se"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "C", "at": "C", "pos": "se"},
+        {"label": "D", "at": "D", "pos": "ne"},
+        {"label": "E", "at": "E", "pos": "nw"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Congruent rectangles", "tex": "\\text{equal diagonals}", "note": "$AE$ and $ED$ are diagonals of congruent rectangles"},
+    {"name": "Isosceles right-angled triangle", "tex": "\\text{angles } 45^\\circ, 45^\\circ, 90^\\circ"},
+    {"name": "Angles in a triangle", "tex": "\\alpha+\\beta+\\gamma=180^\\circ"}
+  ]
+}

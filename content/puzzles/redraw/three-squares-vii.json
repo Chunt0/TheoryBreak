@@ -1,0 +1,41 @@
+{
+  "diagram": {
+    "points": { "A": [0, 0], "B": [3.16228, 0], "E": [3.16228, 3.16228], "F": [0, 3.16228], "H": [0, 6.32456], "K": [3.16228, 6.32456], "D": [5.69210, 1.89737], "G": [3.78947, 7.58947], "I": [-1.89737, 5.69210] },
+    "items": [
+      { "poly": ["A", "D", "E"], "fill": "yellow" },
+      { "poly": ["A", "D", "G", "I"] },
+      { "poly": ["A", "B", "K", "H"] },
+      { "line": ["F", "E"] },
+      { "dim": ["I", "H"], "text": "2" },
+      { "dim": ["H", "G"], "text": "4" }
+    ]
+  },
+  "figures": {
+    "ThreeSquaresVIILabelled": {
+      "points": { "A": [0, 0], "B": [3.16228, 0], "C": [3.16228, 1.05409], "E": [3.16228, 3.16228], "F": [0, 3.16228], "H": [0, 6.32456], "K": [3.16228, 6.32456], "D": [5.69210, 1.89737], "G": [3.78947, 7.58947], "I": [-1.89737, 5.69210] },
+      "items": [
+        { "poly": ["A", "D", "E"], "fill": "yellow" },
+        { "poly": ["A", "D", "G", "I"] },
+        { "poly": ["A", "B", "K", "H"] },
+        { "line": ["F", "E"] },
+        { "dim": ["I", "H"], "text": "2", "offset": 26 },
+        { "dim": ["H", "G"], "text": "4", "offset": 26 },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "se" },
+        { "label": "C", "at": "C", "pos": "se" },
+        { "label": "D", "at": "D", "pos": "e" },
+        { "label": "E", "at": "E", "pos": "ne" },
+        { "label": "F", "at": "F", "pos": "ne" },
+        { "label": "G", "at": "G", "pos": "ne" },
+        { "label": "H", "at": "H", "pos": "se" },
+        { "label": "I", "at": "I", "pos": "w" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in triangle $AIH$, giving $AH$" },
+    { "name": "Area of a square", "tex": "A = s^2" },
+    { "name": "Similar triangles", "tex": "\\frac{a'}{a} = \\frac{b'}{b} = \\frac{c'}{c}", "note": "$ABC \\sim AIH$" },
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}" }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "diagram": {
+    "points": {"A": [0.0, 0.0], "B": [2.0, 0.0], "C": [2.0, 2.0], "D": [0.0, 2.0], "E": [2.0, 1.0], "F": [1.0, 2.0], "O": [1.0, 0.0]},
+    "items": [
+      {"sector": "A", "r": 2.2361, "from": 0, "to": 90, "fill": "blue"},
+      {"segment": "O", "r": 1.0, "from": 0, "to": 180, "fill": "orange"},
+      {"poly": ["A", "B", "C", "D"]},
+      {"ticks": ["D", "F"], "n": 2},
+      {"ticks": ["F", "C"], "n": 2},
+      {"ticks": ["C", "E"], "n": 2},
+      {"ticks": ["E", "B"], "n": 2},
+      {"label": "10", "at": [1.15, 0.28], "pos": "c", "size": "l"},
+      {"dot": "E"},
+      {"dot": "F"}
+    ]
+  },
+  "figures": {
+    "SemiCircleinaSquareinaQuarterCircleLabelled": {
+      "points": {"A": [0.0, 0.0], "B": [2.0, 0.0], "C": [2.0, 2.0], "D": [0.0, 2.0], "E": [2.0, 1.0], "F": [1.0, 2.0], "O": [1.0, 0.0]},
+      "items": [
+        {"sector": "A", "r": 2.2361, "from": 0, "to": 90, "fill": "blue"},
+        {"segment": "O", "r": 1.0, "from": 0, "to": 180, "fill": "orange"},
+        {"poly": ["A", "B", "C", "D"]},
+        {"ticks": ["D", "F"], "n": 2},
+        {"ticks": ["F", "C"], "n": 2},
+        {"ticks": ["C", "E"], "n": 2},
+        {"ticks": ["E", "B"], "n": 2},
+        {"label": "10", "at": [1.15, 0.28], "pos": "c", "size": "l"},
+        {"line": ["A", "F"], "stroke": "dash"},
+        {"line": ["A", "E"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "D", "at": "D", "pos": "w"},
+        {"label": "E", "at": "E", "pos": "e"},
+        {"label": "F", "at": "F", "pos": "n"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Tangent meets radius", "tex": "OT \\perp \\text{tangent}", "note": "$AD$ and $BC$ are perpendicular to the diameter $AB$"},
+    {"name": "Kite symmetry", "tex": "AE = AF,\\ CE = CF \\Rightarrow AC \\text{ is a line of symmetry}", "note": "$AE$, $AF$ are radii of the quarter circle, so $ABCD$ is a square"},
+    {"name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in triangle $ADF$: $b^2 = a^2 + (2a)^2$"},
+    {"name": "Area of a semicircle", "tex": "A = \\tfrac12 \\pi r^2"},
+    {"name": "Area of a quarter circle", "tex": "A = \\tfrac14 \\pi r^2"}
+  ]
+}

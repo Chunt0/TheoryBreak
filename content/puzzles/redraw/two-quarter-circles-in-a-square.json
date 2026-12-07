@@ -1,0 +1,286 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "C": [
+    1,
+    1
+   ],
+   "D": [
+    0,
+    1
+   ],
+   "E": [
+    1,
+    0.7071
+   ],
+   "F": [
+    0.2929,
+    0.7071
+   ],
+   "O": [
+    0.5,
+    0.5
+   ]
+  },
+  "items": [
+   {
+    "path": [
+     [
+      "M",
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "A",
+      [
+       1,
+       0
+      ],
+      [
+       0.2929,
+       0.7071
+      ],
+      "cw"
+     ],
+     [
+      "A",
+      [
+       1,
+       0.7071
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "arc": [
+     1,
+     0
+    ],
+    "r": 1,
+    "from": 90,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "arc": [
+     1,
+     0.7071
+    ],
+    "r": 0.7071,
+    "from": 180,
+    "to": 270,
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "F",
+     "E"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "TwoQuarterCirclesinaSquareAnnotated": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     1,
+     0.7071
+    ],
+    "F": [
+     0.2929,
+     0.7071
+    ],
+    "O": [
+     0.5,
+     0.5
+    ]
+   },
+   "items": [
+    {
+     "path": [
+      [
+       "M",
+       [
+        0,
+        0
+       ]
+      ],
+      [
+       "A",
+       [
+        1,
+        0
+       ],
+       [
+        0.2929,
+        0.7071
+       ],
+       "cw"
+      ],
+      [
+       "A",
+       [
+        1,
+        0.7071
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "arc": [
+      1,
+      0
+     ],
+     "r": 1,
+     "from": 90,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "arc": [
+      1,
+      0.7071
+     ],
+     "r": 0.7071,
+     "from": 180,
+     "to": 270,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "F",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a sector",
+   "tex": "A = \\frac{\\theta}{360^\\circ} \\pi r^2",
+   "note": "sector $AFB$ is an eighth of a circle of radius $1$"
+  },
+  {
+   "name": "Isosceles right-angled triangle",
+   "tex": "BE = \\frac{BF}{\\sqrt2}"
+  },
+  {
+   "name": "Area of a segment",
+   "tex": "\\text{sector} - \\text{triangle}"
+  }
+ ]
+}

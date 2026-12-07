@@ -12,6 +12,8 @@ services:
     environment:
       # Optional password prompt, e.g. BASIC_AUTH=me:secret
       - BASIC_AUTH=${BASIC_AUTH:-}
+      # For the Puzzles tab's "New puzzle" button (Claude makes a puzzle). Put it in .env next to this file.
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
       # Uncomment together with the certs volume above:
       # - TLS_CERT_FILE=/certs/cert.pem
       # - TLS_KEY_FILE=/certs/key.pem

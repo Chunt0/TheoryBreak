@@ -1,0 +1,291 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -0.6339,
+    1.3595
+   ],
+   "B": [
+    0.2724,
+    1.7821
+   ],
+   "C": [
+    2.085,
+    2.6273
+   ],
+   "D": [
+    0.5068,
+    3.3156
+   ],
+   "E": [
+    -0.5068,
+    -3.3156
+   ],
+   "F": [
+    -3.3529,
+    0.0916
+   ],
+   "P1": [
+    -1.5402,
+    0.9368
+   ]
+  },
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 3.3541,
+    "fill": "pink",
+    "stroke": "bold",
+    "cut": [
+     {
+      "circle": [
+       0,
+       0
+      ],
+      "r": 1.8028
+     }
+    ]
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1.8028,
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "F",
+     "C"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "dot": "F"
+   },
+   {
+    "dot": "P1"
+   },
+   {
+    "dot": "B"
+   },
+   {
+    "dot": "C"
+   },
+   {
+    "line": [
+     [
+      -1.2683,
+      1.0636
+     ],
+     [
+      0.0005,
+      1.6553
+     ]
+    ],
+    "arrow": "both",
+    "stroke": "thin"
+   },
+   {
+    "label": "2",
+    "at": [
+     -0.6339,
+     1.3595
+    ],
+    "pos": "s"
+   }
+  ]
+ },
+ "figures": {
+  "ChordandAnnulusLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -0.6339,
+     1.3595
+    ],
+    "B": [
+     0.2724,
+     1.7821
+    ],
+    "C": [
+     2.085,
+     2.6273
+    ],
+    "D": [
+     0.5068,
+     3.3156
+    ],
+    "E": [
+     -0.5068,
+     -3.3156
+    ],
+    "F": [
+     -3.3529,
+     0.0916
+    ],
+    "P1": [
+     -1.5402,
+     0.9368
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 3.3541,
+     "fill": "pink",
+     "stroke": "bold",
+     "cut": [
+      {
+       "circle": [
+        0,
+        0
+       ],
+       "r": 1.8028
+      }
+     ]
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1.8028,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "F",
+      "C"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "dot": "F"
+    },
+    {
+     "dot": "P1"
+    },
+    {
+     "dot": "B"
+    },
+    {
+     "dot": "C"
+    },
+    {
+     "line": [
+      [
+       -1.2683,
+       1.0636
+      ],
+      [
+       0.0005,
+       1.6553
+      ]
+     ],
+     "arrow": "both",
+     "stroke": "thin"
+    },
+    {
+     "label": "2",
+     "at": [
+      -0.6339,
+      1.3595
+     ],
+     "pos": "s"
+    },
+    {
+     "line": [
+      "D",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "nw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "n"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Perpendicular from the centre",
+   "tex": "\\text{bisects a chord}",
+   "note": "$A$ is the midpoint of both chords"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$r^2 = 1 + h^2$, $R^2 = 9 + h^2$"
+  },
+  {
+   "name": "Intersecting chords theorem",
+   "tex": "FB \\cdot BC = DB \\cdot BE",
+   "note": "$4 \\times 2 = (R - r)(R + r)$"
+  },
+  {
+   "name": "Area of a ring",
+   "tex": "A = \\pi R^2 - \\pi r^2"
+  }
+ ]
+}

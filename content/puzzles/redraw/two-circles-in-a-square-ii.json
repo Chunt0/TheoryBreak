@@ -1,0 +1,273 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0.51733,
+    0.78571
+   ],
+   "B": [
+    0.66354,
+    0.62906
+   ],
+   "C": [
+    0.8,
+    0.48284
+   ],
+   "D": [
+    1,
+    0.48284
+   ],
+   "E": [
+    1,
+    1
+   ],
+   "F": [
+    0.51733,
+    1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "fill": "green",
+    "stroke": "none"
+   },
+   {
+    "circle": "A",
+    "r": 0.21429,
+    "fill": "yellow"
+   },
+   {
+    "circle": "C",
+    "r": 0.2,
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "line": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   },
+   {
+    "line": [
+     "F",
+     "B",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "angle": [
+     "F",
+     "B",
+     "D"
+    ],
+    "label": "?",
+    "r": 26
+   }
+  ]
+ },
+ "figures": {
+  "TwoCirclesinaSquareIILabelled": {
+   "points": {
+    "A": [
+     0.51733,
+     0.78571
+    ],
+    "B": [
+     0.66354,
+     0.62906
+    ],
+    "C": [
+     0.8,
+     0.48284
+    ],
+    "D": [
+     1,
+     0.48284
+    ],
+    "E": [
+     1,
+     1
+    ],
+    "F": [
+     0.51733,
+     1
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "fill": "green",
+     "stroke": "none"
+    },
+    {
+     "circle": "A",
+     "r": 0.21429,
+     "fill": "yellow"
+    },
+    {
+     "circle": "C",
+     "r": 0.2,
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "line": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "line": [
+      "F",
+      "B",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "F",
+      "B",
+      "D"
+     ],
+     "label": "?",
+     "r": 26
+    },
+    {
+     "line": [
+      "F",
+      "A",
+      "C",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "sw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angles in a polygon",
+   "tex": "\\text{sum} = (n-2)\\times 180^\\circ",
+   "note": "for the pentagon $ACDEF$, $540^\\circ$"
+  },
+  {
+   "name": "Tangent meets radius",
+   "tex": "OT \\perp \\text{tangent}"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "\\text{base angles} = \\tfrac12(180^\\circ - \\text{apex})",
+   "note": "$ABF$ and $CDB$, two sides are radii"
+  }
+ ]
+}

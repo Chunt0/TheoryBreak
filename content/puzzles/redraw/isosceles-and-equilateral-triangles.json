@@ -1,0 +1,63 @@
+{
+  "diagram": {
+    "points": { "A": [0, 0], "B": [6, 0], "C": [3, 5.19615], "D": [0.51873, 2.44042] },
+    "items": [
+      { "poly": ["A", "B", "D"], "fill": "pink", "stroke": "none" },
+      { "poly": ["A", "B", "C"], "fill": "blue", "stroke": "none" },
+      { "poly": ["A", "B", "D"], "fill": "purple", "stroke": "none", "clip": [ { "poly": ["A", "B", "C"] } ] },
+      { "poly": ["A", "B", "C"] },
+      { "poly": ["A", "B", "D"] },
+      { "line": ["D", "C"] },
+      { "angle": ["A", "D", "C"], "r": 18 },
+      { "label": "?", "at": [1.15, 2.72], "pos": "c", "size": "l" }
+    ]
+  },
+  "figures": {
+    "IsoscelesandEquilateralTrianglesLabelled": {
+      "points": { "A": [0, 0], "B": [6, 0], "C": [3, 5.19615], "D": [0.51873, 2.44042] },
+      "items": [
+        { "poly": ["A", "B", "D"], "fill": "pink", "stroke": "none" },
+        { "poly": ["A", "B", "C"], "fill": "blue", "stroke": "none" },
+        { "poly": ["A", "B", "D"], "fill": "purple", "stroke": "none", "clip": [ { "poly": ["A", "B", "C"] } ] },
+        { "poly": ["A", "B", "C"] },
+        { "poly": ["A", "B", "D"] },
+        { "line": ["D", "C"] },
+        { "angle": ["A", "D", "C"], "r": 18 },
+        { "label": "?", "at": [1.15, 2.72], "pos": "c", "size": "l" },
+        { "ticks": ["A", "B"], "n": 1 },
+        { "ticks": ["B", "D"], "n": 1 },
+        { "ticks": ["B", "C"], "n": 1 },
+        { "angle": ["A", "B", "D"], "r": 40, "label": "x" },
+        { "angle": ["D", "B", "C"], "r": 52, "label": "y" },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "se" },
+        { "label": "C", "at": "C", "pos": "ne" },
+        { "label": "D", "at": "D", "pos": "nw" }
+      ]
+    },
+    "IsoscelesandEquilateralTrianglesWithCircle": {
+      "points": { "A": [0, 0], "B": [6, 0], "C": [3, 5.19615], "D": [0.51873, 2.44042] },
+      "items": [
+        { "poly": ["A", "B", "D"], "fill": "pink", "stroke": "none" },
+        { "poly": ["A", "B", "C"], "fill": "blue", "stroke": "none" },
+        { "poly": ["A", "B", "D"], "fill": "purple", "stroke": "none", "clip": [ { "poly": ["A", "B", "C"] } ] },
+        { "poly": ["A", "B", "C"] },
+        { "poly": ["A", "B", "D"] },
+        { "line": ["D", "C"] },
+        { "arc": "B", "r": 6, "from": 120, "to": 180, "stroke": "dash" },
+        { "dot": "B" },
+        { "angle": ["A", "D", "C"], "r": 18 },
+        { "label": "?", "at": [1.15, 2.72], "pos": "c", "size": "l" },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "se" },
+        { "label": "C", "at": "C", "pos": "ne" },
+        { "label": "D", "at": "D", "pos": "nw" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Angles of an equilateral triangle", "tex": "60^\\circ", "note": "$x + y = 60^\\circ$" },
+    { "name": "Base angles of an isosceles triangle", "tex": "\\tfrac12(180^\\circ - \\text{apex angle})", "note": "$BA = BD = BC$, so $ABD$ and $DBC$ are isosceles" },
+    { "name": "Angle at the centre", "tex": "\\angle\\text{ at circumference} = \\tfrac12 \\angle\\text{ at centre}", "note": "circle centre $B$ through $A$, $D$, $C$; use the reflex angle $ABC$" }
+  ]
+}

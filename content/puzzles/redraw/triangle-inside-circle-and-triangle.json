@@ -1,0 +1,200 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -1,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "C": [
+    0.1219,
+    0.9925
+   ],
+   "D": [
+    -0.4512,
+    1.6403
+   ],
+   "E": [
+    -0.7986,
+    0.6018
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "D",
+     "E",
+     "C"
+    ],
+    "fill": "teal",
+    "stroke": "none"
+   },
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 1,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "poly": [
+     "O",
+     "C",
+     "E"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "dot": "O"
+   },
+   {
+    "label": "3",
+    "at": [
+     -0.376,
+     1.0782
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "TriangleInsideCircleandTriangleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     0.1219,
+     0.9925
+    ],
+    "D": [
+     -0.4512,
+     1.6403
+    ],
+    "E": [
+     -0.7986,
+     0.6018
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "D",
+      "E",
+      "C"
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "poly": [
+      "O",
+      "C",
+      "E"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "dot": "O"
+    },
+    {
+     "label": "3",
+     "at": [
+      -0.376,
+      1.0782
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "w"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Cyclic quadrilateral",
+   "tex": "\\text{opposite angles sum to } 180^\\circ",
+   "note": "in $ABCE$"
+  },
+  {
+   "name": "Angles on a straight line",
+   "tex": "a + b = 180^\\circ"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2",
+   "note": "$DEC \\sim DBA$, $k = 2$ (radius vs diameter)"
+  }
+ ]
+}

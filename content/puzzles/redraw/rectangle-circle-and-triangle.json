@@ -1,0 +1,238 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "poly": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -1.2649,
+      3.7947
+     ],
+     [
+      1.2649,
+      3.7947
+     ]
+    ],
+    "fill": "teal",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     [
+      -2.1082,
+      0
+     ],
+     [
+      2.1082,
+      0
+     ],
+     [
+      2.1082,
+      3.7947
+     ],
+     [
+      -2.1082,
+      3.7947
+     ]
+    ]
+   },
+   {
+    "circle": [
+     0,
+     2.1082
+    ],
+    "r": 2.1082
+   },
+   {
+    "poly": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -1.2649,
+      3.7947
+     ],
+     [
+      1.5811,
+      4.7434
+     ]
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "RectangleCircleandTriangleLabelled": {
+   "points": {},
+   "items": [
+    {
+     "poly": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -1.2649,
+       3.7947
+      ],
+      [
+       1.2649,
+       3.7947
+      ]
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      [
+       -2.1082,
+       0
+      ],
+      [
+       2.1082,
+       0
+      ],
+      [
+       2.1082,
+       3.7947
+      ],
+      [
+       -2.1082,
+       3.7947
+      ]
+     ]
+    },
+    {
+     "circle": [
+      0,
+      2.1082
+     ],
+     "r": 2.1082
+    },
+    {
+     "poly": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -1.2649,
+       3.7947
+      ],
+      [
+       1.5811,
+       4.7434
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       4.2164
+      ]
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": [
+      -1.2649,
+      3.7947
+     ],
+     "pos": "nw"
+    },
+    {
+     "label": "C",
+     "at": [
+      1.5811,
+      4.7434
+     ],
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": [
+      1.2649,
+      3.7947
+     ],
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": [
+      0.0,
+      4.2164
+     ],
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": [
+      0.0,
+      3.7947
+     ],
+     "pos": "se"
+    },
+    {
+     "label": "G",
+     "at": [
+      -2.1082,
+      3.7947
+     ],
+     "pos": "w"
+    },
+    {
+     "label": "H",
+     "at": [
+      2.1082,
+      3.7947
+     ],
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle ABE = 90^\\circ \\Rightarrow AE \\text{ is a diameter}"
+  },
+  {
+   "name": "Perpendicular bisector of a chord",
+   "tex": "\\text{a diameter} \\perp BD \\text{ bisects } BD"
+  },
+  {
+   "name": "Intersecting chords theorem",
+   "tex": "BC\\cdot EC = AC\\cdot DC",
+   "note": "secants from $C$"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\triangle BFE \\sim \\triangle AFB \\sim \\triangle ABE"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A=\\tfrac12 bh"
+  }
+ ]
+}

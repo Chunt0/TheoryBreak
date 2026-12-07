@@ -1,0 +1,178 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -2.1,
+    2.1
+   ],
+   "B": [
+    0,
+    0
+   ],
+   "C": [
+    5.2526,
+    5.2526
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      -2.1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2.1
+     ],
+     [
+      -2.1,
+      2.1
+     ]
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      5.2526,
+      0
+     ],
+     [
+      5.2526,
+      5.2526
+     ],
+     [
+      0,
+      5.2526
+     ]
+    ],
+    "fill": "pink"
+   },
+   {
+    "circle": [
+     1.5763,
+     3.6763
+    ],
+    "r": 4,
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "TwoSquaresonaCircleLabelled": {
+   "points": {
+    "A": [
+     -2.1,
+     2.1
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     5.2526,
+     5.2526
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       -2.1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2.1
+      ],
+      [
+       -2.1,
+       2.1
+      ]
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       5.2526,
+       0
+      ],
+      [
+       5.2526,
+       5.2526
+      ],
+      [
+       0,
+       5.2526
+      ]
+     ],
+     "fill": "pink"
+    },
+    {
+     "circle": [
+      1.5763,
+      3.6763
+     ],
+     "r": 4,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle ABC = 90^\\circ \\Rightarrow AC \\text{ is a diameter}"
+  },
+  {
+   "name": "Diagonal of a square",
+   "tex": "d = s\\sqrt2"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$2a^2 + 2b^2 = 8^2$"
+  }
+ ]
+}

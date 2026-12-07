@@ -1,0 +1,232 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    5,
+    0
+   ],
+   "C": [
+    5,
+    5
+   ],
+   "D": [
+    0,
+    5
+   ],
+   "E": [
+    5.6,
+    4.2
+   ],
+   "F": [
+    -0.6,
+    0.8
+   ],
+   "O": [
+    2.5,
+    2.5
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "E",
+     "C",
+     "F"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "B"
+    ]
+   },
+   {
+    "angle": [
+     "A",
+     "E",
+     "B"
+    ],
+    "label": "?"
+   },
+   {
+    "label": "A",
+    "at": "A",
+    "pos": "s"
+   },
+   {
+    "label": "B",
+    "at": "B",
+    "pos": "s"
+   },
+   {
+    "label": "C",
+    "at": "C",
+    "pos": "n"
+   },
+   {
+    "label": "D",
+    "at": "D",
+    "pos": "nw"
+   },
+   {
+    "label": "E",
+    "at": "E",
+    "pos": "e"
+   },
+   {
+    "label": "F",
+    "at": "F",
+    "pos": "w"
+   }
+  ]
+ },
+ "figures": {
+  "RectangleAcrossaSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     5,
+     5
+    ],
+    "D": [
+     0,
+     5
+    ],
+    "E": [
+     5.6,
+     4.2
+    ],
+    "F": [
+     -0.6,
+     0.8
+    ],
+    "O": [
+     2.5,
+     2.5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "E",
+      "C",
+      "F"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ]
+    },
+    {
+     "angle": [
+      "A",
+      "E",
+      "B"
+     ],
+     "label": "?"
+    },
+    {
+     "circle": "O",
+     "r": 3.53553,
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$AC^2 = 7^2+1^2 = 5^2 + BC^2$"
+  },
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle AOB = 2\\,\\angle AEB",
+   "note": "all six corners lie on one circle centred at $O$"
+  },
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle AEC = 90^\\circ \\Rightarrow E \\text{ is on the circle with diameter } AC"
+  }
+ ]
+}

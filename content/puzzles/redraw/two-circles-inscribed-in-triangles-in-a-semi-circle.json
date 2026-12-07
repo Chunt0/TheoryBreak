@@ -1,0 +1,253 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -1,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "C": [
+    0.5,
+    0.866
+   ],
+   "D": [
+    -0.5,
+    0.866
+   ],
+   "E": [
+    -0.25,
+    0.433
+   ]
+  },
+  "items": [
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 1,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "O",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "circle": [
+     0.5,
+     0.2887
+    ],
+    "r": 0.2887,
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     -0.375,
+     0.6495
+    ],
+    "r": 0.25,
+    "stroke": "bold"
+   },
+   {
+    "dot": "O"
+   },
+   {
+    "label": "8",
+    "at": [
+     0.5,
+     0.2887
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "?",
+    "at": [
+     -0.375,
+     0.6495
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "O",
+    "at": "O",
+    "pos": "s"
+   }
+  ]
+ },
+ "figures": {
+  "TwoCirclesinTrianglesinaSemiCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     0.5,
+     0.866
+    ],
+    "D": [
+     -0.5,
+     0.866
+    ],
+    "E": [
+     -0.25,
+     0.433
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "O",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "circle": [
+      0.5,
+      0.2887
+     ],
+     "r": 0.2887,
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      -0.375,
+      0.6495
+     ],
+     "r": 0.25,
+     "stroke": "bold"
+    },
+    {
+     "dot": "O"
+    },
+    {
+     "label": "8",
+     "at": [
+      0.5,
+      0.2887
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "?",
+     "at": [
+      -0.375,
+      0.6495
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "poly": [
+      "A",
+      "D",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Perpendicular from the centre",
+   "tex": "OD \\text{ bisects the chord } AC"
+  },
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "OE = \\tfrac12 OC",
+   "note": "so the orange diameter $DE$ is $\\frac r2$"
+  },
+  {
+   "name": "Incircle of an equilateral triangle",
+   "tex": "r_{\\text{in}} = \\frac{a}{2\\sqrt3}"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{area} \\propto r^2"
+  }
+ ]
+}

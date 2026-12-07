@@ -1,0 +1,45 @@
+{
+  "diagram": {
+    "points": { "A": [0, 0], "B": [10, 0], "C": [5.5, 4.5], "D": [8.5, 1.5], "E": [7, 3], "F": [2.75, 2.25] },
+    "items": [
+      { "poly": ["A", "D", "E", "F"], "fill": "orange", "stroke": "none" },
+      { "poly": ["A", "B", "C"] },
+      { "ticks": ["A", "F"], "n": 2 },
+      { "ticks": ["F", "C"], "n": 2 },
+      { "ticks": ["B", "D"], "n": 1 },
+      { "ticks": ["D", "E"], "n": 1 },
+      { "ticks": ["E", "C"], "n": 1 },
+      { "dot": "D" },
+      { "dot": "E" },
+      { "dot": "F" }
+    ]
+  },
+  "figures": {
+    "SubdividedTriangleIILabelled": {
+      "points": { "A": [0, 0], "B": [10, 0], "C": [5.5, 4.5], "D": [8.5, 1.5], "E": [7, 3], "F": [2.75, 2.25] },
+      "items": [
+        { "poly": ["A", "D", "E", "F"], "fill": "orange", "stroke": "none" },
+        { "poly": ["A", "B", "C"] },
+        { "line": ["A", "E"] },
+        { "ticks": ["A", "F"], "n": 2 },
+        { "ticks": ["F", "C"], "n": 2 },
+        { "ticks": ["B", "D"], "n": 1 },
+        { "ticks": ["D", "E"], "n": 1 },
+        { "ticks": ["E", "C"], "n": 1 },
+        { "dot": "D" },
+        { "dot": "E" },
+        { "dot": "F" },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "se" },
+        { "label": "C", "at": "C", "pos": "n" },
+        { "label": "D", "at": "D", "pos": "ne" },
+        { "label": "E", "at": "E", "pos": "ne" },
+        { "label": "F", "at": "F", "pos": "nw" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}" },
+    { "name": "Equal bases, same apex", "tex": "\\text{same height, equal bases} \\Rightarrow \\text{equal areas}", "note": "cutting $BC$ into thirds and $AC$ in half" }
+  ]
+}

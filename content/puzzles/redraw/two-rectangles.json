@@ -1,0 +1,46 @@
+{
+  "diagram": {
+    "points": { "A": [0, 0], "B": [1, 0], "C": [3, 0], "D": [3, 3], "G": [0, 5], "F": [1, 5], "I": [1, 3] },
+    "items": [
+      { "poly": ["A", "B", "F", "G"], "fill": "blue" },
+      { "poly": ["B", "C", "D", "I"], "fill": "yellow" },
+      { "line": ["G", "B", "D"] },
+      { "angle": ["D", "B", "G"], "label": "?", "r": 30 },
+      { "label": "5", "at": [0, 2.8], "pos": "w" },
+      { "label": "3", "at": [3, 1.5], "pos": "e" },
+      { "label": "1", "at": [0.5, 0], "pos": "s" },
+      { "label": "2", "at": [2, 0], "pos": "s" }
+    ]
+  },
+  "figures": {
+    "TwoRectanglesAnnotated": {
+      "points": { "A": [0, 0], "B": [1, 0], "C": [3, 0], "D": [3, 3], "E": [3, 5], "G": [0, 5], "F": [1, 5], "H": [0, 3], "I": [1, 3] },
+      "items": [
+        { "poly": ["A", "B", "F", "G"], "fill": "blue" },
+        { "poly": ["B", "C", "D", "I"], "fill": "yellow" },
+        { "line": ["F", "E", "D"], "stroke": "dash" },
+        { "line": ["H", "D"], "stroke": "dash" },
+        { "line": ["G", "D"], "stroke": "dash" },
+        { "line": ["G", "B", "D"] },
+        { "angle": ["D", "B", "G"], "label": "?", "r": 30 },
+        { "label": "5", "at": [0, 1.5], "pos": "w" },
+        { "label": "3", "at": [3, 1.5], "pos": "e" },
+        { "label": "1", "at": [0.5, 0], "pos": "s" },
+        { "label": "2", "at": [2, 0], "pos": "s" },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "s" },
+        { "label": "C", "at": "C", "pos": "se" },
+        { "label": "D", "at": "D", "pos": "e" },
+        { "label": "E", "at": "E", "pos": "ne" },
+        { "label": "F", "at": "F", "pos": "n" },
+        { "label": "G", "at": "G", "pos": "nw" },
+        { "label": "H", "at": "H", "pos": "w" },
+        { "label": "I", "at": "I", "pos": "ne" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Congruent rectangles", "tex": "\\text{same side lengths} \\Rightarrow \\text{congruent}", "note": "$GHDE$ is $DIBC$ turned through $90^\\circ$" },
+    { "name": "Isosceles right-angled triangle", "tex": "\\text{angles } 45^\\circ, 45^\\circ, 90^\\circ" }
+  ]
+}

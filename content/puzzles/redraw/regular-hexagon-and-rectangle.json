@@ -1,0 +1,370 @@
+{
+ "diagram": {
+  "points": {
+   "B": [
+    1.0,
+    0
+   ],
+   "C": [
+    0.5,
+    0.86603
+   ],
+   "E": [
+    -0.5,
+    0.86603
+   ],
+   "F": [
+    -1.0,
+    0
+   ],
+   "G": [
+    -0.5,
+    -0.86603
+   ],
+   "A": [
+    0.5,
+    -0.86603
+   ],
+   "D": [
+    -0.17365,
+    0.98481
+   ],
+   "H": [
+    0.17365,
+    -0.98481
+   ],
+   "O": [
+    0,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "B",
+     "C",
+     "E",
+     "F",
+     "G",
+     "A"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "E",
+     "D",
+     "A",
+     "H"
+    ],
+    "fill": "pink"
+   },
+   {
+    "line": [
+     "D",
+     "B"
+    ]
+   },
+   {
+    "angle": [
+     "A",
+     "D",
+     "B"
+    ],
+    "label": "?",
+    "r": 30
+   }
+  ]
+ },
+ "figures": {
+  "RegularHexagonandRectangleLabelled": {
+   "points": {
+    "B": [
+     1.0,
+     0
+    ],
+    "C": [
+     0.5,
+     0.86603
+    ],
+    "E": [
+     -0.5,
+     0.86603
+    ],
+    "F": [
+     -1.0,
+     0
+    ],
+    "G": [
+     -0.5,
+     -0.86603
+    ],
+    "A": [
+     0.5,
+     -0.86603
+    ],
+    "D": [
+     -0.17365,
+     0.98481
+    ],
+    "H": [
+     0.17365,
+     -0.98481
+    ],
+    "O": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "A"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "E",
+      "D",
+      "A",
+      "H"
+     ],
+     "fill": "pink"
+    },
+    {
+     "circle": "O",
+     "r": 1,
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ]
+    },
+    {
+     "angle": [
+      "A",
+      "D",
+      "B"
+     ],
+     "label": "?",
+     "r": 30
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "se"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "sw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "sw"
+    }
+   ]
+  },
+  "RegularHexagonandRectangleExtreme": {
+   "points": {
+    "B": [
+     1.0,
+     0
+    ],
+    "C": [
+     0.5,
+     0.86603
+    ],
+    "E": [
+     -0.5,
+     0.86603
+    ],
+    "F": [
+     -1.0,
+     0
+    ],
+    "G": [
+     -0.5,
+     -0.86603
+    ],
+    "A": [
+     0.5,
+     -0.86603
+    ],
+    "D": [
+     -0.17365,
+     0.98481
+    ],
+    "H": [
+     0.17365,
+     -0.98481
+    ],
+    "O": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "A"
+     ]
+    },
+    {
+     "poly": [
+      "E",
+      "C",
+      "A",
+      "G"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "A"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "B",
+      "C"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "A",
+      "E",
+      "B"
+     ],
+     "r": 26
+    },
+    {
+     "angle": [
+      "A",
+      "C",
+      "B"
+     ],
+     "r": 22
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "se"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "sw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle \\text{circumference} = \\tfrac12 \\angle \\text{centre}",
+   "note": "$\\angle ADB = \\tfrac12 \\angle AOB$"
+  },
+  {
+   "name": "Rectangle in a circle",
+   "tex": "\\text{diagonals are diameters}",
+   "note": "the rectangle shares the circumcircle of the hexagon"
+  },
+  {
+   "name": "Regular hexagon",
+   "tex": "\\text{interior angle} = 120^\\circ",
+   "note": "it is 6 equilateral triangles"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "\\text{base angles} = \\tfrac12(180^\\circ - \\text{apex})"
+  }
+ ]
+}

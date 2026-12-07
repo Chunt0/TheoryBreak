@@ -1,0 +1,51 @@
+{
+  "diagram": {
+    "points": {"A": [-2.0, 0.0], "B": [2.0, 0.0], "C": [0.0, 3.4641], "D": [-1.0, 1.7321], "E": [1.0, 1.7321], "O": [0.0, 1.7321], "F": [0.0, 0.0]},
+    "items": [
+      {"segment": "O", "r": 2.6458, "from": 180, "to": 360, "fill": "yellow"},
+      {"segment": "O", "r": 1.7321, "from": 0, "to": 180, "fill": "orange"},
+      {"poly": ["A", "B", "C"]},
+      {"ticks": ["A", "D"], "n": 2},
+      {"ticks": ["D", "C"], "n": 2},
+      {"ticks": ["C", "E"], "n": 2},
+      {"ticks": ["E", "B"], "n": 2},
+      {"line": [[-1.72, 0.25], [1.72, 0.25]], "arrow": "both", "stroke": "thin"},
+      {"dot": "D"},
+      {"dot": "E"},
+      {"label": "4", "at": [0.0, 0.25], "pos": "n"}
+    ]
+  },
+  "figures": {
+    "TwoSemiCirclesandanEquilateralTriangleLabelled": {
+      "points": {"A": [-2.0, 0.0], "B": [2.0, 0.0], "C": [0.0, 3.4641], "D": [-1.0, 1.7321], "E": [1.0, 1.7321], "O": [0.0, 1.7321], "F": [0.0, 0.0]},
+      "items": [
+        {"segment": "O", "r": 2.6458, "from": 180, "to": 360, "fill": "yellow"},
+        {"segment": "O", "r": 1.7321, "from": 0, "to": 180, "fill": "orange"},
+        {"poly": ["A", "B", "C"]},
+        {"ticks": ["A", "D"], "n": 2},
+        {"ticks": ["D", "C"], "n": 2},
+        {"ticks": ["C", "E"], "n": 2},
+        {"ticks": ["E", "B"], "n": 2},
+        {"line": [[-1.72, 0.25], [1.72, 0.25]], "arrow": "both", "stroke": "thin"},
+        {"dot": "D"},
+        {"dot": "E"},
+        {"line": ["C", "F"], "stroke": "dash"},
+        {"line": ["O", "A"], "stroke": "dash"},
+        {"angle": ["B", "F", "C"], "right": true, "r": 9},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "D", "at": "D", "pos": "nw"},
+        {"label": "E", "at": "E", "pos": "ne"},
+        {"label": "O", "at": "O", "pos": "ne"},
+        {"label": "F", "at": "F", "pos": "s"},
+        {"label": "4", "at": [-0.6, 0.25], "pos": "n"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Height of an equilateral triangle", "tex": "h = \\tfrac{\\sqrt3}{2} s", "note": "in triangle $CDO$, half-size: $OC = \\sqrt3$"},
+    {"name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in triangle $OFA$: $OA^2 = 3 + 4$"},
+    {"name": "Area of a semicircle", "tex": "A = \\tfrac12 \\pi r^2"}
+  ]
+}

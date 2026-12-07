@@ -1,0 +1,309 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -2,
+    3.4641
+   ],
+   "F": [
+    2,
+    3.4641
+   ],
+   "E": [
+    4,
+    0
+   ],
+   "D": [
+    2,
+    -3.4641
+   ],
+   "C": [
+    -2,
+    -3.4641
+   ],
+   "B": [
+    -4,
+    0
+   ],
+   "G": [
+    0,
+    -3.4641
+   ],
+   "H": [
+    -1,
+    0
+   ],
+   "I": [
+    -1.2,
+    0.69282
+   ],
+   "J": [
+    -1.2,
+    0
+   ],
+   "K": [
+    -1.2,
+    3.4641
+   ],
+   "L": [
+    -2,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "G"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "G",
+     "D",
+     "E",
+     "I"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "A",
+     "I",
+     "F"
+    ],
+    "fill": "green"
+   },
+   {
+    "line": [
+     "F",
+     "I",
+     "E"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "G"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "F",
+     "E",
+     "D",
+     "C",
+     "B"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "DividedHexagonLabelled": {
+   "points": {
+    "A": [
+     -2,
+     3.4641
+    ],
+    "F": [
+     2,
+     3.4641
+    ],
+    "E": [
+     4,
+     0
+    ],
+    "D": [
+     2,
+     -3.4641
+    ],
+    "C": [
+     -2,
+     -3.4641
+    ],
+    "B": [
+     -4,
+     0
+    ],
+    "G": [
+     0,
+     -3.4641
+    ],
+    "H": [
+     -1,
+     0
+    ],
+    "I": [
+     -1.2,
+     0.69282
+    ],
+    "J": [
+     -1.2,
+     0
+    ],
+    "K": [
+     -1.2,
+     3.4641
+    ],
+    "L": [
+     -2,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "G"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "G",
+      "D",
+      "E",
+      "I"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "A",
+      "I",
+      "F"
+     ],
+     "fill": "green"
+    },
+    {
+     "line": [
+      "F",
+      "I",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "G"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "F",
+      "E",
+      "D",
+      "C",
+      "B"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "K",
+      "J"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "w"
+    },
+    {
+     "label": "L",
+     "at": "L",
+     "pos": "sw"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "s"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a regular hexagon",
+   "tex": "A = 6 \\times \\tfrac12 a h = 3ah",
+   "note": "$a$ the side, $h$ the half-height"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  },
+  {
+   "name": "Area of a trapezium",
+   "tex": "A = \\tfrac12 (a + b) h",
+   "note": "for $EHGD$"
+  }
+ ]
+}

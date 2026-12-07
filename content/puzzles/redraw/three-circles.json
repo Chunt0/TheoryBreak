@@ -1,0 +1,212 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    2,
+    0
+   ],
+   "B": [
+    6,
+    0
+   ],
+   "U": [
+    5.88897,
+    3.4
+   ],
+   "L": [
+    5.88897,
+    -3.4
+   ],
+   "C": [
+    4.5,
+    2.59808
+   ],
+   "D": [
+    1.5,
+    0.86603
+   ]
+  },
+  "items": [
+   {
+    "circle": "O",
+    "r": 1
+   },
+   {
+    "circle": "A",
+    "r": 1
+   },
+   {
+    "circle": "B",
+    "r": 3,
+    "fill": "blue"
+   },
+   {
+    "line": [
+     "U",
+     "O",
+     "L"
+    ]
+   },
+   {
+    "dot": "O"
+   },
+   {
+    "label": "?",
+    "at": "B",
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeCirclesLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     2,
+     0
+    ],
+    "B": [
+     6,
+     0
+    ],
+    "U": [
+     5.88897,
+     3.4
+    ],
+    "L": [
+     5.88897,
+     -3.4
+    ],
+    "C": [
+     4.5,
+     2.59808
+    ],
+    "D": [
+     1.5,
+     0.86603
+    ]
+   },
+   "items": [
+    {
+     "circle": "O",
+     "r": 1
+    },
+    {
+     "circle": "A",
+     "r": 1
+    },
+    {
+     "circle": "B",
+     "r": 3,
+     "fill": "blue"
+    },
+    {
+     "line": [
+      "U",
+      "O",
+      "L"
+     ]
+    },
+    {
+     "dot": "O"
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "O",
+      "D",
+      "A"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "O",
+      "C",
+      "B"
+     ],
+     "right": true
+    },
+    {
+     "label": "?",
+     "at": [
+      6,
+      0.9
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "w"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "OT \\perp \\text{tangent}",
+   "note": "right angles at $D$ and $C$"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{AD}{OA} = \\frac{BC}{OB}",
+   "note": "$r : 2r = R : R + 3r$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2",
+   "note": "scale factor $k$ multiplies area by $k^2$"
+  }
+ ]
+}

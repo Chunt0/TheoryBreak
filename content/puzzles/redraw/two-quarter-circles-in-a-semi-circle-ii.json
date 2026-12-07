@@ -1,0 +1,43 @@
+{
+  "diagram": {
+    "points": { "A": [-1.82843, 0], "B": [-0.41421, 0], "C": [0, -0.41421], "D": [0, 0], "E": [1, 0], "F": [0, 1], "G": [-1.41421, 1] },
+    "items": [
+      { "arc": "B", "r": 1.41421, "from": 0, "to": 180 },
+      { "sector": "F", "r": 1.41421, "from": 180, "to": 270, "fill": "pink" },
+      { "sector": "D", "r": 1, "from": 0, "to": 90, "fill": "red" },
+      { "line": ["A", "E"] },
+      { "label": "4", "at": [-0.6, 0.55], "pos": "c", "size": "l" },
+      { "label": "2", "at": [0.4, 0.4], "pos": "c", "size": "l" }
+    ]
+  },
+  "figures": {
+    "TwoQuarterCirclesinaSemiCircleIILabelled": {
+      "points": { "A": [-1.82843, 0], "B": [-0.41421, 0], "C": [0, -0.41421], "D": [0, 0], "E": [1, 0], "F": [0, 1], "G": [-1.41421, 1], "H": [-0.70711, 0.29289] },
+      "items": [
+        { "arc": "B", "r": 1.41421, "from": 0, "to": 180 },
+        { "sector": "F", "r": 1.41421, "from": 180, "to": 270, "fill": "pink" },
+        { "sector": "D", "r": 1, "from": 0, "to": 90, "fill": "red" },
+        { "line": ["A", "E"] },
+        { "line": ["G", "C"], "stroke": "dash" },
+        { "line": ["F", "H"], "stroke": "dash" },
+        { "line": ["F", "E"], "stroke": "dash" },
+        { "label": "4", "at": [-0.45, 0.68], "pos": "c", "size": "l" },
+        { "label": "2", "at": [0.3, 0.3], "pos": "c", "size": "l" },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "s" },
+        { "label": "C", "at": "C", "pos": "se" },
+        { "label": "D", "at": "D", "pos": "se" },
+        { "label": "E", "at": "E", "pos": "se" },
+        { "label": "F", "at": "F", "pos": "n" },
+        { "label": "G", "at": "G", "pos": "nw" },
+        { "label": "H", "at": "H", "pos": "sw" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area scale factor", "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2", "note": "area $\\times 2$ means radius $\\times\\sqrt2$, so $FE = GF$ fits" },
+    { "name": "Angle at the centre", "tex": "\\angle\\text{centre} = 2 \\times \\angle\\text{circumference}" },
+    { "name": "Perpendicular bisector of a chord", "tex": "\\text{passes through the centre}", "note": "the diagonals of rhombus $GFEB$" },
+    { "name": "Area of a semicircle", "tex": "A = \\tfrac12 \\pi r^2" }
+  ]
+}

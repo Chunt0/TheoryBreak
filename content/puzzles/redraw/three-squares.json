@@ -1,0 +1,44 @@
+{
+  "diagram": {
+    "points": {"A": [0, 0], "F": [0.70711, 4.9497], "D": [5.6569, 4.2426], "V": [4.9497, -0.70711], "C": [5.6569, 0], "P1": [0, -5.6569], "P2": [5.6569, -5.6569], "Q1": [9.8995, 0], "Q2": [9.8995, 4.2426], "B": [0.70711, 0], "E": [5.6569, 4.9497]},
+    "items": [
+      {"poly": ["A", "P1", "P2", "C"], "fill": "teal"},
+      {"poly": ["C", "Q1", "Q2", "D"], "fill": "teal"},
+      {"poly": ["A", "V", "D", "F"], "fill": "teal"},
+      {"label": "32", "at": [2.8284, -2.8284], "pos": "c", "size": "l"},
+      {"label": "18", "at": [7.7782, 2.1213], "pos": "c", "size": "l"},
+      {"label": "25", "at": [1.9, 1.6], "pos": "c", "size": "l"},
+      {"line": ["F", "C"], "arrow": "both"},
+      {"label": "?", "at": [3.1, 3.0], "pos": "c", "size": "l", "colour": "red"}
+    ]
+  },
+  "figures": {
+    "ThreeSquaresLabelled": {
+      "points": {"A": [0, 0], "F": [0.70711, 4.9497], "D": [5.6569, 4.2426], "V": [4.9497, -0.70711], "C": [5.6569, 0], "P1": [0, -5.6569], "P2": [5.6569, -5.6569], "Q1": [9.8995, 0], "Q2": [9.8995, 4.2426], "B": [0.70711, 0], "E": [5.6569, 4.9497]},
+      "items": [
+        {"poly": ["A", "P1", "P2", "C"], "fill": "teal"},
+        {"poly": ["C", "Q1", "Q2", "D"], "fill": "teal"},
+        {"poly": ["A", "V", "D", "F"], "fill": "teal"},
+        {"label": "32", "at": [2.8284, -2.8284], "pos": "c", "size": "l"},
+        {"label": "18", "at": [7.7782, 2.1213], "pos": "c", "size": "l"},
+        {"label": "25", "at": [1.9, 1.6], "pos": "c", "size": "l"},
+        {"line": ["F", "C"], "arrow": "both"},
+        {"label": "?", "at": [3.1, 3.0], "pos": "c", "size": "l", "colour": "red"},
+        {"line": ["F", "B"], "stroke": "dash"},
+        {"line": ["F", "E", "D"], "stroke": "dash"},
+        {"line": ["A", "B"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "w"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "se"},
+        {"label": "D", "at": "D", "pos": "e"},
+        {"label": "E", "at": "E", "pos": "ne"},
+        {"label": "F", "at": "F", "pos": "nw"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Area of a square", "tex": "A = s^2", "note": "sides $4\\sqrt2$, $5$ and $3\\sqrt2$"},
+    {"name": "Congruent triangles", "tex": "\\text{equal angles and hypotenuse} \\Rightarrow \\text{congruent}", "note": "$FBA \\cong FED$, so $a + b = 4\\sqrt2$, $a - b = 3\\sqrt2$"},
+    {"name": "Isosceles right-angled triangle", "tex": "\\text{hypotenuse} = \\sqrt2 \\times \\text{leg}", "note": "for $FEC$"}
+  ]
+}

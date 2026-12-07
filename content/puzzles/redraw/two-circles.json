@@ -1,0 +1,43 @@
+{
+  "diagram": {
+    "points": { "O": [0, 0], "A": [-0.86603, -0.5], "B": [0.64279, 0.76604], "C": [-0.86603, 1.03209], "E": [-0.34202, 0.93969], "G": [-0.73095, 0.26604] },
+    "items": [
+      { "circle": "G", "r": 0.77786, "fill": "green" },
+      { "circle": "O", "r": 1, "fill": "blue" },
+      { "circle": "O", "r": 1, "fill": "teal", "stroke": "none", "clip": [{ "circle": "G", "r": 0.77786 }] },
+      { "circle": "G", "r": 0.77786 },
+      { "poly": ["A", "B", "C"] },
+      { "dot": "O" },
+      { "angle": ["B", "A", "C"], "label": "50°", "r": 26 },
+      { "angle": ["A", "B", "C"], "label": "?", "r": 26 }
+    ]
+  },
+  "figures": {
+    "TwoCirclesAnnotated": {
+      "points": { "O": [0, 0], "A": [-0.86603, -0.5], "B": [0.64279, 0.76604], "C": [-0.86603, 1.03209], "D": [0.04691, 0.26604], "E": [-0.34202, 0.93969], "G": [-0.73095, 0.26604] },
+      "items": [
+        { "circle": "G", "r": 0.77786, "fill": "green" },
+        { "circle": "O", "r": 1, "fill": "blue" },
+        { "circle": "O", "r": 1, "fill": "teal", "stroke": "none", "clip": [{ "circle": "G", "r": 0.77786 }] },
+        { "circle": "G", "r": 0.77786 },
+        { "poly": ["A", "B", "C"] },
+        { "line": ["A", "O", "E", "D"], "stroke": "dash" },
+        { "dot": "O" },
+        { "angle": ["B", "A", "C"], "label": "50°", "r": 26 },
+        { "angle": ["A", "B", "C"], "label": "?", "r": 26 },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "ne" },
+        { "label": "C", "at": "C", "pos": "nw" },
+        { "label": "D", "at": "D", "pos": "e" },
+        { "label": "E", "at": "E", "pos": "n" },
+        { "label": "O", "at": "O", "pos": "se" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Angles in the same segment", "tex": "E\\hat{O}A = E\\hat{D}A", "note": "both stand on chord $EA$ of the green circle" },
+    { "name": "Cyclic quadrilateral", "tex": "\\text{opposite angles sum to } 180^\\circ", "note": "for $ADEC$" },
+    { "name": "Angles in a triangle", "tex": "a + b + c = 180^\\circ" },
+    { "name": "Angle at the centre", "tex": "\\angle \\text{centre} = 2 \\times \\angle \\text{circumference}", "note": "$E\\hat{O}A = 2\\,C\\hat{B}A$ in the blue circle" }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    1,
+    0
+   ],
+   "B": [
+    0,
+    1
+   ],
+   "C": [
+    -0.866,
+    0.5
+   ],
+   "D": [
+    -1,
+    0
+   ],
+   "E": [
+    -0.866,
+    -0.5
+   ],
+   "F": [
+    -0.5774,
+    0.4226
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "F"
+    ],
+    "fill": "orange",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "C",
+     "D",
+     "F"
+    ],
+    "fill": "yellow",
+    "stroke": "none"
+   },
+   {
+    "line": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "C",
+     "D"
+    ]
+   },
+   {
+    "poly": [
+     [
+      1,
+      0
+     ],
+     [
+      0.866,
+      0.5
+     ],
+     [
+      0.5,
+      0.866
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      -0.5,
+      0.866
+     ],
+     [
+      -0.866,
+      0.5
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      -0.866,
+      -0.5
+     ],
+     [
+      -0.5,
+      -0.866
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0.5,
+      -0.866
+     ],
+     [
+      0.866,
+      -0.5
+     ]
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "TrianglesinaDodecagonAnnotated": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     0
+    ],
+    "B": [
+     0,
+     1
+    ],
+    "C": [
+     -0.866,
+     0.5
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     -0.866,
+     -0.5
+    ],
+    "F": [
+     -0.5774,
+     0.4226
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "F"
+     ],
+     "fill": "orange",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "C",
+      "D",
+      "F"
+     ],
+     "fill": "yellow",
+     "stroke": "none"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "poly": [
+      [
+       1,
+       0
+      ],
+      [
+       0.866,
+       0.5
+      ],
+      [
+       0.5,
+       0.866
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       -0.5,
+       0.866
+      ],
+      [
+       -0.866,
+       0.5
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -0.866,
+       -0.5
+      ],
+      [
+       -0.5,
+       -0.866
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0.5,
+       -0.866
+      ],
+      [
+       0.866,
+       -0.5
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "C",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "e"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "n"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "w"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "sw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Regular dodecagon",
+   "tex": "12 \\text{ congruent triangles from the centre}",
+   "note": "every other vertex makes a regular hexagon, so $OCE$ is equilateral"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "same base $AD$: areas in the ratio of the heights"
+  },
+  {
+   "name": "Common region",
+   "tex": "(\\text{orange} + X) - (\\text{yellow} + X) = \\text{orange} - \\text{yellow}",
+   "note": "$X$ is triangle $AFD$"
+  }
+ ]
+}

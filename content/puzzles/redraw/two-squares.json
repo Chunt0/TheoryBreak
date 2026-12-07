@@ -1,0 +1,208 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "P": [
+    1.41421,
+    0
+   ],
+   "B": [
+    1.41421,
+    1.41421
+   ],
+   "C": [
+    0,
+    1.41421
+   ],
+   "Q": [
+    1,
+    1.41421
+   ],
+   "D": [
+    1,
+    2.41421
+   ],
+   "S": [
+    0,
+    2.41421
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "P",
+     "B",
+     "C"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     "C",
+     "Q",
+     "D",
+     "S"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "line": [
+     "A",
+     "D",
+     "B"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "angle": [
+     "A",
+     "D",
+     "B"
+    ],
+    "r": 30
+   },
+   {
+    "label": "?",
+    "at": [
+     0.92,
+     1.95
+    ],
+    "pos": "c"
+   }
+  ]
+ },
+ "figures": {
+  "TwoSquaresLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "P": [
+     1.41421,
+     0
+    ],
+    "B": [
+     1.41421,
+     1.41421
+    ],
+    "C": [
+     0,
+     1.41421
+    ],
+    "Q": [
+     1,
+     1.41421
+    ],
+    "D": [
+     1,
+     2.41421
+    ],
+    "S": [
+     0,
+     2.41421
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "P",
+      "B",
+      "C"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "C",
+      "Q",
+      "D",
+      "S"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "line": [
+      "A",
+      "D",
+      "B"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "A",
+      "D",
+      "B"
+     ],
+     "r": 30
+    },
+    {
+     "label": "?",
+     "at": [
+      0.92,
+      1.95
+     ],
+     "pos": "c"
+    },
+    {
+     "circle": "C",
+     "r": 1.41421,
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "w"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Diagonal of a square",
+   "tex": "d = \\sqrt2\\, s",
+   "note": "double the area ⇒ side $\\times\\sqrt2$"
+  },
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle ACB = 2\\,\\angle ADB",
+   "note": "circle centred at $C$ through $A$, $B$, $D$"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "\\text{base angles} = \\tfrac12(180^\\circ - \\text{apex})"
+  },
+  {
+   "name": "Angles in a triangle",
+   "tex": "\\text{sum} = 180^\\circ"
+  }
+ ]
+}

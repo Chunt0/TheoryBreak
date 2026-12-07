@@ -1,0 +1,327 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    10,
+    0
+   ],
+   "C": [
+    5.0,
+    8.66025
+   ],
+   "O1": [
+    2.59808,
+    1.5
+   ],
+   "O2": [
+    6.21776,
+    2.18368
+   ],
+   "G": [
+    1.29904,
+    2.25
+   ],
+   "E": [
+    8.10888,
+    3.27552
+   ],
+   "H": [
+    4.07202,
+    1.7784
+   ],
+   "F": [
+    3.32135,
+    5.75274
+   ],
+   "D": [
+    4.40792,
+    0.0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "C"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": "O1",
+    "r": 1.5
+   },
+   {
+    "circle": "O2",
+    "r": 2.18368
+   },
+   {
+    "line": [
+     "G",
+     "H",
+     "E"
+    ]
+   },
+   {
+    "angle": [
+     "G",
+     "H",
+     "E"
+    ],
+    "label": "?",
+    "r": 24
+   }
+  ]
+ },
+ "figures": {
+  "TwoCirclesInsideanEquilateralTriangleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     10,
+     0
+    ],
+    "C": [
+     5.0,
+     8.66025
+    ],
+    "O1": [
+     2.59808,
+     1.5
+    ],
+    "O2": [
+     6.21776,
+     2.18368
+    ],
+    "G": [
+     1.29904,
+     2.25
+    ],
+    "E": [
+     8.10888,
+     3.27552
+    ],
+    "H": [
+     4.07202,
+     1.7784
+    ],
+    "F": [
+     3.32135,
+     5.75274
+    ],
+    "D": [
+     4.40792,
+     0.0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": "O1",
+     "r": 1.5
+    },
+    {
+     "circle": "O2",
+     "r": 2.18368
+    },
+    {
+     "line": [
+      "G",
+      "H",
+      "E"
+     ]
+    },
+    {
+     "angle": [
+      "G",
+      "H",
+      "E"
+     ],
+     "label": "?",
+     "r": 24
+    },
+    {
+     "line": [
+      "F",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "w"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "se"
+    }
+   ]
+  },
+  "TwoCirclesInsideanEquilateralTriangleSpecial": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     10,
+     0
+    ],
+    "C": [
+     5.0,
+     8.66025
+    ],
+    "O1": [
+     3.16987,
+     1.83013
+    ],
+    "O2": [
+     6.83013,
+     1.83013
+    ],
+    "G": [
+     1.58494,
+     2.74519
+    ],
+    "E": [
+     8.41506,
+     2.74519
+    ],
+    "H": [
+     5.0,
+     1.83013
+    ],
+    "F": [
+     5.0,
+     8.66025
+    ],
+    "D": [
+     5.0,
+     0.0
+    ],
+    "M": [
+     5,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": "O1",
+     "r": 1.83013
+    },
+    {
+     "circle": "O2",
+     "r": 1.83013
+    },
+    {
+     "line": [
+      "C",
+      "M"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "G",
+      "H",
+      "E"
+     ]
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Equal tangents",
+   "tex": "\\text{tangents from a point to a circle are equal}",
+   "note": "$FG = FH$, so triangle $FGH$ is isosceles"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "\\text{base angles are equal}"
+  },
+  {
+   "name": "Angles in a quadrilateral",
+   "tex": "\\text{sum} = 360^\\circ",
+   "note": "in $CEHG$, with $\\angle C = 60^\\circ$"
+  },
+  {
+   "name": "Angles in a triangle",
+   "tex": "\\text{sum} = 180^\\circ"
+  }
+ ]
+}

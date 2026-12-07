@@ -1,0 +1,349 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    12
+   ],
+   "G": [
+    12,
+    12
+   ],
+   "E": [
+    12,
+    0
+   ],
+   "I": [
+    0,
+    0
+   ],
+   "B": [
+    3,
+    9
+   ],
+   "C": [
+    6,
+    6
+   ],
+   "D": [
+    9,
+    3
+   ],
+   "H": [
+    0,
+    8
+   ],
+   "F": [
+    12,
+    4
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "H"
+    ],
+    "fill": "red",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "B",
+     "G",
+     "F",
+     "C"
+    ],
+    "fill": "red",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "H",
+     "C",
+     "D",
+     "I"
+    ],
+    "fill": "red",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "D",
+     "F",
+     "E"
+    ],
+    "fill": "red",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "I",
+     "E",
+     "G",
+     "A"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "E"
+    ]
+   },
+   {
+    "line": [
+     "G",
+     "H",
+     "F",
+     "I"
+    ]
+   },
+   {
+    "ticks": [
+     "A",
+     "B"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "B",
+     "C"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "C",
+     "D"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "D",
+     "E"
+    ],
+    "n": 2
+   }
+  ]
+ },
+ "figures": {
+  "ZigzagInsideaSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     12
+    ],
+    "G": [
+     12,
+     12
+    ],
+    "E": [
+     12,
+     0
+    ],
+    "I": [
+     0,
+     0
+    ],
+    "B": [
+     3,
+     9
+    ],
+    "C": [
+     6,
+     6
+    ],
+    "D": [
+     9,
+     3
+    ],
+    "H": [
+     0,
+     8
+    ],
+    "F": [
+     12,
+     4
+    ],
+    "J": [
+     9,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "H"
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "B",
+      "G",
+      "F",
+      "C"
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "H",
+      "C",
+      "D",
+      "I"
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "D",
+      "F",
+      "E"
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "I",
+      "E",
+      "G",
+      "A"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "G",
+      "H",
+      "F",
+      "I"
+     ]
+    },
+    {
+     "ticks": [
+      "A",
+      "B"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "B",
+      "C"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "C",
+      "D"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "D",
+      "E"
+     ],
+     "n": 2
+    },
+    {
+     "line": [
+      "D",
+      "J"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "D",
+      "J",
+      "E"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "n"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "w"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "e"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "equal bases on $AE$ with a shared apex give equal areas"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = w \\times h"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{IE}{FE} = \\frac{IJ}{JD}",
+   "note": "$\\triangle IEF \\sim \\triangle IJD$"
+  }
+ ]
+}

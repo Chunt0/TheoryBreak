@@ -1,0 +1,300 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    5.59017,
+    0
+   ],
+   "C": [
+    5.59017,
+    5
+   ],
+   "D": [
+    0,
+    5
+   ],
+   "J": [
+    1.86339,
+    3.33333
+   ],
+   "G": [
+    3.72678,
+    1.66667
+   ],
+   "E": [
+    2.23607,
+    0
+   ],
+   "F": [
+    4.47214,
+    0
+   ],
+   "H": [
+    3.3541,
+    5
+   ],
+   "I": [
+    1.11803,
+    5
+   ]
+  },
+  "items": [
+   {
+    "segment": "E",
+    "r": 2.23607,
+    "from": 0,
+    "to": 180,
+    "fill": "green"
+   },
+   {
+    "segment": "H",
+    "r": 2.23607,
+    "from": 180,
+    "to": 360,
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "D",
+     "B"
+    ]
+   },
+   {
+    "dot": "D"
+   },
+   {
+    "dot": "J"
+   },
+   {
+    "dot": "G"
+   },
+   {
+    "dot": "B"
+   },
+   {
+    "dot": "C"
+   },
+   {
+    "dim": [
+     "A",
+     "D"
+    ],
+    "text": "5",
+    "side": "left",
+    "offset": 30
+   }
+  ]
+ },
+ "figures": {
+  "SemiCirclesinaRectangleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5.59017,
+     0
+    ],
+    "C": [
+     5.59017,
+     5
+    ],
+    "D": [
+     0,
+     5
+    ],
+    "J": [
+     1.86339,
+     3.33333
+    ],
+    "G": [
+     3.72678,
+     1.66667
+    ],
+    "E": [
+     2.23607,
+     0
+    ],
+    "F": [
+     4.47214,
+     0
+    ],
+    "H": [
+     3.3541,
+     5
+    ],
+    "I": [
+     1.11803,
+     5
+    ]
+   },
+   "items": [
+    {
+     "segment": "E",
+     "r": 2.23607,
+     "from": 0,
+     "to": 180,
+     "fill": "green"
+    },
+    {
+     "segment": "H",
+     "r": 2.23607,
+     "from": 180,
+     "to": 360,
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "D",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "H",
+      "J"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "H",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "dim": [
+      "A",
+      "D"
+     ],
+     "text": "5",
+     "side": "left",
+     "offset": 30
+    },
+    {
+     "dot": "D"
+    },
+    {
+     "dot": "J"
+    },
+    {
+     "dot": "G"
+    },
+    {
+     "dot": "B"
+    },
+    {
+     "dot": "C"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "s"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "n"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "n"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "sw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "OT \\perp \\text{tangent}",
+   "note": "so $DA = DG$ (congruent right triangles)"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2",
+   "note": "in triangle $ADB$"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{a}{a'}=\\frac{b}{b'}=\\frac{c}{c'}",
+   "note": "$BGE \\sim BAD$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A=\\pi r^2",
+   "note": "two semicircles make one circle"
+  }
+ ]
+}

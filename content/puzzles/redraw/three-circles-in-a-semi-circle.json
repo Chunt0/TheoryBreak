@@ -1,0 +1,270 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ]
+  },
+  "items": [
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 3,
+    "from": 0,
+    "to": 180,
+    "fill": "yellow",
+    "stroke": "none",
+    "cut": [
+     {
+      "circle": [
+       1.7321,
+       1
+      ],
+      "r": 1
+     },
+     {
+      "circle": [
+       0,
+       2
+      ],
+      "r": 1
+     },
+     {
+      "circle": [
+       -1.7321,
+       1
+      ],
+      "r": 1
+     }
+    ]
+   },
+   {
+    "circle": [
+     1.7321,
+     1
+    ],
+    "r": 1,
+    "fill": "white"
+   },
+   {
+    "circle": [
+     0,
+     2
+    ],
+    "r": 1,
+    "fill": "white"
+   },
+   {
+    "circle": [
+     -1.7321,
+     1
+    ],
+    "r": 1,
+    "fill": "white"
+   },
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 3,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeCirclesinaSemiCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "T": [
+     0,
+     3
+    ],
+    "L": [
+     -3,
+     0
+    ],
+    "R": [
+     3,
+     0
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 3,
+     "fill": "yellow",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": [
+        1.7321,
+        1
+       ],
+       "r": 1
+      },
+      {
+       "circle": [
+        0,
+        2
+       ],
+       "r": 1
+      },
+      {
+       "circle": [
+        -1.7321,
+        1
+       ],
+       "r": 1
+      },
+      {
+       "circle": [
+        -1.7321,
+        -1
+       ],
+       "r": 1
+      },
+      {
+       "circle": [
+        0,
+        -2
+       ],
+       "r": 1
+      },
+      {
+       "circle": [
+        1.7321,
+        -1
+       ],
+       "r": 1
+      }
+     ]
+    },
+    {
+     "circle": [
+      1.7321,
+      1
+     ],
+     "r": 1,
+     "fill": "white"
+    },
+    {
+     "circle": [
+      0,
+      2
+     ],
+     "r": 1,
+     "fill": "white"
+    },
+    {
+     "circle": [
+      -1.7321,
+      1
+     ],
+     "r": 1,
+     "fill": "white"
+    },
+    {
+     "circle": [
+      -1.7321,
+      -1
+     ],
+     "r": 1,
+     "fill": "white"
+    },
+    {
+     "circle": [
+      0,
+      -2
+     ],
+     "r": 1,
+     "fill": "white"
+    },
+    {
+     "circle": [
+      1.7321,
+      -1
+     ],
+     "r": 1,
+     "fill": "white"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 3,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "L",
+      "R"
+     ]
+    },
+    {
+     "poly": [
+      [
+       1.7321,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       -1.7321,
+       1
+      ],
+      [
+       -1.7321,
+       -1
+      ],
+      [
+       0,
+       -2
+      ],
+      [
+       1.7321,
+       -1
+      ]
+     ],
+     "stroke": "solid"
+    },
+    {
+     "line": [
+      "O",
+      "T"
+     ]
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Regular hexagon",
+   "tex": "\\text{side} = \\text{distance from centre to vertex}",
+   "note": "the six centres are $2r$ from the middle, so the big radius is $3r$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2",
+   "note": "and a semicircle is half of that"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{length} \\times k \\Rightarrow \\text{area} \\times k^2"
+  }
+ ]
+}

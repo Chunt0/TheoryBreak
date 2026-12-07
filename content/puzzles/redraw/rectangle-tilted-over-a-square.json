@@ -1,0 +1,207 @@
+{
+ "diagram": {
+  "points": {
+   "B": [
+    0,
+    0
+   ],
+   "C": [
+    3.8,
+    0
+   ],
+   "R": [
+    7.6,
+    0
+   ],
+   "T": [
+    7.6,
+    7.6
+   ],
+   "U": [
+    0,
+    7.6
+   ],
+   "A": [
+    0,
+    1.249
+   ],
+   "E": [
+    6.298,
+    7.6
+   ],
+   "F": [
+    2.498,
+    8.849
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "C",
+     "E",
+     "F"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "B",
+     "R",
+     "T",
+     "U"
+    ]
+   },
+   {
+    "ticks": [
+     "B",
+     "C"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "C",
+     "R"
+    ],
+    "n": 2
+   },
+   {
+    "dim": [
+     "F",
+     "E"
+    ],
+    "text": "4"
+   }
+  ]
+ },
+ "figures": {
+  "RectangleTiltedOveraSquareLabelled": {
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     3.8,
+     0
+    ],
+    "R": [
+     7.6,
+     0
+    ],
+    "T": [
+     7.6,
+     7.6
+    ],
+    "U": [
+     0,
+     7.6
+    ],
+    "A": [
+     0,
+     1.249
+    ],
+    "E": [
+     6.298,
+     7.6
+    ],
+    "F": [
+     2.498,
+     8.849
+    ],
+    "D": [
+     6.298,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "C",
+      "E",
+      "F"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "B",
+      "R",
+      "T",
+      "U"
+     ]
+    },
+    {
+     "ticks": [
+      "B",
+      "C"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "C",
+      "R"
+     ],
+     "n": 2
+    },
+    {
+     "dim": [
+      "F",
+      "E"
+     ],
+     "text": "4"
+    },
+    {
+     "line": [
+      "E",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "sw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{AC}{BC} = \\frac{CE}{DE}",
+   "note": "$\\angle ACB + \\angle DCE = 90^\\circ$, so $ABC \\sim CDE$"
+  },
+  {
+   "name": "Angles on a straight line",
+   "tex": "\\alpha + 90^\\circ + \\beta = 180^\\circ"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = \\text{length} \\times \\text{width}"
+  }
+ ]
+}

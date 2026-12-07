@@ -1,0 +1,245 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    6
+   ],
+   "L": [
+    -3.4641,
+    0
+   ],
+   "R": [
+    3.4641,
+    0
+   ],
+   "D": [
+    0,
+    0
+   ],
+   "E": [
+    0,
+    3
+   ],
+   "F": [
+    0,
+    4
+   ],
+   "G": [
+    0,
+    5
+   ],
+   "B": [
+    -0.86603,
+    4.5
+   ],
+   "C": [
+    -2.59808,
+    1.5
+   ]
+  },
+  "items": [
+   {
+    "sector": "D",
+    "r": 3,
+    "from": 0,
+    "to": 180,
+    "fill": "blue"
+   },
+   {
+    "circle": "F",
+    "r": 1,
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "L",
+     "R",
+     "A"
+    ]
+   },
+   {
+    "label": "6",
+    "at": "F",
+    "pos": "c",
+    "colour": "green",
+    "size": "l"
+   },
+   {
+    "label": "?",
+    "at": [
+     0,
+     1.4
+    ],
+    "pos": "c",
+    "colour": "blue",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "CircleandSemiCircleinTriangleLabelled": {
+   "points": {
+    "A": [
+     0,
+     6
+    ],
+    "L": [
+     -3.4641,
+     0
+    ],
+    "R": [
+     3.4641,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     0,
+     3
+    ],
+    "F": [
+     0,
+     4
+    ],
+    "G": [
+     0,
+     5
+    ],
+    "B": [
+     -0.86603,
+     4.5
+    ],
+    "C": [
+     -2.59808,
+     1.5
+    ]
+   },
+   "items": [
+    {
+     "sector": "D",
+     "r": 3,
+     "from": 0,
+     "to": 180,
+     "fill": "blue"
+    },
+    {
+     "circle": "F",
+     "r": 1,
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "L",
+      "R",
+      "A"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "A",
+      "B",
+      "F"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "A",
+      "C",
+      "D"
+     ],
+     "right": true
+    },
+    {
+     "label": "?",
+     "at": [
+      0.5,
+      1.4
+     ],
+     "pos": "c",
+     "colour": "blue",
+     "size": "l"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "nw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "e"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "FB \\perp AC,\\ DC \\perp AC"
+  },
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ:\\ AF = 2\\,FB",
+   "note": "so $AE = 3r$, the semicircle's radius"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2",
+   "note": "halve it for the semicircle"
+  }
+ ]
+}

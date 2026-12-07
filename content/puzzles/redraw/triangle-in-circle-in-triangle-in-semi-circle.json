@@ -1,0 +1,199 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -1,
+    0
+   ],
+   "B": [
+    0.2334,
+    0
+   ],
+   "C": [
+    1,
+    0
+   ],
+   "D": [
+    0.5548,
+    0.6241
+   ],
+   "E": [
+    0.3256,
+    0.9455
+   ],
+   "F": [
+    0.0041,
+    0.7162
+   ]
+  },
+  "items": [
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 1,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "E"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     0.2334,
+     0.3948
+    ],
+    "r": 0.3948,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "F",
+     "D",
+     "B"
+    ]
+   },
+   {
+    "angle": [
+     "F",
+     "B",
+     "D"
+    ],
+    "label": "?"
+   }
+  ]
+ },
+ "figures": {
+  "TriangleinCircleinTriangleinSemiCircleLabelled": {
+   "points": {
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     0.2334,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     0.5548,
+     0.6241
+    ],
+    "E": [
+     0.3256,
+     0.9455
+    ],
+    "F": [
+     0.0041,
+     0.7162
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      0.2334,
+      0.3948
+     ],
+     "r": 0.3948,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "F",
+      "D",
+      "B"
+     ]
+    },
+    {
+     "angle": [
+      "F",
+      "B",
+      "D"
+     ],
+     "label": "?"
+    },
+    {
+     "angle": [
+      "A",
+      "E",
+      "C"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle AEC = 90^\\circ"
+  },
+  {
+   "name": "Tangents from a point",
+   "tex": "EF = ED",
+   "note": "so $FED$ is an isosceles right-angled triangle"
+  },
+  {
+   "name": "Alternate segment theorem",
+   "tex": "\\angle DBF = \\angle DFE"
+  }
+ ]
+}

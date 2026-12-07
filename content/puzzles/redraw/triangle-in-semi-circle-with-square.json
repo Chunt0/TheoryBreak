@@ -1,0 +1,234 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    1.7321,
+    0
+   ],
+   "B": [
+    1.7321,
+    2.4495
+   ],
+   "C": [
+    0,
+    3
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      1.7321,
+      0
+     ],
+     [
+      4.1815,
+      0
+     ],
+     [
+      4.1815,
+      2.4495
+     ],
+     [
+      1.7321,
+      2.4495
+     ]
+    ],
+    "fill": "orange"
+   },
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 3,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "poly": [
+     [
+      -1.7321,
+      0
+     ],
+     [
+      1.7321,
+      0
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   {
+    "line": [
+     [
+      -3,
+      -0.6
+     ],
+     [
+      3,
+      -0.6
+     ]
+    ],
+    "arrow": "both"
+   },
+   {
+    "label": "6",
+    "at": [
+     0,
+     -0.6
+    ],
+    "pos": "s",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "TriangleinSemiCirclewithSquareLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1.7321,
+     0
+    ],
+    "B": [
+     1.7321,
+     2.4495
+    ],
+    "C": [
+     0,
+     3
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       1.7321,
+       0
+      ],
+      [
+       4.1815,
+       0
+      ],
+      [
+       4.1815,
+       2.4495
+      ],
+      [
+       1.7321,
+       2.4495
+      ]
+     ],
+     "fill": "orange"
+    },
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 3,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "poly": [
+      [
+       -1.7321,
+       0
+      ],
+      [
+       1.7321,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "line": [
+      [
+       -3,
+       -0.6
+      ],
+      [
+       3,
+       -0.6
+      ]
+     ],
+     "arrow": "both"
+    },
+    {
+     "label": "6",
+     "at": [
+      0,
+      -0.6
+     ],
+     "pos": "s",
+     "size": "l"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "n"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2} a",
+   "note": "height $3$ (the radius) gives half-base $OA = \\sqrt3$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in $OAB$: $AB^2 = 3^2 - 3$"
+  },
+  {
+   "name": "Area of a square",
+   "tex": "A = s^2"
+  }
+ ]
+}

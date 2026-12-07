@@ -1,0 +1,316 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ]
+  },
+  "items": [
+   {
+    "segment": [
+     0,
+     0.65
+    ],
+    "r": 0.7599,
+    "from": 0,
+    "to": 180,
+    "fill": "yellow",
+    "stroke": "none",
+    "cut": [
+     {
+      "circle": [
+       0,
+       0
+      ],
+      "r": 1
+     }
+    ]
+   },
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 1,
+    "from": 0,
+    "to": 180,
+    "fill": "blue",
+    "stroke": "none",
+    "clip": [
+     {
+      "poly": [
+       [
+        -1,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        0.65
+       ],
+       [
+        -1,
+        0.65
+       ]
+      ]
+     }
+    ],
+    "cut": [
+     {
+      "circle": [
+       0.33,
+       0
+      ],
+      "r": 0.65
+     }
+    ]
+   },
+   {
+    "segment": [
+     0,
+     0.65
+    ],
+    "r": 0.7599,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 1,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "segment": [
+     0.33,
+     0
+    ],
+    "r": 0.65,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeParallelSemiCirclesLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     0.65
+    ],
+    "B": [
+     0.7599,
+     0.65
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      0,
+      0.65
+     ],
+     "r": 0.7599,
+     "from": 0,
+     "to": 180,
+     "fill": "yellow",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": [
+        0,
+        0
+       ],
+       "r": 1
+      }
+     ]
+    },
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180,
+     "fill": "blue",
+     "stroke": "none",
+     "clip": [
+      {
+       "poly": [
+        [
+         -1,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         0.65
+        ],
+        [
+         -1,
+         0.65
+        ]
+       ]
+      }
+     ],
+     "cut": [
+      {
+       "circle": [
+        0.33,
+        0
+       ],
+       "r": 0.65
+      }
+     ]
+    },
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180,
+     "fill": "green",
+     "stroke": "none",
+     "clip": [
+      {
+       "poly": [
+        [
+         -1,
+         0.65
+        ],
+        [
+         1,
+         0.65
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         -1,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "segment": [
+      0.33,
+      0
+     ],
+     "r": 0.65,
+     "from": 0,
+     "to": 180,
+     "fill": "purple",
+     "stroke": "none"
+    },
+    {
+     "segment": [
+      0,
+      0.65
+     ],
+     "r": 0.7599,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "segment": [
+      0.33,
+      0
+     ],
+     "r": 0.65,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ]
+    },
+    {
+     "angle": [
+      "B",
+      "A",
+      "O"
+     ],
+     "right": true
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Perpendicular bisector of a chord",
+   "tex": "\\text{passes through the centre}",
+   "note": "so $OAB$ has a right angle at $A$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2"
+  },
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac12 \\pi r^2",
+   "note": "$\\frac12\\pi c^2 - \\frac12\\pi a^2 = \\frac12 \\pi b^2$"
+  },
+  {
+   "name": "Common region",
+   "tex": "X + Z = Y + Z \\Rightarrow X = Y",
+   "note": "the green region is in both"
+  }
+ ]
+}

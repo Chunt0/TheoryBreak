@@ -1,0 +1,58 @@
+{
+  "diagram": {
+    "points": { "A": [0, 0], "B": [-4, 4], "O": [0, 4], "Q": [-4, 0], "C": [-2.93492, 6.71777], "M": [-1.46746, 3.35888], "R1": [0.42396, 8.18522], "R2": [1.89142, 4.82634], "R3": [3.35888, 1.46746] },
+    "items": [
+      { "poly": ["A", "R3", "R1", "C"], "fill": "purple", "stroke": "none" },
+      { "poly": ["Q", "A", "O", "B"], "fill": "blue", "stroke": "none" },
+      { "poly": ["Q", "A", "O", "B"], "fill": "blue", "stroke": "none", "clip": [ { "poly": ["A", "R3", "R1", "C"] } ] },
+      { "poly": ["Q", "A", "O", "B"] },
+      { "poly": ["A", "R3", "R1", "C"] },
+      { "line": ["M", "R2"] },
+      { "line": ["B", "C"] },
+      { "angle": ["B", "C", "A"], "r": 22 },
+        { "label": "?", "at": [-2.92, 5.55], "pos": "c", "size": "l" }
+    ]
+  },
+  "figures": {
+    "ThreeSquaresVAnnotated": {
+      "points": { "A": [0, 0], "B": [-4, 4], "O": [0, 4], "Q": [-4, 0], "C": [-2.93492, 6.71777], "M": [-1.46746, 3.35888], "R1": [0.42396, 8.18522], "R2": [1.89142, 4.82634], "R3": [3.35888, 1.46746] },
+      "items": [
+        { "poly": ["A", "R3", "R1", "C"], "fill": "purple", "stroke": "none" },
+        { "poly": ["Q", "A", "O", "B"], "fill": "blue", "stroke": "none" },
+        { "poly": ["Q", "A", "O", "B"], "fill": "blue", "stroke": "none", "clip": [ { "poly": ["A", "R3", "R1", "C"] } ] },
+        { "poly": ["Q", "A", "O", "B"] },
+        { "poly": ["A", "R3", "R1", "C"] },
+        { "line": ["M", "R2"] },
+        { "line": ["B", "C"] },
+        { "circle": "O", "r": 4, "stroke": "dash" },
+        { "line": ["C", "O"], "stroke": "dash" },
+        { "angle": ["B", "C", "A"], "r": 22 },
+        { "label": "?", "at": [-2.92, 5.55], "pos": "c", "size": "l" },
+        { "label": "A", "at": "A", "pos": "s" },
+        { "label": "B", "at": "B", "pos": "w" },
+        { "label": "C", "at": "C", "pos": "nw" },
+        { "label": "O", "at": "O", "pos": "ne" }
+      ]
+    },
+    "ThreeSquaresVInvariance": {
+      "points": { "A": [0, 0], "B": [-4, 4], "O": [0, 4], "Q": [-4, 0], "C": [0, 8], "R1": [4, 8], "R2": [4, 4], "R3": [4, 0] },
+      "items": [
+        { "poly": ["A", "R3", "R1", "C"], "fill": "purple" },
+        { "poly": ["Q", "A", "O", "B"], "fill": "blue" },
+        { "line": ["O", "R2"] },
+        { "line": ["B", "C"] },
+        { "angle": ["B", "C", "A"], "r": 22 },
+        { "label": "?", "at": [-0.45, 6.85], "pos": "c", "size": "l" },
+        { "label": "A", "at": "A", "pos": "s" },
+        { "label": "B", "at": "B", "pos": "w" },
+        { "label": "C", "at": "C", "pos": "n" },
+        { "label": "O", "at": "O", "pos": "ne" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Points equidistant from O lie on a circle", "tex": "OA = OB = OC", "note": "$O$ is the midpoint of the purple rectangle's long side" },
+    { "name": "Angle at the centre", "tex": "\\angle\\text{ at circumference} = \\tfrac12 \\angle\\text{ at centre}", "note": "$\\angle BCA = \\tfrac12 \\angle BOA$" },
+    { "name": "Isosceles right-angled triangle", "tex": "\\text{angles } 45^\\circ, 45^\\circ, 90^\\circ", "note": "for the invariance method" }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    10.817,
+    0
+   ],
+   "B": [
+    10.817,
+    7.2111
+   ],
+   "C": [
+    10.817,
+    10.817
+   ],
+   "T": [
+    7.2111,
+    10.817
+   ],
+   "U": [
+    0,
+    10.817
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "O",
+     "A",
+     "B"
+    ],
+    "fill": "pink"
+   },
+   {
+    "poly": [
+     "O",
+     "B",
+     "C",
+     "T"
+    ],
+    "fill": "purple"
+   },
+   {
+    "poly": [
+     "O",
+     "T",
+     "U"
+    ],
+    "fill": "blue"
+   },
+   {
+    "sector": "O",
+    "r": 13,
+    "from": 0,
+    "to": 90
+   },
+   {
+    "dim": [
+     "O",
+     [
+      13,
+      0
+     ]
+    ],
+    "text": "13",
+    "side": "right",
+    "offset": 22
+   }
+  ]
+ },
+ "figures": {
+  "SquareOverlappingaQuarterCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     10.817,
+     0
+    ],
+    "B": [
+     10.817,
+     7.2111
+    ],
+    "C": [
+     10.817,
+     10.817
+    ],
+    "T": [
+     7.2111,
+     10.817
+    ],
+    "U": [
+     0,
+     10.817
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "O",
+      "A",
+      "B"
+     ],
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      "O",
+      "B",
+      "C",
+      "T"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "O",
+      "T",
+      "U"
+     ],
+     "fill": "blue"
+    },
+    {
+     "sector": "O",
+     "r": 13,
+     "from": 0,
+     "to": 90
+    },
+    {
+     "dim": [
+      "O",
+      [
+       13,
+       0
+      ]
+     ],
+     "text": "13",
+     "side": "right",
+     "offset": 22
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "sw"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "$OAB$ is $\\tfrac13$ of the square, so $AB = \\tfrac23 OA$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$OB = 13$ is a radius"
+  },
+  {
+   "name": "Area of a square",
+   "tex": "A = s^2"
+  }
+ ]
+}

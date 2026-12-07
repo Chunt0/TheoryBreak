@@ -1,0 +1,32 @@
+{
+  "diagram": {
+    "points": {"A": [-1.73205, 0], "O": [0, 0], "B": [0.86603, -1.5], "C": [0, 1.73205], "P": [-3.11127, -1.37922], "Q": [1.1388, -2.51802]},
+    "items": [
+      {"poly": [[0.86603, -1.5], [0.0, 0.0], [-1.73205, 0.0], [-2.59808, -1.5], [-1.73205, -3.0], [0.0, -3.0]], "fill": "purple", "stroke": "bold"},
+      {"poly": [[0.5, 0.86603], [0.0, 1.73205], [-1.0, 1.73205], [-1.5, 0.86603], [-1.0, 0.0], [0.0, 0.0]], "fill": "red", "stroke": "bold"},
+      {"poly": ["C", "P", "Q"], "stroke": "solid"}
+    ]
+  },
+  "figures": {
+    "TwoHexagonsandaTriangleLabelled": {
+      "points": {"A": [-1.73205, 0], "O": [0, 0], "B": [0.86603, -1.5], "C": [0, 1.73205], "P": [-3.11127, -1.37922], "Q": [1.1388, -2.51802]},
+      "items": [
+        {"poly": [[0.86603, -1.5], [0.0, 0.0], [-1.73205, 0.0], [-2.59808, -1.5], [-1.73205, -3.0], [0.0, -3.0]], "fill": "purple", "stroke": "bold"},
+        {"poly": [[0.5, 0.86603], [0.0, 1.73205], [-1.0, 1.73205], [-1.5, 0.86603], [-1.0, 0.0], [0.0, 0.0]], "fill": "red", "stroke": "bold"},
+        {"poly": ["C", "P", "Q"], "stroke": "solid"},
+        {"circle": "O", "r": 1.73205, "stroke": "dash"},
+        {"line": ["C", "O", "A", "B", "O"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "nw"},
+        {"label": "O", "at": "O", "pos": "e"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "B", "at": "B", "pos": "e"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Angle at the centre", "tex": "\\angle AOB = 2\\angle ACB", "note": "so $C$ lies on the circle centre $O$ through $A$ and $B$"},
+    {"name": "Interior angle of a regular hexagon", "tex": "120^\\circ"},
+    {"name": "Regular hexagon lengths", "tex": "\\text{short diagonal} = \\sqrt3\\, s", "note": "$OC$ is $\\sqrt3$ times the small hexagon's side"},
+    {"name": "Similar shapes", "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2"}
+  ]
+}

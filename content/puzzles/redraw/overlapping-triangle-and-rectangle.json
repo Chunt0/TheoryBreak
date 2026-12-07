@@ -1,0 +1,400 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      10,
+      3.56
+     ],
+     [
+      0,
+      3.56
+     ]
+    ],
+    "fill": "purple",
+    "stroke": "none",
+    "cut": [
+     {
+      "poly": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        0
+       ],
+       [
+        6.6,
+        7.12
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      6.6,
+      7.12
+     ]
+    ],
+    "fill": "purple",
+    "stroke": "none",
+    "cut": [
+     {
+      "poly": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        0
+       ],
+       [
+        10,
+        3.56
+       ],
+       [
+        0,
+        3.56
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      10,
+      3.56
+     ],
+     [
+      0,
+      3.56
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      6.6,
+      7.12
+     ]
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "OverlappingTriangleandRectangleLabelled": {
+   "points": {
+    "T": [
+     6.6,
+     7.12
+    ],
+    "P1": [
+     3.3,
+     3.56
+    ],
+    "Q": [
+     8.3,
+     3.56
+    ],
+    "X": [
+     6.6,
+     0
+    ],
+    "P2": [
+     3.3,
+     0
+    ],
+    "Q2": [
+     8.3,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       10,
+       3.56
+      ],
+      [
+       0,
+       3.56
+      ]
+     ],
+     "fill": "purple",
+     "stroke": "none",
+     "cut": [
+      {
+       "poly": [
+        [
+         0,
+         0
+        ],
+        [
+         10,
+         0
+        ],
+        [
+         6.6,
+         7.12
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       6.6,
+       7.12
+      ]
+     ],
+     "fill": "purple",
+     "stroke": "none",
+     "cut": [
+      {
+       "poly": [
+        [
+         0,
+         0
+        ],
+        [
+         10,
+         0
+        ],
+        [
+         10,
+         3.56
+        ],
+        [
+         0,
+         3.56
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       10,
+       3.56
+      ],
+      [
+       0,
+       3.56
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       6.6,
+       7.12
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "T",
+      "X"
+     ]
+    },
+    {
+     "line": [
+      "P1",
+      "P2"
+     ]
+    },
+    {
+     "line": [
+      "P1",
+      "X",
+      "Q"
+     ]
+    },
+    {
+     "line": [
+      "Q",
+      "Q2"
+     ]
+    },
+    {
+     "label": "A",
+     "at": [
+      1.1,
+      2.37
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "B",
+     "at": [
+      2.2,
+      1.19
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "C",
+     "at": [
+      4.4,
+      1.19
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "D",
+     "at": [
+      5.5,
+      2.37
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "E",
+     "at": [
+      5.5,
+      4.75
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "F",
+     "at": [
+      7.17,
+      4.75
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "G",
+     "at": [
+      7.17,
+      2.37
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "H",
+     "at": [
+      7.73,
+      1.19
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "I",
+     "at": [
+      8.87,
+      1.19
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "J",
+     "at": [
+      9.43,
+      2.37
+     ],
+     "pos": "c"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Equal areas",
+   "tex": "T = R \\Rightarrow T \\setminus R = R \\setminus T",
+   "note": "the parts that don't overlap have equal area"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2",
+   "note": "$A \\sim E$ and $J \\sim F$ (vertically opposite angles, parallel sides)"
+  },
+  {
+   "name": "Vertically opposite angles",
+   "tex": "\\text{are equal}"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  }
+ ]
+}

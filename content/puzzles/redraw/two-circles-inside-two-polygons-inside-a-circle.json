@@ -1,0 +1,232 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    3.7321
+   ],
+   "B": [
+    0,
+    2
+   ],
+   "C": [
+    0,
+    0
+   ],
+   "D": [
+    0,
+    -0.26795
+   ],
+   "E": [
+    -1,
+    0
+   ],
+   "F": [
+    1,
+    0
+   ]
+  },
+  "items": [
+   {
+    "circle": [
+     0,
+     1.7321
+    ],
+    "r": 2
+   },
+   {
+    "poly": [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      -1,
+      2
+     ]
+    ]
+   },
+   {
+    "poly": [
+     [
+      -1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     "A"
+    ]
+   },
+   {
+    "circle": [
+     0,
+     1
+    ],
+    "r": 1,
+    "fill": "green"
+   },
+   {
+    "circle": [
+     0,
+     2.5774
+    ],
+    "r": 0.57735,
+    "fill": "green"
+   }
+  ]
+ },
+ "figures": {
+  "TwoCirclesInTwoPolysInaCircleLabelled": {
+   "points": {
+    "A": [
+     0,
+     3.7321
+    ],
+    "B": [
+     0,
+     2
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     0,
+     -0.26795
+    ],
+    "E": [
+     -1,
+     0
+    ],
+    "F": [
+     1,
+     0
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      1.7321
+     ],
+     "r": 2
+    },
+    {
+     "poly": [
+      [
+       -1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       -1,
+       2
+      ]
+     ]
+    },
+    {
+     "poly": [
+      [
+       -1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      "A"
+     ]
+    },
+    {
+     "circle": [
+      0,
+      1
+     ],
+     "r": 1,
+     "fill": "green"
+    },
+    {
+     "circle": [
+      0,
+      2.5774
+     ],
+     "r": 0.57735,
+     "fill": "green"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "sw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2} s,\\quad r_{\\text{in}} = \\tfrac13 h"
+  },
+  {
+   "name": "Perpendicular bisector of a chord",
+   "tex": "\\text{passes through the centre}",
+   "note": "so $AD$ is a diameter"
+  },
+  {
+   "name": "Intersecting chords",
+   "tex": "AC \\times CD = EC \\times CF"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2"
+  }
+ ]
+}

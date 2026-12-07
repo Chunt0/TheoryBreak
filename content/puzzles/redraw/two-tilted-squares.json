@@ -1,0 +1,54 @@
+{
+  "diagram": {
+    "points": {"A": [-2.9204, 0.0], "B": [0.0, 0.0], "C": [1.3726, 0.0], "D": [4.2931, 0.0], "E": [4.2931, 2.9204], "F": [1.3726, 2.9204], "G": [-1.5478, 2.9204], "H": [-1.5478, 4.2931], "I": [-2.9204, 1.3726], "X": [-3.2204, 0.0], "Y": [4.5931, 0.0]},
+    "items": [
+      {"poly": ["I", "D", "E", "F", "H"], "fill": "pink", "stroke": "none"},
+      {"poly": ["I", "B", "F", "H"]},
+      {"poly": ["C", "D", "E", "F"]},
+      {"line": ["I", "D"]},
+      {"line": ["X", "Y"]},
+      {"dim": ["H", "E"], "text": "6", "offset": 16}
+    ]
+  },
+  "figures": {
+    "TwoTiltedSquaresLabelled": {
+      "points": {"A": [-2.9204, 0.0], "B": [0.0, 0.0], "C": [1.3726, 0.0], "D": [4.2931, 0.0], "E": [4.2931, 2.9204], "F": [1.3726, 2.9204], "G": [-1.5478, 2.9204], "H": [-1.5478, 4.2931], "I": [-2.9204, 1.3726], "X": [-3.2204, 0.0], "Y": [4.5931, 0.0]},
+      "items": [
+        {"poly": ["I", "D", "E", "F", "H"], "fill": "pink", "stroke": "none"},
+        {"poly": ["I", "B", "F", "H"]},
+        {"poly": ["C", "D", "E", "F"]},
+        {"line": ["I", "D"]},
+        {"line": ["X", "Y"]},
+        {"dim": ["H", "E"], "text": "6", "offset": 16},
+        {"line": ["H", "G", "F"], "stroke": "dash"},
+        {"line": ["I", "A", "B"], "stroke": "dash"},
+        {"angle": ["H", "G", "F"], "right": true},
+        {"angle": ["I", "A", "B"], "right": true},
+        {"angle": ["F", "C", "B"], "right": true},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "s"},
+        {"label": "D", "at": "D", "pos": "se"},
+        {"label": "E", "at": "E", "pos": "ne"},
+        {"label": "F", "at": "F", "pos": "n"},
+        {"label": "G", "at": "G", "pos": "sw"},
+        {"label": "H", "at": "H", "pos": "nw"},
+        {"label": "I", "at": "I", "pos": "w"}
+      ]
+    },
+    "TwoTiltedSquaresSpecial": {
+      "points": {},
+      "items": [
+        {"poly": [[0, 0], [3, 0], [3, 3], [0, 3]], "fill": "pink"},
+        {"poly": [[3, 0], [6, 0], [6, 3], [3, 3]], "fill": "pink"},
+        {"dim": [[0, 3], [6, 3]], "text": "6", "side": "left", "offset": 16}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in $FCB$, and in $EGH$: $6^2 = (2b)^2 + a^2$"},
+    {"name": "Congruent triangles (AAS)", "tex": "\\triangle FCB \\cong \\triangle FGH \\cong \\triangle BAI", "note": "each has a side of the tilted square as hypotenuse"},
+    {"name": "Area of a square", "tex": "A = s^2"},
+    {"name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"}
+  ]
+}

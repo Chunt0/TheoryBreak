@@ -1,0 +1,319 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    4,
+    0
+   ],
+   "B": [
+    3,
+    0
+   ],
+   "C": [
+    2,
+    0
+   ],
+   "D": [
+    1,
+    0
+   ],
+   "E": [
+    0,
+    0
+   ],
+   "F": [
+    -1,
+    0
+   ],
+   "G": [
+    2.5,
+    0.866
+   ],
+   "H": [
+    1,
+    1.7321
+   ],
+   "I": [
+    1,
+    2.8868
+   ],
+   "J": [
+    0,
+    2.3094
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      -4,
+      0
+     ],
+     [
+      1,
+      2.8868
+     ],
+     [
+      1,
+      -2.8868
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      4,
+      0
+     ],
+     [
+      -1,
+      2.8868
+     ],
+     [
+      -1,
+      -2.8868
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     -2,
+     0
+    ],
+    "r": 1,
+    "fill": "teal"
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1,
+    "fill": "teal"
+   },
+   {
+    "circle": [
+     2,
+     0
+    ],
+    "r": 1,
+    "fill": "teal"
+   }
+  ]
+ },
+ "figures": {
+  "CirclesinOverlappingTrianglesLabelled": {
+   "points": {
+    "A": [
+     4,
+     0
+    ],
+    "B": [
+     3,
+     0
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     0,
+     0
+    ],
+    "F": [
+     -1,
+     0
+    ],
+    "G": [
+     2.5,
+     0.866
+    ],
+    "H": [
+     1,
+     1.7321
+    ],
+    "I": [
+     1,
+     2.8868
+    ],
+    "J": [
+     0,
+     2.3094
+    ],
+    "L": [
+     -4,
+     0
+    ],
+    "V1": [
+     0,
+     2.6868
+    ],
+    "V2": [
+     0,
+     -2.6868
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       -4,
+       0
+      ],
+      [
+       1,
+       2.8868
+      ],
+      [
+       1,
+       -2.8868
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       4,
+       0
+      ],
+      [
+       -1,
+       2.8868
+      ],
+      [
+       -1,
+       -2.8868
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      -2,
+      0
+     ],
+     "r": 1,
+     "fill": "teal"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1,
+     "fill": "teal"
+    },
+    {
+     "circle": [
+      2,
+      0
+     ],
+     "r": 1,
+     "fill": "teal"
+    },
+    {
+     "line": [
+      "L",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "J",
+      "V2"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "poly": [
+      "J",
+      "I",
+      "H"
+     ],
+     "stroke": "solid"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "e"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "sw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "e"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "ne"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "1 : \\sqrt3 : 2",
+   "note": "$\\angle GAC = 30^\\circ$, so $AC = 2\\,CG = 2r$"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{length} \\times k \\Rightarrow \\text{area} \\times k^2",
+   "note": "heights $4r$ and $r$ out of $5r$"
+  },
+  {
+   "name": "Equilateral triangle",
+   "tex": "A = \\tfrac{\\sqrt3}{4} a^2"
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    3.2,
+    0
+   ],
+   "C": [
+    4.2,
+    0
+   ],
+   "D": [
+    4.2,
+    2.4381
+   ],
+   "E": [
+    4.2,
+    3.2
+   ],
+   "F": [
+    3.2,
+    3.2
+   ],
+   "G": [
+    0,
+    3.2
+   ],
+   "H": [
+    0,
+    2.4381
+   ],
+   "I": [
+    3.2,
+    2.4381
+   ],
+   "J": [
+    2.1,
+    1.6
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "G",
+     "E",
+     "I"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "C",
+     "E",
+     "I"
+    ],
+    "fill": "orange"
+   },
+   {
+    "line": [
+     "A",
+     "I"
+    ]
+   },
+   {
+    "line": [
+     "G",
+     "I"
+    ]
+   },
+   {
+    "line": [
+     "I",
+     "B"
+    ]
+   },
+   {
+    "angle": [
+     "A",
+     "B",
+     "I"
+    ],
+    "right": true
+   },
+   {
+    "ticks": [
+     "A",
+     "G"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "A",
+     "B"
+    ],
+    "n": 2
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "E",
+     "G"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "TwoTrianglesinaRectangleAnnotated": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3.2,
+     0
+    ],
+    "C": [
+     4.2,
+     0
+    ],
+    "D": [
+     4.2,
+     2.4381
+    ],
+    "E": [
+     4.2,
+     3.2
+    ],
+    "F": [
+     3.2,
+     3.2
+    ],
+    "G": [
+     0,
+     3.2
+    ],
+    "H": [
+     0,
+     2.4381
+    ],
+    "I": [
+     3.2,
+     2.4381
+    ],
+    "J": [
+     2.1,
+     1.6
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "G",
+      "E",
+      "I"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "C",
+      "E",
+      "I"
+     ],
+     "fill": "orange"
+    },
+    {
+     "line": [
+      "A",
+      "I"
+     ]
+    },
+    {
+     "line": [
+      "G",
+      "I"
+     ]
+    },
+    {
+     "line": [
+      "I",
+      "B"
+     ]
+    },
+    {
+     "angle": [
+      "A",
+      "B",
+      "I"
+     ],
+     "right": true
+    },
+    {
+     "ticks": [
+      "A",
+      "G"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "A",
+      "B"
+     ],
+     "n": 2
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "E",
+      "G"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "F",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "H",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "G",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "I",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "w"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "ne"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "sw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{c}{b} = \\frac{b}{a}",
+   "note": "$ABI \\sim ACE$"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "orange $\\frac12 b(a - b)$, yellow $\\frac12 a(b - c)$"
+  },
+  {
+   "name": "Median halves a triangle",
+   "tex": "J \\text{ midpoint of } GC \\Rightarrow GJI = IJC"
+  }
+ ]
+}

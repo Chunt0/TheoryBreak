@@ -1,0 +1,235 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    0.63397,
+    0
+   ],
+   "C": [
+    1,
+    0
+   ],
+   "D": [
+    1,
+    0.36603
+   ],
+   "E": [
+    0.63397,
+    0.36603
+   ],
+   "F": [
+    0.63397,
+    0.63397
+   ],
+   "G": [
+    0.5,
+    0.86603
+   ],
+   "H": [
+    0.5,
+    0.36603
+   ],
+   "K": [
+    0,
+    0.63397
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "F",
+     "K"
+    ]
+   },
+   {
+    "poly": [
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "G"
+    ]
+   },
+   {
+    "line": [
+     "G",
+     "D"
+    ],
+    "stroke": "dash"
+   },
+   {
+    "angle": [
+     "G",
+     "D",
+     "E"
+    ],
+    "r": 16
+   }
+  ]
+ },
+ "figures": {
+  "TwoSquaresandanEquilateralTriangleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     0.63397,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0.36603
+    ],
+    "E": [
+     0.63397,
+     0.36603
+    ],
+    "F": [
+     0.63397,
+     0.63397
+    ],
+    "G": [
+     0.5,
+     0.86603
+    ],
+    "H": [
+     0.5,
+     0.36603
+    ],
+    "K": [
+     0,
+     0.63397
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "F",
+      "K"
+     ]
+    },
+    {
+     "poly": [
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "G"
+     ]
+    },
+    {
+     "line": [
+      "G",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "G",
+      "D",
+      "E"
+     ],
+     "r": 16
+    },
+    {
+     "line": [
+      "G",
+      "H",
+      "E"
+     ],
+     "stroke": "thin"
+    },
+    {
+     "angle": [
+      "G",
+      "H",
+      "E"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Height of an equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2}s"
+  },
+  {
+   "name": "Equation of a line",
+   "tex": "y = mx + c",
+   "note": "$CG$: $y = -\\sqrt3 x + \\sqrt3$; the square's diagonal: $y = x$"
+  },
+  {
+   "name": "Isosceles right-angled triangle",
+   "tex": "\\text{legs equal} \\Rightarrow \\text{angles } 45^\\circ"
+  }
+ ]
+}

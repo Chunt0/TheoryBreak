@@ -1,0 +1,64 @@
+{
+  "diagram": {
+    "points": {"A": [0.0, 0.0], "B": [15.0, 0.0], "C": [6.6, 11.2], "I": [7.0, 4.0], "P": [7.0, 0.0], "Q": [3.5538, 6.0308], "S": [10.2, 6.4], "D": [6.6, 0.0]},
+    "items": [
+      {"circle": "I", "r": 4.0, "fill": "teal"},
+      {"poly": ["A", "B", "C"]},
+      {"label": "13", "at": [3.3, 5.6], "pos": "nw"},
+      {"label": "14", "at": [10.8, 5.6], "pos": "ne"},
+      {"label": "15", "at": [7.5, 0.0], "pos": "s"}
+    ]
+  },
+  "figures": {
+    "CircleInsideaTriangleLabelled": {
+      "points": {"A": [0.0, 0.0], "B": [15.0, 0.0], "C": [6.6, 11.2], "I": [7.0, 4.0], "P": [7.0, 0.0], "Q": [3.5538, 6.0308], "S": [10.2, 6.4], "D": [6.6, 0.0]},
+      "items": [
+        {"circle": "I", "r": 4.0, "fill": "teal"},
+        {"poly": ["A", "B", "C"]},
+        {"line": ["I", "A"], "stroke": "thin"},
+        {"line": ["I", "B"], "stroke": "thin"},
+        {"line": ["I", "C"], "stroke": "thin"},
+        {"line": ["I", "P"], "stroke": "bold"},
+        {"line": ["I", "Q"], "stroke": "bold"},
+        {"line": ["I", "S"], "stroke": "bold"},
+        {"angle": ["A", "P", "I"], "right": true, "r": 9},
+        {"angle": ["C", "Q", "I"], "right": true, "r": 9},
+        {"angle": ["B", "S", "I"], "right": true, "r": 9},
+        {"label": "h", "at": [7.0, 2.0], "pos": "e"},
+        {"label": "h", "at": [5.2769, 5.0154], "pos": "n"},
+        {"label": "h", "at": [8.6, 5.2], "pos": "n"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "C", "at": "C", "pos": "n"},
+        {"label": "13", "at": [3.3, 5.6], "pos": "nw"},
+        {"label": "14", "at": [10.8, 5.6], "pos": "ne"},
+        {"label": "15", "at": [7.5, 0.0], "pos": "s"}
+      ]
+    },
+    "CircleInsideaTrianglePythagoras": {
+      "points": {"A": [0.0, 0.0], "B": [15.0, 0.0], "C": [6.6, 11.2], "I": [7.0, 4.0], "P": [7.0, 0.0], "Q": [3.5538, 6.0308], "S": [10.2, 6.4], "D": [6.6, 0.0]},
+      "items": [
+        {"circle": "I", "r": 4.0, "fill": "teal"},
+        {"poly": ["A", "B", "C"]},
+        {"line": ["C", "D"], "stroke": "bold"},
+        {"angle": ["B", "D", "C"], "right": true, "r": 10},
+        {"dim": ["A", "D"], "text": "x", "side": "right", "offset": 30},
+        {"label": "y", "at": [6.6, 6.5], "pos": "w"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "C", "at": "C", "pos": "n"},
+        {"label": "D", "at": "D", "pos": "nw"},
+        {"label": "13", "at": [3.3, 5.6], "pos": "nw"},
+        {"label": "14", "at": [10.8, 5.6], "pos": "ne"},
+        {"label": "15", "at": [11.0, 0.0], "pos": "s"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Area from the incircle", "tex": "A = r s, \\quad s = \\tfrac{a+b+c}{2}", "note": "three triangles of height $h=r$ on the sides"},
+    {"name": "Heron's formula", "tex": "A = \\sqrt{s(s-a)(s-b)(s-c)}"},
+    {"name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in triangles $ADC$ and $CDB$"},
+    {"name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"},
+    {"name": "Area of a circle", "tex": "A = \\pi r^2"}
+  ]
+}

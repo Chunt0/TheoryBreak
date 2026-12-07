@@ -1,0 +1,410 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    1.73205,
+    0.0
+   ],
+   "B": [
+    1.5,
+    0.86603
+   ],
+   "C": [
+    0.86603,
+    1.5
+   ],
+   "D": [
+    0.0,
+    1.73205
+   ],
+   "E": [
+    -0.86603,
+    1.5
+   ],
+   "F": [
+    -1.5,
+    0.86603
+   ],
+   "G": [
+    -1.73205,
+    0.0
+   ],
+   "O": [
+    0,
+    0
+   ]
+  },
+  "items": [
+   {
+    "path": [
+     [
+      "M",
+      "G"
+     ],
+     [
+      "L",
+      "A"
+     ],
+     [
+      "A",
+      "O",
+      "B"
+     ],
+     [
+      "L",
+      "F"
+     ],
+     [
+      "A",
+      "O",
+      "G"
+     ],
+     [
+      "Z"
+     ]
+    ],
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "segment": "O",
+    "r": 1.7320508075688772,
+    "from": 60,
+    "to": 120,
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "segment": "O",
+    "r": 1.7320508075688772,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "line": [
+     "F",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "C"
+    ]
+   },
+   {
+    "dot": "A"
+   },
+   {
+    "dot": "B"
+   },
+   {
+    "dot": "C"
+   },
+   {
+    "dot": "D"
+   },
+   {
+    "dot": "E"
+   },
+   {
+    "dot": "F"
+   },
+   {
+    "dot": "G"
+   },
+   {
+    "dim": [
+     "F",
+     "B"
+    ],
+    "text": "3",
+    "offset": 14
+   }
+  ]
+ },
+ "figures": {
+  "StripedSemiCircleLabelledv2": {
+   "points": {
+    "A": [
+     1.73205,
+     0.0
+    ],
+    "B": [
+     1.5,
+     0.86603
+    ],
+    "C": [
+     0.86603,
+     1.5
+    ],
+    "D": [
+     0.0,
+     1.73205
+    ],
+    "E": [
+     -0.86603,
+     1.5
+    ],
+    "F": [
+     -1.5,
+     0.86603
+    ],
+    "G": [
+     -1.73205,
+     0.0
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "H": [
+     -1.5,
+     0
+    ],
+    "I": [
+     1.5,
+     0
+    ],
+    "J": [
+     0,
+     0.86603
+    ],
+    "K": [
+     0,
+     1.5
+    ]
+   },
+   "items": [
+    {
+     "path": [
+      [
+       "M",
+       "G"
+      ],
+      [
+       "L",
+       "A"
+      ],
+      [
+       "A",
+       "O",
+       "B"
+      ],
+      [
+       "L",
+       "F"
+      ],
+      [
+       "A",
+       "O",
+       "G"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "segment": "O",
+     "r": 1.7320508075688772,
+     "from": 60,
+     "to": 120,
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "segment": "O",
+     "r": 1.7320508075688772,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      "F",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "I"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "F",
+      "H",
+      "O"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "B",
+      "I",
+      "O"
+     ],
+     "right": true
+    },
+    {
+     "dot": "A"
+    },
+    {
+     "dot": "B"
+    },
+    {
+     "dot": "C"
+    },
+    {
+     "dot": "D"
+    },
+    {
+     "dot": "E"
+    },
+    {
+     "dot": "F"
+    },
+    {
+     "dot": "G"
+    },
+    {
+     "dim": [
+      "F",
+      "B"
+     ],
+     "text": "3",
+     "offset": 14
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "se"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "sw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "s"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "s"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "se"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Congruent triangles",
+   "tex": "\\triangle JFO \\cong \\triangle KOC",
+   "note": "rearrange the triangles to turn the shading into 4 of the 6 sectors"
+  },
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "\\text{sides } 1 : \\sqrt3 : 2",
+   "note": "$\\angle FOJ = 60^\\circ$, so $FJ = \\tfrac{\\sqrt3}{2}\\,OF$"
+  },
+  {
+   "name": "Area of a sector",
+   "tex": "A = \\frac{\\theta}{360^\\circ}\\,\\pi r^2",
+   "note": "each of the six sectors has $\\theta = 30^\\circ$"
+  }
+ ]
+}

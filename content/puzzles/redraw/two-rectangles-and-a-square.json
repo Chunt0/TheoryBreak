@@ -1,0 +1,268 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    2,
+    -1
+   ],
+   "C": [
+    3,
+    1
+   ],
+   "D": [
+    1,
+    2
+   ],
+   "E": [
+    2,
+    0
+   ],
+   "F": [
+    2,
+    1
+   ],
+   "G": [
+    0,
+    1
+   ],
+   "H": [
+    3,
+    2
+   ],
+   "I": [
+    1,
+    1
+   ],
+   "J": [
+    0.5,
+    1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "F",
+     "E"
+    ],
+    "fill": "purple",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "D",
+     "J",
+     "I"
+    ],
+    "fill": "purple",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "A",
+     "E",
+     "F",
+     "G"
+    ]
+   },
+   {
+    "poly": [
+     "I",
+     "C",
+     "H",
+     "D"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "TwoRectanglesandaSquareAnnotated": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     -1
+    ],
+    "C": [
+     3,
+     1
+    ],
+    "D": [
+     1,
+     2
+    ],
+    "E": [
+     2,
+     0
+    ],
+    "F": [
+     2,
+     1
+    ],
+    "G": [
+     0,
+     1
+    ],
+    "H": [
+     3,
+     2
+    ],
+    "I": [
+     1,
+     1
+    ],
+    "J": [
+     0.5,
+     1
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "E"
+     ],
+     "fill": "purple",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "D",
+      "J",
+      "I"
+     ],
+     "fill": "purple",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "E",
+      "F",
+      "G"
+     ]
+    },
+    {
+     "poly": [
+      "I",
+      "C",
+      "H",
+      "D"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "ne"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "n"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Congruent triangles",
+   "tex": "\\triangle DHC \\cong \\triangle AEB",
+   "note": "so $FEB$ is a straight line"
+  },
+  {
+   "name": "Angles in a triangle",
+   "tex": "\\alpha + \\beta + \\gamma = 180^\\circ"
+  },
+  {
+   "name": "Vertically opposite angles",
+   "tex": "\\angle DJI = \\angle GJA"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 bh",
+   "note": "each right triangle is half a rectangle"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{lengths} \\times k \\Rightarrow \\text{area} \\times k^2",
+   "note": "$DIJ$ is $BFC$ scaled by $\\tfrac12$"
+  }
+ ]
+}

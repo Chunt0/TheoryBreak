@@ -1,0 +1,40 @@
+{
+  "diagram": {
+    "points": {"O": [0, 0], "T": [0, 6.4549], "X": [11.213, 0], "G": [0, 4.0967], "E": [1.4967, 4.0967], "F": [1.4967, 5.5933], "F0": [0, 5.5933], "D": [4.0967, 4.0967], "A": [4.0967, 0], "A2": [6.6967, 0], "B": [6.6967, 2.6], "C": [4.0967, 2.6]},
+    "items": [
+      {"poly": ["G", "E", "F", "F0"], "fill": "green", "stroke": "thin"},
+      {"poly": ["A", "A2", "B", "C"], "fill": "green", "stroke": "thin"},
+      {"line": ["G", "D", "A"], "stroke": "thin"},
+      {"poly": ["O", "X", "T"]},
+      {"dim": ["F", "B"], "text": "6", "offset": 14},
+      {"dot": "F"},
+      {"dot": "B"}
+    ]
+  },
+  "figures": {
+    "ThreeSquaresInsideaTriangleLabelled": {
+      "points": {"O": [0, 0], "T": [0, 6.4549], "X": [11.213, 0], "G": [0, 4.0967], "E": [1.4967, 4.0967], "F": [1.4967, 5.5933], "F0": [0, 5.5933], "D": [4.0967, 4.0967], "A": [4.0967, 0], "A2": [6.6967, 0], "B": [6.6967, 2.6], "C": [4.0967, 2.6]},
+      "items": [
+        {"poly": ["G", "E", "F", "F0"], "fill": "green", "stroke": "thin"},
+        {"poly": ["A", "A2", "B", "C"], "fill": "green", "stroke": "thin"},
+        {"line": ["G", "D", "A"], "stroke": "thin"},
+        {"poly": ["O", "X", "T"]},
+        {"dim": ["F", "B"], "text": "6", "offset": 14},
+        {"dot": "F"},
+        {"dot": "B"},
+        {"label": "F", "at": "F", "pos": "sw"},
+        {"label": "G", "at": "G", "pos": "w"},
+        {"label": "E", "at": "E", "pos": "s"},
+        {"label": "D", "at": "D", "pos": "ne"},
+        {"label": "C", "at": "C", "pos": "w"},
+        {"label": "B", "at": "B", "pos": "sw"},
+        {"label": "A", "at": "A", "pos": "s"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Similar triangles", "tex": "\\text{equal angles} \\Rightarrow \\text{sides in proportion}", "note": "$DEF$ and $BCD$, which turn out congruent, so $BD = 3$"},
+    {"name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in triangle $BCD$, $a^2 + b^2$ is the shaded total"},
+    {"name": "Area of a square", "tex": "A = s^2"}
+  ]
+}

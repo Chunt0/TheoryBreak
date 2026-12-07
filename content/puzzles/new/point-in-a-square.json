@@ -1,0 +1,66 @@
+{
+  "title": "Point in a Square",
+  "date": "2026-12-07",
+  "author": "Claude",
+  "prompt": "A point inside the square is joined to all four corners. The square has area $64$. What's the total shaded area?",
+  "answer": "$32$",
+  "diagram": {
+    "points": { "A": [0, 0], "B": [8, 0], "C": [8, 8], "D": [0, 8], "P": [3, 5.2] },
+    "items": [
+      { "poly": ["A", "B", "P"], "fill": "purple" },
+      { "poly": ["C", "D", "P"], "fill": "purple" },
+      { "poly": ["A", "B", "C", "D"] },
+      { "line": ["A", "P", "C"] },
+      { "line": ["B", "P", "D"] },
+      { "label": "64", "at": [6.4, 4.4], "colour": "grey" }
+    ]
+  },
+  "figures": {
+    "heights": {
+      "points": { "A": [0, 0], "B": [8, 0], "C": [8, 8], "D": [0, 8], "P": [3, 5.2], "X": [3, 0], "Y": [3, 8] },
+      "items": [
+        { "poly": ["A", "B", "P"], "fill": "purple" },
+        { "poly": ["C", "D", "P"], "fill": "purple" },
+        { "poly": ["A", "B", "C", "D"] },
+        { "line": ["A", "P", "C"] },
+        { "line": ["B", "P", "D"] },
+        { "line": ["X", "Y"], "stroke": "dash" },
+        { "angle": ["B", "X", "P"], "right": true },
+        { "angle": ["P", "Y", "C"], "right": true },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "se" },
+        { "label": "C", "at": "C", "pos": "ne" },
+        { "label": "D", "at": "D", "pos": "nw" },
+        { "label": "P", "at": "P", "pos": "w" },
+        { "label": "h₁", "at": [3, 2.6], "pos": "e" },
+        { "label": "h₂", "at": [3, 6.6], "pos": "e" }
+      ]
+    },
+    "centre": {
+      "points": { "A": [0, 0], "B": [8, 0], "C": [8, 8], "D": [0, 8], "P": [4, 4] },
+      "items": [
+        { "poly": ["A", "B", "P"], "fill": "purple" },
+        { "poly": ["C", "D", "P"], "fill": "purple" },
+        { "poly": ["A", "B", "C", "D"] },
+        { "line": ["A", "C"] },
+        { "line": ["B", "D"] },
+        { "label": "P", "at": "P", "pos": "e" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a square", "tex": "A = s^2", "note": "area $64$ gives side $8$" },
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "both shaded triangles have a side of the square as base" }
+  ],
+  "hint": ["triangle-area", "invariance"],
+  "solutions": [
+    {
+      "title": "Area of a triangle",
+      "body": "[[fig:heights]]\n\nThe square has area $64$, so its side is $8$.\n\nTake the bottom side $AB$ as the base of the lower shaded triangle. Its height $h_1$ is how far $P$ is above $AB$. Take the top side $CD$ as the base of the upper shaded triangle; its height $h_2$ is how far $P$ is below $CD$. The two heights together run from the bottom of the square to the top, so $h_1 + h_2 = 8$.\n\nBy the [[area of a triangle]], the shaded area is\n\n$$\\tfrac12 \\times 8 \\times h_1 + \\tfrac12 \\times 8 \\times h_2 = 4(h_1 + h_2) = 4 \\times 8 = 32$$\n\nwherever $P$ is: always half the square."
+    },
+    {
+      "title": "Invariance principle",
+      "body": "The puzzle doesn't say where the point is, so by the [[invariance principle]] the answer can't depend on it. Move $P$ to the centre of the square:\n\n[[fig:centre]]\n\nNow the four triangles are identical quarter-squares, and two of them are shaded: half of $64$, which is $32$.\n\nThe first solution shows why the position really doesn't matter."
+    }
+  ]
+}

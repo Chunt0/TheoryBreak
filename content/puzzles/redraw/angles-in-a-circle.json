@@ -1,0 +1,264 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -0.6691,
+    -0.7431
+   ],
+   "B": [
+    0.2079,
+    -0.9781
+   ],
+   "C": [
+    0.9903,
+    0.1392
+   ],
+   "D": [
+    0.6428,
+    0.766
+   ],
+   "E": [
+    -0.1392,
+    0.9903
+   ],
+   "F": [
+    -1.2164,
+    1.2991
+   ],
+   "G": [
+    -0.9511,
+    0.309
+   ]
+  },
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1
+   },
+   {
+    "line": [
+     "A",
+     "F",
+     "D",
+     "C",
+     "A"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "B",
+     "G"
+    ]
+   },
+   {
+    "dot": "A"
+   },
+   {
+    "dot": "B"
+   },
+   {
+    "dot": "C"
+   },
+   {
+    "dot": "D"
+   },
+   {
+    "dot": "E"
+   },
+   {
+    "dot": "G"
+   },
+   {
+    "angle": [
+     "A",
+     "F",
+     "E"
+    ],
+    "fill": "red"
+   },
+   {
+    "angle": [
+     "D",
+     "C",
+     "A"
+    ],
+    "fill": "red"
+   },
+   {
+    "angle": [
+     "G",
+     "B",
+     "E"
+    ],
+    "fill": "red"
+   }
+  ]
+ },
+ "figures": {
+  "AnglesinaCircleLabelled": {
+   "points": {
+    "A": [
+     -0.6691,
+     -0.7431
+    ],
+    "B": [
+     0.2079,
+     -0.9781
+    ],
+    "C": [
+     0.9903,
+     0.1392
+    ],
+    "D": [
+     0.6428,
+     0.766
+    ],
+    "E": [
+     -0.1392,
+     0.9903
+    ],
+    "F": [
+     -1.2164,
+     1.2991
+    ],
+    "G": [
+     -0.9511,
+     0.309
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "line": [
+      "A",
+      "F",
+      "D",
+      "C",
+      "A"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "B",
+      "G"
+     ]
+    },
+    {
+     "dot": "A"
+    },
+    {
+     "dot": "B"
+    },
+    {
+     "dot": "C"
+    },
+    {
+     "dot": "D"
+    },
+    {
+     "dot": "E"
+    },
+    {
+     "dot": "G"
+    },
+    {
+     "angle": [
+      "A",
+      "F",
+      "E"
+     ],
+     "fill": "red"
+    },
+    {
+     "angle": [
+      "D",
+      "C",
+      "A"
+     ],
+     "fill": "red"
+    },
+    {
+     "angle": [
+      "G",
+      "B",
+      "E"
+     ],
+     "fill": "red"
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angles in the same segment",
+   "tex": "\\angle EAG = \\angle EBG"
+  },
+  {
+   "name": "Cyclic quadrilateral",
+   "tex": "\\text{opposite angles sum to } 180^\\circ",
+   "note": "in $ACDE$"
+  },
+  {
+   "name": "Angles on a straight line",
+   "tex": "a + b = 180^\\circ"
+  },
+  {
+   "name": "Angle sum of a triangle",
+   "tex": "a + b + c = 180^\\circ",
+   "note": "triangle $FAE$"
+  }
+ ]
+}

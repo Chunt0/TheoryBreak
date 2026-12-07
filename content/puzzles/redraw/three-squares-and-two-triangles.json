@@ -1,0 +1,39 @@
+{
+  "diagram": {
+    "points": { "A": [0, 0], "M": [3, 0], "B": [6, 0], "C": [6, 3], "N": [3, 3], "F": [0, 3], "G": [2.4, 3], "H": [4, 3], "E": [4, 5], "D": [6, 5] },
+    "items": [
+      { "poly": ["A", "G", "F"], "fill": "blue" },
+      { "poly": ["G", "C", "E"], "fill": "blue" },
+      { "poly": ["A", "B", "C", "F"], "stroke": "bold" },
+      { "line": ["M", "N"], "stroke": "bold" },
+      { "poly": ["H", "C", "D", "E"], "stroke": "bold" }
+    ]
+  },
+  "figures": {
+    "ThreeSquaresandTwoTrianglesLabelled": {
+      "points": { "A": [0, 0], "M": [3, 0], "B": [6, 0], "C": [6, 3], "N": [3, 3], "F": [0, 3], "G": [2.4, 3], "H": [4, 3], "E": [4, 5], "D": [6, 5] },
+      "items": [
+        { "poly": ["A", "G", "F"], "fill": "blue" },
+        { "poly": ["G", "C", "E"], "fill": "blue" },
+        { "poly": ["A", "B", "C", "F"], "stroke": "bold" },
+        { "line": ["M", "N"], "stroke": "bold" },
+        { "poly": ["H", "C", "D", "E"], "stroke": "bold" },
+        { "line": ["F", "E"], "stroke": "dash" },
+        { "line": ["A", "C"], "stroke": "dash" },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "se" },
+        { "label": "C", "at": "C", "pos": "e" },
+        { "label": "D", "at": "D", "pos": "ne" },
+        { "label": "E", "at": "E", "pos": "n" },
+        { "label": "F", "at": "F", "pos": "nw" },
+        { "label": "G", "at": "G", "pos": "se" },
+        { "label": "H", "at": "H", "pos": "s" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "equal areas on base $AC$ means equal heights, so $FE \\parallel AC$" },
+    { "name": "Similar triangles", "tex": "\\frac{EH}{FH} = \\frac{CB}{AB}", "note": "triangles $FEH$ and $ACB$" },
+    { "name": "Area of a square", "tex": "A = s^2", "note": "side $\\times \\tfrac23$ gives area $\\times \\tfrac49$" }
+  ]
+}

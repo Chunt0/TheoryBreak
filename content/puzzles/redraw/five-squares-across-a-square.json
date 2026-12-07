@@ -1,0 +1,297 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0.0,
+    0.0
+   ],
+   "C": [
+    16.0,
+    0.0
+   ],
+   "D": [
+    16.0,
+    16.0
+   ],
+   "H": [
+    0.0,
+    16.0
+   ],
+   "I": [
+    0.0,
+    3.0
+   ],
+   "B": [
+    4.0,
+    0.0
+   ],
+   "E": [
+    12.0,
+    19.0
+   ],
+   "G": [
+    9.75,
+    16.0
+   ],
+   "F": [
+    12.0,
+    16.0
+   ],
+   "p1": [
+    3.0,
+    7.0
+   ],
+   "q1": [
+    7.0,
+    4.0
+   ],
+   "p2": [
+    6.0,
+    11.0
+   ],
+   "q2": [
+    10.0,
+    8.0
+   ],
+   "p3": [
+    9.0,
+    15.0
+   ],
+   "q3": [
+    13.0,
+    12.0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "I",
+     "B",
+     "D",
+     "E"
+    ],
+    "fill": "red"
+   },
+   {
+    "line": [
+     "p1",
+     "q1"
+    ]
+   },
+   {
+    "line": [
+     "p2",
+     "q2"
+    ]
+   },
+   {
+    "line": [
+     "p3",
+     "q3"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "D",
+     "H"
+    ]
+   },
+   {
+    "dim": [
+     "I",
+     "H"
+    ],
+    "text": "13",
+    "side": "left",
+    "offset": 28
+   }
+  ]
+ },
+ "figures": {
+  "FiveSquaresAcrossaSquareLabelled": {
+   "points": {
+    "A": [
+     0.0,
+     0.0
+    ],
+    "C": [
+     16.0,
+     0.0
+    ],
+    "D": [
+     16.0,
+     16.0
+    ],
+    "H": [
+     0.0,
+     16.0
+    ],
+    "I": [
+     0.0,
+     3.0
+    ],
+    "B": [
+     4.0,
+     0.0
+    ],
+    "E": [
+     12.0,
+     19.0
+    ],
+    "G": [
+     9.75,
+     16.0
+    ],
+    "F": [
+     12.0,
+     16.0
+    ],
+    "p1": [
+     3.0,
+     7.0
+    ],
+    "q1": [
+     7.0,
+     4.0
+    ],
+    "p2": [
+     6.0,
+     11.0
+    ],
+    "q2": [
+     10.0,
+     8.0
+    ],
+    "p3": [
+     9.0,
+     15.0
+    ],
+    "q3": [
+     13.0,
+     12.0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "I",
+      "B",
+      "D",
+      "E"
+     ],
+     "fill": "red"
+    },
+    {
+     "line": [
+      "p1",
+      "q1"
+     ]
+    },
+    {
+     "line": [
+      "p2",
+      "q2"
+     ]
+    },
+    {
+     "line": [
+      "p3",
+      "q3"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "D",
+      "H"
+     ]
+    },
+    {
+     "dim": [
+      "I",
+      "H"
+     ],
+     "text": "13",
+     "side": "left",
+     "offset": 28
+    },
+    {
+     "line": [
+      "E",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "s"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "nw"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "sw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{a}{a'}=\\frac{b}{b'}=\\frac{c}{c'}",
+   "note": "$ABI$, $CDB$ and $HIG$ are similar"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A=\\tfrac12 bh",
+   "note": "subtract the white triangles from the square"
+  },
+  {
+   "name": "Area of a square",
+   "tex": "A=s^2"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2",
+   "note": "or find the small squares' side directly"
+  }
+ ]
+}

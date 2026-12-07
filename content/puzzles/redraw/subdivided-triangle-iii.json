@@ -1,0 +1,266 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1.85083,
+    -0.32635
+   ],
+   "C": [
+    2.83564,
+    -0.5
+   ],
+   "D": [
+    2.83564,
+    0.5
+   ],
+   "E": [
+    2.49362,
+    0.43969
+   ],
+   "F": [
+    0.98481,
+    0.17365
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "F",
+     "B"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "F",
+     "E",
+     "B"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "B",
+     "E",
+     "C"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     "E",
+     "D",
+     "C"
+    ],
+    "fill": "pink"
+   },
+   {
+    "ticks": [
+     "A",
+     "F"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "F",
+     "B"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "B",
+     "E"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "E",
+     "C"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "C",
+     "D"
+    ],
+    "n": 2
+   },
+   {
+    "angle": [
+     "B",
+     "A",
+     "F"
+    ],
+    "label": "?",
+    "r": 45
+   }
+  ]
+ },
+ "figures": {
+  "SubdividedTriangleIIIAnnotated": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1.85083,
+     -0.32635
+    ],
+    "C": [
+     2.83564,
+     -0.5
+    ],
+    "D": [
+     2.83564,
+     0.5
+    ],
+    "E": [
+     2.49362,
+     0.43969
+    ],
+    "F": [
+     0.98481,
+     0.17365
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "F",
+      "B"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "F",
+      "E",
+      "B"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "B",
+      "E",
+      "C"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "E",
+      "D",
+      "C"
+     ],
+     "fill": "pink"
+    },
+    {
+     "ticks": [
+      "A",
+      "F"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "F",
+      "B"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "B",
+      "E"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "E",
+      "C"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "C",
+      "D"
+     ],
+     "n": 2
+    },
+    {
+     "angle": [
+      "B",
+      "A",
+      "F"
+     ],
+     "label": "?",
+     "r": 45
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angles in a triangle",
+   "tex": "a + b + c = 180^\\circ"
+  },
+  {
+   "name": "Angles on a straight line",
+   "tex": "a + b = 180^\\circ"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "\\text{equal sides} \\Rightarrow \\text{equal base angles}",
+   "note": "the big triangle has base angles $90^\\circ - \\tfrac{x}{2}$"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\text{equal angles} \\Rightarrow \\text{similar}",
+   "note": "$ECD$ and $DAC$ share the angle at $D$"
+  }
+ ]
+}

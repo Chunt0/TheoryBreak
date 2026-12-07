@@ -1,0 +1,54 @@
+{
+  "diagram": {
+    "points": {"O": [7, 6], "A": [0, 0], "B": [16, 8], "C": [16, 4], "D": [8, 4], "E": [16, 6], "F": [8, 6]},
+    "items": [
+      {"circle": "O", "r": 9.21954},
+      {"poly": [[0, 0], [4, 0], [4, 4], [0, 4]], "fill": "green"},
+      {"poly": [[4, 4], [8, 4], [8, 8], [4, 8]], "fill": "green"},
+      {"poly": [[8, 8], [12, 8], [12, 12], [8, 12]], "fill": "green"},
+      {"poly": [[12, 4], [16, 4], [16, 8], [12, 8]], "fill": "green"},
+      {"label": "16", "at": [2, 2], "pos": "c", "colour": "green"},
+      {"label": "16", "at": [6, 6], "pos": "c", "colour": "green"},
+      {"label": "16", "at": [10, 10], "pos": "c", "colour": "green"},
+      {"label": "16", "at": [14, 6], "pos": "c", "colour": "green"}
+    ]
+  },
+  "figures": {
+    "FourSquaresinaCircleLabelled": {
+      "points": {"O": [7, 6], "A": [0, 0], "B": [16, 8], "C": [16, 4], "D": [8, 4], "E": [16, 6], "F": [8, 6]},
+      "items": [
+        {"circle": "O", "r": 9.21954},
+        {"poly": [[0, 0], [4, 0], [4, 4], [0, 4]], "fill": "green"},
+        {"poly": [[4, 4], [8, 4], [8, 8], [4, 8]], "fill": "green"},
+        {"poly": [[8, 8], [12, 8], [12, 12], [8, 12]], "fill": "green"},
+        {"poly": [[12, 4], [16, 4], [16, 8], [12, 8]], "fill": "green"},
+        {"line": [[-2.21954, 6.0], [16.21954, 6.0]], "stroke": "dash"},
+        {"line": [[6.3, 7.4], [11.12311, -2.24621]], "stroke": "dash"},
+        {"line": ["A", "B", "O"], "stroke": "dash"},
+        {"line": ["D", "C"], "stroke": "dash"},
+        {"dot": "O"},
+        {"dot": "A"},
+        {"dot": "B"},
+        {"dot": "C"},
+        {"dot": "D"},
+        {"dot": "E"},
+        {"dot": "F"},
+        {"label": "16", "at": [2, 2], "pos": "c", "colour": "green"},
+        {"label": "16", "at": [10, 10], "pos": "c", "colour": "green"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "ne"},
+        {"label": "C", "at": "C", "pos": "e"},
+        {"label": "D", "at": "D", "pos": "s"},
+        {"label": "E", "at": "E", "pos": "sw"},
+        {"label": "F", "at": "F", "pos": "se"},
+        {"label": "O", "at": "O", "pos": "n"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Perpendicular bisector of a chord", "tex": "\\text{passes through the centre}", "note": "for chords $AB$ and $BC$"},
+    {"name": "Similar triangles", "tex": "\\frac{FD}{FO} = \\frac{DC}{CB}", "note": "triangles $DFO$ and $DCB$, so $FD = 2\\,FO$"},
+    {"name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in triangle $OEB$"},
+    {"name": "Area of a circle", "tex": "A = \\pi r^2"}
+  ]
+}

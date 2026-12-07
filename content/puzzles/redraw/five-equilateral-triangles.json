@@ -1,0 +1,535 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "X1": [
+    1,
+    0
+   ],
+   "X2": [
+    2,
+    0
+   ],
+   "X3": [
+    3.8,
+    0
+   ],
+   "T1": [
+    0.5,
+    0.86603
+   ],
+   "T2": [
+    1.5,
+    0.86603
+   ],
+   "Y": [
+    2.9,
+    1.55885
+   ],
+   "Z": [
+    1.1,
+    3.2909
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "O",
+     "X1",
+     "T1"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "T1",
+     "X1",
+     "T2"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "X1",
+     "X2",
+     "T2"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "X2",
+     "X3",
+     "Y"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "T1",
+     "Y",
+     "Z"
+    ]
+   },
+   {
+    "label": "14",
+    "at": [
+     1.5,
+     1.90526
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "FiveEquilateralTrianglesFirstPythagoras": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "X1": [
+     1,
+     0
+    ],
+    "X2": [
+     2,
+     0
+    ],
+    "X3": [
+     3.8,
+     0
+    ],
+    "T1": [
+     0.5,
+     0.86603
+    ],
+    "T2": [
+     1.5,
+     0.86603
+    ],
+    "Y": [
+     2.9,
+     1.55885
+    ],
+    "Z": [
+     1.1,
+     3.2909
+    ],
+    "H": [
+     2.9,
+     0.86603
+    ],
+    "V": [
+     2,
+     0.86603
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "O",
+      "X1",
+      "T1"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "T1",
+      "X1",
+      "T2"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "X1",
+      "X2",
+      "T2"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "X2",
+      "X3",
+      "Y"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "T1",
+      "Y",
+      "Z"
+     ]
+    },
+    {
+     "label": "14",
+     "at": [
+      1.5,
+      1.90526
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "T1",
+      "H",
+      "Y"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "V",
+      "X2"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "T1",
+      "H",
+      "Y"
+     ],
+     "right": true
+    },
+    {
+     "label": "a",
+     "at": [
+      0.25,
+      0.43301
+     ],
+     "pos": "w"
+    },
+    {
+     "label": "b",
+     "at": [
+      3.35,
+      0.77942
+     ],
+     "pos": "e"
+    },
+    {
+     "label": "c",
+     "at": [
+      1.7,
+      1.21244
+     ],
+     "pos": "nw"
+    },
+    {
+     "label": "3a/2",
+     "at": [
+      1.25,
+      0.86603
+     ],
+     "pos": "n",
+     "size": "s"
+    },
+    {
+     "label": "b/2",
+     "at": [
+      2.45,
+      0.86603
+     ],
+     "pos": "n",
+     "size": "s"
+    },
+    {
+     "label": "√3(b − a)/2",
+     "at": "Y",
+     "pos": "ne",
+     "size": "s"
+    }
+   ]
+  },
+  "FiveEquilateralTrianglesSecondPythagoras": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "X1": [
+     1,
+     0
+    ],
+    "X2": [
+     2,
+     0
+    ],
+    "X3": [
+     3.8,
+     0
+    ],
+    "T1": [
+     0.5,
+     0.86603
+    ],
+    "T2": [
+     1.5,
+     0.86603
+    ],
+    "Y": [
+     2.9,
+     1.55885
+    ],
+    "Z": [
+     1.1,
+     3.2909
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "O",
+      "X1",
+      "T1"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "T1",
+      "X1",
+      "T2"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "X1",
+      "X2",
+      "T2"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "X2",
+      "X3",
+      "Y"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "T1",
+      "Y",
+      "Z"
+     ]
+    },
+    {
+     "label": "14",
+     "at": [
+      1.5,
+      1.90526
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "T1",
+      "X2"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "T1",
+      "X2",
+      "Y"
+     ],
+     "right": true
+    },
+    {
+     "label": "a",
+     "at": [
+      0.25,
+      0.43301
+     ],
+     "pos": "w"
+    },
+    {
+     "label": "b",
+     "at": [
+      3.35,
+      0.77942
+     ],
+     "pos": "e"
+    },
+    {
+     "label": "c",
+     "at": [
+      1.7,
+      1.21244
+     ],
+     "pos": "nw"
+    },
+    {
+     "label": "√3a",
+     "at": [
+      1.25,
+      0.43301
+     ],
+     "pos": "ne",
+     "size": "s"
+    }
+   ]
+  },
+  "FiveEquilateralTrianglesAllEqual": {
+   "points": {
+    "Oe": [
+     0,
+     0
+    ],
+    "X1e": [
+     1,
+     0
+    ],
+    "X2e": [
+     2,
+     0
+    ],
+    "X3e": [
+     3,
+     0
+    ],
+    "T1e": [
+     0.5,
+     0.86603
+    ],
+    "T2e": [
+     1.5,
+     0.86603
+    ],
+    "Ye": [
+     2.5,
+     0.86603
+    ],
+    "Ze": [
+     1.5,
+     2.59808
+    ],
+    "Ra": [
+     4.6,
+     0
+    ],
+    "Rb": [
+     6.6,
+     0
+    ],
+    "Rc": [
+     5.6,
+     1.73205
+    ],
+    "Rd": [
+     3.6,
+     1.73205
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "Oe",
+      "X1e",
+      "T1e"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "T1e",
+      "X1e",
+      "T2e"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "X1e",
+      "X2e",
+      "T2e"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "X2e",
+      "X3e",
+      "Ye"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "T1e",
+      "Ye",
+      "Ze"
+     ]
+    },
+    {
+     "label": "14",
+     "at": [
+      1.5,
+      1.44338
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "poly": [
+      "Ra",
+      "Rb",
+      "Rc"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "Ra",
+      "Rc",
+      "Rd"
+     ]
+    },
+    {
+     "label": "14",
+     "at": [
+      4.6,
+      1.1547
+     ],
+     "pos": "c",
+     "size": "l"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2"
+  },
+  {
+   "name": "Height of an equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2} s"
+  },
+  {
+   "name": "Area of an equilateral triangle",
+   "tex": "A = \\tfrac{\\sqrt3}{4} s^2",
+   "note": "area is proportional to $s^2$"
+  },
+  {
+   "name": "Invariance",
+   "tex": "\\text{answer unchanged as the shape varies}",
+   "note": "try all four small triangles equal"
+  }
+ ]
+}

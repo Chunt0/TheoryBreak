@@ -1,0 +1,878 @@
+{
+ "diagram": {
+  "points": {
+   "G": [
+    0,
+    0
+   ],
+   "A": [
+    0,
+    -1
+   ],
+   "E": [
+    1,
+    0
+   ],
+   "F": [
+    0,
+    1
+   ],
+   "B": [
+    1.20442,
+    -0.56163
+   ],
+   "C": [
+    0.76604,
+    0.64279
+   ],
+   "D": [
+    -0.43837,
+    0.20442
+   ],
+   "TL1": [
+    -1,
+    1
+   ],
+   "ML": [
+    -1,
+    0
+   ],
+   "BL": [
+    -1,
+    -1
+   ],
+   "BR": [
+    1,
+    -1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "ML",
+     "G",
+     "F",
+     "TL1"
+    ],
+    "fill": "teal",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "BL",
+     "A",
+     "G",
+     "ML"
+    ],
+    "fill": "teal",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "A",
+     "BR",
+     "E",
+     "G"
+    ],
+    "fill": "teal",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "BL",
+     "BR",
+     "E",
+     "G",
+     "F",
+     "TL1"
+    ]
+   },
+   {
+    "line": [
+     "ML",
+     "E"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "F"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "F",
+     "C"
+    ]
+   },
+   {
+    "angle": [
+     "F",
+     "C",
+     "D"
+    ],
+    "label": "?"
+   }
+  ]
+ },
+ "figures": {
+  "FourSquaresIVLabelled": {
+   "points": {
+    "G": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     -1
+    ],
+    "E": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "B": [
+     1.20442,
+     -0.56163
+    ],
+    "C": [
+     0.76604,
+     0.64279
+    ],
+    "D": [
+     -0.43837,
+     0.20442
+    ],
+    "TL1": [
+     -1,
+     1
+    ],
+    "ML": [
+     -1,
+     0
+    ],
+    "BL": [
+     -1,
+     -1
+    ],
+    "BR": [
+     1,
+     -1
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "ML",
+      "G",
+      "F",
+      "TL1"
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "BL",
+      "A",
+      "G",
+      "ML"
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "BR",
+      "E",
+      "G"
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "BL",
+      "BR",
+      "E",
+      "G",
+      "F",
+      "TL1"
+     ]
+    },
+    {
+     "line": [
+      "ML",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "F"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "F",
+      "C"
+     ]
+    },
+    {
+     "angle": [
+      "F",
+      "C",
+      "D"
+     ],
+     "label": "?"
+    },
+    {
+     "path": [
+      [
+       "M",
+       [
+        1.015,
+        0
+       ]
+      ],
+      [
+       "A",
+       [
+        0,
+        0
+       ],
+       [
+        -1.015,
+        0
+       ]
+      ],
+      [
+       "L",
+       [
+        -0.985,
+        0
+       ]
+      ],
+      [
+       "A",
+       [
+        0,
+        0
+       ],
+       [
+        0.985,
+        0
+       ],
+       "cw"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "path": [
+      [
+       "M",
+       [
+        -1.015,
+        0
+       ]
+      ],
+      [
+       "A",
+       [
+        0,
+        0
+       ],
+       [
+        1.015,
+        0
+       ]
+      ],
+      [
+       "L",
+       [
+        0.985,
+        0
+       ]
+      ],
+      [
+       "A",
+       [
+        0,
+        0
+       ],
+       [
+        -0.985,
+        0
+       ],
+       "cw"
+      ],
+      [
+       "Z"
+      ]
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      [
+       -0.01359,
+       -0.99366
+      ],
+      [
+       0.75245,
+       0.64913
+      ],
+      [
+       0.77963,
+       0.63645
+      ],
+      [
+       0.01359,
+       -1.00634
+      ]
+     ],
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s",
+     "colour": "red"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e",
+     "colour": "red"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne",
+     "colour": "red"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw",
+     "colour": "red"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e",
+     "colour": "red"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n",
+     "colour": "red"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "se",
+     "colour": "red"
+    }
+   ]
+  },
+  "FourSquaresIVRotated": {
+   "points": {
+    "G": [
+     0.26685,
+     0.73315
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "E": [
+     1,
+     0.46631
+    ],
+    "F": [
+     0.53369,
+     1.46631
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "TL1": [
+     -0.19946,
+     1.73315
+    ],
+    "ML": [
+     -0.46631,
+     1
+    ],
+    "BL": [
+     -0.73315,
+     0.26685
+    ],
+    "BR": [
+     0.73315,
+     -0.26685
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "ML",
+      "G",
+      "F",
+      "TL1"
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "BL",
+      "A",
+      "G",
+      "ML"
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "BR",
+      "E",
+      "G"
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "BL",
+      "BR",
+      "E",
+      "G",
+      "F",
+      "TL1"
+     ]
+    },
+    {
+     "line": [
+      "ML",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "F"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "F",
+      "C"
+     ]
+    },
+    {
+     "angle": [
+      "F",
+      "C",
+      "D"
+     ],
+     "label": "?"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s",
+     "colour": "red"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e",
+     "colour": "red"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne",
+     "colour": "red"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw",
+     "colour": "red"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e",
+     "colour": "red"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n",
+     "colour": "red"
+    }
+   ]
+  },
+  "FourSquaresIVExtremeB": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "G": [
+     0.5,
+     0.5
+    ],
+    "q1": [
+     0.5,
+     -0.5
+    ],
+    "q2": [
+     -0.5,
+     0.5
+    ],
+    "q3": [
+     0.5,
+     1.5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "q1",
+      "B",
+      "G"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "A",
+      "G",
+      "D",
+      "q2"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "G",
+      "C",
+      "q3",
+      "D"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "A",
+      "q1",
+      "B",
+      "G"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "G",
+      "D",
+      "q2"
+     ]
+    },
+    {
+     "poly": [
+      "G",
+      "C",
+      "q3",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      [
+       1.4,
+       0
+      ],
+      [
+       1.4,
+       1
+      ]
+     ],
+     "stroke": "none"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw",
+     "colour": "red"
+    },
+    {
+     "label": "B, E",
+     "at": "B",
+     "pos": "se",
+     "colour": "red"
+    },
+    {
+     "label": "C, F",
+     "at": "C",
+     "pos": "ne",
+     "colour": "red"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw",
+     "colour": "red"
+    }
+   ]
+  },
+  "FourSquaresIVExtremeC": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "q1": [
+     -1,
+     0
+    ],
+    "q2": [
+     -1,
+     1
+    ],
+    "q3": [
+     -1,
+     2
+    ],
+    "F": [
+     0,
+     2
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "q1",
+      "A",
+      "D",
+      "q2"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "q2",
+      "D",
+      "F",
+      "q3"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "q1",
+      "A",
+      "D",
+      "q2"
+     ]
+    },
+    {
+     "poly": [
+      "q2",
+      "D",
+      "F",
+      "q3"
+     ]
+    },
+    {
+     "line": [
+      [
+       1.4,
+       0
+      ],
+      [
+       1.4,
+       1
+      ]
+     ],
+     "stroke": "none"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s",
+     "colour": "red"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se",
+     "colour": "red"
+    },
+    {
+     "label": "C, E",
+     "at": "C",
+     "pos": "ne",
+     "colour": "red"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne",
+     "colour": "red"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne",
+     "colour": "red"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle AGE = 2\\,\\angle ACE",
+   "note": "converse: $C$ lies on the circle"
+  },
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle FCA = 90^\\circ",
+   "note": "$FA$ is a diameter"
+  },
+  {
+   "name": "Diagonal of a square",
+   "tex": "\\text{diagonal makes } 45^\\circ \\text{ with each side}"
+  },
+  {
+   "name": "Invariance",
+   "tex": "\\text{slide } E \\text{ along } BC",
+   "note": "check the extremes $E = B$ and $E = C$"
+  }
+ ]
+}

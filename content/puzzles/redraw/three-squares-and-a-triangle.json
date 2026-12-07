@@ -1,0 +1,59 @@
+{
+  "diagram": {
+    "points": {
+      "A": [0, 0],
+      "B": [6, 0],
+      "C": [6, 2],
+      "H": [0, 2],
+      "F": [1, 5]
+    },
+    "items": [
+      {"poly": ["H", "B", "F"], "fill": "pink"},
+      {"poly": [[0, 0], [2, 0], [2, 2], [0, 2]]},
+      {"poly": [[2, 0], [4, 0], [4, 2], [2, 2]]},
+      {"poly": [[4, 0], [6, 0], [6, 2], [4, 2]]},
+      {"poly": ["H", "B", "F"]},
+      {"angle": ["B", "H", "F"], "right": true}
+    ]
+  },
+  "figures": {
+  "ThreeSquaresandaTriangleLabelled": {
+      "points": {
+        "A": [0, 0],
+        "B": [6, 0],
+        "C": [6, 2],
+        "H": [0, 2],
+        "F": [1, 5],
+        "D": [4, 2],
+        "E": [4, 5],
+        "G": [0, 5],
+        "I": [1, 2]
+      },
+      "items": [
+        {"poly": ["H", "B", "F"], "fill": "pink"},
+        {"poly": [[0, 0], [2, 0], [2, 2], [0, 2]]},
+        {"poly": [[2, 0], [4, 0], [4, 2], [2, 2]]},
+        {"poly": [[4, 0], [6, 0], [6, 2], [4, 2]]},
+        {"poly": ["H", "B", "F"]},
+        {"line": ["H", "G", "E", "D"], "stroke": "dash"},
+        {"line": ["F", "I"], "stroke": "dash"},
+        {"angle": ["B", "H", "F"], "right": true},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "D", "at": "D", "pos": "ne"},
+        {"label": "E", "at": "E", "pos": "ne"},
+        {"label": "F", "at": "F", "pos": "n"},
+        {"label": "G", "at": "G", "pos": "nw"},
+        {"label": "H", "at": "H", "pos": "w"},
+        {"label": "I", "at": "I", "pos": "s"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Area of a square", "tex": "A=s^2", "note": "area 4 gives side 2"},
+    {"name": "Similar triangles", "tex": "\\frac{a}{b}=\\frac{a'}{b'}", "note": "$BAH$ and $HIF$ are similar"},
+    {"name": "Area of a triangle", "tex": "A=\\tfrac12\\times\\text{base}\\times\\text{height}"},
+    {"name": "Area of a rectangle", "tex": "A=\\text{width}\\times\\text{height}"}
+  ]
+}

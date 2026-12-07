@@ -1,0 +1,260 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -2,
+    0
+   ],
+   "B": [
+    2,
+    0
+   ],
+   "D": [
+    1,
+    0
+   ],
+   "C": [
+    1,
+    1.73205
+   ],
+   "F": [
+    -0.5,
+    0.86603
+   ],
+   "E": [
+    -1,
+    1.73205
+   ]
+  },
+  "items": [
+   {
+    "segment": "F",
+    "r": 1.73205,
+    "from": 210,
+    "to": 30,
+    "fill": "yellow",
+    "stroke": "none"
+   },
+   {
+    "segment": "F",
+    "r": 1,
+    "from": 30,
+    "to": 210,
+    "fill": "red",
+    "stroke": "none"
+   },
+   {
+    "arc": "O",
+    "r": 2,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "line": [
+     "A",
+     "B"
+    ]
+   },
+   {
+    "dim": [
+     "A",
+     "D"
+    ],
+    "text": "3",
+    "side": "right"
+   },
+   {
+    "dim": [
+     "D",
+     "B"
+    ],
+    "text": "1",
+    "side": "right"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeOverlappingSemiCirclesLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -2,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     1.73205
+    ],
+    "F": [
+     -0.5,
+     0.86603
+    ],
+    "E": [
+     -1,
+     1.73205
+    ]
+   },
+   "items": [
+    {
+     "segment": "F",
+     "r": 1.73205,
+     "from": 210,
+     "to": 30,
+     "fill": "yellow",
+     "stroke": "none"
+    },
+    {
+     "segment": "F",
+     "r": 1,
+     "from": 30,
+     "to": 210,
+     "fill": "red",
+     "stroke": "none"
+    },
+    {
+     "arc": "O",
+     "r": 2,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "A",
+      "D",
+      "C"
+     ],
+     "right": true
+    },
+    {
+     "dot": "F"
+    },
+    {
+     "dot": "O"
+    },
+    {
+     "dim": [
+      "A",
+      "D"
+     ],
+     "text": "3",
+     "side": "right",
+     "offset": 34
+    },
+    {
+     "dim": [
+      "D",
+      "B"
+     ],
+     "text": "1",
+     "side": "right",
+     "offset": 34
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "e"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle ADC = 90^\\circ",
+   "note": "$AC$ is the yellow diameter"
+  },
+  {
+   "name": "Equilateral triangle",
+   "tex": "OC = CB = OB",
+   "note": "$D$ is the midpoint of $OB$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2",
+   "note": "in triangle $AOF$: $AO^2 = OF^2 + AF^2$"
+  },
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac12\\pi r^2"
+  }
+ ]
+}

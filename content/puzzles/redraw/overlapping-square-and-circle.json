@@ -1,0 +1,187 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    5,
+    0
+   ],
+   "C": [
+    4,
+    2
+   ],
+   "D": [
+    4,
+    -2
+   ],
+   "P": [
+    4,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      0,
+      -2
+     ],
+     [
+      4,
+      -2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     2.5,
+     0
+    ],
+    "r": 2.5,
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "P",
+     "B"
+    ],
+    "arrow": "both"
+   },
+   {
+    "label": "1",
+    "at": [
+     4.5,
+     0
+    ],
+    "pos": "n"
+   }
+  ]
+ },
+ "figures": {
+  "OverlappingSquareandCircleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     4,
+     2
+    ],
+    "D": [
+     4,
+     -2
+    ],
+    "P": [
+     4,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       0,
+       -2
+      ],
+      [
+       4,
+       -2
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      2.5,
+      0
+     ],
+     "r": 2.5,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "P",
+      "B"
+     ],
+     "arrow": "both"
+    },
+    {
+     "label": "1",
+     "at": [
+      4.5,
+      0
+     ],
+     "pos": "n"
+    },
+    {
+     "line": [
+      "A",
+      "P"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "P",
+     "at": "P",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Intersecting chords theorem",
+   "tex": "AP \\cdot PB = CP \\cdot PD",
+   "note": "$2x \\cdot 1 = x \\cdot x$"
+  },
+  {
+   "name": "Area of a square",
+   "tex": "A = s^2"
+  }
+ ]
+}

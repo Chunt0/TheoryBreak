@@ -1,0 +1,431 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    1
+   ],
+   "A": [
+    0.5005,
+    0.8669
+   ],
+   "B": [
+    0.6355,
+    0.3669
+   ],
+   "C": [
+    0.27,
+    0
+   ],
+   "D": [
+    -0.2305,
+    0.1331
+   ],
+   "E": [
+    -0.3655,
+    0.6331
+   ],
+   "F": [
+    0,
+    0
+   ],
+   "G": [
+    1,
+    0
+   ],
+   "H": [
+    1,
+    1
+   ],
+   "T": [
+    0.5774,
+    1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "O",
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "fill": "pink",
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "F",
+     "G",
+     "H",
+     "O"
+    ],
+    "stroke": "solid"
+   },
+   {
+    "line": [
+     "F",
+     "T"
+    ]
+   },
+   {
+    "angle": [
+     "F",
+     "T",
+     "H"
+    ],
+    "label": "?"
+   }
+  ]
+ },
+ "figures": {
+  "HexagonandaSquareLabelled": {
+   "points": {
+    "O": [
+     0,
+     1
+    ],
+    "A": [
+     0.5005,
+     0.8669
+    ],
+    "B": [
+     0.6355,
+     0.3669
+    ],
+    "C": [
+     0.27,
+     0
+    ],
+    "D": [
+     -0.2305,
+     0.1331
+    ],
+    "E": [
+     -0.3655,
+     0.6331
+    ],
+    "F": [
+     0,
+     0
+    ],
+    "G": [
+     1,
+     0
+    ],
+    "H": [
+     1,
+     1
+    ],
+    "T": [
+     0.5774,
+     1
+    ],
+    "K": [
+     0.5005,
+     1
+    ],
+    "L": [
+     0.5005,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "fill": "pink",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "F",
+      "G",
+      "H",
+      "O"
+     ],
+     "stroke": "solid"
+    },
+    {
+     "line": [
+      "F",
+      "T"
+     ]
+    },
+    {
+     "line": [
+      "K",
+      "L"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "F",
+      "T",
+      "H"
+     ],
+     "label": "?"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "nw"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "n"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "w"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "sw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "sw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "L",
+     "at": "L",
+     "pos": "s"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "se"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "e"
+    }
+   ]
+  },
+  "HexagonandaSquareSimilar": {
+   "points": {
+    "O": [
+     0,
+     1
+    ],
+    "A": [
+     0.5005,
+     0.8669
+    ],
+    "B": [
+     0.6355,
+     0.3669
+    ],
+    "C": [
+     0.27,
+     0
+    ],
+    "D": [
+     -0.2305,
+     0.1331
+    ],
+    "E": [
+     -0.3655,
+     0.6331
+    ],
+    "F": [
+     0,
+     0
+    ],
+    "G": [
+     1,
+     0
+    ],
+    "H": [
+     1,
+     1
+    ],
+    "T": [
+     0.5774,
+     1
+    ],
+    "K": [
+     0.5005,
+     1
+    ],
+    "L": [
+     0.5005,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "fill": "pink",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "F",
+      "G",
+      "H",
+      "O"
+     ],
+     "stroke": "solid"
+    },
+    {
+     "line": [
+      "F",
+      "T"
+     ]
+    },
+    {
+     "line": [
+      "K",
+      "L"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "K",
+      "O",
+      "A"
+     ],
+     "label": "a"
+    },
+    {
+     "angle": [
+      "L",
+      "A",
+      "C"
+     ],
+     "label": "a"
+    },
+    {
+     "dim": [
+      "O",
+      "K"
+     ],
+     "text": "x",
+     "side": "left"
+    },
+    {
+     "dim": [
+      "A",
+      "L"
+     ],
+     "text": "y",
+     "side": "left",
+     "offset": 46
+    },
+    {
+     "label": "s",
+     "at": [
+      0.2503,
+      0.9335
+     ],
+     "pos": "sw"
+    },
+    {
+     "label": "s√3",
+     "at": [
+      0.3853,
+      0.4335
+     ],
+     "pos": "w"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "nw"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "L",
+     "at": "L",
+     "pos": "s"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Interior angle of a regular hexagon",
+   "tex": "120^\\circ",
+   "note": "and the long diagonal $OC$ is twice the side"
+  },
+  {
+   "name": "Angles on a straight line",
+   "tex": "a + b = 180^\\circ"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{a}{a'} = \\frac{b}{b'} = \\frac{c}{c'}",
+   "note": "triangles $OKA$ and $ALC$, scale factor $\\sqrt3$"
+  },
+  {
+   "name": "Gradient and angle",
+   "tex": "\\tan\\theta = \\text{gradient}",
+   "note": "$\\tan 60^\\circ = \\sqrt3$"
+  },
+  {
+   "name": "Invariance principle",
+   "tex": "\\text{answer unchanged as the hexagon tilts}",
+   "note": "tilt it until a side lies along the top of the square"
+  }
+ ]
+}

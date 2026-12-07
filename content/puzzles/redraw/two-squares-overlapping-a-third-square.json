@@ -1,0 +1,287 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1.4142,
+    2.4495
+   ],
+   "C": [
+    0,
+    2.4495
+   ],
+   "D": [
+    0,
+    3.8637
+   ],
+   "E": [
+    2.8284,
+    3.8637
+   ],
+   "F": [
+    3.8637,
+    3.8637
+   ],
+   "G": [
+    3.8637,
+    0
+   ],
+   "T": [
+    1.4142,
+    5.2779
+   ],
+   "S1": [
+    -0.5176,
+    1.9319
+   ],
+   "S2": [
+    1.9319,
+    0.5176
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "E",
+     "F",
+     "G"
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "A",
+     "G",
+     "F",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "D",
+     "B",
+     "E",
+     "T"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "S2",
+     "B",
+     "S1"
+    ]
+   },
+   {
+    "label": "4",
+    "at": [
+     1.4142,
+     4.4137
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "4",
+    "at": [
+     1.3195,
+     0.8712
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "?",
+    "at": [
+     3.5137,
+     2.9637
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "TwoSquaresOverlappingaThirdSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1.4142,
+     2.4495
+    ],
+    "C": [
+     0,
+     2.4495
+    ],
+    "D": [
+     0,
+     3.8637
+    ],
+    "E": [
+     2.8284,
+     3.8637
+    ],
+    "F": [
+     3.8637,
+     3.8637
+    ],
+    "G": [
+     3.8637,
+     0
+    ],
+    "T": [
+     1.4142,
+     5.2779
+    ],
+    "S1": [
+     -0.5176,
+     1.9319
+    ],
+    "S2": [
+     1.9319,
+     0.5176
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "E",
+      "F",
+      "G"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "A",
+      "G",
+      "F",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "D",
+      "B",
+      "E",
+      "T"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "S2",
+      "B",
+      "S1"
+     ]
+    },
+    {
+     "label": "4",
+     "at": [
+      1.4142,
+      4.4137
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "4",
+     "at": [
+      1.3195,
+      0.8712
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "?",
+     "at": [
+      3.5137,
+      2.9637
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "C",
+      "B",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "A",
+      "C",
+      "B"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "w"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Diagonal of a square",
+   "tex": "d = s\\sqrt2",
+   "note": "area $4$: side $2$, diagonal $2\\sqrt2$"
+  },
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "1 : \\sqrt3 : 2",
+   "note": "$BC$ is half of the hypotenuse $AB$"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  },
+  {
+   "name": "Difference of two squares",
+   "tex": "(x+y)(x-y) = x^2 - y^2"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "diagram": {
+    "points": {"O": [0, 0], "B": [2.44444, 0], "D": [2.44444, 1.48324], "TL": [0, 1.48324], "A": [1.44444, 0], "E": [1.89444, 1.48324], "F": [1.73477, 0.95693], "C": [2.44444, 0.74162]},
+    "items": [
+      {"poly": ["O", "B", "C", "TL"], "fill": "red", "stroke": "none"},
+      {"sector": "A", "r": 1, "from": 0, "to": 180, "fill": "red"},
+      {"sector": "E", "r": 0.55, "from": 180, "to": 360, "fill": "white"},
+      {"line": ["TL", "C"]},
+      {"poly": ["O", "B", "D", "TL"], "stroke": "bold"}
+    ]
+  },
+  "figures": {
+    "TwoSemiCirclesInsideaRectangleLabelled": {
+      "points": {"O": [0, 0], "B": [2.44444, 0], "D": [2.44444, 1.48324], "TL": [0, 1.48324], "A": [1.44444, 0], "E": [1.89444, 1.48324], "F": [1.73477, 0.95693], "C": [2.44444, 0.74162]},
+      "items": [
+        {"poly": ["O", "B", "C", "TL"], "fill": "red", "stroke": "none"},
+        {"sector": "A", "r": 1, "from": 0, "to": 180, "fill": "red"},
+        {"sector": "E", "r": 0.55, "from": 180, "to": 360, "fill": "white"},
+        {"line": ["TL", "C"]},
+        {"poly": ["O", "B", "D", "TL"], "stroke": "bold"},
+        {"line": ["A", "E"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "s"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "C", "at": "C", "pos": "e"},
+        {"label": "D", "at": "D", "pos": "ne"},
+        {"label": "E", "at": "E", "pos": "n"},
+        {"label": "F", "at": "F", "pos": "ne"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Tangents from a point", "tex": "\\text{two tangents from a point are equal}", "note": "so $CDEF$ and $ABCF$ are kites: $DC = CF = BC$"},
+    {"name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "the white triangle has base $\\tfrac12$ the rectangle's height"}
+  ]
+}

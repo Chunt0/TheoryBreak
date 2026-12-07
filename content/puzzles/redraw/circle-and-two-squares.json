@@ -1,0 +1,267 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    0,
+    -2
+   ],
+   "E": [
+    0,
+    2
+   ],
+   "F": [
+    -1.4863,
+    1.3383
+   ],
+   "D": [
+    3.3383,
+    -0.5137
+   ],
+   "T": [
+    1.852,
+    2.8246
+   ],
+   "B": [
+    2,
+    -2
+   ],
+   "C": [
+    3.3383,
+    -2
+   ],
+   "W": [
+    -2,
+    0
+   ],
+   "X": [
+    2,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      -0.92,
+      -2
+     ],
+     [
+      2,
+      -2
+     ],
+     [
+      2,
+      0.92
+     ],
+     [
+      -0.92,
+      0.92
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 2,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "D",
+     "T",
+     "F"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "dim": [
+     "B",
+     "D"
+    ],
+    "text": "2",
+    "side": "right"
+   }
+  ]
+ },
+ "figures": {
+  "CircleandTwoSquaresLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     -2
+    ],
+    "E": [
+     0,
+     2
+    ],
+    "F": [
+     -1.4863,
+     1.3383
+    ],
+    "D": [
+     3.3383,
+     -0.5137
+    ],
+    "T": [
+     1.852,
+     2.8246
+    ],
+    "B": [
+     2,
+     -2
+    ],
+    "C": [
+     3.3383,
+     -2
+    ],
+    "W": [
+     -2,
+     0
+    ],
+    "X": [
+     2,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       -0.92,
+       -2
+      ],
+      [
+       2,
+       -2
+      ],
+      [
+       2,
+       0.92
+      ],
+      [
+       -0.92,
+       0.92
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 2,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "D",
+      "T",
+      "F"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "dim": [
+      "B",
+      "D"
+     ],
+     "text": "2",
+     "side": "right"
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "W",
+      "X"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "C",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "ne"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle AFE = 90^\\circ \\Rightarrow AE \\text{ is a diameter}"
+  },
+  {
+   "name": "Rotation",
+   "tex": "\\text{a } 90^\\circ \\text{ turn about } A \\text{ keeps lengths}",
+   "note": "takes $AFE$ to $ADC$ and $O$ to $B$, so $OF = BD$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2"
+  }
+ ]
+}

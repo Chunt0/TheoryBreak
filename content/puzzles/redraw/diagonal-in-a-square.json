@@ -1,0 +1,48 @@
+{
+  "diagram": {
+    "points": {"A": [0.0, 0.0], "B": [1.0, 0.0], "C": [1.0, 1.0], "D": [0.0, 1.0], "F": [0.7887, 0.7887], "E": [0.2113, 0.2113]},
+    "items": [
+      {"poly": ["A", "B", "C", "D"]},
+      {"poly": [[-0.0088, 0.0088], [0.7798, 0.7975], [0.7975, 0.7798], [0.0088, -0.0088]], "fill": "teal", "stroke": "none"},
+      {"poly": [[0.7798, 0.7975], [0.9912, 1.0088], [1.0088, 0.9912], [0.7975, 0.7798]], "fill": "red", "stroke": "none"},
+      {"poly": [[0.8007, 0.7919], [1.0121, 0.0032], [0.9879, -0.0032], [0.7766, 0.7854]], "fill": "green", "stroke": "none"},
+      {"dot": "F"},
+      {"angle": ["A", "F", "B"], "r": 16},
+      {"label": "?", "at": [0.7887, 0.6887], "pos": "s"},
+      {"label": "a", "at": [0.8943, 0.8943], "pos": "nw", "size": "l"},
+      {"label": "c", "at": [0.42, 0.42], "pos": "nw", "size": "l"},
+      {"label": "b", "at": [0.8943, 0.3943], "pos": "e", "size": "l"}
+    ]
+  },
+  "figures": {
+    "DiagonalinaSquareLabelled": {
+      "points": {"A": [0.0, 0.0], "B": [1.0, 0.0], "C": [1.0, 1.0], "D": [0.0, 1.0], "F": [0.7887, 0.7887], "E": [0.2113, 0.2113]},
+      "items": [
+        {"poly": ["A", "B", "C", "D"]},
+        {"poly": [[-0.0088, 0.0088], [0.7798, 0.7975], [0.7975, 0.7798], [0.0088, -0.0088]], "fill": "teal", "stroke": "none"},
+        {"poly": [[0.7798, 0.7975], [0.9912, 1.0088], [1.0088, 0.9912], [0.7975, 0.7798]], "fill": "red", "stroke": "none"},
+        {"poly": [[0.8007, 0.7919], [1.0121, 0.0032], [0.9879, -0.0032], [0.7766, 0.7854]], "fill": "green", "stroke": "none"},
+        {"dot": "F"},
+        {"angle": ["A", "F", "B"], "r": 16},
+        {"label": "?", "at": [0.7887, 0.6887], "pos": "s"},
+        {"label": "a", "at": [0.8943, 0.8943], "pos": "nw", "size": "l"},
+        {"label": "c", "at": [0.42, 0.42], "pos": "nw", "size": "l"},
+        {"label": "b", "at": [0.8943, 0.3943], "pos": "e", "size": "l"},
+        {"poly": [[-0.0088, 0.0088], [0.2025, 0.2202], [0.2202, 0.2025], [0.0088, -0.0088]], "fill": "red", "stroke": "none"},
+        {"poly": [[0.2146, 0.2234], [1.0032, 0.0121], [0.9968, -0.0121], [0.2081, 0.1993]], "fill": "green", "stroke": "none"},
+        {"dot": "E"},
+        {"label": "a", "at": [0.1057, 0.1057], "pos": "nw", "size": "l"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "D", "at": "D", "pos": "nw"},
+        {"label": "E", "at": "E", "pos": "nw"},
+        {"label": "F", "at": "F", "pos": "nw"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Symmetry in the diagonal", "tex": "AE = FC \\Rightarrow BE = BF", "note": "reflect in the perpendicular bisector of $AC$ (the other diagonal)"},
+    {"name": "Equilateral triangle", "tex": "\\text{three equal sides} \\Rightarrow \\text{angles } 60^\\circ", "note": "$BE = EF = FB = b$"}
+  ]
+}

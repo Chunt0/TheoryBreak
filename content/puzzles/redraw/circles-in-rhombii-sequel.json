@@ -1,0 +1,266 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "poly": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      1.7
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      -1.7
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   },
+   {
+    "circle": [
+     0,
+     0.5719
+    ],
+    "r": 0.5719,
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     0,
+     -0.5719
+    ],
+    "r": 0.5719,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      1.6,
+      0
+     ],
+     [
+      2.6,
+      1.7
+     ],
+     [
+      3.6,
+      0
+     ],
+     [
+      2.6,
+      -1.7
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     2.6,
+     0
+    ],
+    "r": 0.8619,
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "CirclesinRhombiiSequalLabelled": {
+   "points": {
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     -0.8284,
+     0.377
+    ],
+    "C": [
+     0,
+     2.1973
+    ],
+    "D": [
+     0.5858,
+     0.9102
+    ],
+    "E": [
+     1,
+     0
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "Q": [
+     0,
+     0.6436
+    ]
+   },
+   "items": [
+    {
+     "line": [
+      [
+       -1.6,
+       0
+      ],
+      [
+       1.6,
+       0
+      ]
+     ]
+    },
+    {
+     "poly": [
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       2.1973
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       -2.1973
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 0.9102
+    },
+    {
+     "circle": [
+      0,
+      0.6436
+     ],
+     "r": 0.6436
+    },
+    {
+     "circle": [
+      0,
+      -0.6436
+     ],
+     "r": 0.6436
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "Q",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "Q",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "O",
+      "A",
+      "C"
+     ],
+     "label": "α"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "nw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "Q",
+     "at": "Q",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Sine ratio",
+   "tex": "\\sin\\theta = \\frac{\\text{opp}}{\\text{hyp}}",
+   "note": "the big radius $OB = \\sin\\alpha$ (with $OA = 1$)"
+  },
+  {
+   "name": "Angle bisector (tangents from a point)",
+   "tex": "OQ = \\tan\\tfrac{\\alpha}{2}",
+   "note": "$QOE \\cong QDE$"
+  },
+  {
+   "name": "Half-angle formula",
+   "tex": "\\sin\\alpha = \\frac{2t}{1 + t^2}, \\quad t = \\tan\\tfrac{\\alpha}{2}"
+  },
+  {
+   "name": "Equal areas",
+   "tex": "\\pi R^2 = 2 \\pi r^2 \\iff R = \\sqrt2\\, r"
+  }
+ ]
+}

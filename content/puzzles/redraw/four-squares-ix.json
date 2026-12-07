@@ -1,0 +1,43 @@
+{
+  "diagram": {
+    "points": { "P": [-2, 0], "Q": [4, 0], "R": [4, 2], "S": [-2, 2], "A": [4, 2], "B": [0.8, 3.6], "C": [0, 2], "D": [-0.8, 0.4], "E": [0, 0], "X": [2.4, -1.2], "M1": [2, 0], "M2": [2, 2] },
+    "items": [
+      { "poly": ["A", "B", "D", "X"], "fill": "green" },
+      { "poly": ["P", "Q", "R", "S"] },
+      { "line": ["C", "E"] },
+      { "line": ["M1", "M2"] },
+      { "line": ["P", "D"], "stroke": "bold" },
+      { "angle": ["C", "D", "P"], "label": "?", "fill": "pink" }
+    ]
+  },
+  "figures": {
+    "FourSquaresIXLabelled": {
+      "points": { "F": [-2, 0], "Q": [4, 0], "R": [4, 2], "S": [-2, 2], "A": [4, 2], "B": [0.8, 3.6], "C": [0, 2], "D": [-0.8, 0.4], "E": [0, 0], "X": [2.4, -1.2], "M1": [2, 0], "M2": [2, 2], "G": [-1.6, 0.8], "H": [-2, 1] },
+      "items": [
+        { "poly": ["A", "B", "D", "X"], "fill": "green" },
+        { "poly": ["F", "Q", "R", "S"] },
+        { "line": ["C", "E"] },
+        { "line": ["M1", "M2"] },
+        { "line": ["F", "D"], "stroke": "bold" },
+        { "line": ["D", "H"], "stroke": "dash" },
+        { "line": ["F", "G"], "stroke": "dash" },
+        { "angle": ["F", "G", "D"], "right": true },
+        { "angle": ["C", "D", "F"], "label": "?", "fill": "pink" },
+        { "label": "A", "at": "A", "pos": "e" },
+        { "label": "B", "at": "B", "pos": "n" },
+        { "label": "C", "at": "C", "pos": "nw" },
+        { "label": "D", "at": "D", "pos": "e" },
+        { "label": "E", "at": "E", "pos": "s" },
+        { "label": "F", "at": "F", "pos": "sw" },
+        { "label": "G", "at": "G", "pos": "n" },
+        { "label": "H", "at": "H", "pos": "w" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Similar triangles", "tex": "\\triangle ABC \\sim \\triangle CDE \\Rightarrow \\frac{AB}{CD} = \\frac{AC}{CE}", "note": "equal angles because $\\angle ECA = 90^\\circ$" },
+    { "name": "Congruent triangles (AAS)", "tex": "\\text{equal angles} + \\text{one equal side}", "note": "$CE = EF$ are sides of the same square" },
+    { "name": "Isosceles right-angled triangle", "tex": "\\text{legs equal} \\Rightarrow \\text{angles } 45^\\circ, 45^\\circ, 90^\\circ" },
+    { "name": "Angles on a straight line", "tex": "\\alpha + \\beta + \\gamma = 180^\\circ" }
+  ]
+}

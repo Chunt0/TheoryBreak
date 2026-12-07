@@ -1,0 +1,187 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    2.8284,
+    0
+   ],
+   "C": [
+    14.1421,
+    0
+   ],
+   "D": [
+    2.8284,
+    5.6569
+   ]
+  },
+  "items": [
+   {
+    "segment": [
+     7.0711,
+     0
+    ],
+    "r": 7.0711,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "D",
+     "B",
+     "C"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "angle": [
+     "C",
+     "B",
+     "D"
+    ],
+    "right": true
+   },
+   {
+    "label": "8",
+    "at": [
+     1.9233,
+     2.1213
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "32",
+    "at": [
+     6.2225,
+     1.9799
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "TrianglesinaSemiCircleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2.8284,
+     0
+    ],
+    "C": [
+     14.1421,
+     0
+    ],
+    "D": [
+     2.8284,
+     5.6569
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      7.0711,
+      0
+     ],
+     "r": 7.0711,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "D",
+      "B",
+      "C"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "C",
+      "B",
+      "D"
+     ],
+     "right": true
+    },
+    {
+     "label": "8",
+     "at": [
+      1.9233,
+      2.1213
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "32",
+     "at": [
+      6.2225,
+      1.9799
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle ADC = 90^\\circ"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\text{area} \\times k^2 \\iff \\text{length} \\times k",
+   "note": "$ABD \\sim DBC$, area ratio $4$, so $k = 2$"
+  },
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac12 \\pi r^2"
+  }
+ ]
+}

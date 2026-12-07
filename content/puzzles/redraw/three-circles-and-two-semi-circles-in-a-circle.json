@@ -1,0 +1,241 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "circle": [
+     0.0,
+     0.0
+    ],
+    "r": 5
+   },
+   {
+    "poly": [
+     [
+      -3,
+      -4
+     ],
+     [
+      3,
+      -4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      -3,
+      4
+     ]
+    ],
+    "stroke": "thin"
+   },
+   {
+    "segment": [
+     0,
+     4
+    ],
+    "r": 3,
+    "from": 180,
+    "to": 360,
+    "fill": "pink"
+   },
+   {
+    "segment": [
+     0,
+     -4
+    ],
+    "r": 3,
+    "from": 0,
+    "to": 180,
+    "fill": "pink"
+   },
+   {
+    "circle": [
+     0.0,
+     0.0
+    ],
+    "r": 1,
+    "fill": "pink"
+   },
+   {
+    "circle": [
+     4,
+     0
+    ],
+    "r": 1,
+    "fill": "pink"
+   },
+   {
+    "circle": [
+     -4,
+     0
+    ],
+    "r": 1,
+    "fill": "pink"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeCirclesandTwoSemiCirclesinaCircleLabelled": {
+   "points": {},
+   "items": [
+    {
+     "circle": [
+      0.0,
+      0.0
+     ],
+     "r": 5
+    },
+    {
+     "poly": [
+      [
+       -3,
+       -4
+      ],
+      [
+       3,
+       -4
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       -3,
+       4
+      ]
+     ],
+     "stroke": "thin"
+    },
+    {
+     "segment": [
+      0,
+      4
+     ],
+     "r": 3,
+     "from": 180,
+     "to": 360,
+     "fill": "pink"
+    },
+    {
+     "segment": [
+      0,
+      -4
+     ],
+     "r": 3,
+     "from": 0,
+     "to": 180,
+     "fill": "pink"
+    },
+    {
+     "circle": [
+      0.0,
+      0.0
+     ],
+     "r": 1,
+     "fill": "pink"
+    },
+    {
+     "circle": [
+      4,
+      0
+     ],
+     "r": 1,
+     "fill": "pink"
+    },
+    {
+     "circle": [
+      -4,
+      0
+     ],
+     "r": 1,
+     "fill": "pink"
+    },
+    {
+     "line": [
+      [
+       0,
+       4
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       5,
+       0
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      [
+       4,
+       0
+      ],
+      [
+       4.5,
+       0.866
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "a",
+     "at": [
+      1.5,
+      4
+     ],
+     "pos": "n"
+    },
+    {
+     "label": "r",
+     "at": [
+      1.5,
+      2
+     ],
+     "pos": "nw"
+    },
+    {
+     "label": "b",
+     "at": [
+      4.25,
+      0.433
+     ],
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2",
+   "note": "$r^2 = a^2 + (a+b)^2$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A=\\pi r^2",
+   "note": "a semicircle is half"
+  },
+  {
+   "name": "Factorising a quadratic",
+   "tex": "a^2-2ab-3b^2=(a+b)(a-3b)"
+  }
+ ]
+}

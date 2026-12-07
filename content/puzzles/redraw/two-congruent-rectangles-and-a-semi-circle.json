@@ -1,0 +1,229 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -1,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "C": [
+    1,
+    0.57735
+   ],
+   "D": [
+    0,
+    0.57735
+   ],
+   "E": [
+    -0.5,
+    0.86603
+   ],
+   "G": [
+    -0.5,
+    -0.28868
+   ]
+  },
+  "items": [
+   {
+    "arc": "O",
+    "r": 1,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "line": [
+     "A",
+     "B"
+    ],
+    "stroke": "thin"
+   },
+   {
+    "poly": [
+     "A",
+     "E",
+     "D",
+     "G"
+    ],
+    "fill": "green",
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "O",
+     "B",
+     "C",
+     "D"
+    ],
+    "fill": "green",
+    "stroke": "bold"
+   },
+   {
+    "angle": [
+     "C",
+     "D",
+     "E"
+    ],
+    "label": "?"
+   }
+  ]
+ },
+ "figures": {
+  "TwoCongruentRectanglesandaSemiCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0.57735
+    ],
+    "D": [
+     0,
+     0.57735
+    ],
+    "E": [
+     -0.5,
+     0.86603
+    ],
+    "G": [
+     -0.5,
+     -0.28868
+    ]
+   },
+   "items": [
+    {
+     "arc": "O",
+     "r": 1,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ],
+     "stroke": "thin"
+    },
+    {
+     "poly": [
+      "A",
+      "E",
+      "D",
+      "G"
+     ],
+     "fill": "green",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "O",
+      "B",
+      "C",
+      "D"
+     ],
+     "fill": "green",
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "C",
+      "D",
+      "E"
+     ],
+     "label": "?"
+    },
+    {
+     "line": [
+      "A",
+      "D",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Congruent right-angled triangles",
+   "tex": "\\text{RHS: hypotenuse and one side equal}",
+   "note": "$ODA$ and $ODB$, so $OA = OB$"
+  },
+  {
+   "name": "Equilateral triangle",
+   "tex": "\\text{all angles } 60^\\circ",
+   "note": "$OA = OE = AE$"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "\\text{base angles are equal}",
+   "note": "$OD = ED$"
+  },
+  {
+   "name": "Angles in a triangle",
+   "tex": "a + b + c = 180^\\circ"
+  },
+  {
+   "name": "Angles at a point",
+   "tex": "\\text{sum} = 360^\\circ"
+  }
+ ]
+}

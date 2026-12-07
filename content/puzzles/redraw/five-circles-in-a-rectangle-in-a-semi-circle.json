@@ -1,0 +1,206 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    5,
+    0
+   ],
+   "B": [
+    5,
+    2
+   ]
+  },
+  "items": [
+   {
+    "sector": "O",
+    "r": 5.38516,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "poly": [
+     [
+      -5,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      -5,
+      2
+     ]
+    ]
+   },
+   {
+    "circle": [
+     -4,
+     1
+    ],
+    "r": 1,
+    "fill": "red"
+   },
+   {
+    "circle": [
+     -2,
+     1
+    ],
+    "r": 1,
+    "fill": "orange"
+   },
+   {
+    "circle": [
+     0,
+     1
+    ],
+    "r": 1,
+    "fill": "yellow"
+   },
+   {
+    "circle": [
+     2,
+     1
+    ],
+    "r": 1,
+    "fill": "green"
+   },
+   {
+    "circle": [
+     4,
+     1
+    ],
+    "r": 1,
+    "fill": "teal"
+   }
+  ]
+ },
+ "figures": {
+  "FiveCirclesinaRectangleinaSemiCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     5,
+     0
+    ],
+    "B": [
+     5,
+     2
+    ]
+   },
+   "items": [
+    {
+     "sector": "O",
+     "r": 5.38516,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "poly": [
+      [
+       -5,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       -5,
+       2
+      ]
+     ]
+    },
+    {
+     "circle": [
+      -4,
+      1
+     ],
+     "r": 1,
+     "fill": "red"
+    },
+    {
+     "circle": [
+      -2,
+      1
+     ],
+     "r": 1,
+     "fill": "orange"
+    },
+    {
+     "circle": [
+      0,
+      1
+     ],
+     "r": 1,
+     "fill": "yellow"
+    },
+    {
+     "circle": [
+      2,
+      1
+     ],
+     "r": 1,
+     "fill": "green"
+    },
+    {
+     "circle": [
+      4,
+      1
+     ],
+     "r": 1,
+     "fill": "teal"
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2",
+   "note": "$\\pi r^2 = 1$ for each small circle; halve it for the semicircle"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $OAB$, with $OB = R$"
+  }
+ ]
+}

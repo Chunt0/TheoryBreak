@@ -1,0 +1,77 @@
+{
+  "diagram": {
+    "points": {"O": [0, 0], "A": [3, 4], "D": [3, -4], "B": [-4, 3], "C": [-4, -3], "E": [-4, 0], "F": [3, 0], "L": [-5, 0], "Rr": [5, 0], "M": [-0.5, 3.5], "G": [-0.5, 0], "H": [3, 3], "I": [3, 3.5]},
+    "items": [
+      {"circle": "O", "r": 5},
+      {"sector": "F", "r": 4, "from": 90, "to": 270, "fill": "blue"},
+      {"sector": "E", "r": 3, "from": -90, "to": 90, "fill": "blue"}
+    ]
+  },
+  "figures": {
+    "TwoSemiCirclesinaCircleCongruent": {
+      "points": {"O": [0, 0], "A": [3, 4], "D": [3, -4], "B": [-4, 3], "C": [-4, -3], "E": [-4, 0], "F": [3, 0], "L": [-5, 0], "Rr": [5, 0], "M": [-0.5, 3.5], "G": [-0.5, 0], "H": [3, 3], "I": [3, 3.5]},
+      "items": [
+        {"circle": "O", "r": 5},
+        {"sector": "F", "r": 4, "from": 90, "to": 270, "fill": "blue"},
+        {"sector": "E", "r": 3, "from": -90, "to": 90, "fill": "blue"},
+        {"line": ["L", "Rr"], "stroke": "dash"},
+        {"line": ["B", "O", "A"], "stroke": "dash"},
+        {"dot": "O"},
+        {"label": "A", "at": "A", "pos": "ne"},
+        {"label": "B", "at": "B", "pos": "nw"},
+        {"label": "C", "at": "C", "pos": "sw"},
+        {"label": "D", "at": "D", "pos": "se"},
+        {"label": "E", "at": "E", "pos": "nw"},
+        {"label": "F", "at": "F", "pos": "ne"},
+        {"label": "O", "at": "O", "pos": "s"}
+      ]
+    },
+    "TwoSemiCirclesinaCircleMidpoints": {
+      "points": {"O": [0, 0], "A": [3, 4], "D": [3, -4], "B": [-4, 3], "C": [-4, -3], "E": [-4, 0], "F": [3, 0], "L": [-5, 0], "Rr": [5, 0], "M": [-0.5, 3.5], "G": [-0.5, 0], "H": [3, 3], "I": [3, 3.5]},
+      "items": [
+        {"circle": "O", "r": 5},
+        {"sector": "F", "r": 4, "from": 90, "to": 270, "fill": "blue"},
+        {"sector": "E", "r": 3, "from": -90, "to": 90, "fill": "blue"},
+        {"line": ["L", "Rr"], "stroke": "dash"},
+        {"line": ["B", "A", "O", "M", "G"], "stroke": "dash"},
+        {"line": ["B", "H"], "stroke": "dash"},
+        {"line": ["M", "I"], "stroke": "dash"},
+        {"dot": "M"},
+        {"label": "A", "at": "A", "pos": "ne"},
+        {"label": "B", "at": "B", "pos": "nw"},
+        {"label": "C", "at": "C", "pos": "sw"},
+        {"label": "D", "at": "D", "pos": "se"},
+        {"label": "E", "at": "E", "pos": "nw"},
+        {"label": "F", "at": "F", "pos": "ne"},
+        {"label": "O", "at": "O", "pos": "s"},
+        {"label": "G", "at": "G", "pos": "s"},
+        {"label": "M", "at": "M", "pos": "n"},
+        {"label": "H", "at": "H", "pos": "e"},
+        {"label": "I", "at": "I", "pos": "e"}
+      ]
+    },
+    "TwoSemiCirclesinaCircleSpecialA": {
+      "points": {"O": [0, 0]},
+      "items": [
+        {"sector": "O", "r": 5, "from": 90, "to": 270, "fill": "blue", "stroke": "none"},
+        {"circle": "O", "r": 5},
+        {"line": [[0, 5], [0, -5]]}
+      ]
+    },
+    "TwoSemiCirclesinaCircleSpecialB": {
+      "points": {"O": [0, 0]},
+      "items": [
+        {"sector": [3.53553, 0], "r": 3.53553, "from": 90, "to": 270, "fill": "blue"},
+        {"sector": [-3.53553, 0], "r": 3.53553, "from": -90, "to": 90, "fill": "blue"},
+        {"poly": [[-3.53553, -3.53553], [3.53553, -3.53553], [3.53553, 3.53553], [-3.53553, 3.53553]]},
+        {"circle": "O", "r": 5}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Perpendicular bisector of a chord", "tex": "\\text{passes through the centre}", "note": "the line through $E$ and $F$ is a diameter"},
+    {"name": "Congruent triangles (SAS)", "tex": "\\text{two sides and the included angle equal}", "note": "$OEB$ and $AFO$, so $OA = OB$"},
+    {"name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in triangle $AFO$: $r^2 = a^2 + b^2$"},
+    {"name": "Area of a semicircle", "tex": "A = \\tfrac12 \\pi r^2"}
+  ]
+}

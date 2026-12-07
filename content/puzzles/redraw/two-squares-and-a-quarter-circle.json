@@ -1,0 +1,58 @@
+{
+  "diagram": {
+    "points": { "O": [0, 0], "A": [6.9282, 0], "D": [6.9282, 6.9282], "T": [0, 6.9282], "E": [3.4641, 6], "F": [0.9282, 3.4641], "B": [6.9282, 3.4641], "C": [6.9282, 6], "G": [3.4641, 0], "H": [3.4641, 3.4641] },
+    "items": [
+      { "poly": [[0, 6], "C", "D", "T"], "fill": "yellow", "stroke": "none" },
+      { "poly": ["O", [0.9282, 0], [0.9282, 6.9282], "T"], "fill": "yellow", "stroke": "none" },
+      { "poly": ["G", "A", "B", "H"], "fill": "red", "stroke": "none" },
+      { "line": [[0, 6], "C"], "stroke": "thin" },
+      { "line": [[0, 3.4641], "B"], "stroke": "thin" },
+      { "line": [[3.4641, 0], [3.4641, 6.9282]], "stroke": "thin" },
+      { "line": [[0.9282, 0], [0.9282, 6.9282]], "stroke": "thin" },
+      { "arc": "A", "r": 6.9282, "from": 90, "to": 180 },
+      { "poly": ["O", "A", "D", "T"] },
+      { "label": "12", "at": [5.19615, 1.73205], "pos": "c", "size": "l" }
+    ]
+  },
+  "figures": {
+    "TwoSquaresandaQuarterCircleLabelled": {
+      "points": { "O": [0, 0], "A": [6.9282, 0], "D": [6.9282, 6.9282], "T": [0, 6.9282], "E": [3.4641, 6], "B": [6.9282, 3.4641], "C": [6.9282, 6], "G": [3.4641, 0], "H": [3.4641, 3.4641] },
+      "items": [
+        { "poly": [[0, 6], "C", "D", "T"], "fill": "yellow", "stroke": "none" },
+        { "poly": ["O", [0.9282, 0], [0.9282, 6.9282], "T"], "fill": "yellow", "stroke": "none" },
+        { "poly": ["G", "A", "B", "H"], "fill": "red", "stroke": "none" },
+        { "line": [[0, 6], "C"], "stroke": "thin" },
+        { "line": [[0, 3.4641], "B"], "stroke": "thin" },
+        { "line": [[3.4641, 0], [3.4641, 6.9282]], "stroke": "thin" },
+        { "line": [[0.9282, 0], [0.9282, 6.9282]], "stroke": "thin" },
+        { "arc": "A", "r": 6.9282, "from": 90, "to": 180 },
+        { "poly": ["O", "A", "D", "T"] },
+        { "line": ["A", "E"], "stroke": "bold" },
+        { "label": "12", "at": [4.6, 1.5], "pos": "c", "size": "l" },
+        { "label": "A", "at": "A", "pos": "se" },
+        { "label": "B", "at": "B", "pos": "e" },
+        { "label": "C", "at": "C", "pos": "e" },
+        { "label": "D", "at": "D", "pos": "ne" },
+        { "label": "E", "at": "E", "pos": "se" }
+      ]
+    },
+    "TwoSquaresandaQuarterCircleInvariance": {
+      "points": { "O": [0, 0], "A": [4.89898, 0], "D": [4.89898, 4.89898], "T": [0, 4.89898], "E": [1.43488, 3.4641] },
+      "items": [
+        { "poly": [[0, 3.4641], [4.89898, 3.4641], "D", "T"], "fill": "yellow", "stroke": "none" },
+        { "poly": ["O", [1.43488, 0], [1.43488, 4.89898], "T"], "fill": "yellow", "stroke": "none" },
+        { "poly": [[1.43488, 0], "A", [4.89898, 3.4641], "E"], "fill": "red", "stroke": "none" },
+        { "line": [[0, 3.4641], [4.89898, 3.4641]], "stroke": "thin" },
+        { "line": [[1.43488, 0], [1.43488, 4.89898]], "stroke": "thin" },
+        { "arc": "A", "r": 4.89898, "from": 90, "to": 180 },
+        { "poly": ["O", "A", "D", "T"] },
+        { "line": ["E", "A"] }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a square", "tex": "A = s^2", "note": "area 12 gives side $2\\sqrt3$" },
+    { "name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "the radius $AE$ is the hypotenuse" },
+    { "name": "Diagonal of a square", "tex": "d = s\\sqrt2" }
+  ]
+}

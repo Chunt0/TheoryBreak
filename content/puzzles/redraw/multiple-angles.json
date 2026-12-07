@@ -1,0 +1,86 @@
+{
+  "diagram": {
+    "points": {"A": [-1, 0], "B": [1, 0], "O": [0, 0], "D": [-0.17365, 0.98481], "C": [0.5, 0.86603], "E": [-0.0924, 0.52401]},
+    "items": [
+      {"line": ["A", "B"]},
+      {"line": ["A", "D", "C", "B"]},
+      {"line": ["A", "C"]},
+      {"line": ["D", "O"]},
+      {"ticks": ["A", "O"], "n": 2},
+      {"ticks": ["O", "B"], "n": 2},
+      {"angle": ["A", "D", "O"], "fill": "blue", "label": "50°"},
+      {"angle": ["C", "E", "D"], "fill": "red", "label": "70°"},
+      {"angle": ["D", "O", "A"], "fill": "orange", "label": "80°"},
+      {"angle": ["O", "B", "C"], "fill": "purple", "label": "60°"},
+      {"angle": ["D", "C", "E"], "fill": "green", "label": "?"},
+      {"dot": "A"},
+      {"dot": "O"},
+      {"dot": "B"},
+      {"dot": "C"}
+    ]
+  },
+  "figures": {
+    "MultipleAnglesLabelled": {
+      "points": {"A": [-1, 0], "B": [1, 0], "O": [0, 0], "D": [-0.17365, 0.98481], "C": [0.5, 0.86603], "E": [-0.0924, 0.52401]},
+      "items": [
+        {"line": ["A", "B"]},
+        {"line": ["A", "D", "C", "B"]},
+        {"line": ["A", "C"]},
+        {"line": ["D", "O"]},
+        {"ticks": ["A", "O"], "n": 2},
+        {"ticks": ["O", "B"], "n": 2},
+        {"angle": ["A", "D", "O"], "fill": "blue", "label": "50°"},
+        {"angle": ["C", "E", "D"], "fill": "red", "label": "70°"},
+        {"angle": ["D", "O", "A"], "fill": "orange", "label": "80°"},
+        {"angle": ["O", "B", "C"], "fill": "purple", "label": "60°"},
+        {"line": ["O", "C"], "stroke": "dash"},
+        {"angle": ["D", "C", "E"], "fill": "green", "label": "?"},
+        {"dot": "A"},
+        {"dot": "O"},
+        {"dot": "B"},
+        {"dot": "C"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "O", "at": "O", "pos": "s"},
+        {"label": "D", "at": "D", "pos": "n"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "E", "at": "E", "pos": "se"}
+      ]
+    },
+    "MultipleAnglesCircled": {
+      "points": {"A": [-1, 0], "B": [1, 0], "O": [0, 0], "D": [-0.17365, 0.98481], "C": [0.5, 0.86603], "E": [-0.0924, 0.52401]},
+      "items": [
+        {"arc": "O", "r": 1, "from": 0, "to": 180, "stroke": "bold"},
+        {"line": ["A", "B"]},
+        {"line": ["A", "D", "C", "B"]},
+        {"line": ["A", "C"]},
+        {"line": ["D", "O"]},
+        {"ticks": ["A", "O"], "n": 2},
+        {"ticks": ["O", "B"], "n": 2},
+        {"angle": ["A", "D", "O"], "fill": "blue", "label": "50°"},
+        {"angle": ["C", "E", "D"], "fill": "red", "label": "70°"},
+        {"angle": ["D", "O", "A"], "fill": "orange", "label": "80°"},
+        {"angle": ["O", "B", "C"], "fill": "purple"},
+        {"angle": ["D", "C", "E"], "fill": "green", "label": "?"},
+        {"dot": "A"},
+        {"dot": "O"},
+        {"dot": "B"},
+        {"dot": "C"},
+        {"label": "60°", "at": [0.80304, 0.03473], "pos": "c", "size": "s"},
+        {"line": ["D", "B"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "O", "at": "O", "pos": "s"},
+        {"label": "D", "at": "D", "pos": "n"},
+        {"label": "C", "at": "C", "pos": "ne"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Angles in a triangle", "tex": "a + b + c = 180^\\circ"},
+    {"name": "Angles on a straight line", "tex": "a + b = 180^\\circ"},
+    {"name": "Isosceles triangle", "tex": "\\text{equal base angles} \\iff \\text{equal sides}"},
+    {"name": "Angle in a semicircle", "tex": "\\angle ACB = 90^\\circ", "note": "so $C$ is on the circle on diameter $AB$"},
+    {"name": "Angles in the same segment", "tex": "\\angle DCA = \\angle DBA"}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "diagram": {
+    "points": { "A": [0, 5], "B": [0, 4], "C": [0, 2], "D": [0, 0], "E": [1, 0], "F": [3, 0], "G": [5, 0], "H": [5, 2], "I": [3, 2], "J": [5, 5], "K": [2, 2], "L": [2, 4] },
+    "items": [
+      { "poly": ["C", "K", "L", "B"], "fill": "purple" },
+      { "poly": ["E", "F", "I", [1, 2]], "fill": "purple" },
+      { "poly": ["F", "G", "H", "I"], "fill": "purple" },
+      { "poly": ["D", "G", "J", "A"], "stroke": "bold" },
+      { "line": ["B", "J", "I"] },
+      { "angle": ["B", "J", "I"], "label": "?", "r": 30 }
+    ]
+  },
+  "figures": {
+    "FourSquaresXIIAnnotated": {
+      "points": { "A": [0, 5], "B": [0, 4], "C": [0, 2], "D": [0, 0], "E": [1, 0], "F": [3, 0], "G": [5, 0], "H": [5, 2], "I": [3, 2], "J": [5, 5], "K": [2, 2], "L": [2, 4] },
+      "items": [
+        { "poly": ["C", "K", "L", "B"], "fill": "purple" },
+        { "poly": ["E", "F", "I", [1, 2]], "fill": "purple" },
+        { "poly": ["F", "G", "H", "I"], "fill": "purple" },
+        { "poly": ["D", "G", "J", "A"], "stroke": "bold" },
+        { "line": ["C", "H"] },
+        { "line": ["B", "J", "I"] },
+        { "line": ["B", "I"], "stroke": "bold" },
+        { "angle": ["B", "J", "I"], "label": "?", "r": 30 },
+        { "label": "A", "at": "A", "pos": "nw" },
+        { "label": "B", "at": "B", "pos": "w" },
+        { "label": "C", "at": "C", "pos": "w" },
+        { "label": "D", "at": "D", "pos": "sw" },
+        { "label": "E", "at": "E", "pos": "sw" },
+        { "label": "F", "at": "F", "pos": "sw" },
+        { "label": "G", "at": "G", "pos": "se" },
+        { "label": "H", "at": "H", "pos": "e" },
+        { "label": "I", "at": "I", "pos": "n" },
+        { "label": "J", "at": "J", "pos": "ne" }
+      ]
+    },
+    "FourSquaresXIIInvariance": {
+      "points": { "A": [0, 4], "C": [0, 2], "D": [0, 0], "F": [2, 0], "G": [4, 0], "H": [4, 2], "I": [2, 2], "J": [4, 4] },
+      "items": [
+        { "poly": ["C", "I", [2, 4], "A"], "fill": "purple" },
+        { "poly": ["D", "F", "I", "C"], "fill": "purple" },
+        { "poly": ["F", "G", "H", "I"], "fill": "purple" },
+        { "poly": ["D", "G", "J", "A"], "stroke": "bold" },
+        { "line": ["I", "J"] },
+        { "angle": [[2, 4], "J", "I"], "r": 30 },
+        { "label": "A", "at": "A", "pos": "nw" },
+        { "label": "C", "at": "C", "pos": "w" },
+        { "label": "D", "at": "D", "pos": "sw" },
+        { "label": "F", "at": "F", "pos": "s" },
+        { "label": "G", "at": "G", "pos": "se" },
+        { "label": "H", "at": "H", "pos": "e" },
+        { "label": "I", "at": "I", "pos": "se" },
+        { "label": "J", "at": "J", "pos": "ne" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Congruent triangles (SAS)", "tex": "\\triangle BCI \\cong \\triangle IHJ", "note": "two equal legs and a right angle" },
+    { "name": "Angles in a triangle", "tex": "\\alpha + \\beta + \\gamma = 180^\\circ" },
+    { "name": "Angles on a straight line", "tex": "\\alpha + \\beta + \\gamma = 180^\\circ" },
+    { "name": "Isosceles triangle", "tex": "\\text{base angles are equal}", "note": "$BI = IJ$" }
+  ]
+}

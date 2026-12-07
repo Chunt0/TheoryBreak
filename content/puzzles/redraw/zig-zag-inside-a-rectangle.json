@@ -1,0 +1,49 @@
+{
+  "diagram": {
+    "points": {"A": [0, 0], "B": [3.6, 0], "C": [10.0, 0], "H": [0, 4.8], "I": [3.6, 4.8], "J": [9.0, 4.8], "D": [10.0, 4.8], "G": [0, 7.8], "F": [9.0, 7.8], "E": [10.0, 7.8]},
+    "items": [
+      {"poly": ["H", "D", "E", "G"], "fill": "blue"},
+      {"poly": ["A", "C", "D", "H"], "fill": "purple"},
+      {"line": ["B", "I"]},
+      {"line": ["J", "F"]},
+      {"line": ["H", "B", "F", "D"], "stroke": "bold"},
+      {"angle": ["A", "H", "B"], "fill": "yellow", "r": 22},
+      {"angle": ["I", "B", "F"], "fill": "yellow", "r": 22},
+      {"angle": ["F", "D", "E"], "fill": "yellow", "r": 22}
+    ]
+  },
+  "figures": {
+    "ZigzagInsideaRectangleLabelled": {
+      "points": {"A": [0, 0], "B": [3.6, 0], "C": [10.0, 0], "H": [0, 4.8], "I": [3.6, 4.8], "J": [9.0, 4.8], "D": [10.0, 4.8], "G": [0, 7.8], "F": [9.0, 7.8], "E": [10.0, 7.8]},
+      "items": [
+        {"poly": ["H", "D", "E", "G"], "fill": "blue"},
+        {"poly": ["A", "C", "D", "H"], "fill": "purple"},
+        {"line": ["B", "I"]},
+        {"line": ["J", "F"]},
+        {"circle": [5.0, 4.8], "r": 5, "stroke": "dash"},
+        {"line": ["H", "F"], "stroke": "dash"},
+        {"line": ["B", "D"], "stroke": "dash"},
+        {"line": ["H", "B", "F", "D"], "stroke": "bold"},
+        {"angle": ["A", "H", "B"], "fill": "yellow", "r": 22},
+        {"angle": ["I", "B", "F"], "fill": "yellow", "r": 22},
+        {"angle": ["F", "D", "E"], "fill": "yellow", "r": 22},
+        {"label": "G", "at": "G", "pos": "nw"},
+        {"label": "F", "at": "F", "pos": "n"},
+        {"label": "E", "at": "E", "pos": "ne"},
+        {"label": "H", "at": "H", "pos": "w"},
+        {"label": "I", "at": "I", "pos": "n"},
+        {"label": "J", "at": "J", "pos": "sw"},
+        {"label": "D", "at": "D", "pos": "e"},
+        {"label": "A", "at": "A", "pos": "sw"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "se"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Similar triangles", "tex": "\\text{equal angles} \\Leftrightarrow \\text{sides in proportion}", "note": "similar rectangles give similar half-triangles, e.g. $HIB \\sim BID$"},
+    {"name": "Angles in a triangle", "tex": "a + b + c = 180^\\circ"},
+    {"name": "Angle in a semicircle", "tex": "\\angle HBD = 90^\\circ \\Leftrightarrow B \\text{ on the circle with diameter } HD"},
+    {"name": "Angles in the same segment", "tex": "\\angle FBD = \\angle FHD"}
+  ]
+}

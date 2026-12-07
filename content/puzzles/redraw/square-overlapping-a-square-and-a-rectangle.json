@@ -1,0 +1,193 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "P": [
+    4.80631,
+    -1.37819
+   ],
+   "Q": [
+    6.1845,
+    3.42812
+   ],
+   "T": [
+    1.37819,
+    4.80631
+   ],
+   "R1": [
+    6.1845,
+    0
+   ],
+   "R2": [
+    6.1845,
+    4.04237
+   ],
+   "R3": [
+    0,
+    4.04237
+   ],
+   "S1": [
+    4.04237,
+    0
+   ],
+   "S2": [
+    4.04237,
+    4.04237
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "O",
+     "S1",
+     "S2",
+     "R3"
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "S1",
+     "R1",
+     "R2",
+     "S2"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "O",
+     "P",
+     "Q",
+     "T"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "SquareOverlappingaSquareandaRectangleCaseOne": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     5,
+     5
+    ],
+    "D": [
+     0,
+     5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "fill": "blue"
+    }
+   ]
+  },
+  "SquareOverlappingaSquareandaRectangleCaseTwo": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3.53553,
+     0
+    ],
+    "C": [
+     7.07107,
+     0
+    ],
+    "D": [
+     7.07107,
+     3.53553
+    ],
+    "E": [
+     3.53553,
+     3.53553
+    ],
+    "F": [
+     0,
+     3.53553
+    ],
+    "G": [
+     3.53553,
+     -3.53553
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "E",
+      "F"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "fill": "teal"
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "C"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "G",
+      "C",
+      "E"
+     ],
+     "stroke": "bold"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Invariance principle",
+   "tex": "\\text{answer is the same for every tilt}",
+   "note": "try the tilts $0^\\circ$ and $45^\\circ$"
+  },
+  {
+   "name": "Area of a square",
+   "tex": "A=s^2",
+   "note": "area 25 gives side 5"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A=wh"
+  }
+ ]
+}

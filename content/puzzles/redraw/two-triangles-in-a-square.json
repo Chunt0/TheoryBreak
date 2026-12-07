@@ -1,0 +1,43 @@
+{
+  "diagram": {
+    "points": { "A": [0, 1], "B": [0, 0], "C": [0.57735, 0], "D": [1, 0], "E": [0.36603, 0.36603], "F": [1, 1] },
+    "items": [
+      { "poly": ["A", "B", "C"], "fill": "teal" },
+      { "poly": ["C", "D", "E"], "fill": "blue" },
+      { "poly": ["B", "D", "F", "A"] },
+      { "line": ["B", "F"], "stroke": "dash" },
+      { "angle": ["B", "A", "C"], "label": "?", "r": 60 },
+      { "angle": ["D", "E", "C"], "r": 40 },
+      { "angle": ["D", "E", "C"], "r": 46 },
+      { "angle": ["C", "D", "E"], "r": 52 },
+      { "angle": ["C", "D", "E"], "r": 58 }
+    ]
+  },
+  "figures": {
+    "TwoTrianglesinaSquareLabelled": {
+      "points": { "A": [0, 1], "B": [0, 0], "C": [0.57735, 0], "D": [1, 0], "E": [0.36603, 0.36603], "F": [1, 1] },
+      "items": [
+        { "poly": ["A", "B", "C"], "fill": "teal" },
+        { "poly": ["C", "D", "E"], "fill": "blue" },
+        { "poly": ["B", "D", "F", "A"] },
+        { "line": ["B", "F"], "stroke": "dash" },
+        { "angle": ["B", "A", "C"], "label": "?", "r": 60 },
+        { "angle": ["D", "E", "C"], "r": 40 },
+        { "angle": ["D", "E", "C"], "r": 46 },
+        { "angle": ["C", "D", "E"], "r": 52 },
+        { "angle": ["C", "D", "E"], "r": 58 },
+        { "label": "A", "at": "A", "pos": "nw" },
+        { "label": "B", "at": "B", "pos": "sw" },
+        { "label": "C", "at": "C", "pos": "s" },
+        { "label": "D", "at": "D", "pos": "se" },
+        { "label": "E", "at": "E", "pos": "e" },
+        { "label": "F", "at": "F", "pos": "ne" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Symmetry of a square", "tex": "\\text{reflect in diagonal } BF:\\ A \\leftrightarrow D", "note": "so $\\angle BAE = \\angle EDB$" },
+    { "name": "Exterior angle of a triangle", "tex": "\\text{exterior angle} = \\text{sum of the two opposite interior angles}", "note": "angles in a triangle and on a straight line" },
+    { "name": "Angles in a triangle", "tex": "a + b + c = 180^\\circ" }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    5,
+    0
+   ],
+   "C": [
+    5.5,
+    2.5
+   ],
+   "D": [
+    2.5,
+    2.5
+   ],
+   "E": [
+    0.5,
+    2.5
+   ],
+   "F": [
+    1.5,
+    1.5
+   ],
+   "G": [
+    4,
+    1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "F",
+     "E"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "B",
+     "C",
+     "G"
+    ],
+    "fill": "green"
+   },
+   {
+    "line": [
+     "A",
+     "D",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "F"
+    ]
+   },
+   {
+    "line": [
+     "G",
+     "C"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "E"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "2",
+    "at": [
+     1.5,
+     2.5
+    ],
+    "pos": "n"
+   },
+   {
+    "label": "3",
+    "at": [
+     4,
+     2.5
+    ],
+    "pos": "n"
+   }
+  ]
+ },
+ "figures": {
+  "SubdividedParallelogramLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     5.5,
+     2.5
+    ],
+    "D": [
+     2.5,
+     2.5
+    ],
+    "E": [
+     0.5,
+     2.5
+    ],
+    "F": [
+     1.5,
+     1.5
+    ],
+    "G": [
+     4,
+     1
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "F",
+      "E"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "B",
+      "C",
+      "G"
+     ],
+     "fill": "green"
+    },
+    {
+     "line": [
+      "A",
+      "D",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "F"
+     ]
+    },
+    {
+     "line": [
+      "G",
+      "C"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "2",
+     "at": [
+      1.5,
+      2.5
+     ],
+     "pos": "n"
+    },
+    {
+     "label": "3",
+     "at": [
+      4,
+      2.5
+     ],
+     "pos": "n"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "e"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angles in parallel lines",
+   "tex": "\\text{alternate angles are equal}"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\text{area} \\times k^2",
+   "note": "scale factors $\\frac25$ and $\\frac35$ from $ADB$"
+  },
+  {
+   "name": "Triangle in a parallelogram",
+   "tex": "\\triangle ADB = \\tfrac12 \\text{ parallelogram}"
+  }
+ ]
+}

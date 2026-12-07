@@ -1,0 +1,301 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    3,
+    0
+   ],
+   "B": [
+    7,
+    0
+   ],
+   "C": [
+    10,
+    0
+   ],
+   "D": [
+    10,
+    3.4641
+   ],
+   "E": [
+    7,
+    1.7321
+   ],
+   "F": [
+    3,
+    5.1962
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "F",
+     "E",
+     "D"
+    ],
+    "fill": "pink"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      3,
+      5.1962
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      6,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      7,
+      1.7321
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      8,
+      0
+     ],
+     [
+      12,
+      0
+     ],
+     [
+      10,
+      3.4641
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "9",
+    "at": [
+     3,
+     1.4
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "1",
+    "at": [
+     7,
+     0.5
+    ],
+    "pos": "c"
+   },
+   {
+    "label": "4",
+    "at": [
+     10,
+     0.9
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeAlignedTrianglesLabelled": {
+   "points": {
+    "A": [
+     3,
+     0
+    ],
+    "B": [
+     7,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ],
+    "D": [
+     10,
+     3.4641
+    ],
+    "E": [
+     7,
+     1.7321
+    ],
+    "F": [
+     3,
+     5.1962
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "F",
+      "E",
+      "D"
+     ],
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       3,
+       5.1962
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       6,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       7,
+       1.7321
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       8,
+       0
+      ],
+      [
+       12,
+       0
+      ],
+      [
+       10,
+       3.4641
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "9",
+     "at": [
+      3,
+      1.4
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "1",
+     "at": [
+      7,
+      0.5
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "4",
+     "at": [
+      10,
+      0.9
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "F",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{area} \\times k^2 \\iff \\text{length} \\times k",
+   "note": "areas $9 : 1 : 4$ give sides $3 : 1 : 2$"
+  },
+  {
+   "name": "Height of an equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2} a"
+  },
+  {
+   "name": "Area of a trapezium",
+   "tex": "A = \\tfrac12 (a + b) h",
+   "note": "$FDCA - FEBA - EDCB$"
+  }
+ ]
+}

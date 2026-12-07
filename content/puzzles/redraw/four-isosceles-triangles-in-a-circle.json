@@ -1,0 +1,213 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -0.9511,
+    -0.309
+   ],
+   "B": [
+    -0.2245,
+    -0.309
+   ],
+   "C": [
+    0.9511,
+    -0.309
+   ],
+   "D": [
+    0.5878,
+    0.809
+   ],
+   "E": [
+    -0.5878,
+    0.809
+   ]
+  },
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "E",
+     "A",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "C",
+     "E"
+    ]
+   },
+   {
+    "poly": [
+     "E",
+     "D",
+     "C"
+    ]
+   },
+   {
+    "ticks": [
+     "E",
+     "A"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "E",
+     "B"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "B",
+     "C"
+    ],
+    "n": 2
+   },
+   {
+    "angle": [
+     "E",
+     "D",
+     "C"
+    ],
+    "label": "?"
+   }
+  ]
+ },
+ "figures": {
+  "FourIsoscelesTrianglesinaCircleLabelled": {
+   "points": {
+    "A": [
+     -0.9511,
+     -0.309
+    ],
+    "B": [
+     -0.2245,
+     -0.309
+    ],
+    "C": [
+     0.9511,
+     -0.309
+    ],
+    "D": [
+     0.5878,
+     0.809
+    ],
+    "E": [
+     -0.5878,
+     0.809
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "E",
+      "A",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "C",
+      "E"
+     ]
+    },
+    {
+     "poly": [
+      "E",
+      "D",
+      "C"
+     ]
+    },
+    {
+     "ticks": [
+      "E",
+      "A"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "E",
+      "B"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "B",
+      "C"
+     ],
+     "n": 2
+    },
+    {
+     "angle": [
+      "E",
+      "D",
+      "C"
+     ],
+     "label": "?"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Base angles of an isosceles triangle",
+   "tex": "\\text{are equal}",
+   "note": "chase $a = \\angle CAE$ round the triangles: $a = 2(180^\\circ - 2a)$"
+  },
+  {
+   "name": "Angle sum of a triangle",
+   "tex": "a + b + c = 180^\\circ"
+  },
+  {
+   "name": "Cyclic quadrilateral",
+   "tex": "\\text{opposite angles sum to } 180^\\circ",
+   "note": "in $ACDE$"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    6.7082,
+    0
+   ],
+   "C": [
+    8.94427,
+    0
+   ],
+   "D": [
+    8.94427,
+    4.47214
+   ],
+   "T": [
+    2.23607,
+    4.47214
+   ],
+   "Ce": [
+    8.72067,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "D",
+     "T"
+    ],
+    "fill": "green"
+   },
+   {
+    "line": [
+     "A",
+     "D"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "D",
+     "T"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "Ce"
+    ],
+    "stroke": "thin"
+   },
+   {
+    "angle": [
+     "B",
+     "A",
+     "D"
+    ],
+    "label": "a",
+    "r": 30
+   },
+   {
+    "angle": [
+     "C",
+     "B",
+     "D"
+    ],
+    "label": "b",
+    "r": 24
+   },
+   {
+    "label": "5",
+    "at": [
+     1.11803,
+     2.23607
+    ],
+    "pos": "nw",
+    "size": "l"
+   },
+   {
+    "label": "10",
+    "at": [
+     4.47214,
+     2.23607
+    ],
+    "pos": "n",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "ParallelogramAreaLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     6.7082,
+     0
+    ],
+    "C": [
+     8.94427,
+     0
+    ],
+    "D": [
+     8.94427,
+     4.47214
+    ],
+    "T": [
+     2.23607,
+     4.47214
+    ],
+    "Ce": [
+     8.72067,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "D",
+      "T"
+     ],
+     "fill": "green"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "D",
+      "T"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "C"
+     ],
+     "stroke": "thin"
+    },
+    {
+     "angle": [
+      "B",
+      "A",
+      "D"
+     ],
+     "label": "a",
+     "r": 30
+    },
+    {
+     "angle": [
+      "C",
+      "B",
+      "D"
+     ],
+     "label": "b",
+     "r": 24
+    },
+    {
+     "label": "5",
+     "at": [
+      1.11803,
+      2.23607
+     ],
+     "pos": "nw",
+     "size": "l"
+    },
+    {
+     "label": "10",
+     "at": [
+      4.47214,
+      2.23607
+     ],
+     "pos": "n",
+     "size": "l"
+    },
+    {
+     "poly": [
+      [
+       9.01927,
+       4.47214
+      ],
+      [
+       9.01927,
+       0
+      ],
+      [
+       8.86927,
+       0
+      ],
+      [
+       8.86927,
+       4.47214
+      ]
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "angle": [
+      "B",
+      "C",
+      "D"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angles in a triangle",
+   "tex": "\\alpha + \\beta + \\gamma = 180^\\circ",
+   "note": "so $\\angle BDC = 90^\\circ - b = a$"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{AD}{DB} = \\frac{DC}{BC} = \\frac{AC}{DC}",
+   "note": "triangles $ACD$ and $DCB$, ratio $2$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2"
+  },
+  {
+   "name": "Area of a parallelogram",
+   "tex": "A = \\text{base} \\times \\text{height}"
+  }
+ ]
+}

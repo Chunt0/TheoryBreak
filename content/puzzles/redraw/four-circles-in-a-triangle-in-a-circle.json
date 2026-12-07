@@ -1,0 +1,212 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -3.4641,
+    -2
+   ],
+   "B": [
+    -1.7321,
+    -2
+   ],
+   "C": [
+    -1.7321,
+    -1
+   ]
+  },
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 4,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0,
+      4
+     ],
+     [
+      -3.4641,
+      -2
+     ],
+     [
+      3.4641,
+      -2
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1,
+    "fill": "yellow"
+   },
+   {
+    "circle": [
+     0,
+     2
+    ],
+    "r": 1,
+    "fill": "yellow"
+   },
+   {
+    "circle": [
+     -1.7321,
+     -1
+    ],
+    "r": 1,
+    "fill": "yellow"
+   },
+   {
+    "circle": [
+     1.7321,
+     -1
+    ],
+    "r": 1,
+    "fill": "yellow"
+   }
+  ]
+ },
+ "figures": {
+  "FourCirclesinaTriangleinaCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -3.4641,
+     -2
+    ],
+    "B": [
+     -1.7321,
+     -2
+    ],
+    "C": [
+     -1.7321,
+     -1
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 4,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       0,
+       4
+      ],
+      [
+       -3.4641,
+       -2
+      ],
+      [
+       3.4641,
+       -2
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1,
+     "fill": "yellow"
+    },
+    {
+     "circle": [
+      0,
+      2
+     ],
+     "r": 1,
+     "fill": "yellow"
+    },
+    {
+     "circle": [
+      -1.7321,
+      -1
+     ],
+     "r": 1,
+     "fill": "yellow"
+    },
+    {
+     "circle": [
+      1.7321,
+      -1
+     ],
+     "r": 1,
+     "fill": "yellow"
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "1 : \\sqrt3 : 2",
+   "note": "$CA = 2\\,CB = 2r$"
+  },
+  {
+   "name": "Touching circles",
+   "tex": "OC = 2r",
+   "note": "so $OA = 4r$"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{length} \\times 4 \\Rightarrow \\text{area} \\times 16"
+  }
+ ]
+}

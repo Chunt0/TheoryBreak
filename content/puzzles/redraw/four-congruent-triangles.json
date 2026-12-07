@@ -1,0 +1,303 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    3,
+    0
+   ],
+   "J": [
+    3,
+    4
+   ],
+   "C": [
+    6,
+    0
+   ],
+   "D": [
+    7,
+    0
+   ],
+   "P": [
+    7,
+    3
+   ],
+   "I": [
+    7,
+    4
+   ],
+   "E": [
+    10,
+    0
+   ],
+   "G": [
+    10,
+    3
+   ],
+   "F": [
+    14,
+    0
+   ],
+   "K": [
+    10,
+    4
+   ],
+   "H": [
+    7,
+    3.42857
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "J"
+    ],
+    "fill": "purple"
+   },
+   {
+    "poly": [
+     "B",
+     "D",
+     "P"
+    ],
+    "fill": "pink"
+   },
+   {
+    "poly": [
+     "D",
+     "E",
+     "I"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "E",
+     "F",
+     "G"
+    ],
+    "fill": "orange"
+   },
+   {
+    "line": [
+     "J",
+     "G"
+    ]
+   },
+   {
+    "angle": [
+     "G",
+     "H",
+     "I"
+    ],
+    "label": "?",
+    "r": 20
+   }
+  ]
+ },
+ "figures": {
+  "FourCongruentTrianglesLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3,
+     0
+    ],
+    "J": [
+     3,
+     4
+    ],
+    "C": [
+     6,
+     0
+    ],
+    "D": [
+     7,
+     0
+    ],
+    "P": [
+     7,
+     3
+    ],
+    "I": [
+     7,
+     4
+    ],
+    "E": [
+     10,
+     0
+    ],
+    "G": [
+     10,
+     3
+    ],
+    "F": [
+     14,
+     0
+    ],
+    "K": [
+     10,
+     4
+    ],
+    "H": [
+     7,
+     3.42857
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "J"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "B",
+      "D",
+      "P"
+     ],
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      "D",
+      "E",
+      "I"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "E",
+      "F",
+      "G"
+     ],
+     "fill": "orange"
+    },
+    {
+     "line": [
+      "J",
+      "G"
+     ]
+    },
+    {
+     "line": [
+      "J",
+      "K",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "J",
+      "C",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "G",
+      "H",
+      "I"
+     ],
+     "label": "?",
+     "r": 20
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "s"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "se"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "n"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "n"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angles on a straight line",
+   "tex": "\\alpha+\\beta=180^\\circ",
+   "note": "equal angles at $D$ on a line are each $90^\\circ$"
+  },
+  {
+   "name": "Angles in a triangle",
+   "tex": "\\alpha+\\beta+\\gamma=180^\\circ",
+   "note": "the two acute angles of a right triangle sum to $90^\\circ$"
+  },
+  {
+   "name": "Isosceles right-angled triangle",
+   "tex": "\\text{base angles} = 45^\\circ",
+   "note": "$JC = CG$ and $\\angle JCG = 90^\\circ$"
+  },
+  {
+   "name": "Corresponding angles",
+   "tex": "\\text{parallel lines} \\Rightarrow \\text{equal angles}",
+   "note": "$CJ \\parallel EI$"
+  },
+  {
+   "name": "Tangent addition formula",
+   "tex": "\\tan(\\theta+45^\\circ)=\\dfrac{\\tan\\theta+1}{1-\\tan\\theta}"
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -1.73205,
+    0
+   ],
+   "B": [
+    0,
+    0
+   ],
+   "H": [
+    0,
+    1
+   ],
+   "F": [
+    -1.73205,
+    1
+   ],
+   "G": [
+    -0.86603,
+    0.5
+   ],
+   "C": [
+    0.86603,
+    1.5
+   ],
+   "D": [
+    0,
+    2
+   ],
+   "E": [
+    -0.57735,
+    1
+   ],
+   "I": [
+    -0.86603,
+    0
+   ],
+   "J": [
+    -0.86603,
+    1
+   ],
+   "K": [
+    -0.43301,
+    0.75
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "G",
+     "B",
+     "H",
+     "E"
+    ],
+    "fill": "pink"
+   },
+   {
+    "line": [
+     "A",
+     "C"
+    ],
+    "stroke": "dash"
+   },
+   {
+    "line": [
+     "F",
+     "G"
+    ],
+    "stroke": "dash"
+   },
+   {
+    "line": [
+     "D",
+     "H"
+    ],
+    "stroke": "dash"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "H",
+     "F"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "G",
+     "B",
+     "C",
+     "D"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "TwoRectangleswithDiagonalsLabelled": {
+   "points": {
+    "A": [
+     -1.73205,
+     0
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "H": [
+     0,
+     1
+    ],
+    "F": [
+     -1.73205,
+     1
+    ],
+    "G": [
+     -0.86603,
+     0.5
+    ],
+    "C": [
+     0.86603,
+     1.5
+    ],
+    "D": [
+     0,
+     2
+    ],
+    "E": [
+     -0.57735,
+     1
+    ],
+    "I": [
+     -0.86603,
+     0
+    ],
+    "J": [
+     -0.86603,
+     1
+    ],
+    "K": [
+     -0.43301,
+     0.75
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "G",
+      "B",
+      "H",
+      "E"
+     ],
+     "fill": "pink"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "H",
+      "F"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "G",
+      "B",
+      "C",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "I",
+      "J"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "K"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "E",
+      "K",
+      "H"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "w"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "e"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "s"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "n"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar rectangles",
+   "tex": "\\frac{BG}{BH} = \\frac{BH}{BG} \\Rightarrow BG = BH"
+  },
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ:\\ \\text{hypotenuse} = 2 \\times \\text{short side}"
+  },
+  {
+   "name": "Diagonals of a rectangle",
+   "tex": "\\text{split it into 4 equal-area triangles}"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  }
+ ]
+}

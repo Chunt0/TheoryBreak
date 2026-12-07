@@ -1,0 +1,374 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1.2,
+    0
+   ],
+   "C": [
+    4.5333,
+    0
+   ],
+   "D": [
+    1.2,
+    2
+   ],
+   "E": [
+    1.2,
+    -2
+   ]
+  },
+  "items": [
+   {
+    "segment": [
+     2.2667,
+     0
+    ],
+    "r": 2.2667,
+    "from": 0,
+    "to": 180,
+    "fill": "yellow",
+    "stroke": "none",
+    "cut": [
+     {
+      "circle": [
+       0.6,
+       0
+      ],
+      "r": 0.6
+     },
+     {
+      "circle": [
+       2.8667,
+       0
+      ],
+      "r": 1.6667
+     }
+    ]
+   },
+   {
+    "segment": [
+     2.2667,
+     0
+    ],
+    "r": 2.2667,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "arc": [
+     0.6,
+     0
+    ],
+    "r": 0.6,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "arc": [
+     2.8667,
+     0
+    ],
+    "r": 1.6667,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "B",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "2",
+    "at": [
+     1.2,
+     1
+    ],
+    "pos": "w",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "ArbelosLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1.2,
+     0
+    ],
+    "C": [
+     4.5333,
+     0
+    ],
+    "D": [
+     1.2,
+     2
+    ],
+    "E": [
+     1.2,
+     -2
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      2.2667,
+      0
+     ],
+     "r": 2.2667,
+     "from": 0,
+     "to": 180,
+     "fill": "yellow",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": [
+        0.6,
+        0
+       ],
+       "r": 0.6
+      },
+      {
+       "circle": [
+        2.8667,
+        0
+       ],
+       "r": 1.6667
+      }
+     ]
+    },
+    {
+     "segment": [
+      2.2667,
+      0
+     ],
+     "r": 2.2667,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "arc": [
+      0.6,
+      0
+     ],
+     "r": 0.6,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "arc": [
+      2.8667,
+      0
+     ],
+     "r": 1.6667,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "B",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "2",
+     "at": [
+      1.2,
+      1
+     ],
+     "pos": "w",
+     "size": "l"
+    },
+    {
+     "line": [
+      "A",
+      "D",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    }
+   ]
+  },
+  "ArbelosChordsLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1.2,
+     0
+    ],
+    "C": [
+     4.5333,
+     0
+    ],
+    "D": [
+     1.2,
+     2
+    ],
+    "E": [
+     1.2,
+     -2
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      2.2667,
+      0
+     ],
+     "r": 2.2667,
+     "from": 0,
+     "to": 180,
+     "fill": "yellow",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": [
+        0.6,
+        0
+       ],
+       "r": 0.6
+      },
+      {
+       "circle": [
+        2.8667,
+        0
+       ],
+       "r": 1.6667
+      }
+     ]
+    },
+    {
+     "circle": [
+      2.2667,
+      0
+     ],
+     "r": 2.2667,
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      0.6,
+      0
+     ],
+     "r": 0.6,
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      2.8667,
+      0
+     ],
+     "r": 1.6667,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "D",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "2",
+     "at": [
+      1.2,
+      1
+     ],
+     "pos": "w",
+     "size": "l"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle ADC = 90^\\circ"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in $ADC$, $ABD$ and $BDC$"
+  },
+  {
+   "name": "Intersecting chords theorem",
+   "tex": "AB \\cdot BC = DB \\cdot BE",
+   "note": "$ab = 2 \\times 2$"
+  },
+  {
+   "name": "Area of a semicircle (diameter $p$)",
+   "tex": "A = \\tfrac18 \\pi p^2"
+  }
+ ]
+}

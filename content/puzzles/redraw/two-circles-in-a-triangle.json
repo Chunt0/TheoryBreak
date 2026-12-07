@@ -1,0 +1,338 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "poly": [
+     [
+      -7.5,
+      0.0
+     ],
+     [
+      3.0,
+      0.0
+     ],
+     [
+      0.0,
+      4.0
+     ]
+    ]
+   },
+   {
+    "circle": [
+     -1.5,
+     1.5
+    ],
+    "r": 1.5
+   },
+   {
+    "circle": [
+     1.0,
+     1.0
+    ],
+    "r": 1
+   },
+   {
+    "line": [
+     [
+      0.0,
+      4.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "arrow": "both",
+    "stroke": "thin"
+   },
+   {
+    "label": "4",
+    "at": [
+     0,
+     3
+    ],
+    "pos": "e"
+   },
+   {
+    "line": [
+     [
+      -1.5,
+      0
+     ],
+     [
+      -1.5,
+      3
+     ]
+    ],
+    "arrow": "both",
+    "stroke": "thin"
+   },
+   {
+    "label": "3",
+    "at": [
+     -1.5,
+     1.5
+    ],
+    "pos": "c",
+    "colour": "red"
+   },
+   {
+    "line": [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "arrow": "both",
+    "stroke": "thin"
+   },
+   {
+    "label": "2",
+    "at": [
+     1.0,
+     1.0
+    ],
+    "pos": "c",
+    "colour": "red"
+   }
+  ]
+ },
+ "figures": {
+  "TwoCirclesinaTriangleAnnotated": {
+   "points": {},
+   "items": [
+    {
+     "poly": [
+      [
+       -7.5,
+       0.0
+      ],
+      [
+       3.0,
+       0.0
+      ],
+      [
+       0.0,
+       4.0
+      ]
+     ]
+    },
+    {
+     "circle": [
+      -1.5,
+      1.5
+     ],
+     "r": 1.5
+    },
+    {
+     "circle": [
+      1.0,
+      1.0
+     ],
+     "r": 1
+    },
+    {
+     "line": [
+      [
+       0.0,
+       4.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "4",
+     "at": [
+      0,
+      3
+     ],
+     "pos": "e"
+    },
+    {
+     "line": [
+      [
+       -2.2059,
+       2.8235
+      ],
+      [
+       -1.5,
+       1.5
+      ],
+      [
+       -1.5,
+       0
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      [
+       -1.5,
+       1.5
+      ],
+      [
+       0,
+       1.5
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      [
+       1.8,
+       1.6
+      ],
+      [
+       1.0,
+       1.0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "A",
+     "at": [
+      -7.5,
+      0.0
+     ],
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": [
+      -1.5,
+      0
+     ],
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": [
+      1,
+      0
+     ],
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": [
+      3.0,
+      0.0
+     ],
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": [
+      1.8,
+      1.6
+     ],
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": [
+      0.0,
+      4.0
+     ],
+     "pos": "n"
+    },
+    {
+     "label": "H",
+     "at": [
+      -2.2059,
+      2.8235
+     ],
+     "pos": "nw"
+    },
+    {
+     "label": "I",
+     "at": [
+      1.0,
+      1.0
+     ],
+     "pos": "ne"
+    },
+    {
+     "label": "J",
+     "at": [
+      0,
+      1
+     ],
+     "pos": "w"
+    },
+    {
+     "label": "K",
+     "at": [
+      0,
+      1.5
+     ],
+     "pos": "ne"
+    },
+    {
+     "label": "L",
+     "at": [
+      -1.5,
+      1.5
+     ],
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "OT\\perp\\text{tangent}"
+  },
+  {
+   "name": "Equal tangents",
+   "tex": "\\text{tangents from a point are equal}",
+   "note": "$GJ = GF$, $FE = DE$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A=\\tfrac12 bh"
+  }
+ ]
+}

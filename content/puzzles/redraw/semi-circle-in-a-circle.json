@@ -1,0 +1,227 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -3,
+    4
+   ],
+   "B": [
+    3,
+    4
+   ],
+   "C": [
+    0,
+    5
+   ],
+   "D": [
+    0,
+    -5
+   ],
+   "E": [
+    0,
+    4
+   ],
+   "F": [
+    0,
+    1
+   ]
+  },
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 5,
+    "fill": "yellow",
+    "stroke": "bold"
+   },
+   {
+    "segment": [
+     0,
+     4
+    ],
+    "r": 3,
+    "from": 180,
+    "to": 360,
+    "fill": "white",
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "C",
+     "E"
+    ],
+    "arrow": "both",
+    "stroke": "thin"
+   },
+   {
+    "label": "1",
+    "at": [
+     0,
+     4.5
+    ],
+    "pos": "w"
+   },
+   {
+    "line": [
+     "F",
+     "D"
+    ],
+    "arrow": "both",
+    "stroke": "thin"
+   },
+   {
+    "label": "6",
+    "at": [
+     0,
+     -2
+    ],
+    "pos": "w",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "SemiCircleinaCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -3,
+     4
+    ],
+    "B": [
+     3,
+     4
+    ],
+    "C": [
+     0,
+     5
+    ],
+    "D": [
+     0,
+     -5
+    ],
+    "E": [
+     0,
+     4
+    ],
+    "F": [
+     0,
+     1
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 5,
+     "fill": "yellow",
+     "stroke": "bold"
+    },
+    {
+     "segment": [
+      0,
+      4
+     ],
+     "r": 3,
+     "from": 180,
+     "to": 360,
+     "fill": "white",
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "C",
+      "E"
+     ],
+     "arrow": "both",
+     "stroke": "thin"
+    },
+    {
+     "label": "1",
+     "at": [
+      0,
+      4.5
+     ],
+     "pos": "w"
+    },
+    {
+     "line": [
+      "F",
+      "D"
+     ],
+     "arrow": "both",
+     "stroke": "thin"
+    },
+    {
+     "label": "6",
+     "at": [
+      0,
+      -2
+     ],
+     "pos": "w",
+     "size": "l"
+    },
+    {
+     "line": [
+      "E",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "nw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Intersecting chords theorem",
+   "tex": "AE \\times EB = CE \\times ED",
+   "note": "$r^2 = 1 \\times (6 + r)$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2",
+   "note": "the semicircle is half of $\\pi r^2$"
+  }
+ ]
+}

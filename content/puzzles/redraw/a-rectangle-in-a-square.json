@@ -1,0 +1,425 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "C": [
+    1,
+    1
+   ],
+   "D": [
+    0,
+    1
+   ],
+   "E": [
+    0.8,
+    0
+   ],
+   "F": [
+    0.8,
+    0.625
+   ],
+   "G": [
+    0,
+    0.625
+   ],
+   "J": [
+    0.375,
+    0.625
+   ],
+   "H": [
+    0.8,
+    0.2
+   ],
+   "O": [
+    0.375,
+    0.2
+   ],
+   "K": [
+    0.375,
+    1
+   ],
+   "I": [
+    1,
+    0.2
+   ],
+   "T": [
+    0.6,
+    1
+   ],
+   "R": [
+    1,
+    0.25
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "fill": "purple"
+   },
+   {
+    "poly": [
+     "A",
+     "E",
+     "F",
+     "G"
+    ],
+    "fill": "blue"
+   },
+   {
+    "line": [
+     "D",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "T"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "R"
+    ]
+   },
+   {
+    "angle": [
+     "H",
+     "A",
+     "J"
+    ],
+    "label": "?",
+    "r": 30
+   }
+  ]
+ },
+ "figures": {
+  "ARectangleinaSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     0.8,
+     0
+    ],
+    "F": [
+     0.8,
+     0.625
+    ],
+    "G": [
+     0,
+     0.625
+    ],
+    "J": [
+     0.375,
+     0.625
+    ],
+    "H": [
+     0.8,
+     0.2
+    ],
+    "O": [
+     0.375,
+     0.2
+    ],
+    "K": [
+     0.375,
+     1
+    ],
+    "I": [
+     1,
+     0.2
+    ],
+    "T": [
+     0.6,
+     1
+    ],
+    "R": [
+     1,
+     0.25
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "A",
+      "E",
+      "F",
+      "G"
+     ],
+     "fill": "blue"
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "T"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "R"
+     ]
+    },
+    {
+     "angle": [
+      "H",
+      "A",
+      "J"
+     ],
+     "label": "?",
+     "r": 30
+    },
+    {
+     "circle": "O",
+     "r": 0.425,
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "K",
+      "O",
+      "I"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "se"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "w"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "ne"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "e"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "ne"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "n"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "ne"
+    }
+   ]
+  },
+  "ARectangleinaSquareSpecial": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "G": [
+     1,
+     0.5
+    ],
+    "I": [
+     0,
+     0.5
+    ],
+    "H": [
+     0.5,
+     0.5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "G",
+      "I"
+     ],
+     "fill": "blue"
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B, F",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "e"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "w"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle \\text{centre} = 2 \\times \\angle \\text{circumference}",
+   "note": "$\\angle HOJ = 90^\\circ$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$OA^2 = EH^2 + GJ^2$"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = w \\times h"
+  },
+  {
+   "name": "Invariance principle",
+   "tex": "\\text{move } G \\text{ to the midpoint of } CB",
+   "note": "the rectangle is then half the square"
+  }
+ ]
+}

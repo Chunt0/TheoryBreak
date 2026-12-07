@@ -1,0 +1,299 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    15,
+    0
+   ],
+   "C": [
+    30,
+    0
+   ],
+   "D": [
+    46,
+    0
+   ],
+   "E": [
+    54,
+    0
+   ],
+   "F": [
+    60,
+    0
+   ],
+   "G": [
+    45,
+    25.9808
+   ],
+   "H": [
+    41.25,
+    19.4856
+   ],
+   "I": [
+    35.625,
+    9.7428
+   ],
+   "J": [
+    20,
+    17.3205
+   ],
+   "K": [
+    15,
+    25.9808
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "C",
+     "K"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "K",
+     "G",
+     "C"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "C",
+     "F",
+     "G"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "A",
+     "J",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "K",
+     "H",
+     "J",
+     "I"
+    ]
+   },
+   {
+    "line": [
+     "G",
+     "E",
+     "H",
+     "D",
+     "I"
+    ]
+   },
+   {
+    "dim": [
+     "K",
+     "G"
+    ],
+    "text": "30",
+    "offset": 22
+   },
+   {
+    "dim": [
+     "D",
+     "B"
+    ],
+    "text": "?",
+    "offset": 22
+   }
+  ]
+ },
+ "figures": {
+  "ThreeAdjacentTrianglesLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     15,
+     0
+    ],
+    "C": [
+     30,
+     0
+    ],
+    "D": [
+     46,
+     0
+    ],
+    "E": [
+     54,
+     0
+    ],
+    "F": [
+     60,
+     0
+    ],
+    "G": [
+     45,
+     25.9808
+    ],
+    "H": [
+     41.25,
+     19.4856
+    ],
+    "I": [
+     35.625,
+     9.7428
+    ],
+    "J": [
+     20,
+     17.3205
+    ],
+    "K": [
+     15,
+     25.9808
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "C",
+      "K"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "K",
+      "G",
+      "C"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "C",
+      "F",
+      "G"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "J",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "K",
+      "H",
+      "J",
+      "I"
+     ]
+    },
+    {
+     "line": [
+      "G",
+      "E",
+      "H",
+      "D",
+      "I"
+     ]
+    },
+    {
+     "dim": [
+      "K",
+      "G"
+     ],
+     "text": "30",
+     "offset": 22
+    },
+    {
+     "dim": [
+      "D",
+      "B"
+     ],
+     "text": "?",
+     "offset": 22
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "se"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "e"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "e"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "w"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "same height: areas in the ratio of the bases"
+  },
+  {
+   "name": "Fractions of a side",
+   "tex": "\\frac{\\text{part}}{\\text{whole}} = \\frac{\\text{area of part}}{\\text{area of whole}}",
+   "note": "$EF = \\frac15 CF$, $DE = \\frac13 CE$"
+  }
+ ]
+}

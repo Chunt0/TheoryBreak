@@ -1,0 +1,60 @@
+{
+  "diagram": {
+    "points": { "A": [0.5, -0.86603], "B": [1, 0], "C": [0.5, 0.86603], "D": [-0.5, 0.86603], "E": [-1, 0], "F": [-0.5, -0.86603], "G": [-0.25, -0.86603] },
+    "items": [
+      { "poly": ["D", "E", "F", "G"], "fill": "teal" },
+      { "poly": ["D", "G", "B", "C"], "fill": "green" },
+      { "poly": ["G", "A", "B"], "fill": "yellow" },
+      { "poly": ["A", "B", "C", "D", "E", "F"], "stroke": "bold" },
+      { "label": "2", "at": [-0.6, 0], "pos": "c", "size": "l" },
+      { "label": "?", "at": [0.2, 0.3], "pos": "c", "size": "l" },
+      { "label": "1", "at": [0.42, -0.58], "pos": "c", "size": "l" }
+    ]
+  },
+  "figures": {
+    "SubdividedHexagonTriangleOne": {
+      "points": { "A": [0.5, -0.86603], "B": [1, 0], "C": [0.5, 0.86603], "D": [-0.5, 0.86603], "E": [-1, 0], "F": [-0.5, -0.86603], "G": [-0.25, -0.86603] },
+      "items": [
+        { "poly": ["D", "E", "F", "G"], "fill": "teal" },
+        { "poly": ["D", "G", "B", "C"], "fill": "green" },
+        { "poly": ["G", "A", "B"], "fill": "yellow" },
+        { "poly": ["A", "B", "C", "D", "E", "F"], "stroke": "bold" },
+        { "line": ["D", "A"], "stroke": "dash" },
+        { "label": "2", "at": [-0.6, 0], "pos": "c", "size": "l" },
+        { "label": "?", "at": [0.0, 0.45], "pos": "c", "size": "l" },
+        { "label": "1", "at": [0.47, -0.62], "pos": "c", "size": "l" },
+        { "label": "A", "at": "A", "pos": "s" },
+        { "label": "B", "at": "B", "pos": "e" },
+        { "label": "C", "at": "C", "pos": "ne" },
+        { "label": "D", "at": "D", "pos": "nw" },
+        { "label": "E", "at": "E", "pos": "w" },
+        { "label": "F", "at": "F", "pos": "sw" },
+        { "label": "G", "at": "G", "pos": "s" }
+      ]
+    },
+    "SubdividedHexagonTriangleTwo": {
+      "points": { "A": [0.5, -0.86603], "B": [1, 0], "C": [0.5, 0.86603], "D": [-0.5, 0.86603], "E": [-1, 0], "F": [-0.5, -0.86603], "G": [-0.25, -0.86603] },
+      "items": [
+        { "poly": ["D", "E", "F", "G"], "fill": "teal" },
+        { "poly": ["D", "G", "B", "C"], "fill": "green" },
+        { "poly": ["G", "A", "B"], "fill": "yellow" },
+        { "poly": ["A", "B", "C", "D", "E", "F"], "stroke": "bold" },
+        { "line": ["D", "F", "B"], "stroke": "dash" },
+        { "label": "2", "at": [-0.68, 0], "pos": "c", "size": "l" },
+        { "label": "?", "at": [0.2, 0.4], "pos": "c", "size": "l" },
+        { "label": "1", "at": [0.47, -0.62], "pos": "c", "size": "l" },
+        { "label": "A", "at": "A", "pos": "s" },
+        { "label": "B", "at": "B", "pos": "e" },
+        { "label": "C", "at": "C", "pos": "ne" },
+        { "label": "D", "at": "D", "pos": "nw" },
+        { "label": "E", "at": "E", "pos": "w" },
+        { "label": "F", "at": "F", "pos": "sw" },
+        { "label": "G", "at": "G", "pos": "s" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "same base, half the height ⇒ half the area" },
+    { "name": "Regular hexagon", "tex": "\\text{hexagon} = 6 \\times \\text{equilateral triangle}", "note": "a long diagonal cuts it in half" }
+  ]
+}

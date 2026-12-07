@@ -1,0 +1,31 @@
+{
+  "diagram": {
+    "points": { "O": [0, 0], "R": [1, 0], "S": [3, 0], "P": [0, 2], "U": [1, 2], "V": [1, 1], "W": [3, 1], "X": [2, 1], "Q": [2, 3], "T": [3, 3] },
+    "items": [
+      { "poly": ["O", "R", "U", "P"], "fill": "yellow" },
+      { "poly": ["R", "S", "W", "V"], "fill": "yellow" },
+      { "poly": ["X", "W", "T", "Q"], "fill": "yellow" },
+      { "line": ["P", "Q", "R"] },
+      { "angle": ["P", "Q", "R"], "label": "?", "r": 36 }
+    ]
+  },
+  "figures": {
+    "ThreeCongruentRectanglesIVCompleted": {
+      "points": { "O": [0, 0], "R": [1, 0], "S": [3, 0], "P": [0, 2], "U": [1, 2], "V": [1, 1], "W": [3, 1], "X": [2, 1], "Q": [2, 3], "T": [3, 3], "Z": [0, 3], "Y": [2, 2] },
+      "items": [
+        { "poly": ["O", "R", "U", "P"], "fill": "yellow" },
+        { "poly": ["R", "S", "W", "V"], "fill": "yellow" },
+        { "poly": ["X", "W", "T", "Q"], "fill": "yellow" },
+        { "poly": ["P", "Y", "Q", "Z"], "stroke": "dash" },
+        { "line": ["P", "R"], "stroke": "dash" },
+        { "line": ["P", "Q", "R"] },
+        { "angle": ["P", "Q", "R"], "label": "?", "r": 36 }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Rotational symmetry", "tex": "\\text{rotate } 90^\\circ \\text{ about the centre of the square}", "note": "fills in the fourth rectangle" },
+    { "name": "Diagonals of congruent rectangles at right angles", "tex": "\\text{rectangle turned } 90^\\circ \\Rightarrow \\text{diagonal turned } 90^\\circ" },
+    { "name": "Isosceles right-angled triangle", "tex": "\\text{angles } 45^\\circ, 45^\\circ, 90^\\circ" }
+  ]
+}

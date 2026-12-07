@@ -1,0 +1,53 @@
+{
+  "diagram": {
+    "points": {
+      "A": [-1, 0],
+      "B": [1, 0],
+      "C": [0.4384, 0.8988],
+      "D": [-0.8988, 0.4384],
+      "E": [-0.4604, 0.3372],
+      "P": [-0.5616, -0.1012],
+      "Q": [0.1012, -0.5616],
+      "O": [0, 0]
+    },
+    "items": [
+      {"segment": "O", "r": 1, "from": 0, "to": 180, "stroke": "thin"},
+      {"poly": ["A", "D", "E", "P"], "fill": "orange"},
+      {"poly": ["E", "C", "B", "Q"], "fill": "orange"},
+      {"line": ["A", "B"], "stroke": "thin"},
+      {"angle": ["C", "E", "D"], "label": "?", "r": 22}
+    ]
+  },
+  "figures": {
+  "TwoSquaresInsideaSemiCircleLabelled": {
+      "points": {
+        "A": [-1, 0],
+        "B": [1, 0],
+        "C": [0.4384, 0.8988],
+        "D": [-0.8988, 0.4384],
+        "E": [-0.4604, 0.3372],
+        "P": [-0.5616, -0.1012],
+        "Q": [0.1012, -0.5616],
+        "O": [0, 0]
+      },
+      "items": [
+        {"segment": "O", "r": 1, "from": 0, "to": 180, "stroke": "thin"},
+        {"poly": ["A", "D", "E", "P"], "fill": "orange"},
+        {"poly": ["E", "C", "B", "Q"], "fill": "orange"},
+        {"line": ["A", "B"], "stroke": "thin"},
+        {"angle": ["C", "E", "D"], "label": "?", "r": 22},
+        {"line": ["A", "E", "B"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "w"},
+        {"label": "B", "at": "B", "pos": "e"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "D", "at": "D", "pos": "nw"},
+        {"label": "E", "at": [-0.4404, 0.2572], "pos": "s"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Angle in a semicircle", "tex": "\\angle ADB = 90^\\circ", "note": "so $D$, $E$, $B$ line up; likewise $A$, $E$, $C$"},
+    {"name": "Diagonal of a square", "tex": "\\text{meets each side at } 45^\\circ"},
+    {"name": "Angles on a straight line", "tex": "\\alpha+\\beta=180^\\circ"}
+  ]
+}

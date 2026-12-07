@@ -1,0 +1,203 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    2,
+    0
+   ],
+   "S2": [
+    2,
+    2
+   ],
+   "S3": [
+    0,
+    2
+   ],
+   "C": [
+    2.73205,
+    2.73205
+   ],
+   "R": [
+    3.73205,
+    1.0
+   ],
+   "Lq": [
+    1.0,
+    1.73205
+   ],
+   "D": [
+    1,
+    1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "S2",
+     "S3"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "B",
+     "R",
+     "C",
+     "Lq"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "angle": [
+     "A",
+     "C",
+     "R"
+    ],
+    "label": "?",
+    "r": 26
+   }
+  ]
+ },
+ "figures": {
+  "AngleFormedbyTwoSquaresLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "S2": [
+     2,
+     2
+    ],
+    "S3": [
+     0,
+     2
+    ],
+    "C": [
+     2.73205,
+     2.73205
+    ],
+    "R": [
+     3.73205,
+     1.0
+    ],
+    "Lq": [
+     1.0,
+     1.73205
+    ],
+    "D": [
+     1,
+     1
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "S2",
+      "S3"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "B",
+      "R",
+      "C",
+      "Lq"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "angle": [
+      "A",
+      "C",
+      "R"
+     ],
+     "label": "?",
+     "r": 26
+    },
+    {
+     "line": [
+      "S3",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "C",
+      "D",
+      "B"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Diagonals of a square",
+   "tex": "\\text{equal, bisect each other at } 90^\\circ",
+   "note": "so $BD = \\tfrac12 CB$"
+  },
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "\\text{hypotenuse} = 2 \\times \\text{short side} \\Rightarrow 30^\\circ, 60^\\circ, 90^\\circ"
+  },
+  {
+   "name": "Diagonal of a square",
+   "tex": "\\text{makes } 45^\\circ \\text{ with each side}"
+  }
+ ]
+}

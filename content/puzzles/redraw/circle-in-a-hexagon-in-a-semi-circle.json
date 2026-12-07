@@ -1,0 +1,185 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    0,
+    2
+   ],
+   "B": [
+    -0.5774,
+    2
+   ]
+  },
+  "items": [
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 2.0817,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      1.1547,
+      1
+     ],
+     [
+      0.5774,
+      2
+     ],
+     [
+      -0.5774,
+      2
+     ],
+     [
+      -1.1547,
+      1
+     ],
+     [
+      -0.5774,
+      0
+     ],
+     [
+      0.5774,
+      0
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     0,
+     1
+    ],
+    "r": 1,
+    "fill": "red",
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "CircleinaHexagoninaSemiCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     2
+    ],
+    "B": [
+     -0.5774,
+     2
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 2.0817,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       1.1547,
+       1
+      ],
+      [
+       0.5774,
+       2
+      ],
+      [
+       -0.5774,
+       2
+      ],
+      [
+       -1.1547,
+       1
+      ],
+      [
+       -0.5774,
+       0
+      ],
+      [
+       0.5774,
+       0
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      0,
+      1
+     ],
+     "r": 1,
+     "fill": "red",
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Perpendicular bisector of a chord",
+   "tex": "\\text{passes through the centre}",
+   "note": "so $O$ is the midpoint of the hexagon's bottom edge"
+  },
+  {
+   "name": "Lengths in a regular hexagon",
+   "tex": "\\text{flat-to-flat} = \\sqrt3 \\times \\text{side}"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$R^2 = (2r)^2 + (\\frac{r}{\\sqrt3})^2$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2"
+  }
+ ]
+}

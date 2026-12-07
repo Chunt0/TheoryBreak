@@ -1,0 +1,35 @@
+{
+  "diagram": {
+    "points": { "O": [0, 0], "P": [2.23607, 0], "Q": [0, 2.23607], "B": [1.73205, 1], "C": [1.23205, 1.86603], "D": [2.23205, 0.13397] },
+    "items": [
+      { "sector": "O", "r": 2.23607, "from": 0, "to": 90, "fill": "red" },
+      { "sector": "O", "r": 1, "from": 0, "to": 90, "fill": "white" },
+      { "segment": "B", "r": 1, "from": 120, "to": 300, "fill": "yellow" }
+    ]
+  },
+  "figures": {
+    "ASemiandaQuarterinaQuarterAnnotated": {
+      "points": { "O": [0, 0], "P": [2.23607, 0], "Q": [0, 2.23607], "A": [0.86603, 0.5], "B": [1.73205, 1], "C": [1.23205, 1.86603], "D": [2.23205, 0.13397] },
+      "items": [
+        { "sector": "O", "r": 2.23607, "from": 0, "to": 90, "fill": "red" },
+        { "sector": "O", "r": 1, "from": 0, "to": 90, "fill": "white" },
+        { "segment": "B", "r": 1, "from": 120, "to": 300, "fill": "yellow" },
+        { "line": ["O", "B"], "stroke": "dash" },
+        { "line": ["O", "C"], "stroke": "dash" },
+        { "angle": ["O", "B", "C"], "right": true },
+        { "dot": "A" },
+        { "dot": "B" },
+        { "label": "O", "at": "O", "pos": "sw" },
+        { "label": "A", "at": "A", "pos": "se" },
+        { "label": "B", "at": "B", "pos": "se" },
+        { "label": "C", "at": "C", "pos": "ne" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in triangle $OBC$: $c^2 = (a+b)^2 + b^2$" },
+    { "name": "Perpendicular from centre to chord", "tex": "OB \\perp \\text{chord at its midpoint}" },
+    { "name": "Area of a quarter circle", "tex": "A = \\tfrac14 \\pi r^2" },
+    { "name": "Area of a semicircle", "tex": "A = \\tfrac12 \\pi r^2" }
+  ]
+}

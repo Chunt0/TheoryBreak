@@ -1,0 +1,301 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    35.4904,
+    0
+   ],
+   "L": [
+    20.4904,
+    0
+   ],
+   "C": [
+    27.9904,
+    12.9904
+   ],
+   "F": [
+    15,
+    20.4904
+   ],
+   "D": [
+    35.4904,
+    20.4904
+   ],
+   "E": [
+    27.9904,
+    20.4904
+   ],
+   "B": [
+    35.4904,
+    12.9904
+   ],
+   "Fb": [
+    15,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      35.4904,
+      0
+     ],
+     [
+      35.4904,
+      35.4904
+     ],
+     [
+      0,
+      35.4904
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     15,
+     20.4904
+    ],
+    "r": 15,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "L",
+     "A",
+     "C"
+    ],
+    "fill": "teal"
+   },
+   {
+    "dim": [
+     "L",
+     "A"
+    ],
+    "text": "15",
+    "side": "right"
+   },
+   {
+    "line": [
+     [
+      0,
+      20.4904
+     ],
+     [
+      30,
+      20.4904
+     ]
+    ],
+    "arrow": "both"
+   },
+   {
+    "label": "?",
+    "at": [
+     15,
+     20.4904
+    ],
+    "pos": "n",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "TriangleandCircleInsideSquareLabelled": {
+   "points": {
+    "A": [
+     35.4904,
+     0
+    ],
+    "L": [
+     20.4904,
+     0
+    ],
+    "C": [
+     27.9904,
+     12.9904
+    ],
+    "F": [
+     15,
+     20.4904
+    ],
+    "D": [
+     35.4904,
+     20.4904
+    ],
+    "E": [
+     27.9904,
+     20.4904
+    ],
+    "B": [
+     35.4904,
+     12.9904
+    ],
+    "Fb": [
+     15,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       35.4904,
+       0
+      ],
+      [
+       35.4904,
+       35.4904
+      ],
+      [
+       0,
+       35.4904
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      15,
+      20.4904
+     ],
+     "r": 15,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "L",
+      "A",
+      "C"
+     ],
+     "fill": "teal"
+    },
+    {
+     "dim": [
+      "L",
+      "A"
+     ],
+     "text": "15",
+     "side": "right"
+    },
+    {
+     "line": [
+      [
+       0,
+       20.4904
+      ],
+      [
+       15,
+       20.4904
+      ]
+     ],
+     "arrow": "end"
+    },
+    {
+     "line": [
+      "F",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "C",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "Fb"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "?",
+     "at": [
+      15,
+      20.4904
+     ],
+     "pos": "nw",
+     "size": "l"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "se"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "w"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Circle touching two sides",
+   "tex": "\\text{centre on the angle bisector}",
+   "note": "$F$ is on the diagonal, so $\\angle BAF = 45^\\circ$"
+  },
+  {
+   "name": "Equilateral triangle",
+   "tex": "\\text{angles } 60^\\circ"
+  },
+  {
+   "name": "Tangent meets radius",
+   "tex": "FC \\perp \\text{tangent}",
+   "note": "$\\angle FCA = 90^\\circ + 60^\\circ$"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "\\text{equal base angles} \\Rightarrow \\text{equal sides}",
+   "note": "$CF = CA = 15$"
+  }
+ ]
+}

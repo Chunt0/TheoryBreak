@@ -1,0 +1,268 @@
+{
+  "diagram": {
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "T": [
+        1,
+        1
+      ],
+      "C": [
+        0.381966,
+        0
+      ],
+      "D": [
+        0.618034,
+        0
+      ],
+      "E": [
+        0.5,
+        0.363271
+      ],
+      "F": [
+        0.190983,
+        0.587785
+      ]
+    },
+    "items": [
+      {
+        "sector": "B",
+        "r": 1,
+        "from": 90,
+        "to": 180,
+        "fill": "pink",
+        "stroke": "none"
+      },
+      {
+        "sector": "A",
+        "r": 0.618034,
+        "from": 0,
+        "to": 90,
+        "fill": "pink",
+        "stroke": "none"
+      },
+      {
+        "sector": "B",
+        "r": 0.618034,
+        "from": 90,
+        "to": 180,
+        "fill": "pink",
+        "stroke": "none"
+      },
+      {
+        "arc": "B",
+        "r": 1,
+        "from": 90,
+        "to": 180
+      },
+      {
+        "arc": "A",
+        "r": 0.618034,
+        "from": 0,
+        "to": 90
+      },
+      {
+        "arc": "B",
+        "r": 0.618034,
+        "from": 90,
+        "to": 180
+      },
+      {
+        "line": [
+          [
+            0,
+            0.618034
+          ],
+          "A",
+          "B",
+          "T"
+        ]
+      },
+      {
+        "line": [
+          "F",
+          "B"
+        ]
+      },
+      {
+        "angle": [
+          "F",
+          "B",
+          "T"
+        ],
+        "label": "?",
+        "r": 30
+      }
+    ]
+  },
+  "figures": {
+    "ThreeQuarterCirclesLabelled": {
+      "points": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          1,
+          0
+        ],
+        "T": [
+          1,
+          1
+        ],
+        "C": [
+          0.381966,
+          0
+        ],
+        "D": [
+          0.618034,
+          0
+        ],
+        "E": [
+          0.5,
+          0.363271
+        ],
+        "F": [
+          0.190983,
+          0.587785
+        ]
+      },
+      "items": [
+        {
+          "sector": "B",
+          "r": 1,
+          "from": 90,
+          "to": 180,
+          "fill": "pink",
+          "stroke": "none"
+        },
+        {
+          "sector": "A",
+          "r": 0.618034,
+          "from": 0,
+          "to": 90,
+          "fill": "pink",
+          "stroke": "none"
+        },
+        {
+          "sector": "B",
+          "r": 0.618034,
+          "from": 90,
+          "to": 180,
+          "fill": "pink",
+          "stroke": "none"
+        },
+        {
+          "arc": "B",
+          "r": 1,
+          "from": 90,
+          "to": 180
+        },
+        {
+          "arc": "A",
+          "r": 0.618034,
+          "from": 0,
+          "to": 90
+        },
+        {
+          "arc": "B",
+          "r": 0.618034,
+          "from": 90,
+          "to": 180
+        },
+        {
+          "line": [
+            [
+              0,
+              0.618034
+            ],
+            "A",
+            "B",
+            "T"
+          ]
+        },
+        {
+          "line": [
+            "F",
+            "B"
+          ]
+        },
+        {
+          "line": [
+            "A",
+            "F"
+          ],
+          "stroke": "dash"
+        },
+        {
+          "line": [
+            "A",
+            "E"
+          ],
+          "stroke": "dash"
+        },
+        {
+          "angle": [
+            "F",
+            "B",
+            "T"
+          ],
+          "label": "?",
+          "r": 30
+        },
+        {
+          "label": "A",
+          "at": "A",
+          "pos": "sw"
+        },
+        {
+          "label": "B",
+          "at": "B",
+          "pos": "se"
+        },
+        {
+          "label": "C",
+          "at": "C",
+          "pos": "s"
+        },
+        {
+          "label": "D",
+          "at": "D",
+          "pos": "s"
+        },
+        {
+          "label": "E",
+          "at": "E",
+          "pos": "n"
+        },
+        {
+          "label": "F",
+          "at": "F",
+          "pos": "nw"
+        }
+      ]
+    }
+  },
+  "formulas": [
+    {
+      "name": "Isosceles triangle",
+      "tex": "\\text{two equal sides} \\Rightarrow \\text{equal base angles}",
+      "note": "$AF = AE = BE$ and $BF = BA$ are radii"
+    },
+    {
+      "name": "Similar triangles",
+      "tex": "\\text{equal angles} \\Rightarrow \\text{similar}",
+      "note": "$AEF$ and $BFA$ share the base angle at $F$"
+    },
+    {
+      "name": "Angles in a triangle",
+      "tex": "\\alpha + \\beta + \\gamma = 180^\\circ"
+    }
+  ]
+}

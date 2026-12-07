@@ -1,0 +1,60 @@
+{
+  "diagram": {
+    "points": { "A": [-1, 0], "B": [0, 0], "C": [1, 0], "F": [0, 1.73205], "E": [0.86603, 1.73205], "P": [0.86603, 0], "M": [0, 0.86603], "N": [0.86603, 0.86603], "D": [0.86603, 0.23205] },
+    "items": [
+      { "poly": ["A", "C", "F"], "fill": "teal" },
+      { "poly": ["B", "P", "E", "F"], "fill": "green" },
+      { "line": ["M", "N"] },
+      { "poly": ["A", "C", "F"] },
+      { "line": ["B", "D"] },
+      { "angle": ["F", "D", "B"], "label": "?" }
+    ]
+  },
+  "figures": {
+    "TwoSquaresandanEquilateralTriangleIIAnnotated": {
+      "points": { "A": [-1, 0], "B": [0, 0], "C": [1, 0], "F": [0, 1.73205], "E": [0.86603, 1.73205], "P": [0.86603, 0], "M": [0, 0.86603], "N": [0.86603, 0.86603], "D": [0.86603, 0.23205] },
+      "items": [
+        { "poly": ["A", "C", "F"], "fill": "teal" },
+        { "poly": ["B", "P", "E", "F"], "fill": "green" },
+        { "line": ["M", "N"] },
+        { "poly": ["A", "C", "F"] },
+        { "line": ["B", "D"] },
+        { "angle": ["F", "D", "B"], "label": "?" },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "s" },
+        { "label": "C", "at": "C", "pos": "se" },
+        { "label": "D", "at": "D", "pos": "ne" },
+        { "label": "E", "at": "E", "pos": "ne" },
+        { "label": "F", "at": "F", "pos": "n" }
+      ]
+    },
+    "TwoSquaresandanEquiTriangleIIAnnotatedB": {
+      "points": { "A": [-1, 0], "B": [0, 0], "C": [1, 0], "F": [0, 1.73205], "E": [0.86603, 1.73205], "P": [0.86603, 0], "M": [0, 0.86603], "N": [0.86603, 0.86603], "D": [0.86603, 0.23205], "G": [1.73205, 1.73205], "Q": [1.73205, 0], "R": [1.73205, 0.86603] },
+      "items": [
+        { "poly": ["A", "C", "F"], "fill": "teal" },
+        { "poly": ["B", "P", "E", "F"], "fill": "green" },
+        { "line": ["M", "N"] },
+        { "poly": ["A", "C", "F"] },
+        { "poly": ["P", "Q", "G", "E"], "stroke": "dash" },
+        { "line": ["N", "R"], "stroke": "dash" },
+        { "line": ["D", "G"] },
+        { "line": ["B", "D"] },
+        { "angle": ["F", "D", "B"], "label": "?" },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "s" },
+        { "label": "C", "at": "C", "pos": "s" },
+        { "label": "D", "at": "D", "pos": "e" },
+        { "label": "E", "at": "E", "pos": "n" },
+        { "label": "F", "at": "F", "pos": "n" },
+        { "label": "G", "at": "G", "pos": "ne" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Height of an equilateral triangle", "tex": "h = \\tfrac{\\sqrt3}{2} s" },
+    { "name": "Alternate angles", "tex": "\\text{parallel lines} \\Rightarrow \\text{equal alternate angles}", "note": "$E\\hat DF = B\\hat FD = 30^\\circ$" },
+    { "name": "Half an equilateral triangle", "tex": "1 : \\sqrt3 : 2", "note": "sides of a $30^\\circ$–$60^\\circ$–$90^\\circ$ triangle" },
+    { "name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2" },
+    { "name": "Isosceles triangle", "tex": "\\text{base angles} = \\tfrac12(180^\\circ - \\text{apex})" }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -4,
+    0
+   ],
+   "B": [
+    -4,
+    -4
+   ],
+   "C": [
+    2,
+    -2
+   ],
+   "D": [
+    2,
+    0
+   ],
+   "E": [
+    1,
+    1
+   ],
+   "F": [
+    0,
+    1
+   ],
+   "P": [
+    0,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "P",
+     "F"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "B",
+     "P",
+     "C"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     [
+      -4,
+      -4
+     ],
+     [
+      0,
+      -4
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      -4,
+      0
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      -2
+     ],
+     [
+      0,
+      -2
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     -1,
+     -2
+    ],
+    "r": 3.6056,
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeSquaresinaCircleAnnotated": {
+   "points": {
+    "A": [
+     -4,
+     0
+    ],
+    "B": [
+     -4,
+     -4
+    ],
+    "C": [
+     2,
+     -2
+    ],
+    "D": [
+     2,
+     0
+    ],
+    "E": [
+     1,
+     1
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "P": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "P",
+      "F"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "B",
+      "P",
+      "C"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      [
+       -4,
+       -4
+      ],
+      [
+       0,
+       -4
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       -4,
+       0
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       -2
+      ],
+      [
+       0,
+       -2
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      -1,
+      -2
+     ],
+     "r": 3.6056,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "P",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "sw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "P",
+     "at": "P",
+     "pos": "sw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Intersecting chords theorem",
+   "tex": "AP \\cdot PD = BP \\cdot PE"
+  },
+  {
+   "name": "Diagonal of a square",
+   "tex": "d = s\\sqrt2"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "$BPC$ is right-angled at $P$"
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -2.17,
+    -1.5915
+   ],
+   "B": [
+    0,
+    -1.5915
+   ],
+   "C": [
+    3.4226,
+    -1.5915
+   ],
+   "D": [
+    1.217,
+    1.0256
+   ],
+   "E": [
+    0.7401,
+    1.5915
+   ],
+   "F": [
+    0,
+    1.5915
+   ],
+   "G": [
+    -1.1673,
+    1.5915
+   ],
+   "H": [
+    -1.518,
+    0.4782
+   ],
+   "O": [
+    0,
+    0
+   ]
+  },
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1.5915,
+    "fill": "green",
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "E",
+     "G"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "Circumference = 10",
+    "at": [
+     0.5,
+     -2.1415
+    ],
+    "pos": "c"
+   },
+   {
+    "label": "Perimeter = 15",
+    "at": [
+     0.5,
+     -2.6415
+    ],
+    "pos": "c"
+   }
+  ]
+ },
+ "figures": {
+  "CircleinaTrapeziumLabelled": {
+   "points": {
+    "A": [
+     -2.17,
+     -1.5915
+    ],
+    "B": [
+     0,
+     -1.5915
+    ],
+    "C": [
+     3.4226,
+     -1.5915
+    ],
+    "D": [
+     1.217,
+     1.0256
+    ],
+    "E": [
+     0.7401,
+     1.5915
+    ],
+    "F": [
+     0,
+     1.5915
+    ],
+    "G": [
+     -1.1673,
+     1.5915
+    ],
+    "H": [
+     -1.518,
+     0.4782
+    ],
+    "O": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1.5915,
+     "fill": "green",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "E",
+      "G"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "Circumference = 10",
+     "at": [
+      0.5,
+      -2.1415
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "Perimeter = 15",
+     "at": [
+      0.5,
+      -2.6415
+     ],
+     "pos": "c"
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "w"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangents from a point",
+   "tex": "AH = AB, \\dots",
+   "note": "congruent right triangles $AOH$, $AOB$"
+  },
+  {
+   "name": "Tangential quadrilateral",
+   "tex": "\\text{sum of the bases} = \\tfrac12 \\text{ perimeter}"
+  },
+  {
+   "name": "Area of a trapezium",
+   "tex": "A = \\tfrac12 (a + b) h",
+   "note": "$h = 2r$"
+  },
+  {
+   "name": "Circle",
+   "tex": "C = 2\\pi r, \\quad A = \\pi r^2"
+  }
+ ]
+}

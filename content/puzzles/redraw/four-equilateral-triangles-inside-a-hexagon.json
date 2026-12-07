@@ -1,0 +1,413 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "L": [
+    -1,
+    0
+   ],
+   "A": [
+    -0.5,
+    -0.86603
+   ],
+   "C": [
+    0.5,
+    -0.86603
+   ],
+   "F": [
+    1,
+    0
+   ],
+   "H": [
+    0.5,
+    0.86603
+   ],
+   "J": [
+    -0.5,
+    0.86603
+   ],
+   "B": [
+    -0.08,
+    -0.86603
+   ],
+   "D": [
+    0.71,
+    -0.50229
+   ],
+   "E": [
+    0.9,
+    -0.17321
+   ],
+   "G": [
+    0.6,
+    0.69282
+   ],
+   "I": [
+    0,
+    0.86603
+   ],
+   "K": [
+    -0.75,
+    0.43301
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "O",
+     "A",
+     "B"
+    ],
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "O",
+     "D",
+     "E"
+    ],
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "O",
+     "G",
+     "H",
+     "I"
+    ],
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "O",
+     "K",
+     "L"
+    ],
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "L",
+     "A",
+     "C",
+     "F",
+     "H",
+     "J"
+    ]
+   },
+   {
+    "line": [
+     "O",
+     "L"
+    ]
+   },
+   {
+    "line": [
+     "O",
+     "A"
+    ]
+   },
+   {
+    "line": [
+     "O",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "O",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "O",
+     "E"
+    ]
+   },
+   {
+    "line": [
+     "O",
+     "G"
+    ]
+   },
+   {
+    "line": [
+     "O",
+     "I"
+    ]
+   },
+   {
+    "line": [
+     "O",
+     "K"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "G"
+    ]
+   },
+   {
+    "line": [
+     "I",
+     "K"
+    ]
+   }
+  ]
+ },
+ "figures": {
+  "FourEquilateralTrianglesInsideaHexagonLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "L": [
+     -1,
+     0
+    ],
+    "A": [
+     -0.5,
+     -0.86603
+    ],
+    "C": [
+     0.5,
+     -0.86603
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "H": [
+     0.5,
+     0.86603
+    ],
+    "J": [
+     -0.5,
+     0.86603
+    ],
+    "B": [
+     -0.08,
+     -0.86603
+    ],
+    "D": [
+     0.71,
+     -0.50229
+    ],
+    "E": [
+     0.9,
+     -0.17321
+    ],
+    "G": [
+     0.6,
+     0.69282
+    ],
+    "I": [
+     0,
+     0.86603
+    ],
+    "K": [
+     -0.75,
+     0.43301
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "O",
+      "A",
+      "B"
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "O",
+      "D",
+      "E"
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "O",
+      "G",
+      "H",
+      "I"
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "O",
+      "K",
+      "L"
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "L",
+      "A",
+      "C",
+      "F",
+      "H",
+      "J"
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "L"
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "G"
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "I"
+     ]
+    },
+    {
+     "line": [
+      "O",
+      "K"
+     ]
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "e"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "ne"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "n"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "nw"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "nw"
+    },
+    {
+     "label": "L",
+     "at": "L",
+     "pos": "w"
+    },
+    {
+     "label": "O",
+     "at": [
+      -0.14,
+      -0.12
+     ],
+     "pos": "c"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Rotational symmetry of a regular hexagon",
+   "tex": "\\text{rotating by } 60^\\circ \\text{ about } O \\text{ maps the hexagon to itself}",
+   "note": "each white triangle's $60^\\circ$ angle at $O$ makes the rotation line up its sides"
+  },
+  {
+   "name": "Angles in an equilateral triangle",
+   "tex": "60^\\circ",
+   "note": "so $OB \\to OD$, $OE \\to OG$, $OI \\to OK$"
+  },
+  {
+   "name": "Regular hexagon",
+   "tex": "\\text{6 equilateral triangles meeting at the centre}",
+   "note": "two of them make $\\tfrac13$ of the hexagon"
+  }
+ ]
+}

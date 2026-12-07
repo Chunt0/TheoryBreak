@@ -1,0 +1,221 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "D": [
+    4,
+    0
+   ],
+   "O": [
+    5,
+    0
+   ],
+   "C": [
+    8,
+    0
+   ],
+   "F": [
+    4,
+    4
+   ],
+   "B": [
+    8,
+    4
+   ],
+   "G": [
+    10,
+    0
+   ]
+  },
+  "items": [
+   {
+    "sector": "D",
+    "r": 4,
+    "from": 90,
+    "to": 180,
+    "fill": "pink"
+   },
+   {
+    "sector": "F",
+    "r": 4,
+    "from": -90,
+    "to": 0,
+    "fill": "pink"
+   },
+   {
+    "path": [
+     [
+      "M",
+      "G"
+     ],
+     [
+      "A",
+      "O",
+      "A"
+     ],
+     [
+      "Z"
+     ]
+    ]
+   }
+  ]
+ },
+ "figures": {
+  "TwoQuarterCirclesinaSemiCircleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "D": [
+     4,
+     0
+    ],
+    "O": [
+     5,
+     0
+    ],
+    "C": [
+     8,
+     0
+    ],
+    "F": [
+     4,
+     4
+    ],
+    "B": [
+     8,
+     4
+    ],
+    "G": [
+     10,
+     0
+    ],
+    "E": [
+     4,
+     2
+    ]
+   },
+   "items": [
+    {
+     "sector": "D",
+     "r": 4,
+     "from": 90,
+     "to": 180,
+     "fill": "pink"
+    },
+    {
+     "sector": "F",
+     "r": 4,
+     "from": -90,
+     "to": 0,
+     "fill": "pink"
+    },
+    {
+     "path": [
+      [
+       "M",
+       "G"
+      ],
+      [
+       "A",
+       "O",
+       "A"
+      ],
+      [
+       "Z"
+      ]
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "O"
+     ]
+    },
+    {
+     "angle": [
+      "A",
+      "D",
+      "F"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "B",
+      "C",
+      "G"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Perpendicular from centre to chord",
+   "tex": "OE \\perp AB \\text{ when } E \\text{ is the midpoint of } AB"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{DO}{DE}=\\frac{DE}{AD}",
+   "note": "triangles $EDO$ and $ADE$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A=\\pi r^2",
+   "note": "quarter circles $\\tfrac14\\pi r^2$, semicircle $\\tfrac12\\pi R^2$"
+  }
+ ]
+}

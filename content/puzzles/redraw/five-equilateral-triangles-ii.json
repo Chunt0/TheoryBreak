@@ -1,0 +1,70 @@
+{
+  "diagram": {
+    "points": { "D": [0, 0], "F": [1, 0], "E": [0.5, 0.866025], "C": [-0.5, 0.866025], "T": [1.5, 0.866025], "G": [3, 0], "A": [2, 1.732051], "J": [4, 1.732051], "K": [1.428571, 1.237179] },
+    "items": [
+      { "poly": ["C", "E", "D"], "fill": "purple" },
+      { "poly": ["D", "F", "E"], "fill": "blue" },
+      { "poly": ["E", "T", "F"], "fill": "teal" },
+      { "poly": ["F", "G", "A"], "fill": "yellow" },
+      { "poly": ["A", "J", "G"], "fill": "green" },
+      { "line": ["C", "J"] },
+      { "line": ["D", "A"] },
+      { "angle": ["A", "K", "C"], "label": "?" }
+    ]
+  },
+  "figures": {
+    "FiveEquilateralTrianglesIILabelled": {
+      "points": { "D": [0, 0], "F": [1, 0], "E": [0.5, 0.866025], "C": [-0.5, 0.866025], "T": [1.5, 0.866025], "G": [3, 0], "A": [2, 1.732051], "J": [4, 1.732051], "K": [1.428571, 1.237179], "B": [0, 1.732051], "H": [3.5, 0.866025], "I": [4.5, 0.866025] },
+      "items": [
+        { "poly": ["C", "E", "D"], "fill": "purple" },
+        { "poly": ["D", "F", "E"], "fill": "blue" },
+        { "poly": ["E", "T", "F"], "fill": "teal" },
+        { "poly": ["F", "G", "A"], "fill": "yellow" },
+        { "poly": ["A", "J", "G"], "fill": "green" },
+        { "line": ["C", "J"] },
+        { "line": ["D", "A"] },
+        { "poly": ["A", "B", "F"], "stroke": "dash" },
+        { "poly": ["H", "I", "J"], "stroke": "dash" },
+        { "line": ["A", "I"], "stroke": "dash" },
+        { "line": ["D", "I"], "stroke": "dash" },
+        { "angle": ["A", "K", "C"], "label": "?" },
+        { "label": "A", "at": "A", "pos": "n" },
+        { "label": "B", "at": "B", "pos": "nw" },
+        { "label": "C", "at": "C", "pos": "w" },
+        { "label": "D", "at": "D", "pos": "sw" },
+        { "label": "E", "at": "E", "pos": "n" },
+        { "label": "F", "at": "F", "pos": "s" },
+        { "label": "G", "at": "G", "pos": "s" },
+        { "label": "H", "at": "H", "pos": "w" },
+        { "label": "I", "at": "I", "pos": "e" },
+        { "label": "J", "at": "J", "pos": "ne" },
+        { "label": "K", "at": "K", "pos": "se" }
+      ]
+    },
+    "FiveEquilateralTrianglesIIInvarianceA": {
+      "points": { "P": [-0.5, 0.866025], "Q": [0.5, 0.866025], "R": [1.5, 0.866025], "S": [2.5, 0.866025], "D": [0, 0], "U": [1, 0], "V": [2, 0], "X": [2.7, 1.558846] },
+      "items": [
+        { "line": ["P", "S", "V", "D", "P"] },
+        { "line": ["D", "Q", "U", "R", "V"] },
+        { "line": ["D", "X"] },
+        { "angle": ["P", "R", "X"], "label": "?" }
+      ]
+    },
+    "FiveEquilateralTrianglesIIInvarianceB": {
+      "points": { "O": [0, 0], "G": [2, 0], "A": [1, 1.732051], "J": [3, 1.732051], "X": [-1.6, -0.923760] },
+      "items": [
+        { "poly": ["O", "G", "J", "A"] },
+        { "line": ["A", "G"] },
+        { "line": ["X", "J"] },
+        { "angle": ["X", "O", "A"], "label": "?" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Rotation", "tex": "\\text{rotating by } \\theta \\text{ about } A \\text{ turns every segment through } \\theta", "note": "$120^\\circ$ about $A$ takes $ABF$ to $AGJ$" },
+    { "name": "Isosceles triangle", "tex": "AD = AI \\Rightarrow \\angle ADI = \\angle AID" },
+    { "name": "Angles in a triangle", "tex": "\\alpha + \\beta + \\gamma = 180^\\circ" },
+    { "name": "Corresponding angles", "tex": "\\text{parallel lines} \\Rightarrow \\text{corresponding angles equal}" },
+    { "name": "Angles on a straight line", "tex": "\\alpha + \\beta = 180^\\circ" }
+  ]
+}

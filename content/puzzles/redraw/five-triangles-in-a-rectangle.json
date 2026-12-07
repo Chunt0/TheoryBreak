@@ -1,0 +1,301 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    3,
+    0
+   ],
+   "C": [
+    7,
+    0
+   ],
+   "D": [
+    10,
+    0
+   ],
+   "E": [
+    10,
+    4
+   ],
+   "F": [
+    10,
+    6.4
+   ],
+   "G": [
+    6.8,
+    6.4
+   ],
+   "H": [
+    1.8,
+    6.4
+   ],
+   "I": [
+    0,
+    6.4
+   ],
+   "J": [
+    0,
+    4
+   ],
+   "K": [
+    5,
+    4
+   ],
+   "L": [
+    7,
+    3
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "J"
+    ],
+    "fill": "pink"
+   },
+   {
+    "poly": [
+     "B",
+     "C",
+     "L"
+    ],
+    "fill": "pink"
+   },
+   {
+    "poly": [
+     "C",
+     "D",
+     "E"
+    ],
+    "fill": "pink"
+   },
+   {
+    "poly": [
+     "J",
+     "K",
+     "H"
+    ],
+    "fill": "pink"
+   },
+   {
+    "poly": [
+     "K",
+     "E",
+     "G"
+    ],
+    "fill": "pink"
+   },
+   {
+    "line": [
+     "J",
+     "E"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "D",
+     "F",
+     "I"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "FiveTrianglesinaRectangleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3,
+     0
+    ],
+    "C": [
+     7,
+     0
+    ],
+    "D": [
+     10,
+     0
+    ],
+    "E": [
+     10,
+     4
+    ],
+    "F": [
+     10,
+     6.4
+    ],
+    "G": [
+     6.8,
+     6.4
+    ],
+    "H": [
+     1.8,
+     6.4
+    ],
+    "I": [
+     0,
+     6.4
+    ],
+    "J": [
+     0,
+     4
+    ],
+    "K": [
+     5,
+     4
+    ],
+    "L": [
+     7,
+     3
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "J"
+     ],
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      "B",
+      "C",
+      "L"
+     ],
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      "C",
+      "D",
+      "E"
+     ],
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      "J",
+      "K",
+      "H"
+     ],
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      "K",
+      "E",
+      "G"
+     ],
+     "fill": "pink"
+    },
+    {
+     "line": [
+      "J",
+      "E"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "D",
+      "F",
+      "I"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "n"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "nw"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "w"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "s"
+    },
+    {
+     "label": "L",
+     "at": "L",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Equal lengths",
+   "tex": "EJ = AD \\Rightarrow 2c = 2a + b"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "together these give a $3$-$4$-$5$ triangle"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = l \\times w"
+  }
+ ]
+}

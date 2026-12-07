@@ -1,0 +1,215 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    2,
+    0
+   ],
+   "C": [
+    2,
+    -1.5
+   ],
+   "D": [
+    2,
+    -2
+   ]
+  },
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 2,
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     2,
+     0
+    ],
+    "r": 2,
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     4,
+     0
+    ],
+    "r": 2,
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     1,
+     0
+    ],
+    "r": 1,
+    "fill": "teal",
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     2,
+     -1.5
+    ],
+    "r": 0.5,
+    "stroke": "bold"
+   },
+   {
+    "label": "36",
+    "at": [
+     1,
+     0
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "?",
+    "at": [
+     2,
+     -1.5
+    ],
+    "pos": "c"
+   }
+  ]
+ },
+ "figures": {
+  "FiveOverlappingCirclesLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "C": [
+     2,
+     -1.5
+    ],
+    "D": [
+     2,
+     -2
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 2,
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      2,
+      0
+     ],
+     "r": 2,
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      4,
+      0
+     ],
+     "r": 2,
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      1,
+      0
+     ],
+     "r": 1,
+     "fill": "teal",
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      2,
+      -1.5
+     ],
+     "r": 0.5,
+     "stroke": "bold"
+    },
+    {
+     "label": "36",
+     "at": [
+      1,
+      0
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "?",
+     "at": [
+      2,
+      -1.5
+     ],
+     "pos": "c"
+    },
+    {
+     "line": [
+      "A",
+      "B",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Touching circles",
+   "tex": "d = r_1 \\pm r_2",
+   "note": "$AC = 2a + b$ (outside), $BC = 2a - b$ (inside)"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in $ABC$, which gives $a = 2b$"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{length} \\times \\tfrac12 \\Rightarrow \\text{area} \\times \\tfrac14"
+  }
+ ]
+}

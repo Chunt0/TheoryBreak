@@ -1,0 +1,287 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    2,
+    0
+   ],
+   "C": [
+    3,
+    0
+   ],
+   "D": [
+    4,
+    0
+   ],
+   "E": [
+    6,
+    0
+   ],
+   "F": [
+    6,
+    3.4641
+   ],
+   "G": [
+    4,
+    3.4641
+   ],
+   "H": [
+    3,
+    3.4641
+   ],
+   "I": [
+    0,
+    3.4641
+   ],
+   "J": [
+    0,
+    1.7321
+   ],
+   "K": [
+    3,
+    1.7321
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "E",
+     "F",
+     "I"
+    ],
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     [
+      3,
+      1.7321
+     ],
+     [
+      -0.4987,
+      3.7521
+     ],
+     [
+      -0.4987,
+      -0.2879
+     ]
+    ],
+    "fill": "white",
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "B",
+     "E",
+     "G"
+    ],
+    "fill": "white",
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "E",
+     "F",
+     "I"
+    ],
+    "stroke": "solid"
+   }
+  ]
+ },
+ "figures": {
+  "TwoTrianglesOverlappingaRectangleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "C": [
+     3,
+     0
+    ],
+    "D": [
+     4,
+     0
+    ],
+    "E": [
+     6,
+     0
+    ],
+    "F": [
+     6,
+     3.4641
+    ],
+    "G": [
+     4,
+     3.4641
+    ],
+    "H": [
+     3,
+     3.4641
+    ],
+    "I": [
+     0,
+     3.4641
+    ],
+    "J": [
+     0,
+     1.7321
+    ],
+    "K": [
+     3,
+     1.7321
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "E",
+      "F",
+      "I"
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      [
+       3,
+       1.7321
+      ],
+      [
+       -0.4987,
+       3.7521
+      ],
+      [
+       -0.4987,
+       -0.2879
+      ]
+     ],
+     "fill": "white",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "B",
+      "E",
+      "G"
+     ],
+     "fill": "white",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "E",
+      "F",
+      "I"
+     ],
+     "stroke": "solid"
+    },
+    {
+     "line": [
+      "J",
+      "K"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "H",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "G",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "n"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "nw"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "w"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Height of an equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2} a"
+  },
+  {
+   "name": "Congruent triangles",
+   "tex": "\\text{match blue and white pieces}",
+   "note": "$IHK \\leftrightarrow IJK$, $GFE \\leftrightarrow GDE$"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = l \\times w"
+  }
+ ]
+}

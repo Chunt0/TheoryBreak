@@ -1,0 +1,58 @@
+{
+  "diagram": {
+    "points": {"F": [0, 0], "G": [4.899, 0], "C": [4.899, 4.899], "D": [0, 4.899], "A": [9.798, 0], "B": [9.798, 2.4495], "I": [4.899, 2.4495]},
+    "items": [
+      {"poly": ["F", "C", "D"], "fill": "purple"},
+      {"poly": ["F", "A", "B"], "fill": "orange"},
+      {"poly": ["F", "B", "I", "C"], "fill": "pink"},
+      {"poly": ["C", "I", "B"]},
+      {"line": ["G", "I"]},
+      {"label": "?", "at": [6.532, 3.266], "pos": "c", "size": "l"}
+    ]
+  },
+  "figures": {
+    "TriangleOverTwoRectanglesLabelled": {
+      "points": {"F": [0, 0], "G": [4.899, 0], "C": [4.899, 4.899], "D": [0, 4.899], "A": [9.798, 0], "B": [9.798, 2.4495], "I": [4.899, 2.4495]},
+      "items": [
+        {"poly": ["F", "C", "D"], "fill": "purple"},
+        {"poly": ["F", "A", "B"], "fill": "orange"},
+        {"poly": ["F", "B", "I", "C"], "fill": "pink"},
+        {"poly": ["C", "I", "B"]},
+        {"line": ["G", "I"]},
+        {"label": "?", "at": [6.532, 3.266], "pos": "c", "size": "l"},
+        {"label": "a", "at": [2.4495, 4.899], "pos": "n", "size": "l"},
+        {"label": "b", "at": [0, 2.4495], "pos": "w", "size": "l"},
+        {"label": "d", "at": [9.798, 1.2247], "pos": "e", "size": "l"},
+        {"label": "c", "at": [7.3485, 0], "pos": "s", "size": "l"}
+      ]
+    },
+    "TriangleOverTwoRectanglesDissected": {
+      "points": {"F": [0, 0], "G": [4.899, 0], "C": [4.899, 4.899], "D": [0, 4.899], "A": [9.798, 0], "B": [9.798, 2.4495], "I": [4.899, 2.4495], "E": [0, 2.4495], "H": [2.4495, 2.4495], "J": [4.899, 1.2247]},
+      "items": [
+        {"poly": ["F", "C", "D"], "fill": "purple"},
+        {"poly": ["F", "A", "B"], "fill": "orange"},
+        {"poly": ["F", "B", "I", "C"], "fill": "pink"},
+        {"poly": ["C", "I", "B"]},
+        {"line": ["G", "I"]},
+        {"label": "?", "at": [6.532, 3.266], "pos": "c", "size": "l"},
+        {"line": ["E", "B"], "stroke": "dash"},
+        {"label": "D", "at": "D", "pos": "nw"},
+        {"label": "C", "at": "C", "pos": "n"},
+        {"label": "E", "at": "E", "pos": "w"},
+        {"label": "H", "at": "H", "pos": "n"},
+        {"label": "I", "at": "I", "pos": "ne"},
+        {"label": "B", "at": "B", "pos": "ne"},
+        {"label": "J", "at": "J", "pos": "se"},
+        {"label": "F", "at": "F", "pos": "sw"},
+        {"label": "G", "at": "G", "pos": "s"},
+        {"label": "A", "at": "A", "pos": "se"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"},
+    {"name": "Area of a rectangle", "tex": "A = \\text{width} \\times \\text{height}"},
+    {"name": "Congruent triangles", "tex": "\\text{same angles and one equal side} \\Rightarrow \\text{same area}", "note": "$FEH$ and $CIH$, both right-angled with vertically opposite angles at $H$"},
+    {"name": "Vertically opposite angles", "tex": "\\angle IHC = \\angle EHF"}
+  ]
+}

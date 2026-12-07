@@ -1,0 +1,54 @@
+{
+  "diagram": {
+    "points": { "A": [6.2, 3], "T": [1.2, 3], "B": [1.2, 0], "C": [0, 0], "D": [0, -3], "F": [5, 0], "Fb": [5, -3], "H": [6.2, 0], "R": [8, 0], "Rb": [8, -5], "G": [5, -5], "E": [3.1, 0], "P": [5.75, 0] },
+    "items": [
+      { "poly": ["T", "A", "H", "B"], "fill": "blue" },
+      { "poly": ["C", "F", "Fb", "D"], "fill": "green" },
+      { "poly": ["F", "R", "Rb", "G"], "fill": "teal" },
+      { "poly": ["A", "B", "E"], "fill": "white" },
+      { "poly": ["A", "P", "H"], "fill": "white" },
+      { "poly": ["B", "D", "E"], "fill": "white" },
+      { "poly": ["G", "P", "H"], "fill": "white" },
+      { "line": ["B", "A", "D"] },
+      { "line": ["A", "G", "H"] },
+      { "line": ["B", "D"] },
+      { "poly": ["T", "A", "H", "B"] },
+      { "poly": ["C", "F", "Fb", "D"] },
+      { "poly": ["F", "R", "Rb", "G"] }
+    ]
+  },
+  "figures": {
+    "ThreeCongruentRectanglesVILabelled": {
+      "points": { "A": [6.2, 3], "T": [1.2, 3], "B": [1.2, 0], "C": [0, 0], "D": [0, -3], "F": [5, 0], "Fb": [5, -3], "H": [6.2, 0], "R": [8, 0], "Rb": [8, -5], "G": [5, -5], "E": [3.1, 0], "P": [5.75, 0] },
+      "items": [
+        { "poly": ["T", "A", "H", "B"], "fill": "blue" },
+        { "poly": ["C", "F", "Fb", "D"], "fill": "green" },
+        { "poly": ["F", "R", "Rb", "G"], "fill": "teal" },
+        { "poly": ["A", "B", "E"], "fill": "white" },
+        { "poly": ["A", "P", "H"], "fill": "white" },
+        { "poly": ["B", "D", "E"], "fill": "white" },
+        { "poly": ["G", "P", "H"], "fill": "white" },
+        { "line": ["B", "A", "D"] },
+        { "line": ["A", "G", "H"] },
+        { "line": ["B", "D"] },
+        { "poly": ["T", "A", "H", "B"] },
+        { "poly": ["C", "F", "Fb", "D"] },
+        { "poly": ["F", "R", "Rb", "G"] },
+        { "line": ["A", "F"], "stroke": "dash" },
+        { "label": "A", "at": "A", "pos": "ne" },
+        { "label": "B", "at": "B", "pos": "nw" },
+        { "label": "C", "at": "C", "pos": "nw" },
+        { "label": "D", "at": "D", "pos": "sw" },
+        { "label": "E", "at": "E", "pos": "s" },
+        { "label": "F", "at": "F", "pos": "sw" },
+        { "label": "G", "at": "G", "pos": "sw" },
+        { "label": "H", "at": "H", "pos": "ne" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "triangles on the same base between parallels have equal area" },
+    { "name": "Congruent triangles (ASA)", "tex": "\\text{two angles and a side equal} \\Rightarrow \\text{congruent}", "note": "$DBE$ and $AFE$" },
+    { "name": "Diagonal halves a rectangle", "tex": "\\triangle = \\tfrac12 \\, \\text{rectangle}" }
+  ]
+}

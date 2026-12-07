@@ -1,0 +1,309 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "D": [
+    -0.78986,
+    0
+   ],
+   "G": [
+    1.48445,
+    0
+   ],
+   "A": [
+    2.27432,
+    0
+   ],
+   "C": [
+    0.3473,
+    1.96962
+   ],
+   "B": [
+    1.87939,
+    0.68404
+   ],
+   "Y": [
+    0,
+    2
+   ],
+   "X": [
+    2,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "D",
+     "G",
+     "C"
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "G",
+     "A",
+     "B"
+    ],
+    "fill": "blue"
+   },
+   {
+    "sector": "O",
+    "r": 2,
+    "from": 0,
+    "to": 90
+   },
+   {
+    "line": [
+     "D",
+     "A"
+    ]
+   },
+   {
+    "dim": [
+     "C",
+     "B"
+    ],
+    "text": "2",
+    "side": "left",
+    "offset": 0
+   }
+  ]
+ },
+ "figures": {
+  "TwoTrianglesOverlappingaQuarterCircleAnnotated": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "D": [
+     -0.78986,
+     0
+    ],
+    "G": [
+     1.48445,
+     0
+    ],
+    "A": [
+     2.27432,
+     0
+    ],
+    "C": [
+     0.3473,
+     1.96962
+    ],
+    "B": [
+     1.87939,
+     0.68404
+    ],
+    "Y": [
+     0,
+     2
+    ],
+    "X": [
+     2,
+     0
+    ],
+    "E": [
+     0.3473,
+     -1.96962
+    ],
+    "F": [
+     1.87939,
+     -0.68404
+    ],
+    "W": [
+     -2,
+     0
+    ],
+    "Z": [
+     0,
+     -2
+    ]
+   },
+   "items": [
+    {
+     "circle": "O",
+     "r": 2
+    },
+    {
+     "line": [
+      "W",
+      "X"
+     ],
+     "stroke": "thin"
+    },
+    {
+     "line": [
+      "Y",
+      "Z"
+     ],
+     "stroke": "thin"
+    },
+    {
+     "poly": [
+      "D",
+      "G",
+      "C"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "G",
+      "A",
+      "B"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "D",
+      "G",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "G",
+      "A",
+      "F"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "C",
+      "O"
+     ],
+     "stroke": "thin"
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ],
+     "stroke": "thin"
+    },
+    {
+     "line": [
+      "C",
+      "B"
+     ],
+     "stroke": "thin"
+    },
+    {
+     "line": [
+      "C",
+      "E"
+     ],
+     "stroke": "thin"
+    },
+    {
+     "label": "2",
+     "at": [
+      1.11334,
+      1.32683
+     ],
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "sw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    }
+   ]
+  },
+  "TwoTrianglesOveraQuarterCircleInvariance": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "X": [
+     2,
+     0
+    ],
+    "T": [
+     1,
+     1.73205
+    ]
+   },
+   "items": [
+    {
+     "sector": "O",
+     "r": 2,
+     "from": 0,
+     "to": 90
+    },
+    {
+     "poly": [
+      "O",
+      "X",
+      "T"
+     ]
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle COB = 2\\,\\angle CEB",
+   "note": "inscribed angle $30^\\circ$ gives a $60^\\circ$ centre angle"
+  },
+  {
+   "name": "Rhombus diagonal bisects its angle",
+   "tex": "\\angle CEG = \\tfrac12 \\angle DEG = 30^\\circ"
+  },
+  {
+   "name": "Isosceles with a $60^\\circ$ angle is equilateral",
+   "tex": "OC = OB = CB = r"
+  },
+  {
+   "name": "Area of a quarter circle",
+   "tex": "A = \\tfrac14 \\pi r^2"
+  }
+ ]
+}

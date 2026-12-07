@@ -1,0 +1,37 @@
+{
+  "diagram": {
+    "points": { "O": [0, 0], "P": [2.5, 0], "Q": [2.5, 2.5], "R": [0, 2.5], "S": [2.5, 5], "T": [0, 5], "B": [4, 0], "U": [4, 1.5], "V": [2.5, 1.5], "A": [4, 3], "W": [2.5, 3], "E": [5, 0] },
+    "items": [
+      { "poly": ["O", "P", "Q", "R"], "fill": "red" },
+      { "poly": ["R", "Q", "S", "T"], "fill": "red" },
+      { "poly": ["P", "B", "U", "V"], "fill": "red" },
+      { "poly": ["V", "U", "A", "W"], "fill": "red" },
+      { "arc": "O", "r": 5, "from": 0, "to": 90 },
+      { "line": ["B", "E"] },
+      { "label": "5", "at": [3.6, 3.6], "pos": "ne" }
+    ]
+  },
+  "figures": {
+    "FourSquaresandaQuarterCircleLabelled": {
+      "points": { "O": [0, 0], "P": [2.5, 0], "Q": [2.5, 2.5], "R": [0, 2.5], "S": [2.5, 5], "T": [0, 5], "B": [4, 0], "U": [4, 1.5], "V": [2.5, 1.5], "A": [4, 3], "W": [2.5, 3], "E": [5, 0] },
+      "items": [
+        { "poly": ["O", "P", "Q", "R"], "fill": "red" },
+        { "poly": ["R", "Q", "S", "T"], "fill": "red" },
+        { "poly": ["P", "B", "U", "V"], "fill": "red" },
+        { "poly": ["V", "U", "A", "W"], "fill": "red" },
+        { "arc": "O", "r": 5, "from": 0, "to": 90 },
+        { "line": ["B", "E"] },
+        { "line": ["O", "A"], "stroke": "bold" },
+        { "dim": ["B", "A"], "text": "x", "side": "right", "offset": 14 },
+        { "label": "O", "at": "O", "pos": "sw" },
+        { "label": "A", "at": "A", "pos": "ne" },
+        { "label": "B", "at": "B", "pos": "se" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "with hypotenuse the radius $OA = 5$" },
+    { "name": "Area of a square", "tex": "A = s^2", "note": "big squares have side $\\tfrac52$, small ones $\\tfrac{x}{2}$" },
+    { "name": "Quadratic by factorising", "tex": "x^2 + bx + c = (x - p)(x - q)", "note": "$x^2 + 2x - 15 = 0$" }
+  ]
+}

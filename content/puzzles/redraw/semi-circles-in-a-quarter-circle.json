@@ -1,0 +1,221 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    2,
+    0
+   ],
+   "B": [
+    1,
+    1
+   ],
+   "C": [
+    0,
+    2
+   ]
+  },
+  "items": [
+   {
+    "sector": [
+     0,
+     0
+    ],
+    "r": 2,
+    "from": 0,
+    "to": 90,
+    "fill": "blue",
+    "stroke": "none",
+    "cut": [
+     {
+      "circle": [
+       1,
+       0
+      ],
+      "r": 1
+     },
+     {
+      "circle": [
+       0,
+       1
+      ],
+      "r": 1
+     }
+    ]
+   },
+   {
+    "arc": [
+     1,
+     0
+    ],
+    "r": 1,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "arc": [
+     0,
+     1
+    ],
+    "r": 1,
+    "from": -90,
+    "to": 90
+   },
+   {
+    "sector": [
+     0,
+     0
+    ],
+    "r": 2,
+    "from": 0,
+    "to": 90,
+    "stroke": "bold"
+   },
+   {
+    "label": "4",
+    "at": [
+     0.5,
+     0.5
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "SemiCirclesinaQuarterCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     2,
+     0
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     0,
+     2
+    ]
+   },
+   "items": [
+    {
+     "sector": [
+      0,
+      0
+     ],
+     "r": 2,
+     "from": 0,
+     "to": 90,
+     "fill": "blue",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": [
+        1,
+        0
+       ],
+       "r": 1
+      },
+      {
+       "circle": [
+        0,
+        1
+       ],
+       "r": 1
+      }
+     ]
+    },
+    {
+     "arc": [
+      1,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "arc": [
+      0,
+      1
+     ],
+     "r": 1,
+     "from": -90,
+     "to": 90
+    },
+    {
+     "sector": [
+      0,
+      0
+     ],
+     "r": 2,
+     "from": 0,
+     "to": 90,
+     "stroke": "bold"
+    },
+    {
+     "label": "4",
+     "at": [
+      0.5,
+      0.5
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "C",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "sw"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "se"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar shapes",
+   "tex": "\\text{length} \\times 2 \\Rightarrow \\text{area} \\times 4",
+   "note": "the quarter circle's segment on $AC$ is $4\\times$ a semicircle's segment on $OB$"
+  },
+  {
+   "name": "Area of a segment",
+   "tex": "\\text{sector} - \\text{triangle}"
+  }
+ ]
+}

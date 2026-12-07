@@ -1,0 +1,396 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    1,
+    0
+   ],
+   "B": [
+    1.6401,
+    0
+   ],
+   "D": [
+    1,
+    1.3
+   ],
+   "C": [
+    1.6401,
+    1.3
+   ],
+   "E": [
+    -1,
+    0
+   ],
+   "F": [
+    -1,
+    1.8385
+   ],
+   "G": [
+    -2.0928,
+    1.8385
+   ],
+   "H": [
+    -2.0928,
+    0
+   ]
+  },
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 2.7857,
+    "fill": "purple",
+    "stroke": "none",
+    "cut": [
+     {
+      "circle": [
+       0,
+       0
+      ],
+      "r": 2.0928
+     }
+    ]
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1.6401,
+    "fill": "teal",
+    "stroke": "none",
+    "cut": [
+     {
+      "circle": [
+       0,
+       0
+      ],
+      "r": 1
+     }
+    ]
+   },
+   {
+    "poly": [
+     [
+      1,
+      -1.3
+     ],
+     [
+      1.6401,
+      -1.3
+     ],
+     [
+      1.6401,
+      1.3
+     ],
+     [
+      1,
+      1.3
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      -2.0928,
+      -1.8385
+     ],
+     [
+      -1,
+      -1.8385
+     ],
+     [
+      -1,
+      1.8385
+     ],
+     [
+      -2.0928,
+      1.8385
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1.6401
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 2.0928
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 2.7857
+   }
+  ]
+ },
+ "figures": {
+  "RectanglesinConcentricRingsLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     0
+    ],
+    "B": [
+     1.6401,
+     0
+    ],
+    "D": [
+     1,
+     1.3
+    ],
+    "C": [
+     1.6401,
+     1.3
+    ],
+    "E": [
+     -1,
+     0
+    ],
+    "F": [
+     -1,
+     1.8385
+    ],
+    "G": [
+     -2.0928,
+     1.8385
+    ],
+    "H": [
+     -2.0928,
+     0
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 2.7857,
+     "fill": "purple",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": [
+        0,
+        0
+       ],
+       "r": 2.0928
+      }
+     ]
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1.6401,
+     "fill": "teal",
+     "stroke": "none",
+     "cut": [
+      {
+       "circle": [
+        0,
+        0
+       ],
+       "r": 1
+      }
+     ]
+    },
+    {
+     "poly": [
+      [
+       1,
+       -1.3
+      ],
+      [
+       1.6401,
+       -1.3
+      ],
+      [
+       1.6401,
+       1.3
+      ],
+      [
+       1,
+       1.3
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       -2.0928,
+       -1.8385
+      ],
+      [
+       -1,
+       -1.8385
+      ],
+      [
+       -1,
+       1.8385
+      ],
+      [
+       -2.0928,
+       1.8385
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1.6401
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 2.0928
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 2.7857
+    },
+    {
+     "line": [
+      "H",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "sw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "sw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "OT \\perp \\text{tangent}",
+   "note": "each rectangle side touching a circle is perpendicular to the radius"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangles $OAD$, $OBC$, $OEF$, $OHG$"
+  },
+  {
+   "name": "Area of a ring (annulus)",
+   "tex": "A = \\pi R^2 - \\pi r^2"
+  }
+ ]
+}

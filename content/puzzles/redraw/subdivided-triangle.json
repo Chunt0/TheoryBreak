@@ -1,0 +1,282 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    5,
+    0
+   ],
+   "C": [
+    10,
+    0
+   ],
+   "D": [
+    3.6,
+    4.8
+   ],
+   "E": [
+    1.8,
+    2.4
+   ],
+   "G": [
+    4.5333,
+    1.6
+   ],
+   "H": [
+    6.8,
+    2.4
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "E",
+     "G",
+     "D"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "C",
+     "E"
+    ]
+   },
+   {
+    "line": [
+     "D",
+     "B"
+    ]
+   },
+   {
+    "ticks": [
+     "A",
+     "E"
+    ],
+    "n": 1
+   },
+   {
+    "ticks": [
+     "E",
+     "D"
+    ],
+    "n": 1
+   },
+   {
+    "ticks": [
+     "A",
+     "B"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "B",
+     "C"
+    ],
+    "n": 2
+   },
+   {
+    "label": "3",
+    "at": [
+     0.9,
+     1.2
+    ],
+    "pos": "nw",
+    "size": "l"
+   },
+   {
+    "label": "5",
+    "at": [
+     2.5,
+     0
+    ],
+    "pos": "s",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "SubdividedTriangleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ],
+    "D": [
+     3.6,
+     4.8
+    ],
+    "E": [
+     1.8,
+     2.4
+    ],
+    "G": [
+     4.5333,
+     1.6
+    ],
+    "H": [
+     6.8,
+     2.4
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "E",
+      "G",
+      "D"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ]
+    },
+    {
+     "ticks": [
+      "A",
+      "E"
+     ],
+     "n": 1
+    },
+    {
+     "ticks": [
+      "E",
+      "D"
+     ],
+     "n": 1
+    },
+    {
+     "ticks": [
+      "A",
+      "B"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "B",
+      "C"
+     ],
+     "n": 2
+    },
+    {
+     "label": "3",
+     "at": [
+      0.9,
+      1.2
+     ],
+     "pos": "nw",
+     "size": "l"
+    },
+    {
+     "label": "5",
+     "at": [
+      2.5,
+      0
+     ],
+     "pos": "s",
+     "size": "l"
+    },
+    {
+     "line": [
+      "E",
+      "B",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "e"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Converse of Pythagoras' theorem",
+   "tex": "6^2 + 8^2 = 10^2 \\Rightarrow \\angle ADC = 90^\\circ"
+  },
+  {
+   "name": "Midpoint theorem",
+   "tex": "EB \\parallel DC, ; EB = \\tfrac12 DC"
+  },
+  {
+   "name": "Crossed trapezium",
+   "tex": "1 : s : s : s^2",
+   "note": "$s = 2$: the trapezium is $9 \\times \\triangle EGB$"
+  },
+  {
+   "name": "Area of a trapezium",
+   "tex": "A = \\tfrac12 (a + b) h"
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+  "diagram": {
+    "points": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        12,
+        0
+      ],
+      "C": [
+        12,
+        12
+      ],
+      "D": [
+        0,
+        12
+      ],
+      "E": [
+        0,
+        8
+      ],
+      "F": [
+        20,
+        12
+      ],
+      "G": [
+        8,
+        20
+      ]
+    },
+    "items": [
+      {
+        "poly": [
+          "A",
+          "C",
+          "G"
+        ],
+        "fill": "purple"
+      },
+      {
+        "poly": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "fill": "none"
+      },
+      {
+        "poly": [
+          "B",
+          "F",
+          "G",
+          "E"
+        ],
+        "fill": "none"
+      },
+      {
+        "line": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "dim": [
+          "A",
+          "D"
+        ],
+        "text": "12",
+        "side": "left",
+        "offset": 26
+      }
+    ]
+  },
+  "figures": {
+    "TriangleinTwoTiltedSquaresLabelled": {
+      "points": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          12,
+          0
+        ],
+        "C": [
+          12,
+          12
+        ],
+        "D": [
+          0,
+          12
+        ],
+        "E": [
+          0,
+          8
+        ],
+        "F": [
+          20,
+          12
+        ],
+        "G": [
+          8,
+          20
+        ]
+      },
+      "items": [
+        {
+          "poly": [
+            "A",
+            "C",
+            "G"
+          ],
+          "fill": "purple"
+        },
+        {
+          "poly": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "fill": "none"
+        },
+        {
+          "poly": [
+            "B",
+            "F",
+            "G",
+            "E"
+          ],
+          "fill": "none"
+        },
+        {
+          "line": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "line": [
+            "D",
+            [
+              8.5,
+              20.5
+            ]
+          ],
+          "stroke": "dash"
+        },
+        {
+          "dim": [
+            "A",
+            "D"
+          ],
+          "text": "12",
+          "side": "left",
+          "offset": 34
+        },
+        {
+          "label": "A",
+          "at": "A",
+          "pos": "sw"
+        },
+        {
+          "label": "B",
+          "at": "B",
+          "pos": "se"
+        },
+        {
+          "label": "C",
+          "at": "C",
+          "pos": "e"
+        },
+        {
+          "label": "D",
+          "at": "D",
+          "pos": "nw"
+        },
+        {
+          "label": "E",
+          "at": "E",
+          "pos": "w"
+        },
+        {
+          "label": "F",
+          "at": "F",
+          "pos": "e"
+        },
+        {
+          "label": "G",
+          "at": "G",
+          "pos": "ne"
+        }
+      ]
+    },
+    "TriangleinTwoTiltedSquaresExtremes": {
+      "points": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          12,
+          0
+        ],
+        "C": [
+          12,
+          12
+        ],
+        "D": [
+          0,
+          12
+        ],
+        "A2": [
+          25,
+          0
+        ],
+        "B2": [
+          37,
+          0
+        ],
+        "C2": [
+          37,
+          12
+        ],
+        "D2": [
+          25,
+          12
+        ],
+        "F2": [
+          49,
+          12
+        ],
+        "G2": [
+          37,
+          24
+        ],
+        "M2": [
+          43,
+          18
+        ]
+      },
+      "items": [
+        {
+          "line": [
+            [
+              -3.5,
+              -1
+            ],
+            [
+              -3.5,
+              -0.99
+            ]
+          ],
+          "stroke": "none"
+        },
+        {
+          "poly": [
+            "A",
+            "C",
+            "D"
+          ],
+          "fill": "blue"
+        },
+        {
+          "poly": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "poly": [
+            "A2",
+            "C2",
+            "G2"
+          ],
+          "fill": "blue"
+        },
+        {
+          "poly": [
+            "A2",
+            "B2",
+            "C2",
+            "D2"
+          ]
+        },
+        {
+          "poly": [
+            "B2",
+            "F2",
+            "G2",
+            "D2"
+          ]
+        },
+        {
+          "line": [
+            "A2",
+            "C2"
+          ]
+        },
+        {
+          "line": [
+            "C2",
+            "G2"
+          ]
+        },
+        {
+          "line": [
+            "C2",
+            "M2"
+          ],
+          "stroke": "dash"
+        },
+        {
+          "dim": [
+            "G2",
+            "M2"
+          ],
+          "text": "",
+          "side": "left",
+          "offset": 14
+        },
+        {
+          "label": "A, E",
+          "at": "A",
+          "pos": "sw"
+        },
+        {
+          "label": "B",
+          "at": "B",
+          "pos": "se"
+        },
+        {
+          "label": "C, F",
+          "at": "C",
+          "pos": "ne"
+        },
+        {
+          "label": "D, G",
+          "at": "D",
+          "pos": "nw"
+        },
+        {
+          "label": "A",
+          "at": "A2",
+          "pos": "sw"
+        },
+        {
+          "label": "B",
+          "at": "B2",
+          "pos": "se"
+        },
+        {
+          "label": "C",
+          "at": "C2",
+          "pos": "e"
+        },
+        {
+          "label": "E, D",
+          "at": "D2",
+          "pos": "w"
+        },
+        {
+          "label": "F",
+          "at": "F2",
+          "pos": "e"
+        },
+        {
+          "label": "G",
+          "at": "G2",
+          "pos": "n"
+        }
+      ]
+    }
+  },
+  "formulas": [
+    {
+      "name": "Area of a triangle",
+      "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+      "note": "take $AC$ as the base"
+    },
+    {
+      "name": "Triangles between parallel lines",
+      "tex": "\\text{same base, same height} \\Rightarrow \\text{same area}",
+      "note": "$G$ moves on a line through $D$ parallel to $AC$"
+    },
+    {
+      "name": "Rotation and enlargement",
+      "tex": "E \\mapsto G: \\ \\times\\sqrt2, \\ 45^\\circ \\text{ clockwise about } B"
+    },
+    {
+      "name": "Area of a square",
+      "tex": "A = s^2",
+      "note": "the triangle is half of $12^2$"
+    }
+  ]
+}

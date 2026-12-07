@@ -1,0 +1,47 @@
+{
+  "diagram": {
+    "points": {
+      "A": [0, 2.8284],
+      "B": [0, 1.4142],
+      "C": [0, 0],
+      "D": [4, 0],
+      "E": [4, 2.8284]
+    },
+    "items": [
+      {"sector": "B", "r": 1.4142, "from": -90, "to": 90, "fill": "purple"},
+      {"sector": "D", "r": 2.8284, "from": 90, "to": 180, "fill": "purple"},
+      {"poly": ["C", "D", "E", "A"]},
+      {"dim": ["A", "E"], "text": "4", "offset": 22}
+    ]
+  },
+  "figures": {
+  "ASCircleandaQCircleinaRectangleLabelled": {
+      "points": {
+        "A": [0, 2.8284],
+        "B": [0, 1.4142],
+        "C": [0, 0],
+        "D": [4, 0],
+        "E": [4, 2.8284],
+        "F": [1.3333, 0.9428]
+      },
+      "items": [
+        {"sector": "B", "r": 1.4142, "from": -90, "to": 90, "fill": "purple"},
+        {"sector": "D", "r": 2.8284, "from": 90, "to": 180, "fill": "purple"},
+        {"poly": ["C", "D", "E", "A"]},
+        {"dim": ["A", "E"], "text": "4", "offset": 22},
+        {"line": ["B", "D"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "nw"},
+        {"label": "B", "at": "B", "pos": "w"},
+        {"label": "C", "at": "C", "pos": "sw"},
+        {"label": "D", "at": "D", "pos": "se"},
+        {"label": "E", "at": "E", "pos": "ne"},
+        {"label": "F", "at": "F", "pos": "ne"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Area of a circle", "tex": "A=\\pi r^2", "note": "halve it for the semicircle, quarter it for the quarter circle"},
+    {"name": "Touching circles", "tex": "\\text{centres and touching point are collinear}", "note": "$DF B$ is a straight line"},
+    {"name": "Pythagoras' theorem", "tex": "a^2+b^2=c^2"}
+  ]
+}

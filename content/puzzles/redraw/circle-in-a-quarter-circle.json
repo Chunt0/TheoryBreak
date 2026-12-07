@@ -1,0 +1,36 @@
+{
+  "diagram": {
+    "points": {"O": [0, 0], "X": [15.0, 0], "Y": [0, 15.0], "A": [0, 9.0], "B": [12.0, 9.0], "C": [8.5, 9.0], "D": [8.5, 0], "Q": [8.5, 4.5]},
+    "items": [
+      {"sector": "O", "r": 15, "from": 0, "to": 90, "fill": "purple", "cut": [{"circle": "Q", "r": 4.5}]},
+      {"sector": "O", "r": 15, "from": 0, "to": 90},
+      {"circle": "Q", "r": 4.5},
+      {"line": ["A", "B"], "arrow": "both", "stroke": "thin"},
+      {"label": "12", "at": [6.0, 9.0], "pos": "n"}
+    ]
+  },
+  "figures": {
+    "CircleinaQuarterCircleLabelled": {
+      "points": {"O": [0, 0], "X": [15.0, 0], "Y": [0, 15.0], "A": [0, 9.0], "B": [12.0, 9.0], "C": [8.5, 9.0], "D": [8.5, 0], "Q": [8.5, 4.5]},
+      "items": [
+        {"sector": "O", "r": 15, "from": 0, "to": 90, "fill": "purple", "cut": [{"circle": "Q", "r": 4.5}]},
+        {"sector": "O", "r": 15, "from": 0, "to": 90},
+        {"circle": "Q", "r": 4.5},
+        {"line": ["A", "B"], "arrow": "both", "stroke": "thin"},
+        {"label": "12", "at": [6.0, 9.0], "pos": "n"},
+        {"line": ["O", "B"], "stroke": "dash"},
+        {"line": ["C", "D"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "w"},
+        {"label": "B", "at": "B", "pos": "ne"},
+        {"label": "C", "at": "C", "pos": "nw"},
+        {"label": "O", "at": "O", "pos": "sw"},
+        {"label": "D", "at": "D", "pos": "s"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in triangle $OAB$: $R^2 = (2r)^2 + 12^2$"},
+    {"name": "Area of a quarter circle", "tex": "A = \\tfrac14 \\pi R^2"},
+    {"name": "Area of a circle", "tex": "A = \\pi r^2"}
+  ]
+}

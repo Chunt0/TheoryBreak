@@ -1,0 +1,239 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    2,
+    0
+   ],
+   "Q": [
+    2,
+    2
+   ],
+   "O": [
+    0,
+    2
+   ],
+   "F": [
+    1,
+    2
+   ],
+   "D": [
+    0,
+    4
+   ],
+   "C": [
+    2,
+    2
+   ],
+   "E": [
+    1.6,
+    0.8
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "F",
+     "Q",
+     "B"
+    ],
+    "fill": "purple"
+   },
+   {
+    "poly": [
+     "O",
+     "A",
+     "E"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "angle": [
+     "E",
+     "A",
+     "O"
+    ]
+   },
+   {
+    "angle": [
+     "O",
+     "E",
+     "A"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "Q",
+     "O"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "TriangleInsideaSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "Q": [
+     2,
+     2
+    ],
+    "O": [
+     0,
+     2
+    ],
+    "F": [
+     1,
+     2
+    ],
+    "D": [
+     0,
+     4
+    ],
+    "C": [
+     2,
+     2
+    ],
+    "E": [
+     1.6,
+     0.8
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "F",
+      "Q",
+      "B"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "O",
+      "A",
+      "E"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "angle": [
+      "E",
+      "A",
+      "O"
+     ]
+    },
+    {
+     "angle": [
+      "O",
+      "E",
+      "A"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      [
+       2,
+       4
+      ],
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "D",
+      "F"
+     ]
+    },
+    {
+     "arc": [
+      0,
+      2
+     ],
+     "r": 2,
+     "from": -90,
+     "to": 90,
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Isosceles triangle",
+   "tex": "OA = OE",
+   "note": "so $A$, $E$, $D$ are on a circle centred $O$"
+  },
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle AED = 90^\\circ"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{a}{a'} = \\frac{b}{b'}",
+   "note": "$DAE \\sim DBA \\sim AEB$ with ratio $2:1$"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "a median halves a triangle"
+  }
+ ]
+}

@@ -9,8 +9,10 @@ RUN bun install --frozen-lockfile
 COPY tsconfig.json ./
 COPY scripts ./scripts
 COPY src ./src
+COPY content ./content
 COPY tests ./tests
-RUN bun test && bun run build
+# the server is bundled with its dependencies (the Anthropic SDK, KaTeX…): the runtime image has no node_modules
+RUN bun test && bun run build && bun build src/server/index.ts --target=bun --outfile=server/index.js
 
 # ---- runtime: just Bun, the server and the built client
 FROM oven/bun:${BUN_VERSION}-alpine
@@ -21,10 +23,11 @@ ENV NODE_ENV=production \
     DATA_DIR=/data \
     DIST_DIR=/app/dist
 COPY --from=build /app/dist ./dist
-COPY src/server ./src/server
+COPY --from=build /app/server ./server
+COPY src/server/healthcheck.ts ./server/healthcheck.ts
 RUN mkdir -p /data && chown -R bun:bun /data
 USER bun
 VOLUME ["/data"]
 EXPOSE 7777
-HEALTHCHECK --interval=30s --timeout=5s --start-period=5s CMD ["bun", "src/server/healthcheck.ts"]
-CMD ["bun", "src/server/index.ts"]
+HEALTHCHECK --interval=30s --timeout=5s --start-period=5s CMD ["bun", "server/healthcheck.ts"]
+CMD ["bun", "server/index.js"]

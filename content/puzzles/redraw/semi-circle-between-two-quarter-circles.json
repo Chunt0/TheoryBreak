@@ -1,0 +1,311 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    5,
+    0
+   ],
+   "C": [
+    1.8,
+    2.4
+   ],
+   "D": [
+    2,
+    0
+   ],
+   "E": [
+    1.2,
+    1.6
+   ],
+   "F": [
+    2.6,
+    1.8
+   ]
+  },
+  "items": [
+   {
+    "sector": [
+     0,
+     0
+    ],
+    "r": 2,
+    "from": 0,
+    "to": 90,
+    "stroke": "bold"
+   },
+   {
+    "sector": [
+     5,
+     0
+    ],
+    "r": 3,
+    "from": 90,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "segment": [
+     1.8,
+     2.4
+    ],
+    "r": 1,
+    "from": 180,
+    "to": 360,
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "E",
+     "D",
+     "F"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "dot": "E"
+   },
+   {
+    "dot": "F"
+   },
+   {
+    "angle": [
+     "F",
+     "D",
+     "E"
+    ],
+    "label": "?",
+    "r": 30
+   },
+   {
+    "dim": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "text": "2"
+   },
+   {
+    "dim": [
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      3
+     ]
+    ],
+    "text": "3",
+    "side": "right"
+   },
+   {
+    "line": [
+     [
+      1.8,
+      2.4
+     ],
+     [
+      1.8,
+      1.4
+     ]
+    ],
+    "arrow": "both",
+    "stroke": "dash"
+   }
+  ]
+ },
+ "figures": {
+  "SemiCircleBetweenTwoQuarterCirclesLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     1.8,
+     2.4
+    ],
+    "D": [
+     2,
+     0
+    ],
+    "E": [
+     1.2,
+     1.6
+    ],
+    "F": [
+     2.6,
+     1.8
+    ]
+   },
+   "items": [
+    {
+     "sector": [
+      0,
+      0
+     ],
+     "r": 2,
+     "from": 0,
+     "to": 90,
+     "stroke": "bold"
+    },
+    {
+     "sector": [
+      5,
+      0
+     ],
+     "r": 3,
+     "from": 90,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "segment": [
+      1.8,
+      2.4
+     ],
+     "r": 1,
+     "from": 180,
+     "to": 360,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "E",
+      "D",
+      "F"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "dot": "E"
+    },
+    {
+     "dot": "F"
+    },
+    {
+     "angle": [
+      "F",
+      "D",
+      "E"
+     ],
+     "label": "?",
+     "r": 30
+    },
+    {
+     "dim": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "text": "2"
+    },
+    {
+     "dim": [
+      [
+       5,
+       0
+      ],
+      [
+       5,
+       3
+      ]
+     ],
+     "text": "3",
+     "side": "right"
+    },
+    {
+     "line": [
+      [
+       1.8,
+       2.4
+      ],
+      [
+       1.8,
+       1.4
+      ]
+     ],
+     "arrow": "both",
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "C",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "w"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Touching circles",
+   "tex": "d = r_1 + r_2",
+   "note": "the line of centres goes through the touching point"
+  },
+  {
+   "name": "Converse of Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2 \\Rightarrow \\text{right angle}",
+   "note": "$3, 4, 5$"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "\\angle EDA = 90^\\circ - \\tfrac{a}{2}",
+   "note": "$AE = AD$ are radii"
+  },
+  {
+   "name": "Angles on a straight line",
+   "tex": "a + b = 180^\\circ"
+  }
+ ]
+}

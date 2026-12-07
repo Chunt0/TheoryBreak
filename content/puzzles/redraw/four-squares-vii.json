@@ -1,0 +1,59 @@
+{
+  "diagram": {
+    "points": { "O": [0, 0], "P": [8, 0], "Q": [13, 0], "R": [13, 5], "S": [8, 8], "T": [0, 8], "U": [8, 5], "V": [11, 5], "W": [11, 8], "X": [11, 7], "Y": [13, 7] },
+    "items": [
+      { "poly": ["O", "S", "X", "R"], "fill": "green" },
+      { "poly": ["O", "P", "S", "T"], "fill": "none" },
+      { "poly": ["P", "Q", "R", "U"] },
+      { "poly": ["U", "V", "W", "S"] },
+      { "poly": ["V", "R", "Y", "X"] },
+      { "poly": ["O", "S", "X", "R"] }
+    ]
+  },
+  "figures": {
+    "FourSquaresVIILabelled": {
+      "points": { "O": [0, 0], "P": [8, 0], "Q": [13, 0], "R": [13, 5], "S": [8, 8], "T": [0, 8], "U": [8, 5], "V": [11, 5], "W": [11, 8], "X": [11, 7], "Y": [13, 7] },
+      "items": [
+        { "poly": ["O", "S", "X", "R"], "fill": "green" },
+        { "poly": ["O", "P", "S", "T"] },
+        { "poly": ["P", "Q", "R", "U"] },
+        { "poly": ["U", "V", "W", "S"] },
+        { "poly": ["V", "R", "Y", "X"] },
+        { "poly": ["O", "S", "X", "R"] },
+        { "label": "d", "at": [0, 4], "pos": "e", "colour": "blue" },
+        { "label": "b", "at": [8, 7], "pos": "e", "colour": "blue" },
+        { "label": "a", "at": [13, 6], "pos": "e", "colour": "blue" },
+        { "label": "c", "at": [13, 2.5], "pos": "e", "colour": "blue" }
+      ]
+    },
+    "FourSquaresVIISameSize": {
+      "points": { "O": [0, 0], "P": [3, 0], "Q": [5, 0], "R": [5, 2], "S": [3, 3], "T": [0, 3], "U": [3, 2], "V": [4, 2], "W": [4, 3], "Y": [5, 3], "M": [2, 2] },
+      "items": [
+        { "poly": ["O", "S", "W", "R"], "fill": "green" },
+        { "poly": ["O", "P", "S", "T"] },
+        { "poly": ["P", "Q", "R", "U"] },
+        { "poly": ["U", "V", "W", "S"] },
+        { "poly": ["V", "R", "Y", "W"] },
+        { "poly": ["O", "S", "W", "R"] },
+        { "line": ["M", "R"], "stroke": "dash" }
+      ]
+    },
+    "FourSquaresVIIOneSquare": {
+      "points": { "O": [0, 0], "P": [2, 0], "Q": [3, 0], "R": [3, 1], "S": [2, 2], "T": [0, 2], "U": [2, 1], "W": [3, 2], "M": [1, 1] },
+      "items": [
+        { "poly": ["O", "S", "R"], "fill": "green" },
+        { "poly": ["O", "P", "S", "T"] },
+        { "poly": ["P", "Q", "R", "U"] },
+        { "poly": ["U", "R", "W", "S"] },
+        { "poly": ["O", "S", "R"] },
+        { "line": ["M", "R"], "stroke": "dash" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "the white parts are four right triangles" },
+    { "name": "Area of a square", "tex": "A = s^2" },
+    { "name": "Expanding brackets", "tex": "(c - b)^2 + (c + b)^2 = 2c^2 + 2b^2", "note": "with $a = c - b$, $d = c + b$" },
+    { "name": "Invariance", "tex": "\\text{answer unchanged as } a \\to b \\text{ or } a \\to 0", "note": "try the extreme cases" }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    2,
+    0
+   ],
+   "C": [
+    4,
+    0
+   ],
+   "D": [
+    2,
+    1.1547
+   ],
+   "E": [
+    2,
+    3.4641
+   ],
+   "F": [
+    2.8453,
+    2
+   ],
+   "G": [
+    4,
+    2
+   ],
+   "H": [
+    4,
+    4
+   ],
+   "I": [
+    2.8453,
+    4
+   ],
+   "J": [
+    1.6906,
+    4
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "C",
+     "E"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "J",
+     "H",
+     "F"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "12",
+    "at": [
+     2,
+     1.2
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "?",
+    "at": [
+     2.8453,
+     3.6
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "EquilateralTrianglesinaSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     2,
+     1.1547
+    ],
+    "E": [
+     2,
+     3.4641
+    ],
+    "F": [
+     2.8453,
+     2
+    ],
+    "G": [
+     4,
+     2
+    ],
+    "H": [
+     4,
+     4
+    ],
+    "I": [
+     2.8453,
+     4
+    ],
+    "J": [
+     1.6906,
+     4
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "C",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "J",
+      "H",
+      "F"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "12",
+     "at": [
+      2,
+      1.2
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "?",
+     "at": [
+      2.8453,
+      3.6
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "A",
+      "D",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "I",
+      "F",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "w"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "e"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "ne"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "n"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Circumcentre of an equilateral triangle",
+   "tex": "ED = \\tfrac23 EB",
+   "note": "and $DA = DC = DE$"
+  },
+  {
+   "name": "Congruent triangles",
+   "tex": "ADC \\cong CFH",
+   "note": "angles $30^\\circ$ and $AC = CH$"
+  },
+  {
+   "name": "Height of an equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2} a"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{length} \\times \\tfrac{1}{\\sqrt3} \\Rightarrow \\text{area} \\times \\tfrac13"
+  }
+ ]
+}

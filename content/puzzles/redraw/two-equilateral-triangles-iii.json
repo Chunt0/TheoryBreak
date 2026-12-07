@@ -1,0 +1,346 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -0.88223,
+    0
+   ],
+   "B": [
+    -0.37593,
+    0
+   ],
+   "C": [
+    0,
+    0
+   ],
+   "D": [
+    0.06328,
+    0.32557
+   ],
+   "E": [
+    0.19081,
+    0.98163
+   ],
+   "F": [
+    -0.75471,
+    0.65606
+   ],
+   "G": [
+    -0.25031,
+    0.21759
+   ],
+   "H": [
+    -0.14044,
+    0.40788
+   ]
+  },
+  "items": [
+   {
+    "line": [
+     [
+      -1.23223,
+      0
+     ],
+     [
+      0.6,
+      0
+     ]
+    ]
+   },
+   {
+    "poly": [
+     "F",
+     "E",
+     "C"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "A",
+     "G",
+     "F"
+    ],
+    "fill": "teal"
+   },
+   {
+    "line": [
+     "E",
+     "B"
+    ]
+   },
+   {
+    "angle": [
+     "C",
+     "B",
+     "G"
+    ],
+    "label": "?",
+    "r": 22
+   }
+  ]
+ },
+ "figures": {
+  "TwoEquilateralTrianglesIIILabelled": {
+   "points": {
+    "A": [
+     -0.88223,
+     0
+    ],
+    "B": [
+     -0.37593,
+     0
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     0.06328,
+     0.32557
+    ],
+    "E": [
+     0.19081,
+     0.98163
+    ],
+    "F": [
+     -0.75471,
+     0.65606
+    ],
+    "G": [
+     -0.25031,
+     0.21759
+    ],
+    "H": [
+     -0.14044,
+     0.40788
+    ]
+   },
+   "items": [
+    {
+     "line": [
+      [
+       -1.23223,
+       0
+      ],
+      [
+       0.6,
+       0
+      ]
+     ]
+    },
+    {
+     "poly": [
+      "F",
+      "E",
+      "C"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "A",
+      "G",
+      "F"
+     ],
+     "fill": "teal"
+    },
+    {
+     "line": [
+      "E",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "F",
+      "D",
+      "G"
+     ]
+    },
+    {
+     "angle": [
+      "C",
+      "B",
+      "G"
+     ],
+     "label": "?",
+     "r": 22
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "nw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "w"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "n"
+    }
+   ]
+  },
+  "TwoEquilateralTrianglesIIIInvarianceA": {
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "Q": [
+     1,
+     0
+    ],
+    "R": [
+     0.5,
+     0.86603
+    ],
+    "S": [
+     1.5,
+     0.86603
+    ]
+   },
+   "items": [
+    {
+     "line": [
+      [
+       -0.3,
+       0
+      ],
+      [
+       1.8,
+       0
+      ]
+     ]
+    },
+    {
+     "poly": [
+      "P",
+      "Q",
+      "R"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "R",
+      "Q",
+      "S"
+     ],
+     "fill": "green"
+    },
+    {
+     "angle": [
+      [
+       2,
+       0
+      ],
+      "Q",
+      "S"
+     ],
+     "label": "?",
+     "r": 22
+    }
+   ]
+  },
+  "TwoEquilateralTrianglesIIIInvarianceB": {
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "Q": [
+     1,
+     0
+    ],
+    "R": [
+     0.5,
+     0.86603
+    ]
+   },
+   "items": [
+    {
+     "line": [
+      [
+       -0.4,
+       0
+      ],
+      [
+       1.9,
+       0
+      ]
+     ]
+    },
+    {
+     "poly": [
+      "P",
+      "Q",
+      "R"
+     ],
+     "fill": "green"
+    },
+    {
+     "angle": [
+      "Q",
+      "P",
+      "R"
+     ],
+     "label": "?",
+     "r": 22
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angles in an equilateral triangle",
+   "tex": "60^\\circ"
+  },
+  {
+   "name": "Vertically opposite angles",
+   "tex": "\\text{are equal}",
+   "note": "$\\angle CGD = \\angle FGA$"
+  },
+  {
+   "name": "Angles on a straight line",
+   "tex": "\\alpha + \\beta = 180^\\circ"
+  },
+  {
+   "name": "Congruent triangles (SAS)",
+   "tex": "\\text{two sides and the included angle equal}",
+   "note": "$FGD \\cong EDG \\cong AGC$"
+  },
+  {
+   "name": "Angles in a triangle",
+   "tex": "\\alpha + \\beta + \\gamma = 180^\\circ"
+  }
+ ]
+}

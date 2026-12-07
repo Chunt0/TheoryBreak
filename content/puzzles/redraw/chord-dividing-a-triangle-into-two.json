@@ -1,0 +1,83 @@
+{
+ "diagram": {
+  "points": {
+   "R": [
+    0,
+    0
+   ],
+   "T": [
+    0,
+    2.82843
+   ],
+   "V": [
+    7.6,
+    0
+   ],
+   "Q": [
+    1.86589,
+    0
+   ],
+   "P": [
+    2.56347,
+    1.8744
+   ],
+   "M": [
+    0.93295,
+    1.41421
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "R",
+     "Q",
+     "P",
+     "T"
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "Q",
+     "V",
+     "P"
+    ],
+    "fill": "green"
+   },
+   {
+    "circle": "M",
+    "r": 1.69422
+   },
+   {
+    "dim": [
+     "Q",
+     "P"
+    ],
+    "text": "2",
+    "side": "left",
+    "offset": 0
+   }
+  ]
+ },
+ "figures": {},
+ "formulas": [
+  {
+   "name": "Cyclic quadrilateral",
+   "tex": "\\angle QPV = \\angle TRQ = 90^\\circ",
+   "note": "exterior angle equals the interior opposite angle"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2",
+   "note": "half the area means $k = \\tfrac{1}{\\sqrt2}$"
+  },
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle TRQ = 90^\\circ \\Rightarrow TQ \\text{ is a diameter}"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2"
+  }
+ ]
+}

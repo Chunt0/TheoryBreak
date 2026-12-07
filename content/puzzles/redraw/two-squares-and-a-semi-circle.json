@@ -1,0 +1,293 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "F": [
+    0,
+    2.23607
+   ],
+   "B": [
+    -2.23607,
+    4.47214
+   ],
+   "C": [
+    2.23607,
+    4.47214
+   ],
+   "T": [
+    0,
+    6.7082
+   ],
+   "A": [
+    -4.47214,
+    2.23607
+   ],
+   "H": [
+    -2.23607,
+    0
+   ],
+   "D": [
+    -3.3541,
+    3.3541
+   ],
+   "E": [
+    0.0,
+    4.47214
+   ],
+   "G": [
+    -1.11803,
+    1.11803
+   ],
+   "L": [
+    -5,
+    0
+   ],
+   "R": [
+    5,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "F",
+     "H"
+    ],
+    "fill": "blue",
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "B",
+     "T",
+     "C",
+     "F"
+    ],
+    "fill": "blue",
+    "stroke": "bold"
+   },
+   {
+    "arc": "O",
+    "r": 5,
+    "from": 0,
+    "to": 180,
+    "stroke": "thin"
+   },
+   {
+    "line": [
+     "L",
+     "R"
+    ]
+   },
+   {
+    "dim": [
+     "L",
+     "R"
+    ],
+    "text": "10",
+    "side": "right",
+    "offset": 22
+   }
+  ]
+ },
+ "figures": {
+  "TwoSquaresandaSemiCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "F": [
+     0,
+     2.23607
+    ],
+    "B": [
+     -2.23607,
+     4.47214
+    ],
+    "C": [
+     2.23607,
+     4.47214
+    ],
+    "T": [
+     0,
+     6.7082
+    ],
+    "A": [
+     -4.47214,
+     2.23607
+    ],
+    "H": [
+     -2.23607,
+     0
+    ],
+    "D": [
+     -3.3541,
+     3.3541
+    ],
+    "E": [
+     0.0,
+     4.47214
+    ],
+    "G": [
+     -1.11803,
+     1.11803
+    ],
+    "L": [
+     -5,
+     0
+    ],
+    "R": [
+     5,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "F",
+      "H"
+     ],
+     "fill": "blue",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "B",
+      "T",
+      "C",
+      "F"
+     ],
+     "fill": "blue",
+     "stroke": "bold"
+    },
+    {
+     "arc": "O",
+     "r": 5,
+     "from": 0,
+     "to": 180,
+     "stroke": "thin"
+    },
+    {
+     "line": [
+      "L",
+      "R"
+     ]
+    },
+    {
+     "dim": [
+      "L",
+      "R"
+     ],
+     "text": "10",
+     "side": "right",
+     "offset": 22
+    },
+    {
+     "line": [
+      "B",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "B",
+      "E",
+      "F"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "n"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "e"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "se"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Perpendicular bisector of a chord",
+   "tex": "\\text{passes through the centre}",
+   "note": "for chords $BC$ and $AB$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $OBD$, with $OB = 5$"
+  },
+  {
+   "name": "Area of a square",
+   "tex": "A = s^2"
+  }
+ ]
+}

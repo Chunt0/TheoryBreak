@@ -1,0 +1,245 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    1
+   ],
+   "B": [
+    2.44949,
+    1.5
+   ],
+   "C": [
+    0.64182,
+    2.35576
+   ],
+   "D": [
+    0,
+    0
+   ],
+   "E": [
+    2.44949,
+    0
+   ],
+   "F": [
+    0.42788,
+    1.90384
+   ],
+   "G": [
+    1.09373,
+    2.14182
+   ],
+   "H": [
+    0.64182,
+    2.85576
+   ],
+   "L": [
+    -1.6,
+    0
+   ],
+   "R": [
+    4.44949,
+    0
+   ]
+  },
+  "items": [
+   {
+    "circle": "A",
+    "r": 1
+   },
+   {
+    "circle": "B",
+    "r": 1.5
+   },
+   {
+    "circle": "C",
+    "r": 0.5
+   },
+   {
+    "line": [
+     "L",
+     "R"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "D",
+     "H",
+     "E"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "angle": [
+     "D",
+     "H",
+     "E"
+    ],
+    "label": "?",
+    "r": 14
+   }
+  ]
+ },
+ "figures": {
+  "ThreeCirclesFormingaTriangleLabelled": {
+   "points": {
+    "A": [
+     0,
+     1
+    ],
+    "B": [
+     2.44949,
+     1.5
+    ],
+    "C": [
+     0.64182,
+     2.35576
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     2.44949,
+     0
+    ],
+    "F": [
+     0.42788,
+     1.90384
+    ],
+    "G": [
+     1.09373,
+     2.14182
+    ],
+    "H": [
+     0.64182,
+     2.85576
+    ],
+    "L": [
+     -1.6,
+     0
+    ],
+    "R": [
+     4.44949,
+     0
+    ]
+   },
+   "items": [
+    {
+     "circle": "A",
+     "r": 1
+    },
+    {
+     "circle": "B",
+     "r": 1.5
+    },
+    {
+     "circle": "C",
+     "r": 0.5
+    },
+    {
+     "line": [
+      "L",
+      "R"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "D",
+      "H",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "D",
+      "H",
+      "E"
+     ],
+     "label": "?",
+     "r": 14
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "w"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Touching circles",
+   "tex": "d = r_1 + r_2",
+   "note": "distance between centres"
+  },
+  {
+   "name": "Converse of Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2 \\Rightarrow \\text{right angle opposite } c"
+  },
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle FCG = 2\\,\\angle FHG"
+  }
+ ]
+}

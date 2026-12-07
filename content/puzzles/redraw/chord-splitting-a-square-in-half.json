@@ -1,0 +1,66 @@
+{
+  "diagram": {
+    "points": {"A": [0.0, 0.0], "B": [5.8069, 0.0], "C": [5.8069, 5.8069], "D": [0.0, 5.8069], "O": [2.1486, 0.0], "E": [5.8069, 2.1486], "F": [0.0, 3.6584], "G": [3.6584, 5.8069], "M": [2.9035, 2.9035]},
+    "items": [
+      {"poly": ["F", "E", "C", "D"], "fill": "green"},
+      {"poly": ["A", "B", "E", "F"], "fill": "yellow"},
+      {"path": [["M", [6.3912, 0.0]], ["A", "O", [-2.0941, 0.0]], ["Z"]]},
+      {"label": "6", "at": "M", "pos": "s"}
+    ]
+  },
+  "figures": {
+    "ChordSplittingaSquareinHalfLabelled": {
+      "points": {"A": [0.0, 0.0], "B": [5.8069, 0.0], "C": [5.8069, 5.8069], "D": [0.0, 5.8069], "O": [2.1486, 0.0], "E": [5.8069, 2.1486], "F": [0.0, 3.6584], "G": [3.6584, 5.8069], "M": [2.9035, 2.9035]},
+      "items": [
+        {"poly": ["F", "E", "C", "D"], "fill": "green"},
+        {"poly": ["A", "B", "E", "F"], "fill": "yellow"},
+        {"path": [["M", [6.3912, 0.0]], ["A", "O", [-2.0941, 0.0]], ["Z"]]},
+        {"poly": ["O", "E", "G", "F"]},
+        {"line": ["O", "G"]},
+        {"label": "A", "at": "A", "pos": "s"},
+        {"label": "O", "at": "O", "pos": "s"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "D", "at": "D", "pos": "nw"},
+        {"label": "G", "at": "G", "pos": "n"},
+        {"label": "F", "at": "F", "pos": "w"},
+        {"label": "E", "at": "E", "pos": "e"},
+        {"label": "M", "at": "M", "pos": "ne"},
+        {"label": "6", "at": "M", "pos": "sw", "size": "s"}
+      ]
+    },
+    "ChordSplittingaSquareinHalfCaseOne": {
+      "points": {"O": [0.0, 0.0], "B": [4.2426, 0.0], "C": [4.2426, 4.2426], "D": [0.0, 4.2426]},
+      "items": [
+        {"poly": ["O", "B", "D"], "fill": "yellow"},
+        {"poly": ["B", "C", "D"], "fill": "green"},
+        {"path": [["M", "B"], ["A", "O", [-4.2426, 0.0]], ["Z"]]},
+        {"label": "O", "at": "O", "pos": "s"},
+        {"label": "B", "at": "B", "pos": "se"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "D", "at": "D", "pos": "n"}
+      ]
+    },
+    "ChordSplittingaSquareinHalfCaseTwo": {
+      "points": {"A": [-3.0, 0.0], "B": [3.0, 0.0], "C": [3.0, 6.0], "D": [-3.0, 6.0], "O": [0.0, 0.0], "E": [3.0, 3.0], "F": [-3.0, 3.0]},
+      "items": [
+        {"poly": ["F", "E", "C", "D"], "fill": "green"},
+        {"poly": ["A", "B", "E", "F"], "fill": "yellow"},
+        {"path": [["M", [4.2426, 0.0]], ["A", "O", [-4.2426, 0.0]], ["Z"]]},
+        {"line": ["F", "O", "E"]},
+        {"label": "A", "at": "A", "pos": "s"},
+        {"label": "O", "at": "O", "pos": "s"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "ne"},
+        {"label": "D", "at": "D", "pos": "nw"},
+        {"label": "F", "at": "F", "pos": "w"},
+        {"label": "E", "at": "E", "pos": "e"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Rotational symmetry of a square", "tex": "\\text{a } 90^\\circ \\text{ turn about } M \\text{ maps the square to itself}", "note": "it takes $OG$ onto $EF$, so $OEGF$ is a square"},
+    {"name": "Isosceles right triangle", "tex": "\\text{hypotenuse} = \\sqrt2 \\times \\text{leg}", "note": "$OE = 6/\\sqrt2$"},
+    {"name": "Area of a semicircle", "tex": "A = \\tfrac12 \\pi r^2"}
+  ]
+}

@@ -1,0 +1,359 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -11.0011,
+    0
+   ],
+   "C": [
+    0,
+    0
+   ],
+   "E": [
+    0,
+    11.0011
+   ],
+   "F": [
+    -4.18,
+    6.8211
+   ],
+   "G": [
+    -11.0011,
+    13.6422
+   ]
+  },
+  "items": [
+   {
+    "sector": "F",
+    "r": 9.6465,
+    "from": 135,
+    "to": 225,
+    "fill": "purple",
+    "stroke": "none"
+   },
+   {
+    "sector": "F",
+    "r": 5.9114,
+    "from": 45,
+    "to": 135,
+    "fill": "purple",
+    "stroke": "none"
+   },
+   {
+    "arc": "F",
+    "r": 9.6465,
+    "from": 135,
+    "to": 225
+   },
+   {
+    "arc": "F",
+    "r": 5.9114,
+    "from": 45,
+    "to": 135
+   },
+   {
+    "line": [
+     "G",
+     "F"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "E"
+    ]
+   },
+   {
+    "arc": "C",
+    "r": 11.0011,
+    "from": 90,
+    "to": 180
+   },
+   {
+    "dim": [
+     "F",
+     "C"
+    ],
+    "text": "8",
+    "offset": 0
+   }
+  ]
+ },
+ "figures": {
+  "ThreeQuarterCirclesIIAnnotated": {
+   "points": {
+    "A": [
+     -11.0011,
+     0
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "E": [
+     0,
+     11.0011
+    ],
+    "F": [
+     -4.18,
+     6.8211
+    ],
+    "G": [
+     -11.0011,
+     13.6422
+    ],
+    "B": [
+     -4.18,
+     0
+    ],
+    "D": [
+     0,
+     6.8211
+    ]
+   },
+   "items": [
+    {
+     "sector": "F",
+     "r": 9.6465,
+     "from": 135,
+     "to": 225,
+     "fill": "purple",
+     "stroke": "none"
+    },
+    {
+     "sector": "F",
+     "r": 5.9114,
+     "from": 45,
+     "to": 135,
+     "fill": "purple",
+     "stroke": "none"
+    },
+    {
+     "arc": "F",
+     "r": 9.6465,
+     "from": 135,
+     "to": 225
+    },
+    {
+     "arc": "F",
+     "r": 5.9114,
+     "from": 45,
+     "to": 135
+    },
+    {
+     "line": [
+      "G",
+      "F"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "E"
+     ]
+    },
+    {
+     "arc": "C",
+     "r": 11.0011,
+     "from": 90,
+     "to": 180
+    },
+    {
+     "dim": [
+      "F",
+      "C"
+     ],
+     "text": "8",
+     "offset": 0
+    },
+    {
+     "line": [
+      "B",
+      "F",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "F",
+      "B",
+      "C"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "F",
+      "D",
+      "C"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    }
+   ]
+  },
+  "ThreeQuarterCirclesIIInvarianceA": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -5.6569,
+     -5.6569
+    ],
+    "E": [
+     5.6569,
+     5.6569
+    ],
+    "C": [
+     5.6569,
+     -5.6569
+    ],
+    "G": [
+     -5.6569,
+     5.6569
+    ]
+   },
+   "items": [
+    {
+     "segment": "O",
+     "r": 8,
+     "from": 45,
+     "to": 225,
+     "fill": "pink",
+     "stroke": "none"
+    },
+    {
+     "circle": "O",
+     "r": 8
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "G",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "C",
+      "E"
+     ]
+    },
+    {
+     "label": "8",
+     "at": [
+      2.8284,
+      -2.8284
+     ],
+     "pos": "ne"
+    }
+   ]
+  },
+  "ThreeQuarterCirclesIIInvarianceB": {
+   "points": {
+    "A": [
+     -8,
+     0
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "E": [
+     0,
+     8
+    ],
+    "G": [
+     -8,
+     16
+    ]
+   },
+   "items": [
+    {
+     "sector": "E",
+     "r": 11.3137,
+     "from": 135,
+     "to": 225,
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "E"
+     ]
+    },
+    {
+     "label": "8",
+     "at": [
+      0,
+      4
+     ],
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2",
+   "note": "each shaded piece is a quarter of one"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $FDC$"
+  },
+  {
+   "name": "Isosceles right-angled triangle",
+   "tex": "\\text{hypotenuse} = \\sqrt2 \\times \\text{leg}",
+   "note": "the $45^\\circ$ triangles at $A$ and $E$"
+  },
+  {
+   "name": "Invariance principle",
+   "tex": "\\text{answer is the same for every allowed size}",
+   "note": "try equal quarter circles, or one shrunk to a point"
+  }
+ ]
+}

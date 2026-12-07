@@ -1,0 +1,349 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    8.4853,
+    0
+   ],
+   "C": [
+    8.4853,
+    8.4853
+   ],
+   "D": [
+    0,
+    8.4853
+   ],
+   "E": [
+    5.6569,
+    2.8284
+   ],
+   "F": [
+    2.8284,
+    5.6569
+   ],
+   "G": [
+    5.6569,
+    0
+   ],
+   "H": [
+    5.6569,
+    4.9497
+   ],
+   "I": [
+    8.4853,
+    4.2426
+   ],
+   "J": [
+    0,
+    6.364
+   ],
+   "O": [
+    4.2426,
+    4.2426
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "D",
+     "J",
+     "F"
+    ],
+    "fill": "yellow",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "F",
+     "I",
+     "E"
+    ],
+    "fill": "yellow",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "E"
+    ],
+    "fill": "yellow",
+    "stroke": "none"
+   },
+   {
+    "line": [
+     "D",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "I"
+    ]
+   },
+   {
+    "line": [
+     "J",
+     "I"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "4",
+    "at": [
+     1.4142,
+     7.0711
+    ],
+    "pos": "ne"
+   },
+   {
+    "label": "4",
+    "at": [
+     4.2426,
+     4.2426
+    ],
+    "pos": "sw"
+   },
+   {
+    "label": "4",
+    "at": [
+     7.0711,
+     1.4142
+    ],
+    "pos": "ne"
+   }
+  ]
+ },
+ "figures": {
+  "DividedSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     8.4853,
+     0
+    ],
+    "C": [
+     8.4853,
+     8.4853
+    ],
+    "D": [
+     0,
+     8.4853
+    ],
+    "E": [
+     5.6569,
+     2.8284
+    ],
+    "F": [
+     2.8284,
+     5.6569
+    ],
+    "G": [
+     5.6569,
+     0
+    ],
+    "H": [
+     5.6569,
+     4.9497
+    ],
+    "I": [
+     8.4853,
+     4.2426
+    ],
+    "J": [
+     0,
+     6.364
+    ],
+    "O": [
+     4.2426,
+     4.2426
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "D",
+      "J",
+      "F"
+     ],
+     "fill": "yellow",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "F",
+      "I",
+      "E"
+     ],
+     "fill": "yellow",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "E"
+     ],
+     "fill": "yellow",
+     "stroke": "none"
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "I"
+     ]
+    },
+    {
+     "line": [
+      "J",
+      "I"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "4",
+     "at": [
+      1.4142,
+      7.0711
+     ],
+     "pos": "ne"
+    },
+    {
+     "label": "4",
+     "at": [
+      4.2426,
+      4.2426
+     ],
+     "pos": "sw"
+    },
+    {
+     "label": "4",
+     "at": [
+      7.0711,
+      1.4142
+     ],
+     "pos": "ne"
+    },
+    {
+     "line": [
+      "A",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "H",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "e"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "sw"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "s"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "n"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "e"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "w"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "the height of $A$ above $DB$ is half the diagonal"
+  },
+  {
+   "name": "Vertically opposite angles",
+   "tex": "\\text{are equal}"
+  },
+  {
+   "name": "Ratios along a line",
+   "tex": "\\text{same ratio} \\Rightarrow \\text{heights in that ratio}",
+   "note": "$E$ is $\\frac23$ of the way along both $DB$ and $AI$"
+  },
+  {
+   "name": "Congruent triangles",
+   "tex": "DFJ \\cong EFH"
+  }
+ ]
+}

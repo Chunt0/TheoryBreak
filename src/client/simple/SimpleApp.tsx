@@ -30,6 +30,7 @@ import { ChangesMode } from './ChangesMode';
 import { RhythmMode } from './RhythmMode';
 import { ReadMode } from './ReadMode';
 import { SynthMode } from './SynthMode';
+import { PuzzlesMode } from './PuzzlesMode';
 import { Lessons } from './Lessons';
 import { Backdrop } from '../ui/Backdrop';
 import { resolveTheme, THEMES } from '../app/themes';
@@ -58,6 +59,9 @@ const ALL_SECTIONS = [
   ] },
   { id: 'synth', label: 'Synth', icon: 'synth', about: 'The DX7 and the modular rack your keys play', modes: [
     { id: 'synth', label: 'Synth', View: SynthMode },
+  ] },
+  { id: 'puzzles', label: 'Puzzles', icon: 'geometry', about: "Catriona Agg's geometry puzzles, solutions and techniques", modes: [
+    { id: 'puzzles', label: 'Puzzles', View: PuzzlesMode },
   ] },
 ];
 // drills toggled off: remove an id here to bring it back (a section with none left disappears)
@@ -96,6 +100,7 @@ export function SimpleApp() {
   const mode = MODES.find((m) => m.id === route[0]) ?? MODES[0];
   const section = sectionOf(mode.id);
   const isSynth = mode.id === 'synth';
+  const isPuzzles = mode.id === 'puzzles';
   useEffect(() => rememberOpen(section.id, mode.id), [section, mode]);
   useSyncExternalStore((fn) => input.onChange(fn), () => inputVersion);
   const audioState = useSyncExternalStore((fn) => audio.onState(fn), () => audio.state);
@@ -155,7 +160,7 @@ export function SimpleApp() {
         <mode.View key={mode.id} />
       </main>
 
-      <footer className={`s-dock ${midi ? 'midi' : ''} ${showKeys ? '' : 'folded'}`}>
+      {isPuzzles ? null : <footer className={`s-dock ${midi ? 'midi' : ''} ${showKeys ? '' : 'folded'}`}>
         <div className="s-dock-info">
           <span className="s-legend">
             {midiIn ? (
@@ -179,7 +184,7 @@ export function SimpleApp() {
           </button>
         </div>
         {showKeys ? <Piano marks={marks} held={held} letters={midi || touchOnly ? {} : input.qwertyLabels()} onDown={(m) => input.screenNoteOn(m)} onUp={(m) => input.screenNoteOff(m)} /> : null}
-      </footer>
+      </footer>}
       <ControllerSheet />
       <ThemeSheet />
       <Lessons />

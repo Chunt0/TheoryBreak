@@ -1,0 +1,59 @@
+{
+  "diagram": {
+    "points": { "C": [-4, 0], "F": [4, 0], "M": [0, 0], "P": [-2.75, 0], "Q": [1.25, 0], "G": [0, -2.62202] },
+    "items": [
+      { "sector": "M", "r": 4, "from": 180, "to": 360, "fill": "pink" },
+      { "sector": "P", "r": 1.25, "from": 0, "to": 180, "fill": "pink" },
+      { "sector": "Q", "r": 2.75, "from": 0, "to": 180, "fill": "pink" },
+      { "sector": "G", "r": 3.02076, "from": 0, "to": 180, "fill": "white" },
+      { "line": ["C", "F"] }
+    ]
+  },
+  "figures": {
+    "FourParallelSemiCirclesLabelled": {
+      "points": { "C": [-4, 0], "D": [-1.5, 0], "E": [1.5, 0], "F": [4, 0], "M": [0, 0], "P": [-2.75, 0], "Q": [1.25, 0], "G": [0, -2.62202], "A": [-3.02076, -2.62202], "B": [3.02076, -2.62202] },
+      "items": [
+        { "sector": "M", "r": 4, "from": 180, "to": 360, "fill": "pink" },
+        { "sector": "P", "r": 1.25, "from": 0, "to": 180, "fill": "pink" },
+        { "sector": "Q", "r": 2.75, "from": 0, "to": 180, "fill": "pink" },
+        { "sector": "G", "r": 3.02076, "from": 0, "to": 180, "fill": "white" },
+        { "line": ["C", "F"] },
+        { "line": ["A", "M"], "stroke": "dash" },
+        { "line": ["D", "G"], "stroke": "dash" },
+        { "line": ["M", "G"], "stroke": "dash" },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "se" },
+        { "label": "C", "at": "C", "pos": "w" },
+        { "label": "D", "at": "D", "pos": "nw" },
+        { "label": "E", "at": "E", "pos": "n" },
+        { "label": "F", "at": "F", "pos": "e" },
+        { "label": "G", "at": "G", "pos": "s" },
+        { "label": "M", "at": "M", "pos": "se" }
+      ]
+    },
+    "FourParallelSemiCirclesSpecialA": {
+      "points": { "C": [-4, 0], "F": [4, 0], "M": [0, 0], "P": [-2, 0], "Q": [2, 0], "G": [0, -2.82843] },
+      "items": [
+        { "sector": "M", "r": 4, "from": 180, "to": 360, "fill": "pink" },
+        { "sector": "P", "r": 2, "from": 0, "to": 180, "fill": "pink" },
+        { "sector": "Q", "r": 2, "from": 0, "to": 180, "fill": "pink" },
+        { "sector": "G", "r": 2.82843, "from": 0, "to": 180, "fill": "white" },
+        { "line": ["C", "F"] }
+      ]
+    },
+    "FourParallelSemiCirclesSpecialB": {
+      "points": { "C": [-4, 0], "F": [4, 0], "M": [0, 0] },
+      "items": [
+        { "sector": "M", "r": 4, "from": 180, "to": 360, "fill": "pink" },
+        { "circle": "M", "r": 4 },
+        { "line": ["C", "F"] }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a circle", "tex": "A = \\pi r^2", "note": "halve it for each semicircle" },
+    { "name": "Perpendicular bisector of a chord", "tex": "OM \\perp AB \\text{ when } M \\text{ is the midpoint of chord } AB", "note": "through the centre of the big circle" },
+    { "name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2", "note": "in $GMD$ and $MGA$" },
+    { "name": "Square of a sum", "tex": "(a+b)^2 = a^2 + 2ab + b^2" }
+  ]
+}

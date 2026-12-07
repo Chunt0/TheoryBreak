@@ -1,0 +1,284 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    2.73205,
+    2
+   ],
+   "B": [
+    1,
+    2
+   ],
+   "C": [
+    -1,
+    2
+   ],
+   "D": [
+    -2.73205,
+    2
+   ],
+   "E": [
+    -1.57735,
+    0
+   ],
+   "F": [
+    -1,
+    0
+   ],
+   "G": [
+    1,
+    0
+   ],
+   "H": [
+    1.57735,
+    0
+   ],
+   "I": [
+    -1,
+    1
+   ],
+   "J": [
+    1,
+    1
+   ],
+   "V": [
+    0,
+    -2.73205
+   ],
+   "T1": [
+    -1.86603,
+    0.5
+   ],
+   "T2": [
+    1.86603,
+    0.5
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "E",
+     "H",
+     "V"
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "D",
+     "A",
+     "V"
+    ]
+   },
+   {
+    "circle": "I",
+    "r": 1
+   },
+   {
+    "circle": "J",
+    "r": 1
+   }
+  ]
+ },
+ "figures": {
+  "TwoCirclesinaTriangleIIAnnotated": {
+   "points": {
+    "A": [
+     2.73205,
+     2
+    ],
+    "B": [
+     1,
+     2
+    ],
+    "C": [
+     -1,
+     2
+    ],
+    "D": [
+     -2.73205,
+     2
+    ],
+    "E": [
+     -1.57735,
+     0
+    ],
+    "F": [
+     -1,
+     0
+    ],
+    "G": [
+     1,
+     0
+    ],
+    "H": [
+     1.57735,
+     0
+    ],
+    "I": [
+     -1,
+     1
+    ],
+    "J": [
+     1,
+     1
+    ],
+    "V": [
+     0,
+     -2.73205
+    ],
+    "T1": [
+     -1.86603,
+     0.5
+    ],
+    "T2": [
+     1.86603,
+     0.5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "E",
+      "H",
+      "V"
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "D",
+      "A",
+      "V"
+     ]
+    },
+    {
+     "circle": "I",
+     "r": 1
+    },
+    {
+     "circle": "J",
+     "r": 1
+    },
+    {
+     "line": [
+      "D",
+      "I",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "I",
+      "J"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "J",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "I",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "I",
+      "T1"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "G",
+      "J",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "J",
+      "T2"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "ne"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "w"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "s"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "s"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "e"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "se"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "sw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Half an equilateral triangle",
+   "tex": "1 : \\sqrt3 : 2",
+   "note": "the $30^\\circ$–$60^\\circ$–$90^\\circ$ triangles $DIC$ and $IEF$"
+  },
+  {
+   "name": "Tangent meets radius",
+   "tex": "OT \\perp \\text{tangent}"
+  },
+  {
+   "name": "Similar shapes",
+   "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2"
+  }
+ ]
+}

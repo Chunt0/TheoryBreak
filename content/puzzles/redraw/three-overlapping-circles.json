@@ -1,0 +1,350 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 4,
+    "fill": "blue",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": [
+       4,
+       0
+      ],
+      "r": 4
+     }
+    ],
+    "cut": [
+     {
+      "circle": [
+       2,
+       -3.4641
+      ],
+      "r": 4
+     }
+    ]
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 4,
+    "fill": "blue",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": [
+       2,
+       -3.4641
+      ],
+      "r": 4
+     }
+    ],
+    "cut": [
+     {
+      "circle": [
+       4,
+       0
+      ],
+      "r": 4
+     }
+    ]
+   },
+   {
+    "circle": [
+     4,
+     0
+    ],
+    "r": 4,
+    "fill": "blue",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": [
+       2,
+       -3.4641
+      ],
+      "r": 4
+     }
+    ],
+    "cut": [
+     {
+      "circle": [
+       0,
+       0
+      ],
+      "r": 4
+     }
+    ]
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 4,
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     4,
+     0
+    ],
+    "r": 4,
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     2,
+     -3.4641
+    ],
+    "r": 4,
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "arrow": "both"
+   },
+   {
+    "label": "4",
+    "at": [
+     2,
+     0
+    ],
+    "pos": "n",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeOverlappingCirclesLabelled": {
+   "points": {
+    "A": [
+     -2,
+     -3.4641
+    ],
+    "B": [
+     2,
+     -3.4641
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "T": [
+     2,
+     3.4641
+    ],
+    "R": [
+     6,
+     -3.4641
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 4,
+     "fill": "blue",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": [
+        4,
+        0
+       ],
+       "r": 4
+      }
+     ],
+     "cut": [
+      {
+       "circle": [
+        2,
+        -3.4641
+       ],
+       "r": 4
+      }
+     ]
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 4,
+     "fill": "blue",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": [
+        2,
+        -3.4641
+       ],
+       "r": 4
+      }
+     ],
+     "cut": [
+      {
+       "circle": [
+        4,
+        0
+       ],
+       "r": 4
+      }
+     ]
+    },
+    {
+     "circle": [
+      4,
+      0
+     ],
+     "r": 4,
+     "fill": "blue",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": [
+        2,
+        -3.4641
+       ],
+       "r": 4
+      }
+     ],
+     "cut": [
+      {
+       "circle": [
+        0,
+        0
+       ],
+       "r": 4
+      }
+     ]
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 4,
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      4,
+      0
+     ],
+     "r": 4,
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      2,
+      -3.4641
+     ],
+     "r": 4,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ]
+     ],
+     "arrow": "both"
+    },
+    {
+     "label": "4",
+     "at": [
+      2,
+      0
+     ],
+     "pos": "n",
+     "size": "l"
+    },
+    {
+     "segment": [
+      -2,
+      -3.4641
+     ],
+     "r": 4,
+     "from": 0,
+     "to": 60,
+     "fill": "purple",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "T",
+      "R"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "sector": [
+      2,
+      -3.4641
+     ],
+     "r": 4,
+     "from": 120,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Equal circles through each other's centres",
+   "tex": "\\text{centres form an equilateral triangle}",
+   "note": "so the radius is $4$"
+  },
+  {
+   "name": "Dissection",
+   "tex": "\\text{move a congruent segment}",
+   "note": "each blue piece becomes a $60^\\circ$ sector"
+  },
+  {
+   "name": "Area of a sector",
+   "tex": "A = \\frac{\\theta}{360^\\circ} \\pi r^2",
+   "note": "three $60^\\circ$ sectors make a semicircle"
+  }
+ ]
+}

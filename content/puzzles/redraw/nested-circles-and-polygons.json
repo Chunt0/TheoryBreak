@@ -1,0 +1,251 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1.5275,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      -1.1547,
+      -1
+     ],
+     [
+      1.1547,
+      -1
+     ],
+     [
+      1.1547,
+      1
+     ],
+     [
+      -1.1547,
+      1
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      1.1547,
+      0
+     ],
+     [
+      0.5774,
+      1
+     ],
+     [
+      -0.5774,
+      1
+     ],
+     [
+      -1.1547,
+      0
+     ],
+     [
+      -0.5774,
+      -1
+     ],
+     [
+      0.5774,
+      -1
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1,
+    "fill": "pink",
+    "stroke": "bold"
+   },
+   {
+    "dot": [
+     -1.1547,
+     -1
+    ]
+   },
+   {
+    "dot": [
+     1.1547,
+     -1
+    ]
+   },
+   {
+    "dot": [
+     1.1547,
+     1
+    ]
+   },
+   {
+    "dot": [
+     -1.1547,
+     1
+    ]
+   }
+  ]
+ },
+ "figures": {
+  "NestedCirclesandPolygonsLabelled": {
+   "points": {},
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1.5275,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       -1.1547,
+       -1
+      ],
+      [
+       1.1547,
+       -1
+      ],
+      [
+       1.1547,
+       1
+      ],
+      [
+       -1.1547,
+       1
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       1.1547,
+       0
+      ],
+      [
+       0.5774,
+       1
+      ],
+      [
+       -0.5774,
+       1
+      ],
+      [
+       -1.1547,
+       0
+      ],
+      [
+       -0.5774,
+       -1
+      ],
+      [
+       0.5774,
+       -1
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1,
+     "fill": "pink",
+     "stroke": "bold"
+    },
+    {
+     "dot": [
+      -1.1547,
+      -1
+     ]
+    },
+    {
+     "dot": [
+      1.1547,
+      -1
+     ]
+    },
+    {
+     "dot": [
+      1.1547,
+      1
+     ]
+    },
+    {
+     "dot": [
+      -1.1547,
+      1
+     ]
+    },
+    {
+     "line": [
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      [
+       -1.1547,
+       0
+      ],
+      [
+       1.1547,
+       0
+      ]
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      [
+       -1.1547,
+       -1
+      ],
+      [
+       1.1547,
+       1
+      ]
+     ],
+     "stroke": "dash"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Lengths in a regular hexagon",
+   "tex": "\\text{side} = \\tfrac{2}{\\sqrt3} \\times \\text{apothem}",
+   "note": "the apothem is the inner radius $r$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "half the rectangle's diagonal: $R^2 = r^2 + (\\frac{2}{\\sqrt3} r)^2$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2"
+  }
+ ]
+}

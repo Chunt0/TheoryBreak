@@ -1,0 +1,94 @@
+{
+  "diagram": {
+    "points": {"A": [-2.0, 3.4641], "B": [0, 0], "C": [4.0, 0], "D": [6.0, 3.4641], "E": [4.0, 6.9282], "O": [0, 6.9282], "F": [1.0, 0], "K": [0.5, 3.4641], "H": [3.9641, 3.9641], "T": [3.4641, 7.4282], "G": [4.4641, 0.5], "I": [5.0718, 5.0718], "J": [6.9282, 6.9282], "Z": [7.7596, 7.7596]},
+    "items": [
+      {"poly": ["A", "B", "C", "D", "E", "O"], "fill": "teal"},
+      {"poly": ["O", "K", "H", "T"], "fill": "blue"},
+      {"poly": ["K", "F", "G", "H"], "fill": "blue"},
+      {"line": ["B", "Z"], "stroke": "thin"},
+      {"angle": ["Z", "I", "D"], "label": "?", "r": 20}
+    ]
+  },
+  "figures": {
+    "TwoSquaresonaHexagonLabelled": {
+      "points": {"A": [-2.0, 3.4641], "B": [0, 0], "C": [4.0, 0], "D": [6.0, 3.4641], "E": [4.0, 6.9282], "O": [0, 6.9282], "F": [1.0, 0], "K": [0.5, 3.4641], "H": [3.9641, 3.9641], "T": [3.4641, 7.4282], "G": [4.4641, 0.5], "I": [5.0718, 5.0718], "J": [6.9282, 6.9282], "Z": [7.7596, 7.7596]},
+      "items": [
+        {"poly": ["A", "B", "C", "D", "E", "O"], "fill": "teal"},
+        {"poly": ["O", "K", "H", "T"], "fill": "blue"},
+        {"poly": ["K", "F", "G", "H"], "fill": "blue"},
+        {"line": ["B", "J"], "stroke": "thin"},
+        {"line": ["E", "J"], "stroke": "dash"},
+        {"line": ["O", "B"], "stroke": "dash"},
+        {"line": ["B", "K"], "stroke": "dash"},
+        {"angle": ["J", "I", "D"], "label": "?", "r": 20},
+        {"label": "O", "at": "O", "pos": "nw"},
+        {"label": "E", "at": "E", "pos": "n"},
+        {"label": "J", "at": "J", "pos": "ne"},
+        {"label": "I", "at": "I", "pos": "w"},
+        {"label": "A", "at": "A", "pos": "w"},
+        {"label": "K", "at": "K", "pos": "ne"},
+        {"label": "H", "at": "H", "pos": "ne"},
+        {"label": "D", "at": "D", "pos": "e"},
+        {"label": "B", "at": "B", "pos": "sw"},
+        {"label": "F", "at": "F", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "se"},
+        {"label": "G", "at": "G", "pos": "se"}
+      ]
+    },
+    "TwoSquaresonaHexagonCircled": {
+      "points": {"A": [-2.0, 3.4641], "B": [0, 0], "C": [4.0, 0], "D": [6.0, 3.4641], "E": [4.0, 6.9282], "O": [0, 6.9282], "F": [1.0, 0], "K": [0.5, 3.4641], "H": [3.9641, 3.9641], "T": [3.4641, 7.4282], "G": [4.4641, 0.5], "I": [5.0718, 5.0718], "J": [6.9282, 6.9282], "Z": [7.7596, 7.7596]},
+      "items": [
+        {"poly": ["A", "B", "C", "D", "E", "O"], "fill": "teal"},
+        {"poly": ["O", "K", "H", "T"], "fill": "blue"},
+        {"poly": ["K", "F", "G", "H"], "fill": "blue"},
+        {"line": ["B", "Z"], "stroke": "thin"},
+        {"circle": "K", "r": 3.5, "stroke": "dash"},
+        {"line": ["O", "B"], "stroke": "dash"},
+        {"line": ["B", "K"], "stroke": "dash"},
+        {"line": ["O", "H"], "stroke": "dash"},
+        {"line": ["F", "H"], "stroke": "dash"},
+        {"angle": ["Z", "I", "D"], "label": "?", "r": 20},
+        {"label": "O", "at": "O", "pos": "n"},
+        {"label": "K", "at": "K", "pos": "ne"},
+        {"label": "H", "at": "H", "pos": "e"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "F", "at": "F", "pos": "s"}
+      ]
+    },
+    "TwoSquaresonaHexagonFirstSpecial": {
+      "points": {"A": [-2.0, 3.4641], "B": [0, 0], "C": [4.0, 0], "D": [6.0, 3.4641], "E": [4.0, 6.9282], "O": [0, 6.9282], "K": [0.0, 3.4641], "H": [3.4641, 3.4641], "T": [3.4641, 6.9282], "G": [3.4641, 0.0], "Z": [7.621, 7.621]},
+      "items": [
+        {"poly": ["A", "B", "C", "D", "E", "O"], "fill": "teal"},
+        {"poly": ["O", "K", "H", "T"], "fill": "blue"},
+        {"poly": ["K", "B", "G", "H"], "fill": "blue"},
+        {"line": ["B", "Z"]},
+        {"label": "O", "at": "O", "pos": "nw"},
+        {"label": "B, F", "at": "B", "pos": "sw"},
+        {"label": "H", "at": "H", "pos": "e"},
+        {"label": "G", "at": "G", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "se"}
+      ]
+    },
+    "TwoSquaresonaHexagonSecondSpecial": {
+      "points": {"A": [-2.0, 3.4641], "B": [0, 0], "C": [4.0, 0], "D": [6.0, 3.4641], "E": [4.0, 6.9282], "O": [0, 6.9282], "F": [-6.9282, 0], "K": [-3.4641, 3.4641], "T": [3.4641, 3.4641], "G": [-3.4641, -3.4641]},
+      "items": [
+        {"poly": ["A", "B", "C", "D", "E", "O"], "fill": "teal"},
+        {"poly": ["O", "K", "B", "T"], "fill": "blue"},
+        {"poly": ["K", "F", "G", "B"]},
+        {"line": ["O", "B"], "stroke": "dash"},
+        {"line": ["F", "B"], "stroke": "dash"},
+        {"label": "O", "at": "O", "pos": "n"},
+        {"label": "B, H", "at": "B", "pos": "se"},
+        {"label": "C", "at": "C", "pos": "se"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Angle in the same segment", "tex": "\\angle FBH = \\angle FOH", "note": "$O$, $B$, $F$, $H$ lie on a circle centred on $K$"},
+    {"name": "Angle in a semicircle", "tex": "\\angle OBF = 90^\\circ \\Rightarrow OF \\text{ is a diameter}"},
+    {"name": "Diagonal of a square", "tex": "\\text{diagonal makes } 45^\\circ \\text{ with each side}"},
+    {"name": "Exterior angle of a regular hexagon", "tex": "\\tfrac{360^\\circ}{6} = 60^\\circ"},
+    {"name": "Angles in a triangle", "tex": "a + b + c = 180^\\circ"},
+    {"name": "Base angles of an isosceles triangle", "tex": "AB = AC \\Rightarrow \\angle B = \\angle C", "note": "$KB = KF = KH$"}
+  ]
+}

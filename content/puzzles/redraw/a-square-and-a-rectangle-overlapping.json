@@ -1,0 +1,198 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    4,
+    0
+   ],
+   "D": [
+    4,
+    4
+   ],
+   "E": [
+    0,
+    4
+   ],
+   "Q": [
+    0,
+    0
+   ],
+   "C": [
+    4,
+    3
+   ],
+   "B": [
+    4.70588,
+    2.82353
+   ],
+   "P": [
+    -0.70588,
+    1.17647
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "E",
+     "B",
+     "A",
+     "P"
+    ],
+    "fill": "pink",
+    "stroke": "none",
+    "clip": [
+     {
+      "poly": [
+       "Q",
+       "A",
+       "D",
+       "E"
+      ]
+     }
+    ]
+   },
+   {
+    "poly": [
+     "E",
+     "B",
+     "A",
+     "P"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "Q",
+     "A",
+     "D",
+     "E"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "ASquareandaRectangleOverlappingLabelled": {
+   "points": {
+    "A": [
+     4,
+     0
+    ],
+    "D": [
+     4,
+     4
+    ],
+    "E": [
+     0,
+     4
+    ],
+    "Q": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     3
+    ],
+    "B": [
+     4.70588,
+     2.82353
+    ],
+    "P": [
+     -0.70588,
+     1.17647
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "E",
+      "B",
+      "A",
+      "P"
+     ],
+     "fill": "pink",
+     "stroke": "none",
+     "clip": [
+      {
+       "poly": [
+        "Q",
+        "A",
+        "D",
+        "E"
+       ]
+      }
+     ]
+    },
+    {
+     "poly": [
+      "E",
+      "B",
+      "A",
+      "P"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "Q",
+      "A",
+      "D",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "E",
+      "B",
+      "A"
+     ],
+     "right": true
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "the unshaded part of the square is triangle $ECD$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $EDC$"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\triangle CBA \\sim \\triangle CDE",
+   "note": "vertically opposite angles at $C$"
+  }
+ ]
+}

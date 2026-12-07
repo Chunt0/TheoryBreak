@@ -1,0 +1,78 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      1.7071,
+      0
+     ],
+     [
+      1.7071,
+      1.7071
+     ],
+     [
+      0,
+      1.7071
+     ]
+    ],
+    "fill": "pink",
+    "stroke": "none"
+   },
+   {
+    "segment": [
+     1,
+     0.7071
+    ],
+    "r": 1,
+    "from": 45,
+    "to": 225,
+    "fill": "blue",
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      1.7071,
+      0
+     ],
+     [
+      1.7071,
+      1.7071
+     ],
+     [
+      0,
+      1.7071
+     ]
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {},
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "OH \\perp \\text{top}, ; OJ \\perp \\text{left side}"
+  },
+  {
+   "name": "Isosceles right-angled triangle",
+   "tex": "\\text{legs} = \\frac{r}{\\sqrt2}",
+   "note": "so the square's side is $r(1 + \\frac{1}{\\sqrt2})$"
+  },
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac12 \\pi r^2",
+   "note": "compare with half the square"
+  }
+ ]
+}

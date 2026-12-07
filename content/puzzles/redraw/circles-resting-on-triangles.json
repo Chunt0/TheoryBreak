@@ -1,0 +1,246 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1.43,
+    0
+   ],
+   "C": [
+    2.86,
+    0
+   ],
+   "D": [
+    3.86,
+    0
+   ],
+   "E": [
+    3.86,
+    1.43
+   ],
+   "F": [
+    1.43,
+    1
+   ]
+  },
+  "items": [
+   {
+    "segment": [
+     0.715,
+     0.5
+    ],
+    "r": 0.8725,
+    "from": -325.0349,
+    "to": -145.0349,
+    "stroke": "bold"
+   },
+   {
+    "segment": [
+     2.645,
+     1.215
+    ],
+    "r": 1.2339,
+    "from": -349.9651,
+    "to": -169.9651,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "F"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "B",
+     "C",
+     "F"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "C",
+     "D",
+     "E"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "14",
+    "at": [
+     0.465,
+     0.8575
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "?",
+    "at": [
+     2.5375,
+     1.8225
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "CirclesRestingonTrianglesLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1.43,
+     0
+    ],
+    "C": [
+     2.86,
+     0
+    ],
+    "D": [
+     3.86,
+     0
+    ],
+    "E": [
+     3.86,
+     1.43
+    ],
+    "F": [
+     1.43,
+     1
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      0.715,
+      0.5
+     ],
+     "r": 0.8725,
+     "from": -325.0349,
+     "to": -145.0349,
+     "stroke": "bold"
+    },
+    {
+     "segment": [
+      2.645,
+      1.215
+     ],
+     "r": 1.2339,
+     "from": -349.9651,
+     "to": -169.9651,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "F"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "B",
+      "C",
+      "F"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "C",
+      "D",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "14",
+     "at": [
+      0.465,
+      0.8575
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "?",
+     "at": [
+      2.5375,
+      1.8225
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "angle": [
+      "E",
+      "C",
+      "F"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angles on a straight line",
+   "tex": "a + b = 180^\\circ",
+   "note": "the two equal angles at $B$ are right angles"
+  },
+  {
+   "name": "Angle sum of a triangle",
+   "tex": "a + b + c = 180^\\circ",
+   "note": "leaves $90^\\circ$ for $\\angle ECF$"
+  },
+  {
+   "name": "Isosceles right-angled triangle",
+   "tex": "FE = \\sqrt2\\, FC"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{length} \\times \\sqrt2 \\Rightarrow \\text{area} \\times 2"
+  }
+ ]
+}

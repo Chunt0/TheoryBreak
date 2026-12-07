@@ -1,0 +1,223 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -0.92388,
+    -0.38268
+   ],
+   "B": [
+    0.92388,
+    -0.38268
+   ],
+   "C": [
+    0.26103,
+    1.56999
+   ],
+   "D": [
+    0.5,
+    0.86603
+   ],
+   "E": [
+    -0.08716,
+    0.99619
+   ],
+   "O": [
+    0,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "O",
+     "E"
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "B",
+     "D",
+     "O"
+    ],
+    "fill": "purple"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "O"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "angle": [
+     "A",
+     "C",
+     "B"
+    ],
+    "label": "50\u00b0"
+   },
+   {
+    "angle": [
+     "D",
+     "O",
+     "E"
+    ],
+    "label": "35\u00b0"
+   },
+   {
+    "angle": [
+     "B",
+     "O",
+     "A"
+    ],
+    "label": "?"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeIsoscelesTrianglesinaTriangleLabelled": {
+   "points": {
+    "A": [
+     -0.92388,
+     -0.38268
+    ],
+    "B": [
+     0.92388,
+     -0.38268
+    ],
+    "C": [
+     0.26103,
+     1.56999
+    ],
+    "D": [
+     0.5,
+     0.86603
+    ],
+    "E": [
+     -0.08716,
+     0.99619
+    ],
+    "O": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "O",
+      "E"
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "B",
+      "D",
+      "O"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "O"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "angle": [
+      "A",
+      "C",
+      "B"
+     ],
+     "label": "50\u00b0"
+    },
+    {
+     "angle": [
+      "D",
+      "O",
+      "E"
+     ],
+     "label": "35\u00b0"
+    },
+    {
+     "angle": [
+      "B",
+      "O",
+      "A"
+     ],
+     "label": "?"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angles at a point",
+   "tex": "\\text{sum} = 360^\\circ"
+  },
+  {
+   "name": "Angles in an isosceles triangle",
+   "tex": "\\text{base angles} = \\frac{180^\\circ - \\text{apex}}{2}"
+  },
+  {
+   "name": "Angles on a straight line",
+   "tex": "\\text{sum} = 180^\\circ"
+  },
+  {
+   "name": "Angles in a quadrilateral",
+   "tex": "\\text{sum} = 360^\\circ",
+   "note": "for $ODCE$"
+  }
+ ]
+}

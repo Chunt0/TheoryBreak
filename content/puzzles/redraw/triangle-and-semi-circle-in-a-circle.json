@@ -1,0 +1,349 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -0.866,
+    -0.5
+   ],
+   "B": [
+    0.866,
+    -0.5
+   ],
+   "C": [
+    0,
+    1
+   ],
+   "D": [
+    -0.433,
+    0.25
+   ],
+   "E": [
+    0,
+    -0.5
+   ],
+   "F": [
+    0.433,
+    0.25
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      -0.866,
+      -0.5
+     ],
+     [
+      0.866,
+      -0.5
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "fill": "orange",
+    "stroke": "none",
+    "cut": [
+     {
+      "segment": [
+       0,
+       -0.5
+      ],
+      "r": 0.866,
+      "from": 0,
+      "to": 180
+     }
+    ]
+   },
+   {
+    "segment": [
+     0,
+     -0.5
+    ],
+    "r": 0.866,
+    "from": 0,
+    "to": 180,
+    "fill": "orange",
+    "stroke": "none",
+    "cut": [
+     {
+      "poly": [
+       [
+        -0.866,
+        -0.5
+       ],
+       [
+        0.866,
+        -0.5
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      -0.866,
+      -0.5
+     ],
+     [
+      0.866,
+      -0.5
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "segment": [
+     0,
+     -0.5
+    ],
+    "r": 0.866,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "TriangleandSemiCircleinaCircleAnnotated": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -0.866,
+     -0.5
+    ],
+    "B": [
+     0.866,
+     -0.5
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     -0.433,
+     0.25
+    ],
+    "E": [
+     0,
+     -0.5
+    ],
+    "F": [
+     0.433,
+     0.25
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       -0.866,
+       -0.5
+      ],
+      [
+       0.866,
+       -0.5
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "fill": "orange",
+     "stroke": "none",
+     "cut": [
+      {
+       "segment": [
+        0,
+        -0.5
+       ],
+       "r": 0.866,
+       "from": 0,
+       "to": 180
+      }
+     ]
+    },
+    {
+     "segment": [
+      0,
+      -0.5
+     ],
+     "r": 0.866,
+     "from": 0,
+     "to": 180,
+     "fill": "orange",
+     "stroke": "none",
+     "cut": [
+      {
+       "poly": [
+        [
+         -0.866,
+         -0.5
+        ],
+        [
+         0.866,
+         -0.5
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       -0.866,
+       -0.5
+      ],
+      [
+       0.866,
+       -0.5
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "segment": [
+      0,
+      -0.5
+     ],
+     "r": 0.866,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "D",
+      "E",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Equilateral triangles",
+   "tex": "AED,; BEF,; DEF,; CDF \\text{ are all equilateral}",
+   "note": "radii $EA = ED$ and a $60^\\circ$ angle"
+  },
+  {
+   "name": "Dissection",
+   "tex": "\\text{the segment on } DF \\text{ matches the one on } FB",
+   "note": "the shaded parts make one $60^\\circ$ sector"
+  },
+  {
+   "name": "Area of a sector",
+   "tex": "A = \\frac{\\theta}{360^\\circ} \\pi r^2"
+  },
+  {
+   "name": "Circumradius vs height",
+   "tex": "EB = \\tfrac{\\sqrt3}{2} OB"
+  }
+ ]
+}

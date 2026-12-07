@@ -1,0 +1,330 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -3.0,
+    0.0
+   ],
+   "B": [
+    -2.0,
+    0.0
+   ],
+   "C": [
+    -1.0,
+    0.0
+   ],
+   "D": [
+    0.0,
+    0.0
+   ],
+   "E": [
+    0.0,
+    3.0
+   ],
+   "F": [
+    -2.0,
+    2.23607
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      -3,
+      -4
+     ],
+     [
+      -2,
+      -4
+     ],
+     [
+      -2,
+      4
+     ],
+     [
+      -3,
+      4
+     ]
+    ],
+    "fill": "yellow",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": "D",
+      "r": 3
+     }
+    ]
+   },
+   {
+    "poly": [
+     [
+      -2,
+      -4
+     ],
+     [
+      -1,
+      -4
+     ],
+     [
+      -1,
+      4
+     ],
+     [
+      -2,
+      4
+     ]
+    ],
+    "fill": "green",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": "D",
+      "r": 3
+     }
+    ]
+   },
+   {
+    "poly": [
+     [
+      -1,
+      -4
+     ],
+     [
+      0,
+      -4
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      -1,
+      4
+     ]
+    ],
+    "fill": "blue",
+    "stroke": "none",
+    "clip": [
+     {
+      "circle": "D",
+      "r": 3
+     }
+    ]
+   },
+   {
+    "segment": "B",
+    "r": 2.23607,
+    "from": 90,
+    "to": 270
+   },
+   {
+    "segment": "D",
+    "r": 3,
+    "from": 90,
+    "to": 270
+   },
+   {
+    "segment": "C",
+    "r": 3.16228,
+    "from": 270,
+    "to": 450
+   }
+  ]
+ },
+ "figures": {
+  "ThreeSemiCirclesLabelled": {
+   "points": {
+    "A": [
+     -3.0,
+     0.0
+    ],
+    "B": [
+     -2.0,
+     0.0
+    ],
+    "C": [
+     -1.0,
+     0.0
+    ],
+    "D": [
+     0.0,
+     0.0
+    ],
+    "E": [
+     0.0,
+     3.0
+    ],
+    "F": [
+     -2.0,
+     2.23607
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       -3,
+       -4
+      ],
+      [
+       -2,
+       -4
+      ],
+      [
+       -2,
+       4
+      ],
+      [
+       -3,
+       4
+      ]
+     ],
+     "fill": "yellow",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": "D",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "poly": [
+      [
+       -2,
+       -4
+      ],
+      [
+       -1,
+       -4
+      ],
+      [
+       -1,
+       4
+      ],
+      [
+       -2,
+       4
+      ]
+     ],
+     "fill": "green",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": "D",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "poly": [
+      [
+       -1,
+       -4
+      ],
+      [
+       0,
+       -4
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       -1,
+       4
+      ]
+     ],
+     "fill": "blue",
+     "stroke": "none",
+     "clip": [
+      {
+       "circle": "D",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "segment": "B",
+     "r": 2.23607,
+     "from": 90,
+     "to": 270
+    },
+    {
+     "segment": "D",
+     "r": 3,
+     "from": 90,
+     "to": 270
+    },
+    {
+     "segment": "C",
+     "r": 3.16228,
+     "from": 270,
+     "to": 450
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "sw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "sw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2",
+   "note": "in triangles $FBD$ and $CDE$"
+  },
+  {
+   "name": "Area of a semicircle",
+   "tex": "A=\\tfrac12\\pi r^2"
+  }
+ ]
+}

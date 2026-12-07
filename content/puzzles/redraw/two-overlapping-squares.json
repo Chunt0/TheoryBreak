@@ -1,0 +1,229 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    10.0
+   ],
+   "B": [
+    0,
+    0
+   ],
+   "C": [
+    5,
+    0
+   ],
+   "C2": [
+    15.0,
+    5
+   ],
+   "A2": [
+    10.0,
+    15.0
+   ],
+   "D": [
+    10.0,
+    10.0
+   ],
+   "E": [
+    8.0,
+    14.0
+   ],
+   "E2": [
+    13.0,
+    4.0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "E",
+     "A2",
+     "C2",
+     "E2"
+    ],
+    "fill": "teal",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      10.0,
+      0
+     ],
+     [
+      10.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "C2",
+     "A2"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "E2"
+    ],
+    "stroke": "dash"
+   },
+   {
+    "dim": [
+     "B",
+     "C"
+    ],
+    "text": "5",
+    "side": "right",
+    "offset": 16
+   }
+  ]
+ },
+ "figures": {
+  "TwoOverlappingSquaresLabelled": {
+   "points": {
+    "A": [
+     0,
+     10.0
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     5,
+     0
+    ],
+    "C2": [
+     15.0,
+     5
+    ],
+    "A2": [
+     10.0,
+     15.0
+    ],
+    "D": [
+     10.0,
+     10.0
+    ],
+    "E": [
+     8.0,
+     14.0
+    ],
+    "E2": [
+     13.0,
+     4.0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "E",
+      "A2",
+      "C2",
+      "E2"
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       10.0,
+       0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       0,
+       10.0
+      ]
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "C2",
+      "A2"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "E2"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "dim": [
+      "B",
+      "C"
+     ],
+     "text": "5",
+     "side": "right",
+     "offset": 16
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "nw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "sw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$b^2 = a^2 + 5^2$ in triangle $ABC$"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\dfrac{AE}{AD} = \\dfrac{AB}{AC}",
+   "note": "$AED \\sim ABC$"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = w \\times h"
+  }
+ ]
+}

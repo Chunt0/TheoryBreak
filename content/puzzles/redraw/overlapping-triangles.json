@@ -1,0 +1,188 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    4,
+    0
+   ],
+   "C": [
+    4,
+    3
+   ],
+   "D": [
+    0,
+    3
+   ],
+   "E": [
+    5,
+    0
+   ],
+   "F": [
+    3.2,
+    2.4
+   ],
+   "G": [
+    2,
+    1.5
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "G"
+    ],
+    "fill": "green",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "E",
+     "F"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "OverlappingTrianglesLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     4,
+     3
+    ],
+    "D": [
+     0,
+     3
+    ],
+    "E": [
+     5,
+     0
+    ],
+    "F": [
+     3.2,
+     2.4
+    ],
+    "G": [
+     2,
+     1.5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "G"
+     ],
+     "fill": "green",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "E",
+      "F"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "D",
+      "C",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "\\angle BAF = \\angle DBA",
+   "note": "so $AF$ runs along the diagonal $AC$ of rectangle $ABCD$"
+  },
+  {
+   "name": "Diagonals of a rectangle",
+   "tex": "\\text{bisect each other}",
+   "note": "$G$ is the centre: triangle $ABG$ is a quarter of the rectangle"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = l \\times w"
+  }
+ ]
+}

@@ -1,0 +1,416 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    1
+   ],
+   "G": [
+    -0.87462,
+    1.48481
+   ],
+   "H": [
+    0.97437,
+    1.22495
+   ],
+   "C": [
+    -0.30902,
+    1.95106
+   ],
+   "D": [
+    -1.69766,
+    0
+   ],
+   "E": [
+    1.25717,
+    0
+   ],
+   "F": [
+    0.38835,
+    3.76327
+   ],
+   "A": [
+    -2.67584,
+    0
+   ],
+   "B": [
+    3.13946,
+    0
+   ],
+   "I": [
+    0,
+    0
+   ]
+  },
+  "items": [
+   {
+    "circle": "O",
+    "r": 1,
+    "stroke": "solid"
+   },
+   {
+    "poly": [
+     "D",
+     "E",
+     "F"
+    ]
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "angle": [
+     "G",
+     "C",
+     "H"
+    ],
+    "fill": "red",
+    "r": 20
+   },
+   {
+    "angle": [
+     "A",
+     "G",
+     "D"
+    ],
+    "fill": "red",
+    "r": 20
+   },
+   {
+    "angle": [
+     "E",
+     "H",
+     "B"
+    ],
+    "fill": "red",
+    "r": 20
+   }
+  ]
+ },
+ "figures": {
+  "TwoOverlappingTrianglesandaCircleLabelled": {
+   "points": {
+    "O": [
+     0,
+     1
+    ],
+    "G": [
+     -0.87462,
+     1.48481
+    ],
+    "H": [
+     0.97437,
+     1.22495
+    ],
+    "C": [
+     -0.30902,
+     1.95106
+    ],
+    "D": [
+     -1.69766,
+     0
+    ],
+    "E": [
+     1.25717,
+     0
+    ],
+    "F": [
+     0.38835,
+     3.76327
+    ],
+    "A": [
+     -2.67584,
+     0
+    ],
+    "B": [
+     3.13946,
+     0
+    ],
+    "I": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "circle": "O",
+     "r": 1,
+     "stroke": "solid"
+    },
+    {
+     "poly": [
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "angle": [
+      "G",
+      "C",
+      "H"
+     ],
+     "fill": "red",
+     "r": 20
+    },
+    {
+     "angle": [
+      "A",
+      "G",
+      "D"
+     ],
+     "fill": "red",
+     "r": 20
+    },
+    {
+     "angle": [
+      "E",
+      "H",
+      "B"
+     ],
+     "fill": "red",
+     "r": 20
+    },
+    {
+     "line": [
+      "G",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "G",
+      "O",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "I"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "ne"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "sw"
+    }
+   ]
+  },
+  "TwoOverlappingTrianglesandaCircleSpecial": {
+   "points": {
+    "O": [
+     0,
+     1
+    ],
+    "G": [
+     -0.86603,
+     1.5
+    ],
+    "H": [
+     0.86603,
+     1.5
+    ],
+    "C": [
+     0.0,
+     2.0
+    ],
+    "D": [
+     -1.73205,
+     0
+    ],
+    "E": [
+     1.73205,
+     0
+    ],
+    "F": [
+     -0.0,
+     3.0
+    ],
+    "A": [
+     -3.4641,
+     0
+    ],
+    "B": [
+     3.4641,
+     0
+    ],
+    "I": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "circle": "O",
+     "r": 1,
+     "stroke": "solid"
+    },
+    {
+     "poly": [
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "G",
+      "O",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "O",
+      "I"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "ne"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "sw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Alternate segment theorem",
+   "tex": "\\angle FHC = \\angle HGC",
+   "note": "tangent $FH$, chord $HC$"
+  },
+  {
+   "name": "Vertically opposite angles",
+   "tex": "\\angle FHC = \\angle EHB"
+  },
+  {
+   "name": "Angles in a triangle",
+   "tex": "a + b + c = 180^\\circ",
+   "note": "triangle $CGH$"
+  },
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle GOH = 2\\,\\angle GCH"
+  },
+  {
+   "name": "Tangent meets radius",
+   "tex": "OG \\perp FG",
+   "note": "then angles in quadrilaterals sum to $360^\\circ$"
+  }
+ ]
+}

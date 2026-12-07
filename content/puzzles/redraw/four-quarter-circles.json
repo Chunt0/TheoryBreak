@@ -1,0 +1,194 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    3,
+    0
+   ],
+   "B": [
+    3,
+    3
+   ],
+   "C": [
+    3,
+    4
+   ],
+   "D": [
+    2,
+    4
+   ],
+   "E": [
+    0,
+    4
+   ]
+  },
+  "items": [
+   {
+    "sector": "O",
+    "r": 5,
+    "from": 0,
+    "to": 90
+   },
+   {
+    "sector": "E",
+    "r": 2,
+    "from": 270,
+    "to": 360,
+    "fill": "yellow"
+   },
+   {
+    "sector": "A",
+    "r": 3,
+    "from": 90,
+    "to": 180,
+    "fill": "green"
+   },
+   {
+    "sector": "C",
+    "r": 1,
+    "from": 180,
+    "to": 270,
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     "O",
+     "A",
+     "C",
+     "E"
+    ]
+   }
+  ]
+ },
+ "figures": {
+  "FourQuarterCirclesLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     3,
+     0
+    ],
+    "B": [
+     3,
+     3
+    ],
+    "C": [
+     3,
+     4
+    ],
+    "D": [
+     2,
+     4
+    ],
+    "E": [
+     0,
+     4
+    ]
+   },
+   "items": [
+    {
+     "sector": "O",
+     "r": 5,
+     "from": 0,
+     "to": 90
+    },
+    {
+     "sector": "E",
+     "r": 2,
+     "from": 270,
+     "to": 360,
+     "fill": "yellow"
+    },
+    {
+     "sector": "A",
+     "r": 3,
+     "from": 90,
+     "to": 180,
+     "fill": "green"
+    },
+    {
+     "sector": "C",
+     "r": 1,
+     "from": 180,
+     "to": 270,
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      "O",
+      "A",
+      "C",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "sw"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Diagonals of a rectangle",
+   "tex": "OC = AE",
+   "note": "$d = b + c$; the width gives $a + b = c$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $OAC$"
+  },
+  {
+   "name": "Area of a quarter circle",
+   "tex": "A = \\tfrac14 \\pi r^2"
+  }
+ ]
+}

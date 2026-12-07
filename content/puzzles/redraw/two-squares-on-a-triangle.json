@@ -1,0 +1,210 @@
+{
+ "diagram": {
+  "points": {
+   "B": [
+    0,
+    0
+   ],
+   "C": [
+    4,
+    0
+   ],
+   "D": [
+    4,
+    1.9
+   ],
+   "O": [
+    2.0,
+    0.95
+   ],
+   "A": [
+    1.05,
+    2.95
+   ],
+   "P1": [
+    -0.95,
+    2.0
+   ],
+   "Q": [
+    3.05,
+    3.9
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "B",
+     "O",
+     "A",
+     "P1"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "O",
+     "D",
+     "Q",
+     "A"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "B",
+     "C",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "angle": [
+     "B",
+     "C",
+     "D"
+    ],
+    "right": true
+   },
+   {
+    "line": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "angle": [
+     "B",
+     "C",
+     "A"
+    ],
+    "label": "?",
+    "r": 30
+   }
+  ]
+ },
+ "figures": {
+  "TwoSquaresonaTriangleLabelled": {
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     4,
+     1.9
+    ],
+    "O": [
+     2.0,
+     0.95
+    ],
+    "A": [
+     1.05,
+     2.95
+    ],
+    "P1": [
+     -0.95,
+     2.0
+    ],
+    "Q": [
+     3.05,
+     3.9
+    ]
+   },
+   "items": [
+    {
+     "circle": "O",
+     "r": 2.21416,
+     "stroke": "dash"
+    },
+    {
+     "poly": [
+      "B",
+      "O",
+      "A",
+      "P1"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "O",
+      "D",
+      "Q",
+      "A"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "B",
+      "C",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "B",
+      "C",
+      "D"
+     ],
+     "right": true
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "angle": [
+      "B",
+      "C",
+      "A"
+     ],
+     "label": "?",
+     "r": 30
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "sw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle BCD = 90^\\circ \\Rightarrow C \\text{ is on the circle with diameter } BD"
+  },
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle ACB = \\tfrac12 \\angle AOB"
+  }
+ ]
+}

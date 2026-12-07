@@ -1,0 +1,355 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    1
+   ],
+   "B": [
+    -0.866,
+    0.5
+   ],
+   "C": [
+    -0.866,
+    0
+   ],
+   "D": [
+    -0.866,
+    -0.5
+   ],
+   "E": [
+    0,
+    -1
+   ],
+   "F": [
+    0,
+    0
+   ],
+   "G": [
+    -0.5774,
+    0
+   ],
+   "G2": [
+    0.5774,
+    0
+   ],
+   "Rl": [
+    0.866,
+    -0.5
+   ],
+   "Ru": [
+    0.866,
+    0.5
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "G",
+     "E",
+     "G2"
+    ],
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "B",
+     "G",
+     "D"
+    ],
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "Ru",
+     "G2",
+     "Rl"
+    ],
+    "fill": "blue",
+    "stroke": "none"
+   },
+   {
+    "line": [
+     "A",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "E"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "Rl"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "Ru"
+    ]
+   },
+   {
+    "line": [
+     "B",
+     "D"
+    ]
+   },
+   {
+    "line": [
+     "Ru",
+     "Rl"
+    ]
+   },
+   {
+    "poly": [
+     [
+      0,
+      1
+     ],
+     [
+      -0.866,
+      0.5
+     ],
+     [
+      -0.866,
+      -0.5
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0.866,
+      -0.5
+     ],
+     [
+      0.866,
+      0.5
+     ]
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "CrossedHexagonLabelled": {
+   "points": {
+    "A": [
+     0,
+     1
+    ],
+    "B": [
+     -0.866,
+     0.5
+    ],
+    "C": [
+     -0.866,
+     0
+    ],
+    "D": [
+     -0.866,
+     -0.5
+    ],
+    "E": [
+     0,
+     -1
+    ],
+    "F": [
+     0,
+     0
+    ],
+    "G": [
+     -0.5774,
+     0
+    ],
+    "G2": [
+     0.5774,
+     0
+    ],
+    "Rl": [
+     0.866,
+     -0.5
+    ],
+    "Ru": [
+     0.866,
+     0.5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "G",
+      "E",
+      "G2"
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "B",
+      "G",
+      "D"
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "Ru",
+      "G2",
+      "Rl"
+     ],
+     "fill": "blue",
+     "stroke": "none"
+    },
+    {
+     "line": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "Rl"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "Ru"
+     ]
+    },
+    {
+     "line": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "Ru",
+      "Rl"
+     ]
+    },
+    {
+     "poly": [
+      [
+       0,
+       1
+      ],
+      [
+       -0.866,
+       0.5
+      ],
+      [
+       -0.866,
+       -0.5
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0.866,
+       -0.5
+      ],
+      [
+       0.866,
+       0.5
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "B",
+      "F",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "C",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "nw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "w"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "sw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "e"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "\\text{area} \\times k^2",
+   "note": "$BGD \\sim AGE$ with $k = 2$ (vertically opposite angles, parallel sides)"
+  },
+  {
+   "name": "Regular hexagon",
+   "tex": "BFD = \\tfrac16 \\text{ of the hexagon}"
+  },
+  {
+   "name": "Crossed trapezium",
+   "tex": "1 : s : s : s^2",
+   "note": "areas of the four triangles, $s$ = ratio of the parallel sides"
+  }
+ ]
+}

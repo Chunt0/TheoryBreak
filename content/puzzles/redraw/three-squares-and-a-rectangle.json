@@ -1,0 +1,441 @@
+{
+ "diagram": {
+  "points": {
+   "C": [
+    0,
+    0
+   ],
+   "P": [
+    -4,
+    0
+   ],
+   "B": [
+    -4,
+    4
+   ],
+   "Q": [
+    0,
+    4
+   ],
+   "R": [
+    3,
+    0
+   ],
+   "E": [
+    3,
+    3
+   ],
+   "S": [
+    0,
+    3
+   ],
+   "T": [
+    -4,
+    5
+   ],
+   "A": [
+    -3,
+    5
+   ],
+   "U": [
+    -3,
+    4
+   ],
+   "F": [
+    0.52941,
+    7.11765
+   ],
+   "D": [
+    3.52941,
+    2.11765
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "C",
+     "A",
+     "F",
+     "D"
+    ],
+    "fill": "yellow",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "P",
+     "C",
+     "Q",
+     "B"
+    ]
+   },
+   {
+    "poly": [
+     "C",
+     "R",
+     "E",
+     "S"
+    ]
+   },
+   {
+    "poly": [
+     "B",
+     "U",
+     "A",
+     "T"
+    ]
+   },
+   {
+    "poly": [
+     "C",
+     "A",
+     "F",
+     "D"
+    ]
+   },
+   {
+    "dim": [
+     "P",
+     "C"
+    ],
+    "text": "4",
+    "side": "right"
+   },
+   {
+    "dim": [
+     "C",
+     "R"
+    ],
+    "text": "3",
+    "side": "right"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeSquaresandaRectangleAnnotated": {
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "P": [
+     -4,
+     0
+    ],
+    "B": [
+     -4,
+     4
+    ],
+    "Q": [
+     0,
+     4
+    ],
+    "R": [
+     3,
+     0
+    ],
+    "E": [
+     3,
+     3
+    ],
+    "S": [
+     0,
+     3
+    ],
+    "T": [
+     -4,
+     5
+    ],
+    "A": [
+     -3,
+     5
+    ],
+    "U": [
+     -3,
+     4
+    ],
+    "F": [
+     0.52941,
+     7.11765
+    ],
+    "D": [
+     3.52941,
+     2.11765
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "C",
+      "A",
+      "F",
+      "D"
+     ],
+     "fill": "yellow",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "P",
+      "C",
+      "Q",
+      "B"
+     ]
+    },
+    {
+     "poly": [
+      "C",
+      "R",
+      "E",
+      "S"
+     ]
+    },
+    {
+     "poly": [
+      "B",
+      "U",
+      "A",
+      "T"
+     ]
+    },
+    {
+     "poly": [
+      "C",
+      "A",
+      "F",
+      "D"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "B",
+      "C",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "dim": [
+      "P",
+      "C"
+     ],
+     "text": "4",
+     "side": "right",
+     "offset": 30
+    },
+    {
+     "dim": [
+      "C",
+      "R"
+     ],
+     "text": "3",
+     "side": "right",
+     "offset": 30
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "w"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    }
+   ]
+  },
+  "ThreeSquaresAndARectangleInvarianceA": {
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "P": [
+     -4,
+     0
+    ],
+    "B": [
+     -4,
+     4
+    ],
+    "Q": [
+     0,
+     4
+    ],
+    "R": [
+     3,
+     0
+    ],
+    "E": [
+     3,
+     3
+    ],
+    "S": [
+     0,
+     3
+    ],
+    "F": [
+     -1,
+     7
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "C",
+      "B",
+      "F",
+      "E"
+     ],
+     "fill": "yellow",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "P",
+      "C",
+      "Q",
+      "B"
+     ]
+    },
+    {
+     "poly": [
+      "C",
+      "R",
+      "E",
+      "S"
+     ]
+    },
+    {
+     "poly": [
+      "C",
+      "B",
+      "F",
+      "E"
+     ],
+     "stroke": "bold"
+    }
+   ]
+  },
+  "ThreeSquaresAndARectangleInvarianceB": {
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "P": [
+     -4,
+     0
+    ],
+    "B": [
+     -4,
+     4
+    ],
+    "Q": [
+     0,
+     4
+    ],
+    "R": [
+     3,
+     0
+    ],
+    "E": [
+     3,
+     3
+    ],
+    "S": [
+     0,
+     3
+    ],
+    "T": [
+     -4,
+     8
+    ],
+    "A": [
+     0,
+     8
+    ],
+    "F": [
+     3,
+     8
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "C",
+      "A",
+      "F",
+      "R"
+     ],
+     "fill": "yellow",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "P",
+      "C",
+      "Q",
+      "B"
+     ]
+    },
+    {
+     "poly": [
+      "B",
+      "Q",
+      "A",
+      "T"
+     ]
+    },
+    {
+     "poly": [
+      "C",
+      "R",
+      "E",
+      "S"
+     ]
+    },
+    {
+     "poly": [
+      "C",
+      "A",
+      "F",
+      "R"
+     ],
+     "stroke": "bold"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{AC}{BC} = \\frac{EC}{DC}",
+   "note": "$\\triangle ABC \\sim \\triangle EDC$, so $AC \\times DC = EC \\times BC$"
+  },
+  {
+   "name": "Diagonal of a square",
+   "tex": "d = s\\sqrt{2}"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = w \\times h"
+  }
+ ]
+}

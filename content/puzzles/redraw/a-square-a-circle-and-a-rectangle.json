@@ -1,0 +1,297 @@
+{
+ "diagram": {
+  "points": {
+   "I": [
+    0,
+    0
+   ],
+   "J": [
+    2,
+    0
+   ],
+   "D": [
+    0,
+    1
+   ],
+   "A": [
+    0,
+    -1
+   ],
+   "B": [
+    2,
+    -1
+   ],
+   "C": [
+    2,
+    1
+   ],
+   "O": [
+    0.75,
+    0
+   ],
+   "E": [
+    -0.5,
+    -1.25
+   ],
+   "F": [
+    1.5,
+    -1.25
+   ],
+   "G": [
+    1.5,
+    1.25
+   ],
+   "H": [
+    -0.5,
+    1.25
+   ],
+   "M": [
+    1.5,
+    1
+   ],
+   "L": [
+    1.5,
+    -1
+   ],
+   "K": [
+    1,
+    0.5
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "L",
+     "M",
+     "D"
+    ],
+    "fill": "green",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "poly": [
+     "E",
+     "F",
+     "G",
+     "H"
+    ]
+   },
+   {
+    "circle": "O",
+    "r": 1.25
+   }
+  ]
+ },
+ "figures": {
+  "ASquareACircleandaRectangleLabelled": {
+   "points": {
+    "I": [
+     0,
+     0
+    ],
+    "J": [
+     2,
+     0
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "A": [
+     0,
+     -1
+    ],
+    "B": [
+     2,
+     -1
+    ],
+    "C": [
+     2,
+     1
+    ],
+    "O": [
+     0.75,
+     0
+    ],
+    "E": [
+     -0.5,
+     -1.25
+    ],
+    "F": [
+     1.5,
+     -1.25
+    ],
+    "G": [
+     1.5,
+     1.25
+    ],
+    "H": [
+     -0.5,
+     1.25
+    ],
+    "M": [
+     1.5,
+     1
+    ],
+    "L": [
+     1.5,
+     -1
+    ],
+    "K": [
+     1,
+     0.5
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "L",
+      "M",
+      "D"
+     ],
+     "fill": "green",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "poly": [
+      "E",
+      "F",
+      "G",
+      "H"
+     ]
+    },
+    {
+     "circle": "O",
+     "r": 1.25
+    },
+    {
+     "line": [
+      "I",
+      "J",
+      "D",
+      "O",
+      "K"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "D",
+      "K",
+      "O"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "ne"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "sw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "se"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "nw"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "w"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "e"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "ne"
+    },
+    {
+     "label": "L",
+     "at": "L",
+     "pos": "nw"
+    },
+    {
+     "label": "M",
+     "at": "M",
+     "pos": "sw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$DJ = \\sqrt5\\,x$ in triangle $DIJ$"
+  },
+  {
+   "name": "Isosceles triangle",
+   "tex": "\\text{the altitude bisects the base}",
+   "note": "$OD = OJ$ are radii"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\dfrac{a}{b} = \\dfrac{a'}{b'}",
+   "note": "$OKJ \\sim DIJ$"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = w \\times h"
+  }
+ ]
+}

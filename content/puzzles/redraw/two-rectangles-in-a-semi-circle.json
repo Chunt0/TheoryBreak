@@ -1,0 +1,241 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -2.3,
+    1.4
+   ],
+   "B": [
+    1.4,
+    2.3
+   ],
+   "C": [
+    -0.4676,
+    2.6517
+   ],
+   "D": [
+    0,
+    1.4
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      -2.3,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1.4
+     ],
+     [
+      -2.3,
+      1.4
+     ]
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      1.4,
+      0
+     ],
+     [
+      1.4,
+      2.3
+     ],
+     [
+      0,
+      2.3
+     ]
+    ],
+    "fill": "green"
+   },
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 2.6926,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "A",
+     "C",
+     "B"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "angle": [
+     "A",
+     "C",
+     "B"
+    ],
+    "label": "?"
+   }
+  ]
+ },
+ "figures": {
+  "TwoRectanglesinaSemiCirclePuzzle": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -2.3,
+     1.4
+    ],
+    "B": [
+     1.4,
+     2.3
+    ],
+    "C": [
+     -0.4676,
+     2.6517
+    ],
+    "D": [
+     0,
+     1.4
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       -2.3,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1.4
+      ],
+      [
+       -2.3,
+       1.4
+      ]
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       1.4,
+       0
+      ],
+      [
+       1.4,
+       2.3
+      ],
+      [
+       0,
+       2.3
+      ]
+     ],
+     "fill": "green"
+    },
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 2.6926,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "C",
+      "B"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "angle": [
+      "A",
+      "C",
+      "B"
+     ],
+     "label": "?"
+    },
+    {
+     "poly": [
+      "O",
+      "A",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "ne"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Congruent rectangles",
+   "tex": "OA = OB",
+   "note": "equal diagonals, so $O$ is on the perpendicular bisector of chord $AB$: $O$ is the centre"
+  },
+  {
+   "name": "Angle at the centre",
+   "tex": "\\angle ACB = \\tfrac12 \\angle AOB \\text{ (reflex)}"
+  },
+  {
+   "name": "Angles at a point",
+   "tex": "\\textstyle\\sum = 360^\\circ",
+   "note": "$\\angle AOD + \\angle DOB = 90^\\circ$"
+  }
+ ]
+}

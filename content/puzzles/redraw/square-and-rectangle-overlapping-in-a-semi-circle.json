@@ -1,0 +1,48 @@
+{
+  "diagram": {
+    "points": {"O": [0, 0], "A": [-5, 0], "B": [-1, -2], "C": [1, 2], "D": [-3, 4], "E": [-3, 0], "F": [3, 0], "G": [3, 4], "R": [5, 0]},
+    "items": [
+      {"arc": "O", "r": 5, "from": 0, "to": 180},
+      {"line": ["A", "R"]},
+      {"poly": ["A", "B", "C", "D"], "fill": "yellow", "stroke": "none"},
+      {"poly": ["E", "F", "G", "D"], "fill": "yellow", "stroke": "none"},
+      {"poly": ["A", "B", "C", "D"], "fill": "pink", "stroke": "none", "clip": [{"poly": ["E", "F", "G", "D"]}]},
+      {"poly": ["A", "B", "C", "D"], "stroke": "bold"},
+      {"poly": ["E", "F", "G", "D"], "stroke": "bold"},
+      {"line": ["A", "R"], "stroke": "bold"},
+      {"dot": "O"},
+      {"label": "15", "at": [-2.15, 1.9], "pos": "c", "size": "l"}
+    ]
+  },
+  "figures": {
+    "SquareandRectangleinaSemiCircleLabelled": {
+      "points": {"O": [0, 0], "A": [-5, 0], "B": [-1, -2], "C": [1, 2], "D": [-3, 4], "E": [-3, 0], "F": [3, 0], "G": [3, 4], "R": [5, 0]},
+      "items": [
+        {"arc": "O", "r": 5, "from": 0, "to": 180},
+        {"line": ["A", "R"]},
+        {"poly": ["A", "B", "C", "D"], "fill": "yellow", "stroke": "none"},
+        {"poly": ["E", "F", "G", "D"], "fill": "yellow", "stroke": "none"},
+        {"poly": ["A", "B", "C", "D"], "fill": "pink", "stroke": "none", "clip": [{"poly": ["E", "F", "G", "D"]}]},
+        {"poly": ["A", "B", "C", "D"], "stroke": "bold"},
+        {"poly": ["E", "F", "G", "D"], "stroke": "bold"},
+        {"line": ["A", "R"], "stroke": "bold"},
+        {"dot": "O"},
+        {"label": "15", "at": [-2.15, 1.9], "pos": "c", "size": "l"},
+        {"line": ["D", "O"], "stroke": "dash"},
+        {"label": "A", "at": "A", "pos": "w"},
+        {"label": "B", "at": "B", "pos": "s"},
+        {"label": "C", "at": "C", "pos": "e"},
+        {"label": "D", "at": "D", "pos": "nw"},
+        {"label": "E", "at": "E", "pos": "s"},
+        {"label": "O", "at": "O", "pos": "se"},
+        {"label": "F", "at": "F", "pos": "s"},
+        {"label": "G", "at": "G", "pos": "ne"}
+      ]
+    }
+  },
+  "formulas": [
+    {"name": "Isosceles triangle", "tex": "OA = OD \\ (\\text{radii})", "note": "so triangles $DCO$ and $ABO$ are congruent"},
+    {"name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "triangle $DCO$ is $\\tfrac14$ of the square"},
+    {"name": "Overlapping areas", "tex": "\\text{yellow} = \\text{square} + \\text{rectangle} - 2 \\times \\text{overlap}"}
+  ]
+}

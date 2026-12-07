@@ -1,0 +1,22 @@
+{
+  "diagram": {
+    "points": {
+      "O": [0, 0], "M": [5, 0], "R": [10, 0], "RT": [10, 5], "MT": [5, 5], "OT": [0, 5],
+      "P1": [0, 3.75], "P2": [5, 5], "P3": [5.58824, 2.64706], "P4": [0.58824, 1.39706],
+      "Q1": [10, 1.25], "Q2": [5, 0], "Q3": [4.41176, 2.35294], "Q4": [9.41176, 3.60294]
+    },
+    "items": [
+      { "poly": ["P1", "P2", "P3", "P4"], "fill": "orange" },
+      { "poly": ["Q1", "Q2", "Q3", "Q4"], "fill": "orange" },
+      { "poly": ["O", "R", "RT", "OT"], "stroke": "bold" },
+      { "line": ["M", "MT"], "stroke": "bold" },
+      { "dim": ["O", "R"], "text": "10", "side": "right", "offset": 24 }
+    ]
+  },
+  "figures": {},
+  "formulas": [
+    { "name": "Area of a rectangle", "tex": "A = \\text{length} \\times \\text{width}" },
+    { "name": "Area of a parallelogram", "tex": "A = \\text{base} \\times \\text{perpendicular height}", "note": "sliding a side along itself keeps the area" },
+    { "name": "Area of a square", "tex": "A = s^2", "note": "each square has side 5" }
+  ]
+}

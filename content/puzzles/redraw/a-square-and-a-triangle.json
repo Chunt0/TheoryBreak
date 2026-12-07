@@ -1,0 +1,42 @@
+{
+  "diagram": {
+    "points": { "A": [0, 0], "B": [3, 0], "C": [6, 0], "D": [6, 6], "F": [0, 6], "H": [-2, 10] },
+    "items": [
+      { "poly": ["A", "C", "D", "F"] },
+      { "poly": ["H", "D", "B"], "fill": "green" },
+      { "line": ["F", "D"] },
+      { "ticks": ["A", "B"], "n": 2 },
+      { "ticks": ["B", "C"], "n": 2 }
+    ]
+  },
+  "figures": {
+    "ASquareandaTriangleLabelled": {
+      "points": { "A": [0, 0], "B": [3, 0], "C": [6, 0], "D": [6, 6], "E": [3, 6], "F": [0, 6], "G": [0, 9], "H": [-2, 10] },
+      "items": [
+        { "poly": ["A", "C", "D", "F"] },
+        { "poly": ["H", "D", "B"], "fill": "green" },
+        { "line": ["F", "D"] },
+        { "line": ["F", "G"], "stroke": "dash" },
+        { "line": ["B", "E"], "stroke": "dash" },
+        { "ticks": ["A", "B"], "n": 2 },
+        { "ticks": ["B", "C"], "n": 2 },
+        { "angle": ["H", "D", "B"], "right": true },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "s" },
+        { "label": "C", "at": "C", "pos": "se" },
+        { "label": "D", "at": "D", "pos": "e" },
+        { "label": "E", "at": "E", "pos": "n" },
+        { "label": "F", "at": "F", "pos": "w" },
+        { "label": "G", "at": "G", "pos": "ne" },
+        { "label": "H", "at": "H", "pos": "nw" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Area of a square", "tex": "A = s^2", "note": "area 36 gives side 6" },
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}" },
+    { "name": "Similar triangles", "tex": "\\text{lengths} \\times k \\Rightarrow \\text{areas} \\times k^2" },
+    { "name": "Pythagoras' theorem", "tex": "a^2 + b^2 = c^2" },
+    { "name": "Double angle (tangent)", "tex": "\\tan 2\\theta = \\dfrac{2\\tan\\theta}{1 - \\tan^2\\theta}" }
+  ]
+}

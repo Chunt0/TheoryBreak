@@ -1,0 +1,274 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "C": [
+    1,
+    1.7321
+   ],
+   "D": [
+    2.5,
+    0
+   ],
+   "E": [
+    2.5,
+    1.7321
+   ],
+   "O": [
+    1,
+    0.5774
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      1,
+      1.7321
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      2,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      3,
+      1.7321
+     ],
+     [
+      1,
+      1.7321
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     1,
+     0.5774
+    ],
+    "r": 0.5774,
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     2.5,
+     0.866
+    ],
+    "r": 0.866,
+    "stroke": "bold"
+   },
+   {
+    "label": "16",
+    "at": [
+     1,
+     0.5774
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "?",
+    "at": [
+     2.5,
+     0.866
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "CirclesinTriangleandRhombusLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     1.7321
+    ],
+    "D": [
+     2.5,
+     0
+    ],
+    "E": [
+     2.5,
+     1.7321
+    ],
+    "O": [
+     1,
+     0.5774
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1.7321
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       2,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       3,
+       1.7321
+      ],
+      [
+       1,
+       1.7321
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      1,
+      0.5774
+     ],
+     "r": 0.5774,
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      2.5,
+      0.866
+     ],
+     "r": 0.866,
+     "stroke": "bold"
+    },
+    {
+     "label": "16",
+     "at": [
+      1,
+      0.5774
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "?",
+     "at": [
+      2.5,
+      0.866
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "C",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "E",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Incircle of an equilateral triangle",
+   "tex": "r = \\tfrac13 h"
+  },
+  {
+   "name": "Circle in a rhombus",
+   "tex": "\\text{diameter} = \\text{height of the rhombus}",
+   "note": "$ED = CB$"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{length} \\times \\tfrac32 \\Rightarrow \\text{area} \\times \\tfrac94"
+  }
+ ]
+}

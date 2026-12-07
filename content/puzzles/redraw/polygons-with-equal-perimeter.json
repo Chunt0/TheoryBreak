@@ -1,0 +1,213 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "poly": [
+     [
+      0,
+      1.1547
+     ],
+     [
+      -1,
+      -0.5774
+     ],
+     [
+      1,
+      -0.5774
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 0.5774,
+    "fill": "green",
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      4,
+      0
+     ],
+     [
+      3.5,
+      0.866
+     ],
+     [
+      2.5,
+      0.866
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2.5,
+      -0.866
+     ],
+     [
+      3.5,
+      -0.866
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     3,
+     0
+    ],
+    "r": 0.866,
+    "fill": "green",
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "PolygonswithEqualPerimeterLabelled": {
+   "points": {},
+   "items": [
+    {
+     "poly": [
+      [
+       0,
+       1.1547
+      ],
+      [
+       -1,
+       -0.5774
+      ],
+      [
+       1,
+       -0.5774
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 0.5774,
+     "fill": "green",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       4,
+       0
+      ],
+      [
+       3.5,
+       0.866
+      ],
+      [
+       2.5,
+       0.866
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2.5,
+       -0.866
+      ],
+      [
+       3.5,
+       -0.866
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      3,
+      0
+     ],
+     "r": 0.866,
+     "fill": "green",
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      [
+       0,
+       0
+      ],
+      [
+       -0.5,
+       0.2887
+      ]
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -0.5774
+      ]
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       0.2887
+      ]
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      [
+       3,
+       -0.866
+      ],
+      [
+       3,
+       0.866
+      ]
+     ],
+     "stroke": "dash"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Equal perimeters",
+   "tex": "3 \\times 2a = 6 \\times a",
+   "note": "the hexagon's side is half the triangle's"
+  },
+  {
+   "name": "Incircle of a regular hexagon",
+   "tex": "r = \\tfrac{\\sqrt3}{2} a"
+  },
+  {
+   "name": "Incircle of an equilateral triangle",
+   "tex": "r = \\tfrac13 h = \\frac{2a}{2\\sqrt3}"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2"
+  }
+ ]
+}

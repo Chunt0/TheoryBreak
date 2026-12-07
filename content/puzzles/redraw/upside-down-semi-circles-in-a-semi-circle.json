@@ -1,0 +1,327 @@
+{
+ "diagram": {
+  "points": {},
+  "items": [
+   {
+    "segment": [
+     0,
+     1
+    ],
+    "r": 1,
+    "from": 180,
+    "to": 360,
+    "fill": "red"
+   },
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 1.4142,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "segment": [
+     4.15,
+     1
+    ],
+    "r": 1,
+    "from": 180,
+    "to": 360,
+    "fill": "orange"
+   },
+   {
+    "segment": [
+     4.15,
+     2
+    ],
+    "r": 1,
+    "from": 180,
+    "to": 360,
+    "fill": "orange"
+   },
+   {
+    "segment": [
+     4.15,
+     0
+    ],
+    "r": 2.2361,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "segment": [
+     10.05,
+     1
+    ],
+    "r": 1,
+    "from": 180,
+    "to": 360,
+    "fill": "yellow"
+   },
+   {
+    "segment": [
+     10.05,
+     2
+    ],
+    "r": 1,
+    "from": 180,
+    "to": 360,
+    "fill": "yellow"
+   },
+   {
+    "segment": [
+     10.05,
+     3
+    ],
+    "r": 1,
+    "from": 180,
+    "to": 360,
+    "fill": "yellow"
+   },
+   {
+    "segment": [
+     10.05,
+     0
+    ],
+    "r": 3.1623,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "UpsideDownSemiCirclesinaSemiCircleLabelled": {
+   "points": {
+    "O1": [
+     0,
+     0
+    ],
+    "B1": [
+     0,
+     1
+    ],
+    "A1": [
+     1,
+     1
+    ],
+    "O2": [
+     4.15,
+     0
+    ],
+    "B2": [
+     4.15,
+     2
+    ],
+    "A2": [
+     5.15,
+     2
+    ],
+    "O3": [
+     10.05,
+     0
+    ],
+    "B3": [
+     10.05,
+     3
+    ],
+    "A3": [
+     11.05,
+     3
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      0,
+      1
+     ],
+     "r": 1,
+     "from": 180,
+     "to": 360,
+     "fill": "red"
+    },
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 1.4142,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "O1",
+      "B1"
+     ]
+    },
+    {
+     "line": [
+      "O1",
+      "A1"
+     ]
+    },
+    {
+     "label": "O",
+     "at": "O1",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B1",
+     "pos": "nw"
+    },
+    {
+     "label": "A",
+     "at": "A1",
+     "pos": "ne"
+    },
+    {
+     "segment": [
+      4.15,
+      1
+     ],
+     "r": 1,
+     "from": 180,
+     "to": 360,
+     "fill": "orange"
+    },
+    {
+     "segment": [
+      4.15,
+      2
+     ],
+     "r": 1,
+     "from": 180,
+     "to": 360,
+     "fill": "orange"
+    },
+    {
+     "segment": [
+      4.15,
+      0
+     ],
+     "r": 2.2361,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "O2",
+      "B2"
+     ]
+    },
+    {
+     "line": [
+      "O2",
+      "A2"
+     ]
+    },
+    {
+     "label": "O",
+     "at": "O2",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B2",
+     "pos": "nw"
+    },
+    {
+     "label": "A",
+     "at": "A2",
+     "pos": "ne"
+    },
+    {
+     "segment": [
+      10.05,
+      1
+     ],
+     "r": 1,
+     "from": 180,
+     "to": 360,
+     "fill": "yellow"
+    },
+    {
+     "segment": [
+      10.05,
+      2
+     ],
+     "r": 1,
+     "from": 180,
+     "to": 360,
+     "fill": "yellow"
+    },
+    {
+     "segment": [
+      10.05,
+      3
+     ],
+     "r": 1,
+     "from": 180,
+     "to": 360,
+     "fill": "yellow"
+    },
+    {
+     "segment": [
+      10.05,
+      0
+     ],
+     "r": 3.1623,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "O3",
+      "B3"
+     ]
+    },
+    {
+     "line": [
+      "O3",
+      "A3"
+     ]
+    },
+    {
+     "label": "O",
+     "at": "O3",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B3",
+     "pos": "nw"
+    },
+    {
+     "label": "A",
+     "at": "A3",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "in triangle $OBA$: $R^2 = r^2 + (nr)^2$"
+  },
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac12 \\pi r^2"
+  },
+  {
+   "name": "Fraction shaded",
+   "tex": "\\frac{n \\cdot \\frac12\\pi r^2}{\\frac12 \\pi R^2} = \\frac{n}{n^2+1}"
+  }
+ ]
+}

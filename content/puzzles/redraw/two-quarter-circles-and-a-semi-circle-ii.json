@@ -1,0 +1,329 @@
+{
+ "diagram": {
+  "points": {
+   "L": [
+    0,
+    0
+   ],
+   "R": [
+    4,
+    0
+   ],
+   "P": [
+    2.2783,
+    1.9805
+   ],
+   "LT": [
+    0,
+    3.0188
+   ],
+   "RT": [
+    4,
+    2.6242
+   ]
+  },
+  "items": [
+   {
+    "sector": "L",
+    "r": 3.0188,
+    "from": 0,
+    "to": 90,
+    "fill": "red",
+    "stroke": "none",
+    "cut": [
+     {
+      "segment": [
+       2,
+       0
+      ],
+      "r": 2,
+      "from": 0,
+      "to": 180
+     }
+    ]
+   },
+   {
+    "sector": "R",
+    "r": 2.6242,
+    "from": 90,
+    "to": 180,
+    "fill": "yellow",
+    "stroke": "none",
+    "cut": [
+     {
+      "segment": [
+       2,
+       0
+      ],
+      "r": 2,
+      "from": 0,
+      "to": 180
+     }
+    ]
+   },
+   {
+    "sector": "L",
+    "r": 3.0188,
+    "from": 0,
+    "to": 90,
+    "fill": "orange",
+    "stroke": "none",
+    "clip": [
+     {
+      "sector": "R",
+      "r": 2.6242,
+      "from": 90,
+      "to": 180
+     }
+    ]
+   },
+   {
+    "arc": "L",
+    "r": 3.0188,
+    "from": 0,
+    "to": 90
+   },
+   {
+    "arc": "R",
+    "r": 2.6242,
+    "from": 90,
+    "to": 180
+   },
+   {
+    "arc": [
+     2,
+     0
+    ],
+    "r": 2,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "line": [
+     "LT",
+     "L",
+     "R",
+     "RT"
+    ]
+   },
+   {
+    "dim": [
+     "L",
+     "R"
+    ],
+    "text": "4",
+    "side": "right",
+    "offset": 24
+   }
+  ]
+ },
+ "figures": {
+  "TwoQuarterCirclesandaSemiCircleIILabelled": {
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "R": [
+     4,
+     0
+    ],
+    "P": [
+     2.2783,
+     1.9805
+    ],
+    "LT": [
+     0,
+     3.0188
+    ],
+    "RT": [
+     4,
+     2.6242
+    ]
+   },
+   "items": [
+    {
+     "sector": "L",
+     "r": 3.0188,
+     "from": 0,
+     "to": 90,
+     "fill": "red",
+     "stroke": "none",
+     "cut": [
+      {
+       "segment": [
+        2,
+        0
+       ],
+       "r": 2,
+       "from": 0,
+       "to": 180
+      }
+     ]
+    },
+    {
+     "sector": "R",
+     "r": 2.6242,
+     "from": 90,
+     "to": 180,
+     "fill": "yellow",
+     "stroke": "none",
+     "cut": [
+      {
+       "segment": [
+        2,
+        0
+       ],
+       "r": 2,
+       "from": 0,
+       "to": 180
+      }
+     ]
+    },
+    {
+     "sector": "L",
+     "r": 3.0188,
+     "from": 0,
+     "to": 90,
+     "fill": "orange",
+     "stroke": "none",
+     "clip": [
+      {
+       "sector": "R",
+       "r": 2.6242,
+       "from": 90,
+       "to": 180
+      }
+     ]
+    },
+    {
+     "arc": "L",
+     "r": 3.0188,
+     "from": 0,
+     "to": 90
+    },
+    {
+     "arc": "R",
+     "r": 2.6242,
+     "from": 90,
+     "to": 180
+    },
+    {
+     "arc": [
+      2,
+      0
+     ],
+     "r": 2,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "line": [
+      "LT",
+      "L",
+      "R",
+      "RT"
+     ]
+    },
+    {
+     "dim": [
+      "L",
+      "R"
+     ],
+     "text": "4",
+     "side": "right",
+     "offset": 24
+    },
+    {
+     "line": [
+      "L",
+      "P",
+      "R"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "A",
+     "at": [
+      0.6,
+      2.6
+     ],
+     "pos": "c",
+     "colour": "grey"
+    },
+    {
+     "label": "B",
+     "at": [
+      0.45,
+      0.7
+     ],
+     "pos": "c",
+     "colour": "grey"
+    },
+    {
+     "label": "C",
+     "at": [
+      2.1,
+      0.7
+     ],
+     "pos": "c",
+     "colour": "grey"
+    },
+    {
+     "label": "D",
+     "at": [
+      3.25,
+      0.6
+     ],
+     "pos": "c",
+     "colour": "grey"
+    },
+    {
+     "label": "E",
+     "at": [
+      3.55,
+      2.0
+     ],
+     "pos": "c",
+     "colour": "grey"
+    },
+    {
+     "label": "a",
+     "at": [
+      1.2531,
+      1.0893
+     ],
+     "pos": "nw"
+    },
+    {
+     "label": "b",
+     "at": [
+      3.0531,
+      1.0893
+     ],
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2",
+   "note": "quarter circles of radii $a$, $b$; semicircle of radius $2$"
+  },
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle LPR = 90^\\circ"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "here $c = 4$"
+  },
+  {
+   "name": "Overlapping areas",
+   "tex": "A + C + E = (A+B+C) + (C+D+E) - (B+C+D)"
+  }
+ ]
+}

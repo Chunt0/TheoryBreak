@@ -1,0 +1,210 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "C": [
+    0,
+    9
+   ],
+   "P": [
+    -8,
+    9
+   ],
+   "A": [
+    7.731,
+    4.6078
+   ],
+   "B": [
+    -4.2258,
+    7.9462
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      -8,
+      9
+     ],
+     [
+      7.731,
+      4.6078
+     ],
+     [
+      6.6772,
+      0.8336
+     ],
+     [
+      -9.0538,
+      5.2258
+     ]
+    ],
+    "fill": "pink"
+   },
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 9,
+    "from": 0,
+    "to": 180
+   },
+   {
+    "segment": [
+     -4.2258,
+     7.9462
+    ],
+    "r": 3.9185,
+    "from": 164.4,
+    "to": 344.4
+   },
+   {
+    "line": [
+     "P",
+     "C"
+    ],
+    "arrow": "both"
+   },
+   {
+    "label": "8",
+    "at": [
+     -4,
+     9
+    ],
+    "pos": "n",
+    "size": "l"
+   },
+   {
+    "dot": "B"
+   },
+   {
+    "dot": "O"
+   }
+  ]
+ },
+ "figures": {
+  "TwoSemiCirclesandaRectangleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "C": [
+     0,
+     9
+    ],
+    "P": [
+     -8,
+     9
+    ],
+    "A": [
+     7.731,
+     4.6078
+    ],
+    "B": [
+     -4.2258,
+     7.9462
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       -8,
+       9
+      ],
+      [
+       7.731,
+       4.6078
+      ],
+      [
+       6.6772,
+       0.8336
+      ],
+      [
+       -9.0538,
+       5.2258
+      ]
+     ],
+     "fill": "pink"
+    },
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 9,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "segment": [
+      -4.2258,
+      7.9462
+     ],
+     "r": 3.9185,
+     "from": 164.4,
+     "to": 344.4
+    },
+    {
+     "line": [
+      "P",
+      "C"
+     ],
+     "arrow": "both"
+    },
+    {
+     "label": "8",
+     "at": [
+      -4,
+      9
+     ],
+     "pos": "n",
+     "size": "l"
+    },
+    {
+     "dot": "B"
+    },
+    {
+     "dot": "O"
+    },
+    {
+     "label": "P",
+     "at": "P",
+     "pos": "nw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent–secant (intersecting chords)",
+   "tex": "PC^2 = PB \\times PA",
+   "note": "$PC$ touches the big semicircle at its top"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = l \\times w",
+   "note": "sides $PA$ and $PB$ (the small radius)"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    1,
+    0
+   ],
+   "B": [
+    2.2361,
+    0
+   ],
+   "C": [
+    1,
+    2
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      -1,
+      2
+     ]
+    ],
+    "fill": "pink"
+   },
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 2.2361,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      -2.2361,
+      0
+     ],
+     [
+      2.2361,
+      0
+     ],
+     [
+      2.2361,
+      4.4721
+     ],
+     [
+      -2.2361,
+      4.4721
+     ]
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "SquareinaSemiCircleinaSquareLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     0
+    ],
+    "B": [
+     2.2361,
+     0
+    ],
+    "C": [
+     1,
+     2
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       -1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       -1,
+       2
+      ]
+     ],
+     "fill": "pink"
+    },
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 2.2361,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       -2.2361,
+       0
+      ],
+      [
+       2.2361,
+       0
+      ],
+      [
+       2.2361,
+       4.4721
+      ],
+      [
+       -2.2361,
+       4.4721
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Perpendicular bisector of a chord",
+   "tex": "\\text{passes through the centre}",
+   "note": "so $O$ is the midpoint of the small square's base"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$y^2 = x^2 + (2x)^2$"
+  },
+  {
+   "name": "Area of a square",
+   "tex": "A = s^2"
+  }
+ ]
+}

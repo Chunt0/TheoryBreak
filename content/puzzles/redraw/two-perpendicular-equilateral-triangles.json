@@ -1,0 +1,253 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    0,
+    -1
+   ],
+   "C": [
+    -0.5774,
+    -1
+   ],
+   "D": [
+    0,
+    -1.7321
+   ],
+   "E": [
+    1,
+    -1.7321
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      -2
+     ],
+     [
+      -1.7321,
+      -1
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      -1,
+      -1.7321
+     ],
+     [
+      1,
+      -1.7321
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     [
+      -1.7321,
+      -1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    "stroke": "dash"
+   },
+   {
+    "circle": [
+     -0.2113,
+     -0.7887
+    ],
+    "r": 0.2113
+   },
+   {
+    "circle": [
+     0.366,
+     -1.366
+    ],
+    "r": 0.366
+   },
+   {
+    "label": "1",
+    "at": [
+     -0.2113,
+     -0.7887
+    ],
+    "pos": "c",
+    "size": "s"
+   },
+   {
+    "label": "?",
+    "at": [
+     0.366,
+     -1.366
+    ],
+    "pos": "c"
+   }
+  ]
+ },
+ "figures": {
+  "TwoPerpendicularEquilateralTrianglesAnnotated": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     0,
+     -1
+    ],
+    "C": [
+     -0.5774,
+     -1
+    ],
+    "D": [
+     0,
+     -1.7321
+    ],
+    "E": [
+     1,
+     -1.7321
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -2
+      ],
+      [
+       -1.7321,
+       -1
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       -1,
+       -1.7321
+      ],
+      [
+       1,
+       -1.7321
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      [
+       -1.7321,
+       -1
+      ],
+      [
+       0,
+       -1
+      ]
+     ],
+     "stroke": "dash"
+    },
+    {
+     "circle": [
+      -0.2113,
+      -0.7887
+     ],
+     "r": 0.2113
+    },
+    {
+     "circle": [
+      0.366,
+      -1.366
+     ],
+     "r": 0.366
+    },
+    {
+     "label": "1",
+     "at": [
+      -0.2113,
+      -0.7887
+     ],
+     "pos": "c",
+     "size": "s"
+    },
+    {
+     "label": "?",
+     "at": [
+      0.366,
+      -1.366
+     ],
+     "pos": "c"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "n"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "w"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "ABC \\sim ADE",
+   "note": "both $30^\\circ$-$60^\\circ$-$90^\\circ$"
+  },
+  {
+   "name": "Lengths in an equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2} a",
+   "note": "$AB = \\frac12 a$, $AD = \\frac{\\sqrt3}{2} a$"
+  },
+  {
+   "name": "Area scale factor",
+   "tex": "\\text{length} \\times \\sqrt3 \\Rightarrow \\text{area} \\times 3"
+  }
+ ]
+}

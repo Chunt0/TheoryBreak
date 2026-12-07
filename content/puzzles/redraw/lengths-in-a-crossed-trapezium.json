@@ -1,0 +1,264 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    3,
+    0
+   ],
+   "C": [
+    4.4545,
+    0
+   ],
+   "D": [
+    7,
+    0
+   ],
+   "E": [
+    7,
+    3
+   ],
+   "F": [
+    4.4545,
+    3
+   ],
+   "G": [
+    3,
+    3
+   ],
+   "H": [
+    4.4545,
+    1.9091
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "G",
+     "H",
+     "E"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "A",
+     "H",
+     "D"
+    ],
+    "fill": "green"
+   },
+   {
+    "poly": [
+     "A",
+     "D",
+     "E",
+     "G"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "A",
+     "E"
+    ]
+   },
+   {
+    "line": [
+     "G",
+     "D"
+    ]
+   },
+   {
+    "label": "x",
+    "at": [
+     1.5,
+     1.5
+    ],
+    "pos": "nw",
+    "size": "l"
+   },
+   {
+    "label": "3",
+    "at": [
+     7,
+     1.5
+    ],
+    "pos": "e",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "LengthsinaCrossedTrapeziumLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3,
+     0
+    ],
+    "C": [
+     4.4545,
+     0
+    ],
+    "D": [
+     7,
+     0
+    ],
+    "E": [
+     7,
+     3
+    ],
+    "F": [
+     4.4545,
+     3
+    ],
+    "G": [
+     3,
+     3
+    ],
+    "H": [
+     4.4545,
+     1.9091
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "G",
+      "H",
+      "E"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "A",
+      "H",
+      "D"
+     ],
+     "fill": "green"
+    },
+    {
+     "poly": [
+      "A",
+      "D",
+      "E",
+      "G"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "line": [
+      "G",
+      "D"
+     ]
+    },
+    {
+     "label": "x",
+     "at": [
+      1.5,
+      1.5
+     ],
+     "pos": "nw",
+     "size": "l"
+    },
+    {
+     "label": "3",
+     "at": [
+      7,
+      1.5
+     ],
+     "pos": "e",
+     "size": "l"
+    },
+    {
+     "line": [
+      "G",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "F",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "GHE \\sim DHA",
+   "note": "heights in the ratio $a : b$"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  },
+  {
+   "name": "Difference of two squares",
+   "tex": "b^2 - a^2 = (b - a)(b + a)",
+   "note": "gives $b - a = 4$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "x^2 = 4^2 + 3^2"
+  }
+ ]
+}

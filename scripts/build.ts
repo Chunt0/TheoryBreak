@@ -31,6 +31,11 @@ export async function build(): Promise<boolean> {
   await cp('src/client/themes.css', `${outdir}/themes.css`);
   await cp('src/client/fonts', `${outdir}/fonts`, { recursive: true });
   await cp('src/client/icons', `${outdir}/icons`, { recursive: true });
+  // geometry puzzles: data, diagrams, and KaTeX's stylesheet for the math rendered into the data
+  await cp('src/client/puzzles', `${outdir}/puzzles`, { recursive: true });
+  await mkdir(`${outdir}/katex`, { recursive: true });
+  await cp('node_modules/katex/dist/katex.min.css', `${outdir}/katex/katex.min.css`);
+  await cp('node_modules/katex/dist/fonts', `${outdir}/katex/fonts`, { recursive: true });
   await cp('src/client/manifest.webmanifest', `${outdir}/manifest.webmanifest`);
   return true;
 }

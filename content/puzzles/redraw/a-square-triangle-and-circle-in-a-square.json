@@ -1,0 +1,350 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    8
+   ],
+   "B": [
+    0,
+    0
+   ],
+   "C": [
+    6,
+    0
+   ],
+   "D": [
+    12,
+    0
+   ],
+   "E": [
+    14,
+    0
+   ],
+   "F": [
+    14,
+    2
+   ],
+   "G": [
+    14,
+    6
+   ],
+   "H": [
+    10.8,
+    3.6
+   ],
+   "O": [
+    12,
+    2
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "B",
+     "C"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "A",
+     "C",
+     "G",
+     [
+      8,
+      14
+     ]
+    ],
+    "fill": "yellow"
+   },
+   {
+    "circle": [
+     12,
+     2
+    ],
+    "r": 2,
+    "fill": "pink",
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      14,
+      14
+     ],
+     [
+      0,
+      14
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "100",
+    "at": [
+     7,
+     7
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "24",
+    "at": [
+     2,
+     2.67
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "?",
+    "at": [
+     12,
+     2
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "ASquareTriangleandCircleinaSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     8
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     6,
+     0
+    ],
+    "D": [
+     12,
+     0
+    ],
+    "E": [
+     14,
+     0
+    ],
+    "F": [
+     14,
+     2
+    ],
+    "G": [
+     14,
+     6
+    ],
+    "H": [
+     10.8,
+     3.6
+    ],
+    "O": [
+     12,
+     2
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "B",
+      "C"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "A",
+      "C",
+      "G",
+      [
+       8,
+       14
+      ]
+     ],
+     "fill": "yellow"
+    },
+    {
+     "circle": [
+      12,
+      2
+     ],
+     "r": 2,
+     "fill": "pink",
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       0,
+       14
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "100",
+     "at": [
+      7,
+      7
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "24",
+     "at": [
+      2,
+      2.67
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "?",
+     "at": [
+      12,
+      2
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "sw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "e"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "e"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "nw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$a^2 + b^2 = 100$"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 ab",
+   "note": "$ab = 48$, so $(a + b)^2 = 196$"
+  },
+  {
+   "name": "Incircle of a right triangle",
+   "tex": "r = \\frac{a + b - c}{2}",
+   "note": "tangents from a point are equal"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2"
+  }
+ ]
+}

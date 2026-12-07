@@ -1,0 +1,322 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    4,
+    12
+   ],
+   "B": [
+    4,
+    6
+   ],
+   "C": [
+    4,
+    5
+   ],
+   "D": [
+    4,
+    0
+   ],
+   "E": [
+    8,
+    0
+   ],
+   "F": [
+    6,
+    6
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      4,
+      5
+     ],
+     [
+      11,
+      5
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      4,
+      12
+     ]
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     [
+      6,
+      0
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      11,
+      5
+     ],
+     [
+      6,
+      5
+     ]
+    ],
+    "fill": "blue"
+   },
+   {
+    "poly": [
+     [
+      4,
+      5
+     ],
+     [
+      11,
+      5
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      4,
+      12
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "A",
+     "E"
+    ],
+    "arrow": "both"
+   },
+   {
+    "label": "4√10",
+    "at": [
+     6,
+     6
+    ],
+    "pos": "e",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeAlignedSquaresLabelled": {
+   "points": {
+    "A": [
+     4,
+     12
+    ],
+    "B": [
+     4,
+     6
+    ],
+    "C": [
+     4,
+     5
+    ],
+    "D": [
+     4,
+     0
+    ],
+    "E": [
+     8,
+     0
+    ],
+    "F": [
+     6,
+     6
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       4,
+       5
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       12
+      ],
+      [
+       4,
+       12
+      ]
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      [
+       6,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       6,
+       5
+      ]
+     ],
+     "fill": "blue"
+    },
+    {
+     "poly": [
+      [
+       4,
+       5
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       12
+      ],
+      [
+       4,
+       12
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ],
+     "arrow": "both"
+    },
+    {
+     "label": "4√10",
+     "at": [
+      6,
+      6
+     ],
+     "pos": "e",
+     "size": "l"
+    },
+    {
+     "line": [
+      "B",
+      "D"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "nw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "w"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "w"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Consecutive sides",
+   "tex": "n - 1, ; n, ; n + 1",
+   "note": "so $AD = 2n$ and $B$ is its midpoint"
+  },
+  {
+   "name": "Midpoint theorem",
+   "tex": "F \\text{ is the midpoint of } AE",
+   "note": "$AF = 2\\sqrt{10}$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "AF^2 = FB^2 + AB^2",
+   "note": "$40 = 4 + n^2$"
+  },
+  {
+   "name": "Overlap",
+   "tex": "\\text{total} = \\textstyle\\sum \\text{squares} - \\text{overlap}"
+  }
+ ]
+}

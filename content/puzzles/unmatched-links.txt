@@ -1,0 +1,11 @@
+47	midpoint
+27	perpendicular
+4	line segment
+2	diagonal
+2	hidden point
+1	regular
+1	area propertie
+1	perpendicular line
+1	approximations for pi
+1	circles in triangle and rhombu
+1	harmonic serie

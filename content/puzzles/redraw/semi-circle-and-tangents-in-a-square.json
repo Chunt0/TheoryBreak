@@ -1,0 +1,291 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    4,
+    0
+   ],
+   "C": [
+    4,
+    1
+   ],
+   "D": [
+    4,
+    4
+   ],
+   "E": [
+    0,
+    4
+   ],
+   "F": [
+    3.2,
+    1.6
+   ],
+   "G": [
+    2,
+    2.5
+   ],
+   "H": [
+    0.8,
+    1.6
+   ],
+   "O": [
+    2,
+    0
+   ],
+   "C2": [
+    0,
+    1
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "E",
+     "G",
+     "C2"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     "D",
+     "G",
+     "C"
+    ],
+    "fill": "yellow"
+   },
+   {
+    "line": [
+     "E",
+     "C"
+    ]
+   },
+   {
+    "line": [
+     "D",
+     "C2"
+    ]
+   },
+   {
+    "arc": [
+     2,
+     0
+    ],
+    "r": 2,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "D",
+     "E"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "SemiCircleandTangentsinaSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     4,
+     1
+    ],
+    "D": [
+     4,
+     4
+    ],
+    "E": [
+     0,
+     4
+    ],
+    "F": [
+     3.2,
+     1.6
+    ],
+    "G": [
+     2,
+     2.5
+    ],
+    "H": [
+     0.8,
+     1.6
+    ],
+    "O": [
+     2,
+     0
+    ],
+    "C2": [
+     0,
+     1
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "E",
+      "G",
+      "C2"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      "D",
+      "G",
+      "C"
+     ],
+     "fill": "yellow"
+    },
+    {
+     "line": [
+      "E",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "D",
+      "C2"
+     ]
+    },
+    {
+     "arc": [
+      2,
+      0
+     ],
+     "r": 2,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "D",
+      "E"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "O",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "G"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "e"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "ne"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "nw"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "nw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangent meets radius",
+   "tex": "OF \\perp EC"
+  },
+  {
+   "name": "Tangents from a point",
+   "tex": "CB = CF, ; EA = EF",
+   "note": "so $BCFO$ and $AOFE$ are kites"
+  },
+  {
+   "name": "Similar kites",
+   "tex": "\\text{scale factor } 2",
+   "note": "$AE$ equals the diameter"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "(x + y)^2 = x^2 + (x - y)^2",
+   "note": "in triangle $ECD$ gives $x = 4y$"
+  }
+ ]
+}

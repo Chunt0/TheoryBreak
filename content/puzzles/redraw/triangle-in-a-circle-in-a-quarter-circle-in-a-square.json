@@ -1,0 +1,319 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    6.8284,
+    0
+   ],
+   "C": [
+    6.8284,
+    6.8284
+   ],
+   "D": [
+    0,
+    6.8284
+   ],
+   "E": [
+    4,
+    0
+   ],
+   "F": [
+    6.8284,
+    2.8284
+   ],
+   "G": [
+    2,
+    4.8284
+   ],
+   "H": [
+    5.4142,
+    1.4142
+   ],
+   "O": [
+    4,
+    2.8284
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      0,
+      4.8284
+     ],
+     [
+      2,
+      4.8284
+     ],
+     [
+      2,
+      6.8284
+     ],
+     [
+      0,
+      6.8284
+     ]
+    ],
+    "fill": "teal"
+   },
+   {
+    "poly": [
+     "E",
+     "F",
+     "G"
+    ],
+    "fill": "teal"
+   },
+   {
+    "circle": [
+     4,
+     2.8284
+    ],
+    "r": 2.8284,
+    "stroke": "bold"
+   },
+   {
+    "arc": [
+     6.8284,
+     0
+    ],
+    "r": 6.8284,
+    "from": 90,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "label": "4",
+    "at": [
+     1,
+     5.8284
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "?",
+    "at": [
+     4.2761,
+     2.5523
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "TriangleinaCinaQCinaSquareAnnotated": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     6.8284,
+     0
+    ],
+    "C": [
+     6.8284,
+     6.8284
+    ],
+    "D": [
+     0,
+     6.8284
+    ],
+    "E": [
+     4,
+     0
+    ],
+    "F": [
+     6.8284,
+     2.8284
+    ],
+    "G": [
+     2,
+     4.8284
+    ],
+    "H": [
+     5.4142,
+     1.4142
+    ],
+    "O": [
+     4,
+     2.8284
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       0,
+       4.8284
+      ],
+      [
+       2,
+       4.8284
+      ],
+      [
+       2,
+       6.8284
+      ],
+      [
+       0,
+       6.8284
+      ]
+     ],
+     "fill": "teal"
+    },
+    {
+     "poly": [
+      "E",
+      "F",
+      "G"
+     ],
+     "fill": "teal"
+    },
+    {
+     "circle": [
+      4,
+      2.8284
+     ],
+     "r": 2.8284,
+     "stroke": "bold"
+    },
+    {
+     "arc": [
+      6.8284,
+      0
+     ],
+     "r": 6.8284,
+     "from": 90,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "4",
+     "at": [
+      1,
+      5.8284
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "?",
+     "at": [
+      4.2761,
+      2.5523
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "e"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "sw"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Diagonal of a square",
+   "tex": "d = s\\sqrt2",
+   "note": "$DG = x\\sqrt2 - x$ is the small square's diagonal $2\\sqrt2$"
+  },
+  {
+   "name": "Tangent meets radius",
+   "tex": "OE \\perp AB, ; OF \\perp BC",
+   "note": "so $EBFO$ is a square"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "base $EF$, height $HG$"
+  }
+ ]
+}

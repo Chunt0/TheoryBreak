@@ -1,0 +1,37 @@
+{
+  "diagram": {
+    "points": { "O": [0, 0], "B": [0, 1], "C": [-0.4, 0], "F": [-0.8, 0], "T": [-0.8, 1], "D": [-0.689655, 0.724138] },
+    "items": [
+      { "arc": "O", "r": 1, "from": 90, "to": 180, "stroke": "thin" },
+      { "line": [[-1, 0], "F"], "stroke": "thin" },
+      { "poly": ["O", "B", "C"], "fill": "teal" },
+      { "poly": ["F", "T", "C"], "fill": "teal" },
+      { "line": ["D", "B"] },
+      { "angle": ["B", "D", "C"], "label": "?", "r": 22 }
+    ]
+  },
+  "figures": {
+    "TwoTrianglesandaQuarterCircleReflected": {
+      "points": { "O": [0, 0], "A": [0, -1], "B": [0, 1], "C": [-0.4, 0], "T": [-0.8, 1], "E": [-0.8, -1], "D": [-0.689655, 0.724138] },
+      "items": [
+        { "circle": "O", "r": 1, "stroke": "thin" },
+        { "line": [[-1, 0], [1, 0]] },
+        { "line": ["A", "B"] },
+        { "line": ["T", "A"] },
+        { "line": ["B", "E"] },
+        { "line": ["T", "E"] },
+        { "line": ["D", "B"] },
+        { "label": "A", "at": "A", "pos": "s" },
+        { "label": "B", "at": "B", "pos": "n" },
+        { "label": "C", "at": "C", "pos": "ne" },
+        { "label": "D", "at": "D", "pos": "ne" },
+        { "label": "E", "at": "E", "pos": "sw" },
+        { "label": "O", "at": "O", "pos": "se" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Angle in a semicircle", "tex": "\\angle ADB = 90^\\circ", "note": "complete the circle; $AB$ is a diameter" },
+    { "name": "Congruent triangles", "tex": "\\text{equal sides and equal angles}", "note": "reflect the triangles so $D$, $C$, $A$ line up" }
+  ]
+}

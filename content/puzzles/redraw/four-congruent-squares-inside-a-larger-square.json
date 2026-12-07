@@ -1,0 +1,443 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    4.73205,
+    0
+   ],
+   "C": [
+    4.73205,
+    4.73205
+   ],
+   "D": [
+    0,
+    4.73205
+   ],
+   "E": [
+    3.0,
+    0
+   ],
+   "F": [
+    4.73205,
+    1.73205
+   ],
+   "G": [
+    3.0,
+    1.73205
+   ],
+   "H": [
+    4.73205,
+    2.73205
+   ],
+   "U": [
+    0,
+    2
+   ],
+   "K": [
+    1.5,
+    0.86603
+   ],
+   "K2": [
+    3.0,
+    1.73205
+   ],
+   "K3": [
+    4.5,
+    2.59808
+   ],
+   "K4": [
+    0.63397,
+    2.36603
+   ],
+   "K5": [
+    2.13397,
+    3.23205
+   ],
+   "K6": [
+    3.63397,
+    4.09808
+   ],
+   "P1": [
+    0,
+    3.0
+   ],
+   "P2": [
+    1.73205,
+    3.0
+   ],
+   "P3": [
+    1.73205,
+    4.73205
+   ],
+   "I": [
+    3.86603,
+    4.23205
+   ],
+   "J": [
+    2,
+    0
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "E",
+     "G"
+    ],
+    "fill": "purple"
+   },
+   {
+    "poly": [
+     "G",
+     "F",
+     "H"
+    ],
+    "fill": "purple"
+   },
+   {
+    "poly": [
+     "U",
+     "P1",
+     "P2"
+    ],
+    "fill": "purple"
+   },
+   {
+    "poly": [
+     "P2",
+     "P3",
+     "C"
+    ],
+    "fill": "purple"
+   },
+   {
+    "poly": [
+     "A",
+     "H",
+     "C",
+     "U"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     "K",
+     "K2",
+     "K5",
+     "K4"
+    ],
+    "fill": "white"
+   },
+   {
+    "poly": [
+     "K2",
+     "K3",
+     "K6",
+     "K5"
+    ],
+    "fill": "white"
+   },
+   {
+    "poly": [
+     "P1",
+     "P2",
+     "P3",
+     "D"
+    ],
+    "fill": "white"
+   },
+   {
+    "poly": [
+     "E",
+     "B",
+     "F",
+     "G"
+    ],
+    "fill": "white"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "FourCongruentSquaresinaSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4.73205,
+     0
+    ],
+    "C": [
+     4.73205,
+     4.73205
+    ],
+    "D": [
+     0,
+     4.73205
+    ],
+    "E": [
+     3.0,
+     0
+    ],
+    "F": [
+     4.73205,
+     1.73205
+    ],
+    "G": [
+     3.0,
+     1.73205
+    ],
+    "H": [
+     4.73205,
+     2.73205
+    ],
+    "U": [
+     0,
+     2
+    ],
+    "K": [
+     1.5,
+     0.86603
+    ],
+    "K2": [
+     3.0,
+     1.73205
+    ],
+    "K3": [
+     4.5,
+     2.59808
+    ],
+    "K4": [
+     0.63397,
+     2.36603
+    ],
+    "K5": [
+     2.13397,
+     3.23205
+    ],
+    "K6": [
+     3.63397,
+     4.09808
+    ],
+    "P1": [
+     0,
+     3.0
+    ],
+    "P2": [
+     1.73205,
+     3.0
+    ],
+    "P3": [
+     1.73205,
+     4.73205
+    ],
+    "I": [
+     3.86603,
+     4.23205
+    ],
+    "J": [
+     2,
+     0
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "E",
+      "G"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "G",
+      "F",
+      "H"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "U",
+      "P1",
+      "P2"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "P2",
+      "P3",
+      "C"
+     ],
+     "fill": "purple"
+    },
+    {
+     "poly": [
+      "A",
+      "H",
+      "C",
+      "U"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "K",
+      "K2",
+      "K5",
+      "K4"
+     ],
+     "fill": "white"
+    },
+    {
+     "poly": [
+      "K2",
+      "K3",
+      "K6",
+      "K5"
+     ],
+     "fill": "white"
+    },
+    {
+     "poly": [
+      "P1",
+      "P2",
+      "P3",
+      "D"
+     ],
+     "fill": "white"
+    },
+    {
+     "poly": [
+      "E",
+      "B",
+      "F",
+      "G"
+     ],
+     "fill": "white"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "I",
+      "H"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "K",
+      "J",
+      "G"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "se"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "e"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "se"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "e"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "n"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "s"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "nw"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Similar triangles",
+   "tex": "\\frac{b}{a}=\\frac{a+c}{b}",
+   "note": "triangles $AEG$ and $GFH$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2+b^2=c^2",
+   "note": "in triangle $GFH$"
+  },
+  {
+   "name": "Congruent triangles (ASA)",
+   "tex": "\\triangle HIC \\cong \\triangle GFH"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A=\\tfrac12 \\times \\text{base}\\times\\text{height}"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A=wh",
+   "note": "the red pieces join into a $2a \\times b$ rectangle"
+  }
+ ]
+}

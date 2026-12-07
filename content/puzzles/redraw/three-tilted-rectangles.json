@@ -1,0 +1,291 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1,
+    0
+   ],
+   "C": [
+    1,
+    0.75
+   ],
+   "D": [
+    1.6,
+    1.2
+   ],
+   "E": [
+    1,
+    2
+   ],
+   "F": [
+    0,
+    2
+   ],
+   "G": [
+    0,
+    1.25
+   ],
+   "H": [
+    -0.6,
+    0.8
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "G",
+     "H"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     "E",
+     "C",
+     "D"
+    ],
+    "fill": "red"
+   },
+   {
+    "poly": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      -1,
+      2
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     "A",
+     "D",
+     "E",
+     "H"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeTiltedRectanglesLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0.75
+    ],
+    "D": [
+     1.6,
+     1.2
+    ],
+    "E": [
+     1,
+     2
+    ],
+    "F": [
+     0,
+     2
+    ],
+    "G": [
+     0,
+     1.25
+    ],
+    "H": [
+     -0.6,
+     0.8
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "G",
+      "H"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      "E",
+      "C",
+      "D"
+     ],
+     "fill": "red"
+    },
+    {
+     "poly": [
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       -1,
+       2
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      "A",
+      "D",
+      "E",
+      "H"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "F",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "s"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "w"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "n"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "n"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "ne"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "w"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Reflection symmetry",
+   "tex": "\\text{reflect in the diagonal } AE",
+   "note": "swaps the tilted rectangle and $ABEF$, so $AH = AB$"
+  },
+  {
+   "name": "Pythagoras' theorem",
+   "tex": "a^2 + b^2 = c^2",
+   "note": "$x^2 + y^2 = (2x - y)^2$ in triangle $GHA$"
+  },
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}"
+  }
+ ]
+}

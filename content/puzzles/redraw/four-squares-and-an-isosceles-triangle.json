@@ -1,0 +1,45 @@
+{
+  "diagram": {
+    "points": {
+      "A": [0, 0], "D": [1.5, 0], "G": [3, 0], "F": [3, 3], "T": [0, 3], "E": [1.5, 1.5],
+      "ML": [0, 1.5], "MR": [3, 1.5], "MT": [1.5, 3], "B": [1, -1], "L": [-1, 1]
+    },
+    "items": [
+      { "poly": ["F", "L", "B"], "fill": "blue" },
+      { "poly": ["A", "G", "F", "T"] },
+      { "line": ["ML", "MR"] },
+      { "line": ["D", "MT"] },
+      { "dim": ["F", "G"], "text": "3", "offset": 24, "side": "left" }
+    ]
+  },
+  "figures": {
+    "FourSquaresandanIsoscelesTriangleLabelled": {
+      "points": {
+        "A": [0, 0], "C": [1, 0], "D": [1.5, 0], "G": [3, 0], "F": [3, 3], "T": [0, 3], "E": [1.5, 1.5],
+        "ML": [0, 1.5], "MR": [3, 1.5], "MT": [1.5, 3], "B": [1, -1], "L": [-1, 1]
+      },
+      "items": [
+        { "poly": ["F", "L", "B"], "fill": "blue" },
+        { "poly": ["A", "G", "F", "T"] },
+        { "line": ["ML", "MR"] },
+        { "line": ["D", "MT"] },
+        { "line": ["A", "F"], "stroke": "dash" },
+        { "line": ["C", "B"], "stroke": "dash" },
+        { "angle": ["A", "C", "B"], "right": true },
+        { "dim": ["F", "G"], "text": "3", "offset": 24, "side": "left" },
+        { "label": "A", "at": "A", "pos": "sw" },
+        { "label": "B", "at": "B", "pos": "s" },
+        { "label": "C", "at": "C", "pos": "n" },
+        { "label": "D", "at": "D", "pos": "se" },
+        { "label": "E", "at": "E", "pos": "se" },
+        { "label": "F", "at": "F", "pos": "ne" },
+        { "label": "G", "at": "G", "pos": "se" }
+      ]
+    }
+  },
+  "formulas": [
+    { "name": "Similar triangles", "tex": "\\frac{a}{a'} = \\frac{b}{b'} = \\frac{c}{c'}", "note": "$DCB$ and $DGF$, vertically opposite angles at $D$" },
+    { "name": "Isosceles right-angled triangle", "tex": "45^\\circ\\text{ angle} \\Rightarrow AC = CB" },
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}" }
+  ]
+}

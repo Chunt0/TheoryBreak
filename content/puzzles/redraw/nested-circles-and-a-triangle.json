@@ -1,0 +1,200 @@
+{
+ "diagram": {
+  "points": {
+   "O": [
+    0,
+    0
+   ],
+   "A": [
+    -1.7321,
+    -1
+   ],
+   "B": [
+    0,
+    -1
+   ],
+   "C": [
+    0,
+    2
+   ]
+  },
+  "items": [
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 2,
+    "fill": "yellow",
+    "stroke": "bold",
+    "cut": [
+     {
+      "circle": [
+       0,
+       0.5
+      ],
+      "r": 1.5
+     }
+    ]
+   },
+   {
+    "circle": [
+     0,
+     0.5
+    ],
+    "r": 1.5,
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     0,
+     0
+    ],
+    "r": 1,
+    "fill": "yellow"
+   },
+   {
+    "poly": [
+     [
+      0,
+      2
+     ],
+     [
+      -1.7321,
+      -1
+     ],
+     [
+      1.7321,
+      -1
+     ]
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "NestedCirclesandaTriangleLabelled": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1.7321,
+     -1
+    ],
+    "B": [
+     0,
+     -1
+    ],
+    "C": [
+     0,
+     2
+    ]
+   },
+   "items": [
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 2,
+     "fill": "yellow",
+     "stroke": "bold",
+     "cut": [
+      {
+       "circle": [
+        0,
+        0.5
+       ],
+       "r": 1.5
+      }
+     ]
+    },
+    {
+     "circle": [
+      0,
+      0.5
+     ],
+     "r": 1.5,
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      0,
+      0
+     ],
+     "r": 1,
+     "fill": "yellow"
+    },
+    {
+     "poly": [
+      [
+       0,
+       2
+      ],
+      [
+       -1.7321,
+       -1
+      ],
+      [
+       1.7321,
+       -1
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "C",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "A"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "n"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Lengths in an equilateral triangle",
+   "tex": "r_{\\text{in}} = \\tfrac12 R_{\\text{circ}}",
+   "note": "$OB = \\frac12 OA$"
+  },
+  {
+   "name": "Diameter of the middle circle",
+   "tex": "CB = OC + OB",
+   "note": "so its radius is $\\frac32 r$"
+  },
+  {
+   "name": "Area of a circle",
+   "tex": "A = \\pi r^2"
+  }
+ ]
+}

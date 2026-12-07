@@ -1,0 +1,247 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    -7.0711,
+    0
+   ],
+   "B": [
+    7.0711,
+    0
+   ],
+   "C": [
+    5.4168,
+    4.5452
+   ],
+   "D": [
+    -4.5452,
+    5.4168
+   ],
+   "E": [
+    0.8716,
+    2.8909
+   ]
+  },
+  "items": [
+   {
+    "segment": [
+     0,
+     0
+    ],
+    "r": 7.0711,
+    "from": 0,
+    "to": 180,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      -7.0711,
+      0
+     ],
+     [
+      -4.5452,
+      5.4168
+     ],
+     [
+      0.8716,
+      2.8909
+     ],
+     [
+      -1.6543,
+      -2.5259
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0.8716,
+      2.8909
+     ],
+     [
+      5.4168,
+      4.5452
+     ],
+     [
+      7.0711,
+      0
+     ],
+     [
+      2.5259,
+      -1.6543
+     ]
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "D",
+     "C"
+    ],
+    "arrow": "both",
+    "stroke": "thin"
+   },
+   {
+    "label": "10",
+    "at": [
+     0.4358,
+     4.981
+    ],
+    "pos": "n",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "TwoSquaresOverlappingaSemiCircleLabelled": {
+   "points": {
+    "A": [
+     -7.0711,
+     0
+    ],
+    "B": [
+     7.0711,
+     0
+    ],
+    "C": [
+     5.4168,
+     4.5452
+    ],
+    "D": [
+     -4.5452,
+     5.4168
+    ],
+    "E": [
+     0.8716,
+     2.8909
+    ]
+   },
+   "items": [
+    {
+     "segment": [
+      0,
+      0
+     ],
+     "r": 7.0711,
+     "from": 0,
+     "to": 180,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       -7.0711,
+       0
+      ],
+      [
+       -4.5452,
+       5.4168
+      ],
+      [
+       0.8716,
+       2.8909
+      ],
+      [
+       -1.6543,
+       -2.5259
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       0.8716,
+       2.8909
+      ],
+      [
+       5.4168,
+       4.5452
+      ],
+      [
+       7.0711,
+       0
+      ],
+      [
+       2.5259,
+       -1.6543
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "D",
+      "C"
+     ],
+     "arrow": "both",
+     "stroke": "thin"
+    },
+    {
+     "label": "10",
+     "at": [
+      0.4358,
+      4.981
+     ],
+     "pos": "n",
+     "size": "l"
+    },
+    {
+     "line": [
+      "A",
+      "E",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "w"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "e"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "nw"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "s"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Angle in a semicircle",
+   "tex": "\\angle ADB = 90^\\circ",
+   "note": "so $D$, $E$, $B$ are in a straight line (and $A$, $E$, $C$)"
+  },
+  {
+   "name": "Vertically opposite angles",
+   "tex": "\\text{are equal}"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\text{lengths} \\times k",
+   "note": "$AEB \\sim DEC$ with $k = \\sqrt2$"
+  },
+  {
+   "name": "Area of a semicircle",
+   "tex": "A = \\tfrac12 \\pi r^2"
+  }
+ ]
+}

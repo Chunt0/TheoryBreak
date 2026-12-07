@@ -1,0 +1,312 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "G": [
+    0,
+    7.82624
+   ],
+   "D": [
+    10.43498,
+    0
+   ],
+   "F": [
+    3.1305,
+    5.47837
+   ],
+   "E": [
+    7.30449,
+    2.34787
+   ],
+   "B": [
+    3.1305,
+    0
+   ],
+   "C": [
+    7.30449,
+    0
+   ],
+   "I": [
+    3.1305,
+    1.00623
+   ],
+   "H": [
+    0,
+    5.47837
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "F",
+     "I",
+     "A"
+    ],
+    "fill": "pink"
+   },
+   {
+    "poly": [
+     "E",
+     "I",
+     "B",
+     "C"
+    ],
+    "fill": "orange"
+   },
+   {
+    "poly": [
+     "A",
+     "D",
+     "G"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "F",
+     "B"
+    ]
+   },
+   {
+    "line": [
+     "E",
+     "C"
+    ]
+   },
+   {
+    "line": [
+     "A",
+     "E"
+    ]
+   },
+   {
+    "ticks": [
+     "G",
+     "F"
+    ],
+    "n": 2
+   },
+   {
+    "ticks": [
+     "E",
+     "D"
+    ],
+    "n": 2
+   },
+   {
+    "label": "?",
+    "at": [
+     2.2539565213197883,
+     2.3009139488472834
+    ],
+    "pos": "c",
+    "size": "l"
+   },
+   {
+    "label": "7",
+    "at": [
+     5.21749194749951,
+     0.5534268244311981
+    ],
+    "pos": "c",
+    "size": "l"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeRightAngledTrianglesLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "G": [
+     0,
+     7.82624
+    ],
+    "D": [
+     10.43498,
+     0
+    ],
+    "F": [
+     3.1305,
+     5.47837
+    ],
+    "E": [
+     7.30449,
+     2.34787
+    ],
+    "B": [
+     3.1305,
+     0
+    ],
+    "C": [
+     7.30449,
+     0
+    ],
+    "I": [
+     3.1305,
+     1.00623
+    ],
+    "H": [
+     0,
+     5.47837
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "F",
+      "I",
+      "A"
+     ],
+     "fill": "pink"
+    },
+    {
+     "poly": [
+      "E",
+      "I",
+      "B",
+      "C"
+     ],
+     "fill": "orange"
+    },
+    {
+     "poly": [
+      "A",
+      "D",
+      "G"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "F",
+      "B"
+     ]
+    },
+    {
+     "line": [
+      "E",
+      "C"
+     ]
+    },
+    {
+     "line": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "ticks": [
+      "G",
+      "F"
+     ],
+     "n": 2
+    },
+    {
+     "ticks": [
+      "E",
+      "D"
+     ],
+     "n": 2
+    },
+    {
+     "label": "?",
+     "at": [
+      2.2539565213197883,
+      2.3009139488472834
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "label": "7",
+     "at": [
+      5.21749194749951,
+      0.5534268244311981
+     ],
+     "pos": "c",
+     "size": "l"
+    },
+    {
+     "line": [
+      "H",
+      "F"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "s"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "e"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "ne"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "nw"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "w"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "ne"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}",
+   "note": "equal bases $GF = ED$, same height from $A$"
+  },
+  {
+   "name": "Corresponding angles",
+   "tex": "\\text{parallel lines} \\Rightarrow \\text{equal angles}",
+   "note": "$HF \\parallel AD$"
+  },
+  {
+   "name": "Congruent triangles",
+   "tex": "\\text{RHS: right angle, hypotenuse, side or angle}",
+   "note": "$GHF \\cong ECD$"
+  },
+  {
+   "name": "Diagonal of a rectangle",
+   "tex": "\\text{halves its area}",
+   "note": "$FHAB$"
+  }
+ ]
+}

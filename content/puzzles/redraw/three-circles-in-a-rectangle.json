@@ -1,0 +1,359 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "E": [
+    6,
+    0
+   ],
+   "F": [
+    6,
+    2.5
+   ],
+   "T": [
+    0,
+    2.5
+   ],
+   "a1": [
+    2,
+    0
+   ],
+   "a2": [
+    2,
+    2.5
+   ],
+   "b1": [
+    4,
+    0
+   ],
+   "b2": [
+    4,
+    2.5
+   ],
+   "O": [
+    5,
+    1
+   ],
+   "B": [
+    5,
+    0
+   ],
+   "D": [
+    5,
+    2.08333
+   ],
+   "C": [
+    4.61538,
+    1.92308
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "E",
+     "F",
+     "T"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "a1",
+     "a2"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "b1",
+     "b2"
+    ],
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     1,
+     1.5
+    ],
+    "r": 1,
+    "fill": "yellow",
+    "stroke": "bold"
+   },
+   {
+    "circle": [
+     3,
+     1.25
+    ],
+    "r": 1,
+    "fill": "teal",
+    "stroke": "none"
+   },
+   {
+    "circle": [
+     3,
+     1.25
+    ],
+    "r": 1,
+    "fill": "yellow",
+    "stroke": "none",
+    "clip": [
+     {
+      "poly": [
+       "A",
+       "F",
+       "T"
+      ]
+     }
+    ]
+   },
+   {
+    "circle": [
+     3,
+     1.25
+    ],
+    "r": 1,
+    "stroke": "bold"
+   },
+   {
+    "circle": "O",
+    "r": 1,
+    "fill": "teal",
+    "stroke": "bold"
+   },
+   {
+    "line": [
+     "A",
+     "F"
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "ThreeCirclesinaRectangleLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "E": [
+     6,
+     0
+    ],
+    "F": [
+     6,
+     2.5
+    ],
+    "T": [
+     0,
+     2.5
+    ],
+    "a1": [
+     2,
+     0
+    ],
+    "a2": [
+     2,
+     2.5
+    ],
+    "b1": [
+     4,
+     0
+    ],
+    "b2": [
+     4,
+     2.5
+    ],
+    "O": [
+     5,
+     1
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "D": [
+     5,
+     2.08333
+    ],
+    "C": [
+     4.61538,
+     1.92308
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "E",
+      "F",
+      "T"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "a1",
+      "a2"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "b1",
+      "b2"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      1,
+      1.5
+     ],
+     "r": 1,
+     "fill": "yellow",
+     "stroke": "bold"
+    },
+    {
+     "circle": [
+      3,
+      1.25
+     ],
+     "r": 1,
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "circle": [
+      3,
+      1.25
+     ],
+     "r": 1,
+     "fill": "yellow",
+     "stroke": "none",
+     "clip": [
+      {
+       "poly": [
+        "A",
+        "F",
+        "T"
+       ]
+      }
+     ]
+    },
+    {
+     "circle": [
+      3,
+      1.25
+     ],
+     "r": 1,
+     "stroke": "bold"
+    },
+    {
+     "circle": "O",
+     "r": 1,
+     "fill": "teal",
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "F"
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "O"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "O",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "D",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "angle": [
+      "O",
+      "C",
+      "F"
+     ],
+     "right": true
+    },
+    {
+     "angle": [
+      "A",
+      "B",
+      "O"
+     ],
+     "right": true
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "nw"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "n"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "e"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Tangents from a point",
+   "tex": "AB = AC",
+   "note": "triangles $OBA$ and $OCA$ are congruent"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\triangle ODC \\sim \\triangle ADB \\sim \\triangle AFE"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = \\text{length} \\times \\text{width}"
+  }
+ ]
+}

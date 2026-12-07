@@ -1,0 +1,19 @@
+{
+  "diagram": {
+    "points": {
+      "O": [0, 0], "H1": [1, 0], "H2": [0.5, 0.866025], "H3": [-0.5, 0.866025], "H4": [-1, 0], "H5": [-0.5, -0.866025], "H6": [0.5, -0.866025],
+      "S1": [-0.5, -0.866025], "S2": [1, -0.866025], "S3": [1, 0.633975], "S4": [-0.5, 0.633975],
+      "P": [0.633975, 0.633975]
+    },
+    "items": [
+      { "poly": ["O", "H6", "H1", "P"], "fill": "green" },
+      { "poly": ["H1", "H2", "H3", "H4", "H5", "H6"] },
+      { "poly": ["S1", "S2", "S3", "S4"] }
+    ]
+  },
+  "formulas": [
+    { "name": "Area of a triangle", "tex": "A = \\tfrac12 \\times \\text{base} \\times \\text{height}", "note": "split the shaded shape along the radius to the hexagon's right corner" },
+    { "name": "Equilateral triangle", "tex": "h = \\tfrac{\\sqrt3}{2}s, \\quad A = \\tfrac{\\sqrt3}{4}s^2", "note": "the hexagon is 6 of these" },
+    { "name": "Area of a square", "tex": "A = s^2", "note": "side $= 1\\tfrac12$ hexagon sides" }
+  ]
+}

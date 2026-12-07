@@ -1,0 +1,271 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    1.2247,
+    1.2247
+   ],
+   "C": [
+    3.3461,
+    3.3461
+   ],
+   "D": [
+    2.4495,
+    0
+   ],
+   "O": [
+    1.9319,
+    1.9319
+   ],
+   "L": [
+    0,
+    2.4495
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      3.3461,
+      0
+     ],
+     [
+      3.3461,
+      3.3461
+     ],
+     [
+      0,
+      3.3461
+     ]
+    ],
+    "fill": "orange",
+    "stroke": "none",
+    "cut": [
+     {
+      "poly": [
+       [
+        3.3461,
+        3.3461
+       ],
+       [
+        2.4495,
+        0
+       ],
+       [
+        0,
+        2.4495
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "poly": [
+     "C",
+     "D",
+     "L"
+    ]
+   },
+   {
+    "circle": [
+     1.9319,
+     1.9319
+    ],
+    "r": 1,
+    "stroke": "bold"
+   },
+   {
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      3.3461,
+      0
+     ],
+     [
+      3.3461,
+      3.3461
+     ],
+     [
+      0,
+      3.3461
+     ]
+    ],
+    "stroke": "bold"
+   }
+  ]
+ },
+ "figures": {
+  "CircleinTriangleinSquareLabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1.2247,
+     1.2247
+    ],
+    "C": [
+     3.3461,
+     3.3461
+    ],
+    "D": [
+     2.4495,
+     0
+    ],
+    "O": [
+     1.9319,
+     1.9319
+    ],
+    "L": [
+     0,
+     2.4495
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       3.3461,
+       0
+      ],
+      [
+       3.3461,
+       3.3461
+      ],
+      [
+       0,
+       3.3461
+      ]
+     ],
+     "fill": "orange",
+     "stroke": "none",
+     "cut": [
+      {
+       "poly": [
+        [
+         3.3461,
+         3.3461
+        ],
+        [
+         2.4495,
+         0
+        ],
+        [
+         0,
+         2.4495
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "poly": [
+      "C",
+      "D",
+      "L"
+     ]
+    },
+    {
+     "circle": [
+      1.9319,
+      1.9319
+     ],
+     "r": 1,
+     "stroke": "bold"
+    },
+    {
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       3.3461,
+       0
+      ],
+      [
+       3.3461,
+       3.3461
+      ],
+      [
+       0,
+       3.3461
+      ]
+     ],
+     "stroke": "bold"
+    },
+    {
+     "line": [
+      "A",
+      "C"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "dot": "O"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "nw"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "ne"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "s"
+    },
+    {
+     "label": "O",
+     "at": "O",
+     "pos": "se"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Equilateral triangle: inradius",
+   "tex": "r = \\tfrac13 h",
+   "note": "so the height $CB$ is $3$"
+  },
+  {
+   "name": "Height of an equilateral triangle",
+   "tex": "h = \\tfrac{\\sqrt3}{2} a",
+   "note": "side $2\\sqrt3$"
+  },
+  {
+   "name": "Area of a square from its diagonal",
+   "tex": "A = \\tfrac12 d^2"
+  },
+  {
+   "name": "Area of an equilateral triangle",
+   "tex": "A = \\tfrac{\\sqrt3}{4} a^2"
+  }
+ ]
+}

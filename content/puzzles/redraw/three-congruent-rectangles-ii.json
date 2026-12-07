@@ -1,0 +1,300 @@
+{
+ "diagram": {
+  "points": {
+   "A": [
+    0,
+    0
+   ],
+   "B": [
+    4.66132,
+    0
+   ],
+   "C": [
+    6.5921,
+    0
+   ],
+   "D": [
+    6.5921,
+    4.66132
+   ],
+   "E": [
+    9.32264,
+    4.66132
+   ],
+   "F": [
+    9.32264,
+    6.5921
+   ],
+   "G": [
+    6.5921,
+    6.5921
+   ],
+   "H": [
+    4.66132,
+    6.5921
+   ],
+   "I": [
+    0,
+    6.5921
+   ],
+   "J": [
+    0,
+    4.66132
+   ],
+   "K": [
+    4.66132,
+    4.66132
+   ],
+   "A2": [
+    0,
+    1.93078
+   ],
+   "B2": [
+    4.66132,
+    1.93078
+   ]
+  },
+  "items": [
+   {
+    "poly": [
+     "A",
+     "F",
+     "G"
+    ],
+    "fill": "teal",
+    "stroke": "none"
+   },
+   {
+    "poly": [
+     "A",
+     "B",
+     "B2",
+     "A2"
+    ]
+   },
+   {
+    "poly": [
+     "B",
+     "C",
+     "D",
+     "K"
+    ]
+   },
+   {
+    "poly": [
+     "K",
+     "E",
+     "F",
+     "H"
+    ]
+   }
+  ]
+ },
+ "figures": {
+  "ThreeCongruentRectanglesIILabelled": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4.66132,
+     0
+    ],
+    "C": [
+     6.5921,
+     0
+    ],
+    "D": [
+     6.5921,
+     4.66132
+    ],
+    "E": [
+     9.32264,
+     4.66132
+    ],
+    "F": [
+     9.32264,
+     6.5921
+    ],
+    "G": [
+     6.5921,
+     6.5921
+    ],
+    "H": [
+     4.66132,
+     6.5921
+    ],
+    "I": [
+     0,
+     6.5921
+    ],
+    "J": [
+     0,
+     4.66132
+    ],
+    "K": [
+     4.66132,
+     4.66132
+    ],
+    "A2": [
+     0,
+     1.93078
+    ],
+    "B2": [
+     4.66132,
+     1.93078
+    ]
+   },
+   "items": [
+    {
+     "poly": [
+      "A",
+      "F",
+      "G"
+     ],
+     "fill": "teal",
+     "stroke": "none"
+    },
+    {
+     "poly": [
+      "A",
+      "B",
+      "B2",
+      "A2"
+     ]
+    },
+    {
+     "poly": [
+      "B",
+      "C",
+      "D",
+      "K"
+     ]
+    },
+    {
+     "poly": [
+      "K",
+      "E",
+      "F",
+      "H"
+     ]
+    },
+    {
+     "line": [
+      "A2",
+      "I",
+      "H"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "J",
+      "K"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "line": [
+      "G",
+      "D",
+      "B"
+     ],
+     "stroke": "dash"
+    },
+    {
+     "label": "A",
+     "at": "A",
+     "pos": "sw"
+    },
+    {
+     "label": "B",
+     "at": "B",
+     "pos": "s"
+    },
+    {
+     "label": "C",
+     "at": "C",
+     "pos": "se"
+    },
+    {
+     "label": "D",
+     "at": "D",
+     "pos": "se"
+    },
+    {
+     "label": "E",
+     "at": "E",
+     "pos": "se"
+    },
+    {
+     "label": "F",
+     "at": "F",
+     "pos": "ne"
+    },
+    {
+     "label": "G",
+     "at": "G",
+     "pos": "n"
+    },
+    {
+     "label": "H",
+     "at": "H",
+     "pos": "n"
+    },
+    {
+     "label": "I",
+     "at": "I",
+     "pos": "nw"
+    },
+    {
+     "label": "J",
+     "at": "J",
+     "pos": "w"
+    },
+    {
+     "label": "K",
+     "at": "K",
+     "pos": "se"
+    },
+    {
+     "label": "a",
+     "at": [
+      0,
+      0.96539
+     ],
+     "pos": "e"
+    },
+    {
+     "label": "b",
+     "at": [
+      2.33066,
+      0
+     ],
+     "pos": "n"
+    }
+   ]
+  }
+ },
+ "formulas": [
+  {
+   "name": "Area of a triangle",
+   "tex": "A=\\tfrac12 bh",
+   "note": "a triangle is half the rectangle with the same base and height"
+  },
+  {
+   "name": "Similar triangles",
+   "tex": "\\dfrac{a+b}{b} = \\dfrac{b-a}{a}",
+   "note": "$ACD$ and $DEF$"
+  },
+  {
+   "name": "Area of a rectangle",
+   "tex": "A = ab = 9"
+  },
+  {
+   "name": "Difference of two squares",
+   "tex": "b^2-a^2 = (b-a)(b+a)"
+  }
+ ]
+}
