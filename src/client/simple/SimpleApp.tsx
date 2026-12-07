@@ -35,7 +35,7 @@ import { Backdrop } from '../ui/Backdrop';
 import { resolveTheme, THEMES } from '../app/themes';
 
 // Five sections up top; the open one shows its drills beside it. A drill keeps its old address (#/scales…).
-const SECTIONS = [
+const ALL_SECTIONS = [
   { id: 'notes', label: 'Notes', icon: 'note', about: 'Scales, intervals and reading the staff', modes: [
     { id: 'scales', label: 'Scales', View: ScalesMode },
     { id: 'intervals', label: 'Intervals', View: IntervalsMode },
@@ -60,6 +60,9 @@ const SECTIONS = [
     { id: 'synth', label: 'Synth', View: SynthMode },
   ] },
 ];
+// drills toggled off: remove an id here to bring it back (a section with none left disappears)
+const HIDDEN = new Set(['intervals', 'read', 'chords', 'progressions', 'changes', 'ear', 'rhythm']);
+const SECTIONS = ALL_SECTIONS.map((s) => ({ ...s, modes: s.modes.filter((m) => !HIDDEN.has(m.id)) })).filter((s) => s.modes.length > 0);
 const MODES = SECTIONS.flatMap((s) => s.modes);
 const sectionOf = (id: string) => SECTIONS.find((s) => s.modes.some((m) => m.id === id)) ?? SECTIONS[0];
 
