@@ -77,6 +77,30 @@ export function pianoWindow(start: number): { notes: Map<string, number>; labels
   return { notes, labels };
 }
 
+/**
+ * Which notes are pad hits rather than keys. A note is a key unless the port has shown that
+ * its keys are somewhere else: the pad layout (channel 10, notes 36-51) is the MiniLab 3's,
+ * whose keys play on channel 1 out of the box, so a channel-10 note only counts as a pad once
+ * that same MiniLab has played a key on another channel. A keyboard whose keys are on channel
+ * 10 (any keyboard, a MiniLab included) never has them taken for pads, and neither does one
+ * that has sent a note outside the pad range on channel 10.
+ */
+export class PadSense {
+  private keysElsewhere = new Set<string>();
+  private keysOnPadChannel = new Set<string>();
+
+  /** Call for every note-on; true when it is a pad hit. */
+  isPad(port: { id: string; name?: string | null }, channel: number, note: number, cfg: PadConfig): boolean {
+    if (channel !== cfg.channel) {
+      this.keysElsewhere.add(port.id);
+      return false;
+    }
+    const inRange = note >= cfg.firstNote && note < cfg.firstNote + cfg.count;
+    if (!inRange) this.keysOnPadChannel.add(port.id);
+    return inRange && /minilab/i.test(port.name ?? '') && this.keysElsewhere.has(port.id) && !this.keysOnPadChannel.has(port.id);
+  }
+}
+
 class InputHub {
   status: MidiStatus = typeof navigator !== 'undefined' && 'requestMIDIAccess' in navigator ? 'idle' : 'unsupported';
   error = '';
@@ -94,6 +118,9 @@ class InputHub {
   private changeListeners = new Set<() => void>();
   private qwertyDown = new Map<string, number>();
   private win = pianoWindow(60);
+  private padSense = new PadSense();
+  /** pads being held, as port:channel:note */
+  private padsDown = new Set<string>();
 
   // --------------------------------------------------------------- events
 
@@ -241,14 +268,16 @@ class InputHub {
     const channel = (status & 0x0f) + 1;
     const time = e.timeStamp || performance.now();
     this.log(input.name ?? '?', d);
-    const isPad = (note: number) =>
-      channel === this.pads.channel && note >= this.pads.firstNote && note < this.pads.firstNote + this.pads.count;
+    // a note-off goes the same way as its note-on did
+    const padKey = `${input.id}:${channel}:${d[1]}`;
 
     if (kind === 0x90 && d[2] > 0) {
-      if (isPad(d[1])) this.emit({ type: 'pad', pad: d[1] - this.pads.firstNote, velocity: d[2], on: true, time });
-      else this.emit({ type: 'noteon', note: d[1], velocity: d[2], channel, source: 'midi', time });
+      if (this.padSense.isPad(input, channel, d[1], this.pads)) {
+        this.padsDown.add(padKey);
+        this.emit({ type: 'pad', pad: d[1] - this.pads.firstNote, velocity: d[2], on: true, time });
+      } else this.emit({ type: 'noteon', note: d[1], velocity: d[2], channel, source: 'midi', time });
     } else if (kind === 0x80 || (kind === 0x90 && d[2] === 0)) {
-      if (isPad(d[1])) this.emit({ type: 'pad', pad: d[1] - this.pads.firstNote, velocity: 0, on: false, time });
+      if (this.padsDown.delete(padKey)) this.emit({ type: 'pad', pad: d[1] - this.pads.firstNote, velocity: 0, on: false, time });
       else this.emit({ type: 'noteoff', note: d[1], channel, source: 'midi', time });
     } else if (kind === 0xb0) {
       if (d[1] === 123 || d[1] === 120) {
@@ -260,7 +289,7 @@ class InputHub {
       this.emit({ type: 'pitchbend', value: v / (v < 0 ? 8192 : 8191), channel, time });
     } else if (kind === 0xd0) {
       this.emit({ type: 'aftertouch', value: d[1] / 127, channel, time });
-    } else if (kind === 0xa0 && isPad(d[1])) {
+    } else if (kind === 0xa0 && this.padsDown.has(padKey)) {
       this.emit({ type: 'aftertouch', value: d[2] / 127, channel, time });
     }
   }

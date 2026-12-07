@@ -1,5 +1,6 @@
 import { describe, expect, test } from 'bun:test';
 import { CommandMatcher, commandLabel, encoderStep, defaultCommands, normalizeBindings } from '../src/client/midi/commands';
+import { PadSense } from '../src/client/midi/input';
 
 describe('controller commands', () => {
   test('encoder steps: binary offset and two’s complement', () => {
@@ -115,5 +116,29 @@ describe('MicroLab: pitch and mod strips (Hold is never used)', () => {
     expect(commandLabel(b, 'panic', 'strips')).toBe('Pitch ↓ long');
     expect(commandLabel(b, 'point', 'strips')).toBe('Mod strip');
     expect(commandLabel(b, 'tabNext', 'strips')).toBeNull();
+  });
+});
+
+describe('pads or keys', () => {
+  const cfg = { channel: 10, firstNote: 36, count: 16 };
+  test('keys on channel 10 are keys, on any keyboard, MiniLab included', () => {
+    const ps = new PadSense();
+    for (const port of [{ id: 'k', name: 'Arturia MicroLab' }, { id: 'm', name: 'Minilab3 MIDI' }])
+      for (const n of [36, 38, 48, 50, 60, 62]) expect(ps.isPad(port, 10, n, cfg)).toBe(false);
+  });
+  test("a MiniLab with its keys on channel 1 has pads on channel 10, until a key turns up there", () => {
+    const ps = new PadSense();
+    const ml = { id: 'm', name: 'Minilab3 MIDI' };
+    expect(ps.isPad(ml, 1, 60, cfg)).toBe(false);
+    expect(ps.isPad(ml, 10, 48, cfg)).toBe(true);
+    expect(ps.isPad({ id: 'other', name: 'Minilab3 MIDI' }, 10, 48, cfg)).toBe(false);
+    expect(ps.isPad(ml, 10, 64, cfg)).toBe(false);
+    expect(ps.isPad(ml, 10, 48, cfg)).toBe(false);
+  });
+  test('other keyboards never have pads', () => {
+    const ps = new PadSense();
+    const kb = { id: 'k', name: 'Keystation 49' };
+    expect(ps.isPad(kb, 1, 60, cfg)).toBe(false);
+    expect(ps.isPad(kb, 10, 48, cfg)).toBe(false);
   });
 });
