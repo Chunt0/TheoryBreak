@@ -140,6 +140,7 @@ export const INTERVALS: Record<string, Interval> = {
   A2: iv('A2', 'Augmented 2nd', 2, 3, 'A', '♯2'),
   m3: iv('m3', 'Minor 3rd', 3, 3, 'm', '♭3'),
   M3: iv('M3', 'Major 3rd', 3, 4, 'M', '3'),
+  d4: iv('d4', 'Diminished 4th', 4, 4, 'd', '♭4'),
   P4: iv('P4', 'Perfect 4th', 4, 5, 'P', '4'),
   A4: iv('A4', 'Augmented 4th', 4, 6, 'A', '♯4'),
   TT: iv('TT', 'Tritone', 4, 6, 'A', '♭5'),

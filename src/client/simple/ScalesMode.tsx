@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { ChordScaleMode, type CsTask } from './ChordScaleMode';
+import { ScaleFinder } from './ScaleFinder';
 import { useStore } from '../app/store';
 import { audio } from '../audio/engine';
 import { input } from '../midi/input';
@@ -94,17 +95,19 @@ interface KeyRecord {
   bpm?: number;
 }
 
-type Task = 'run' | CsTask;
+type Task = 'run' | 'find' | CsTask;
 const TASKS: Choice<Task>[] = [
   { id: 'run', label: 'Run it', title: 'Run a scale through patterns, against the clock or a metronome' },
+  { id: 'find', label: 'Chord finder', title: 'Pick any chord and see every scale you can play over it' },
   { id: 'name', label: 'Chord → scale', title: 'Name the scale a chord takes where it stands' },
   { id: 'play', label: 'Over the chord', title: 'Play the chord\'s scale with the chord held underneath' },
 ];
 
-/** Run scales, or chord–scale: which scale a chord takes, and playing it over the chord. */
+/** Run scales, look up the scales for a chord, or chord–scale: which scale a chord takes, and playing it over the chord. */
 export function ScalesMode() {
   const [task, setTask] = usePref<Task>('scale.task', 'run');
   const chips = <Chips label="Task" value={task} options={TASKS} onChange={setTask} />;
+  if (task === 'find') return <ScaleFinder taskChips={chips} />;
   return task === 'run' ? <ScaleRun taskChips={chips} /> : <ChordScaleMode key={task} task={task} taskChips={chips} />;
 }
 

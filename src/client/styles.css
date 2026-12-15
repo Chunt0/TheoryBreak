@@ -836,6 +836,43 @@ a.s-sec:hover { color: var(--text); background: color-mix(in srgb, var(--text) 6
 .s-stage.cs { gap: clamp(8px, 1.8vh, 18px); }
 .s-stage.cs .s-info { max-width: 880px; }
 
+/* chord finder: the chord on top, then every scale that fits it */
+.s-stage.find { justify-content: flex-start; }
+.s-find-tools { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; }
+.s-find { width: 100%; max-width: 980px; text-align: left; }
+.s-find h2 { margin: 0 0 8px; font-size: 13.5px; font-weight: 650; color: var(--text-dim); }
+.s-find h2 span { margin-left: 5px; font-weight: 550; color: var(--text-faint); }
+.s-find-row {
+  width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 6px 18px; margin-bottom: 6px; padding: 9px 12px 9px 14px;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-elev); color: var(--text); font: 500 13px var(--font); text-align: left; cursor: pointer;
+  transition: border-color 0.12s, box-shadow 0.12s;
+}
+.s-find-row:hover { border-color: var(--line-strong); }
+.s-find-row.on { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.s-find-row:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+.s-find-row .name { display: block; font-size: 15.5px; font-weight: 650; }
+.s-find-row .when::first-letter { text-transform: uppercase; }
+.s-find-row { scroll-margin: 10px; }
+.s-find-row .when { display: block; margin-top: 1px; line-height: 1.4; color: var(--text-dim); text-wrap: pretty; }
+.s-find-notes { display: grid; grid-template-columns: repeat(8, 40px); gap: 3px; }
+.s-find-notes > span { display: flex; flex-direction: column; align-items: center; padding: 3px 0; border: 1px solid transparent; border-radius: 8px; }
+.s-find-notes b { font-size: 15px; font-weight: 650; line-height: 1.25; }
+.s-find-notes i { font-size: 11px; font-style: normal; color: var(--text-faint); }
+.s-find-notes .root, .s-find-notes .chord { background: var(--accent-soft); }
+.s-find-notes .avoid { border: 1px dashed color-mix(in oklab, var(--bad) 60%, var(--line)); }
+.s-find-notes .avoid i { color: var(--bad); }
+.s-find-key { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; margin: 0; font-size: 12.5px; color: var(--text-dim); }
+.s-find-key span { display: inline-flex; align-items: center; gap: 6px; }
+.s-find-key span::before { content: ""; width: 14px; height: 14px; border-radius: 4px; border: 1px solid var(--line); }
+.s-find-key .chord::before { background: var(--accent-soft); border-color: transparent; }
+.s-find-key .avoid::before { border: 1px dashed var(--bad); }
+@media (max-width: 760px) {
+  .s-find-row { grid-template-columns: minmax(0, 1fr); padding: 10px; }
+  .s-bar-main { max-width: 100%; min-width: 0; }
+  .s-bar-main .s-seg { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .s-find-notes { grid-template-columns: repeat(8, minmax(0, 40px)); }
+}
+
 /* metronome timing graph */
 .s-timing { width: 100%; max-width: 600px; height: auto; }
 .s-timing .band { fill: var(--good-soft); }
@@ -1095,7 +1132,7 @@ a.s-sec:hover { color: var(--text); background: color-mix(in srgb, var(--text) 6
   .s-subs a { padding: 0 9px; }
   .s-patch select { max-width: 104px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .s-sound-off { padding: 0 8px; font-size: 0; gap: 0; }
-  .s-bar { grid-template-columns: 1fr; padding: 12px 12px 0; }
+  .s-bar { grid-template-columns: minmax(0, 1fr); padding: 12px 12px 0; }
   .s-bar-main, .s-bar-side { grid-column: 1; justify-self: center; }
   .s-stage { padding: 16px 14px 22px; gap: 18px; }
   .s-keys { flex-direction: column; gap: 22px; }
