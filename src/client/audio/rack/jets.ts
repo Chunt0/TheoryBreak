@@ -1,12 +1,11 @@
-// A resynthesizer rack module, after Hologram Electronics' Infinite Jets and its manual.
+// A resynthesizer rack module, after Hologram Electronics' Infinite Jets.
 // It listens for notes, samples each one, and sustains it as a new sound on one of two
 // sampler channels (A and B) that take turns, sound together (Poly), or are played from
 // two footswitches (Manual). Ten voices in four styles:
 //
-//   Blur (0, +1, −1, ±1)  freezes the frequencies of a note or chord, without its attack
-//                         or decay, and mixes in octaves of it
-//   Synth (A, B)          finds the notes in the sample and plays them on a hard digital
-//                         synth, or an airy chorused pad, through a low-pass filter
+//   Blur (0, +1, −1, ±1)  holds a note or chord as a haze, with octaves of it mixed in
+//   Synth (A, B)          loops a short grain of it through a waveshaper and a resonant
+//                         low-pass filter: a hard synth, or a softer chorused one
 //   Glitch (A, B)         loops the first moments of each note at one of four lengths, or
 //                         stores loops in six blocks at random and jumps between them
 //   Swell (A, B)          no sampling: a volume envelope on what you play, B with a fuzz
@@ -15,9 +14,10 @@
 // each voice (space, filter, loop length, block) and can be moved by an LFO, an envelope
 // or a recorded turn of the knob. Drive, Tone, Dry and Master Volume come last.
 //
-// The manual gives no internals or numbers, so the times, lengths, ranges and algorithms
-// here are this module's own: the frozen note is a bank of sines at the peaks of its
-// spectrum, which holds a chord for ever without an audible loop.
+// The controls follow the manual. The sound follows recordings of the pedal, measured:
+// everything it holds is made of the recorded note itself. Its Synth repeats every
+// 131.8 ms (a short grain, looped), its Glitch loops come in halves and doubles of that, and
+// its Blur's partials wander in level by about half, many times a second, behind a diffuse delay.
 
 import { BLOCK, HIGH, Mod, TAU, blep, ftanh, onePole, rand, type RackView } from './base';
 import { JETS_EXP_IDS, MOVE_RATE, jetsRate, jetsShape, jetsTime, type ModuleType } from './modules';
@@ -36,18 +36,25 @@ const SYNTH_A = 4, SYNTH_B = 5, GLITCH_A = 6, GLITCH_B = 7, SWELL_A = 8, SWELL_B
 const BLUR = 0, SYNTH = 1, LOOP = 2;
 const kindOf = (v: number): number => (v < SYNTH_A ? BLUR : v < GLITCH_A ? SYNTH : LOOP);
 
+/** the pedal's grain, seconds: what its Synth and its loops are built on */
+const GRAIN = 0.1318;
 /** Glitch A's four loop lengths, seconds */
-export const GLITCH_LENGTHS = [0.06, 0.12, 0.24, 0.48];
-const LOOP_MAX = 0.5;
+export const GLITCH_LENGTHS = [GRAIN / 2, GRAIN, 2 * GRAIN, 4 * GRAIN];
+const LOOP_MAX = 4 * GRAIN;
+/** the attack that Blur and Synth leave out, and how much after it they need to begin, seconds */
+const SKIP = 0.014, ENOUGH = 0.06;
+/** Blur draws its grains from the last this much of the recording, seconds */
+const SPAN = 0.42;
+/** Blur's grains, seconds */
+const BLUR_SIZE = 0.2;
 /** each voice's Blur mix: the note, an octave up, an octave down */
-const OCTAVES = [[1, 0, 0], [0.8, 0.5, 0], [0.8, 0, 0.6], [0.7, 0.4, 0.5]];
-const PARTIALS = 56;
-const NOTES = 6;
+const OCTAVES = [[0.68, 0, 0], [0.54, 0.36, 0], [0.5, 0, 0.42], [0.45, 0.28, 0.36]];
+const RATES = [1, 2, 0.5];
 /** with Envelope Time on ∞, how long a shape's attack and decay take, seconds */
 const INF_FADE = 1;
-const POOL = 6;
+const POOL = 8;
 /** how far the level must jump to be a new note: any less, and a held low chord's own beating sets it off */
-const JUMP = 1.7;
+const JUMP = 1.7, HJUMP = 2.6;
 /** a second press this soon clears a latched note, seconds */
 const DOUBLE = 0.35;
 
@@ -75,108 +82,107 @@ function attackAt(z: number, x: number, held: number): number {
   }
 }
 
-/** A sine bank: each partial a rotating vector at half its frequency, so squaring it gives the note and squaring again the octave up. */
-class Bank {
-  n = 0;
-  readonly f = new Float64Array(PARTIALS);
-  readonly a = new Float64Array(PARTIALS);
-  private re = new Float64Array(PARTIALS);
-  private im = new Float64Array(PARTIALS);
-  private cr = new Float64Array(PARTIALS);
-  private ci = new Float64Array(PARTIALS);
-  private wob = new Float64Array(PARTIALS);
-  private wr = new Float64Array(PARTIALS);
-  private now = new Float64Array(PARTIALS);
-  private blk = 0;
+const WIN = 1024;
+const HANN = Float32Array.from({ length: WIN + 2 }, (_, i) => 0.5 - 0.5 * Math.cos((TAU * i) / WIN));
 
-  set(n: number, f: Float64Array, a: Float64Array, sr: number): void {
-    this.n = n;
-    for (let k = 0; k < n; k++) {
-      this.f[k] = f[k];
-      this.a[k] = this.now[k] = a[k];
-      const w = (Math.PI * f[k]) / sr, ph = rand() * TAU;
-      this.re[k] = Math.cos(ph);
-      this.im[k] = Math.sin(ph);
-      this.cr[k] = Math.cos(w);
-      this.ci[k] = Math.sin(w);
-      this.wob[k] = rand() * TAU;
-      this.wr[k] = (0.15 + 0.5 * rand()) * TAU * (BLOCK / sr) * 8;
-    }
+/** Synth's grains: steady in the middle, each fading into the next over this much of its length, so no note of a chord can cancel for long */
+const EDGE = 0.3;
+const FLAT = Float32Array.from({ length: WIN + 2 }, (_, i) => {
+  const x = Math.min(1, Math.min(i, WIN - i) / (EDGE * WIN));
+  return x <= 0 ? 0 : 0.5 - 0.5 * Math.cos(Math.PI * x);
+});
+
+/** Overlapping grains of a fragment at one speed. Each new one starts where it lines up with the one before, so the note stays whole. */
+class Cloud {
+  private pos = new Float64Array(4);
+  private inc = new Float64Array(4);
+  private age = new Float64Array(4).fill(1e9);
+  private len = new Float64Array(4).fill(1);
+  private amp = new Float64Array(4);
+  private last = -1;
+  private due = 0;
+  private see: number;
+  constructor(private rate: number, sr: number) {
+    this.see = 0.08 * sr;
   }
 
-  /** Add n samples to out: the note × m, an octave up × u, an octave down × d. */
-  render(out: Float64Array, n: number, m: number, u: number, d: number): void {
-    const turn = this.blk++ & 7;
-    for (let k = 0; k < this.n; k++) {
-      // each partial's level drifts slowly by itself: a haze rather than an organ
-      if ((k & 7) === turn) {
-        this.wob[k] += this.wr[k];
-        this.now[k] = this.a[k] * (1 + 0.3 * Math.sin(this.wob[k]));
-      }
-      let re = this.re[k], im = this.im[k];
-      const cr = this.cr[k], ci = this.ci[k], a = this.now[k];
-      for (let i = 0; i < n; i++) {
-        const t = re * cr - im * ci;
-        im = re * ci + im * cr;
-        re = t;
-        const s = 2 * re * im;
-        out[i] += a * (m * s + d * im + u * 2 * s * (re * re - im * im));
-      }
-      const g = 1.5 - 0.5 * (re * re + im * im);
-      this.re[k] = re * g;
-      this.im[k] = im * g;
-    }
-  }
-}
-
-/** The notes found in a sample, played on one of the two synths. */
-class Osc {
-  n = 0;
-  readonly f = new Float64Array(NOTES);
-  readonly a = new Float64Array(NOTES);
-  private ph = Float64Array.from({ length: NOTES * 3 }, () => rand());
-
-  set(n: number, f: Float64Array, a: Float64Array): void {
-    this.n = n;
-    for (let k = 0; k < n; k++) {
-      this.f[k] = f[k];
-      this.a[k] = a[k];
-    }
+  clear(): void {
+    this.age.fill(1e9);
+    this.last = -1;
+    this.due = 0;
   }
 
-  render(out: Float64Array, n: number, soft: boolean, sr: number): void {
-    const { ph } = this;
-    for (let k = 0; k < this.n; k++) {
-      const dt = this.f[k] / sr, a = this.a[k];
-      if (soft) {
-        // Synth B: three saws a few cents apart
-        for (let u = 0; u < 3; u++) {
-          const d = dt * (1 + (u - 1) * 0.0042);
-          // the middle one strongest, so they beat without ever cancelling
-          const amp = a * (u === 1 ? 1 : 0.36);
-          let p = ph[k * 3 + u];
-          for (let i = 0; i < n; i++) {
-            p += d;
-            if (p >= 1) p -= 1;
-            out[i] += amp * (2 * p - 1 - blep(p, d));
-          }
-          ph[k * 3 + u] = p;
+  /** Add n samples of f to out × g. still = one after another at one speed (a loop) rather than a haze. */
+  render(f: Fragment, out: Float64Array, n: number, g: number, size: number, still: boolean, sr: number): void {
+    if ((this.due -= n) <= 0) this.due += this.spawn(f, size, still, sr);
+    const d = f.d, win = still ? FLAT : HANN, end = f.n - 2;
+    for (let k = 0; k < 4; k++) {
+      const len = this.len[k];
+      if (this.age[k] >= len) continue;
+      const inc = this.inc[k], a = this.amp[k] * g, step = WIN / len, up = inc > 1.5;
+      let p = this.pos[k], w = this.age[k] * step;
+      for (let i = 0; i < n && w < WIN; i++) {
+        const j = p | 0, x = p - j, h = w | 0;
+        if (j < end) {
+          // an octave up, each sample is read with its neighbour, so what would fold back is gone
+          const v = up ? 0.5 * (d[j] + d[j + 1]) : d[j] + (d[j + 1] - d[j]) * x;
+          out[i] += a * v * (win[h] + (win[h + 1] - win[h]) * (w - h));
         }
-      } else {
-        // Synth A: a saw and a narrow pulse, hard edges and all
-        let p = ph[k * 3];
-        for (let i = 0; i < n; i++) {
-          p += dt;
-          if (p >= 1) p -= 1;
-          let q = p + 0.72;
-          if (q >= 1) q -= 1;
-          const saw = 2 * p - 1 - blep(p, dt);
-          const saw2 = 2 * q - 1 - blep(q, dt);
-          out[i] += a * (0.75 * saw + 0.55 * (saw - saw2));
-        }
-        ph[k * 3] = p;
+        p += inc;
+        w += step;
       }
+      this.pos[k] = p;
+      this.age[k] += n;
     }
+  }
+
+  /** Start a grain; returns samples until the next. */
+  private spawn(f: Fragment, size: number, still: boolean, sr: number): number {
+    const from = Math.max(f.a, f.n - SPAN * sr), room = f.n - 2 - from;
+    let look = Math.min(0.09 * sr, 0.4 * room);
+    const len = Math.max(256, Math.min(size, (room - look) / this.rate));
+    const need = len * this.rate;
+    look = Math.max(0, Math.min(look, room - need));
+    // never the same jump twice running: its small error in each note's phase would add up to a note out of tune
+    let at = from + rand() * Math.max(0, room - need - look);
+    if (this.last >= 0 && look > 8) at = this.align(f, at, look);
+    let k = 0;
+    for (let j = 1; j < 4; j++) if (this.age[j] / this.len[j] > this.age[k] / this.len[k]) k = j;
+    // every grain as loud as the loudest part of the note, however far it had died away
+    let e = 0, c = 0;
+    for (let i = at | 0, z = Math.min(f.n, at + need); i < z; i += 7, c++) e += f.d[i] * f.d[i];
+    e = Math.sqrt(e / Math.max(1, c));
+    if (e > f.loud) f.loud = e;
+    this.amp[k] = (e > 1e-5 ? Math.min(4, f.loud / e) : 0) * (still ? 1 : 0.5);
+    this.pos[k] = at;
+    this.inc[k] = this.rate * (1 + (still ? 0 : 0.003 * (rand() - 0.5)));
+    this.age[k] = 0;
+    this.len[k] = len;
+    this.last = k;
+    return still ? len * (1 - EDGE) : len / 4;
+  }
+
+  /** The place within `look` samples of `at` where the recording best matches what the last grain is playing now. */
+  private align(f: Fragment, at: number, look: number): number {
+    const d = f.d, a = at | 0, p = this.pos[this.last] | 0;
+    // about 80 ms where there is that much: long enough to tell the notes of a chord apart
+    const span = Math.min(this.see, f.n - Math.max(p, a + look)), STEP = Math.max(5, Math.round(span / 200)), m = Math.floor(span / STEP);
+    if (m < 40) return at;
+    let best = -Infinity, off = 0;
+    const go = (from: number, to: number, by: number) => {
+      for (let o = from; o <= to; o += by) {
+        let c = 0, e = 1e-9;
+        for (let i = 0, j = a + o, q = p; i < m; i++, j += STEP, q += STEP) {
+          c += d[j] * d[q];
+          e += d[j] * d[j];
+        }
+        c /= Math.sqrt(e);
+        if (c > best) (best = c), (off = o);
+      }
+    };
+    go(0, look, 7);
+    go(Math.max(0, off - 6), Math.min(look, off + 6), 1);
+    return a + off;
   }
 }
 
@@ -188,6 +194,11 @@ class Fragment {
   max = 0;
   /** loop length (Glitch B: fixed per block) */
   L = 0;
+  /** where the note's body begins: what Blur and Synth play from */
+  a = 0;
+  /** the loudest the note has been: while recording, by the follower; as grains are drawn, their RMS */
+  pk = 0;
+  loud = 0;
   /** when it last took in a block (two notes may share a fragment for a moment) */
   at = -1;
   constructor(size: number) {
@@ -208,17 +219,21 @@ class Sound {
   relCurve = false;
   /** held by a footswitch */
   held = false;
+  /** a loop on its first time round, when it is only what you are hearing anyway */
+  fresh = false;
   /** a fixed length instead of Envelope Time (Glitch B), seconds */
   dur = 0;
   env = 0;
   g = 0;
   rnd = rand();
   rndT = 0;
-  // Blur and Synth: the bank playing, and the one it takes over from when the sample is refined
-  bank = [new Bank(), new Bank()];
-  osc = [new Osc(), new Osc()];
-  cur = 0;
-  x = 1;
+  /** has enough of the note to play (Blur and Synth) */
+  ready = true;
+  /** Blur's three octaves; Synth plays the first */
+  readonly cloud: Cloud[];
+  /** Synth's softening before the shaper, and the shaper's DC */
+  lp = 0;
+  dc = 0;
   // Glitch
   readonly own: Fragment;
   frag: Fragment;
@@ -226,7 +241,8 @@ class Sound {
   q = 0;
   xq = 0;
 
-  constructor(size: number) {
+  constructor(size: number, sr: number) {
+    this.cloud = RATES.map((r) => new Cloud(r, sr));
     this.own = this.frag = new Fragment(size);
   }
 }
@@ -238,6 +254,10 @@ class JetsMod extends Mod {
   private w = 0;
   private fast = 0;
   private slow = 0;
+  /** the same for the highs alone, where a pluck shows over strings still ringing */
+  private hp = 0;
+  private hFast = 0;
+  private hSlow = 0;
   private lock = 0;
   private trigV = 0;
   private av = 0;
@@ -254,30 +274,27 @@ class JetsMod extends Mod {
   private lastVoice = -1;
   /** the channel that takes the next note */
   private next = 0;
-  /** samples since a note began that is waiting to be sampled (−1 = none), its channel, and the sound to refine */
-  private wait = -1;
-  private waitCh = 0;
-  private refine: Sound | null = null;
-  private refAt = 0;
+  /** a note still being listened to, before it replaces what is playing */
+  private pend: Sound | null = null;
+  /** when the last note began, samples */
+  private began = -1e9;
   private pool: Sound[] = [];
   private down = [false, false];
   private pressed = [-1e9, -1e9];
   private clock = 0;
 
-  // analysis
-  private N1: number;
-  private N2: number;
-  private skip: number;
+  // listening for a change of note without a new attack: the spectrum lately, last time, and now
+  private N: number;
   private re: Float64Array;
   private im: Float64Array;
-  private win: Float64Array[];
-  private winSum: number[];
-  private pf = new Float64Array(PARTIALS);
-  private pa = new Float64Array(PARTIALS);
-  private pn = 0;
-  private nf = new Float64Array(NOTES);
-  private na = new Float64Array(NOTES);
-  private nn = 0;
+  private win: Float64Array;
+  private was: Float64Array;
+  private prev: Float64Array;
+  private now: Float64Array;
+  private due = 0;
+  private known = false;
+  private seen = 0;
+  private odd = 0;
 
   // control: Dimension after modulation, the LFO, the envelope generator, Repeat Waveform
   private dim = -1;
@@ -321,8 +338,9 @@ class JetsMod extends Mod {
   private lw = 0;
   private lT = 48;
   private lz = 0;
-  private apb = [new Float32Array(241), new Float32Array(383)];
-  private api = [0, 0];
+  private lm = 0;
+  private apb: Float32Array[];
+  private api = [0, 0, 0, 0];
 
   // output
   private drv = 0;
@@ -339,21 +357,23 @@ class JetsMod extends Mod {
   constructor(id: string, type: ModuleType, sr: number) {
     super(id, type, sr);
     const k = sr > 70000 ? 2 : 1;
-    this.N1 = 4096 * k;
-    this.N2 = 8192 * k;
-    this.skip = Math.round(0.012 * sr);
+    this.N = 4096 * k;
     this.ring = new Float32Array(32768 * k);
     this.RM = this.ring.length - 1;
-    this.re = new Float64Array(this.N2);
-    this.im = new Float64Array(this.N2);
-    this.win = [this.N1, this.N2].map((n) => Float64Array.from({ length: n }, (_, i) => 0.42 - 0.5 * Math.cos((TAU * i) / (n - 1)) + 0.08 * Math.cos((2 * TAU * i) / (n - 1))));
-    this.winSum = this.win.map((w) => w.reduce((a, b) => a + b, 0));
+    this.re = new Float64Array(this.N);
+    this.im = new Float64Array(this.N);
+    this.win = Float64Array.from({ length: this.N }, (_, i) => 0.5 - 0.5 * Math.cos((TAU * i) / this.N));
+    const bins = Math.ceil((6000 * this.N) / sr);
+    this.was = new Float64Array(bins);
+    this.prev = new Float64Array(bins);
+    this.now = new Float64Array(bins);
+    this.apb = [0.0071, 0.0113, 0.0179, 0.0293].map((t) => new Float32Array(Math.round(t * sr)));
     fft(this.re, this.im); // builds the tables now rather than on the first note
-    const size = Math.ceil(LOOP_MAX * sr) + 1024;
-    this.pool = Array.from({ length: POOL }, () => new Sound(size));
+    const size = Math.ceil(LOOP_MAX * sr) + 2048;
+    this.pool = Array.from({ length: POOL }, () => new Sound(size, sr));
     this.blocks = Array.from({ length: 6 }, () => new Fragment(size));
     this.pre = Math.round(0.004 * sr);
-    this.xf = Math.round(0.0033 * sr);
+    this.xf = Math.round(0.005 * sr);
     // footswitch presses arrive here; not a knob, so never saved with the patch
     this.p.cmd = 0;
   }
@@ -364,15 +384,15 @@ class JetsMod extends Mod {
     const voice = clamp(Math.round(p.voice), 0, 9);
     const trig = clamp(Math.round(p.trig), 0, 2);
     if (voice !== this.lastVoice || trig !== this.lastTrig) {
-      // another style, or leaving Manual, lets go of what is sounding (Blur's octaves and the two synths change over live)
-      const swap = this.lastVoice >= 0 && (kindOf(voice) !== kindOf(this.lastVoice) || Math.max(voice, this.lastVoice) >= GLITCH_A) && voice !== this.lastVoice;
+      // another style, or leaving Manual, lets go of what is sounding (Blur and Synth play the same recording, so they change over live)
+      const swap = this.lastVoice >= 0 && Math.max(voice, this.lastVoice) >= GLITCH_A && voice !== this.lastVoice;
       const left = this.lastTrig >= 0 && trig !== this.lastTrig && (trig === MANUAL || this.lastTrig === MANUAL);
       if (swap || left) {
         for (const s of this.pool) if (s.on) this.cut(s, true);
-        this.wait = -1;
-        this.refine = null;
+        if (this.pend) this.pend.on = false;
+        this.pend = null;
         this.down.fill(false);
-      }
+      } else if (voice < GLITCH_A) for (const s of this.pool) if (s.kind !== LOOP) s.kind = kindOf(voice);
       if (voice !== this.lastVoice) this.blockAt = -1;
       this.lastVoice = voice;
       this.lastTrig = trig;
@@ -381,8 +401,10 @@ class JetsMod extends Mod {
 
     const hit = this.listen(n);
     this.clock += n;
-    for (const s of this.pool) if (s.on && s.kind === LOOP) this.feed(s.frag, n);
-    if (hit) this.note(voice, trig);
+    const slid = !hit && this.changed(n, trig);
+    for (const s of this.pool) if (s.on) this.feed(s, n);
+    if (hit) this.note(voice, trig, 0);
+    else if (slid) this.note(voice, trig, Math.round(0.075 * this.sr));
     if (p.cmd !== this.lastCmd) {
       this.lastCmd = p.cmd;
       const c = Math.round(p.cmd) & 7;
@@ -397,7 +419,7 @@ class JetsMod extends Mod {
       }
     }
     this.gates(voice, trig);
-    this.capture(n, voice);
+    if (this.pend) this.arm(this.pend, trig, false);
     if (voice === GLITCH_B) this.scroll(trig);
 
     const out = this.tmp;
@@ -405,7 +427,7 @@ class JetsMod extends Mod {
     if (voice >= SWELL_A) this.swell(out, n, voice, trig);
     let synth = false;
     for (const s of this.pool) {
-      if (!s.on) continue;
+      if (!s.on || !s.ready) continue;
       if (s.kind === SYNTH) synth = true;
       this.sound(s, out, n, voice, trig);
     }
@@ -489,6 +511,7 @@ class JetsMod extends Mod {
     const sr = this.sr;
     const thr = this.cal ? 0.05 : 0.35 * this.p.level;
     const rf = Math.exp(-1 / (0.05 * sr)), up = 1 / (0.03 * sr), dn = 1 / (0.06 * sr);
+    const hc = onePole(2500, sr), rh = Math.exp(-1 / (0.03 * sr));
     const wired = trig.on, to = trig.off(0);
     let hit = false;
     for (let i = 0; i < n; i++) {
@@ -498,16 +521,24 @@ class JetsMod extends Mod {
       this.w = (this.w + 1) & this.RM;
       const a = x < 0 ? -x : x;
       this.fast = a > this.fast ? a : this.fast * rf;
+      this.hp += (x - this.hp) * hc;
+      const h = Math.abs(x - this.hp);
+      this.hFast = h > this.hFast ? h : this.hFast * rh;
       if (this.lock > 0) {
         this.lock--;
         if (this.fast > this.slow) this.slow = this.fast;
+        if (this.hFast > this.hSlow) this.hSlow = this.hFast;
       } else {
-        if (this.fast > thr && this.fast > JUMP * this.slow) {
+        if (this.fast > thr && (this.fast > JUMP * this.slow || (this.hFast > 0.05 * thr && this.hFast > HJUMP * this.hSlow))) {
           if (!wired) hit = true;
           this.heard();
           this.slow = this.fast;
+          this.hSlow = this.hFast;
           this.lock = Math.round(0.08 * sr);
-        } else this.slow += (this.fast - this.slow) * (this.fast > this.slow ? up : dn);
+        } else {
+          this.slow += (this.fast - this.slow) * (this.fast > this.slow ? up : dn);
+          this.hSlow += (this.hFast - this.hSlow) * (this.hFast > this.hSlow ? up : dn);
+        }
       }
       if (this.cal && this.fast > this.calPk) this.calPk = this.fast;
       if (wired) {
@@ -541,32 +572,114 @@ class JetsMod extends Mod {
 
   // ------------------------------------------------------------- channels
 
-  /** A new note was played. */
-  private note(voice: number, trig: number): void {
+  /**
+   * The note has changed without a new attack (legato, a glide, a level that never dipped):
+   * the spectrum has settled somewhere unlike where it was. Without this the effect would go on
+   * holding the old note against the new one.
+   */
+  private changed(n: number, trig: number): boolean {
+    if (trig === MANUAL || this.ins.trig.on) return false;
+    if ((this.due -= n) > 0) return false;
+    const { N, re, im, ring, RM, win, now, prev, was } = this;
+    this.due += N >> 2;
+    if (this.fast < 0.35 * this.p.level) {
+      this.known = false;
+      return false;
+    }
+    // not until the last note fills the window
+    if (this.clock - this.began < N * 1.05) return false;
+    for (let i = 0; i < N; i++) re[i] = ring[(this.w - N + i) & RM] * win[i];
+    im.fill(0);
+    fft(re, im);
+    let e = 0;
+    // each frequency blurred by a third of a semitone or so either way (im: a running sum), so vibrato is one note
+    const top = Math.ceil(now.length * 1.03);
+    let sum = 0;
+    for (let k = 0; k <= top; k++) im[k] = sum += k < 3 ? 0 : Math.hypot(re[k], im[k]);
+    for (let k = 3; k < now.length; k++) {
+      const w = k * 0.028, a = Math.max(0, Math.round(k - w) - 1), b = Math.min(top, Math.round(k + w));
+      e += now[k] = (im[b] - im[a]) / (b - a);
+    }
+    // square roots, so the harmonics count as well as the fundamental; e makes it a unit vector
+    e = e > 0 ? 1 / Math.sqrt(e) : 0;
+    let same = 0, still = 0;
+    for (let k = 3; k < now.length; k++) {
+      const v = (now[k] = Math.sqrt(now[k]) * e);
+      same += v * was[k];
+      still += v * prev[k];
+      prev[k] = v;
+    }
+    if (!this.known) {
+      was.set(now);
+      this.known = true;
+      this.odd = this.seen = 0;
+      return false;
+    }
+    this.odd = same < 0.93 ? this.odd + 1 : 0;
+    // plainly different: at once; only somewhat: once it has stayed so for longer than a wobble
+    if (this.odd >= (same < 0.72 ? 2 : 9) && still > 0.9) {
+      this.known = false;
+      this.due = N; // let it settle before comparing again
+      return true;
+    }
+    // follow slow changes (a filter opening, a string dying away) without calling them notes
+    if (!this.odd) {
+      // the first quarter second counts for more: it may have begun at one end of a vibrato
+      const by = this.seen++ < 12 ? 0.15 : 0.015;
+      for (let k = 3; k < now.length; k++) was[k] += by * (now[k] - was[k]);
+    }
+    return false;
+  }
+
+  /** A new note was played, `back` samples ago. */
+  private note(voice: number, trig: number, back: number): void {
     this.egT = 0;
+    this.began = this.clock - back;
+    if (!back) this.known = false;
     if (trig === MANUAL) return;
+    if (voice < GLITCH_A) {
+      // what was being recorded ends where this begins
+      for (const o of this.pool) if (o.on && o.kind !== LOOP) this.stop(o.frag, back + 2 * this.pre);
+      if (this.pend) this.arm(this.pend, trig, true);
+      let s = this.pend as Sound | null; // too short to use: this note has its place
+      if (!s) {
+        s = this.free(this.next, kindOf(voice));
+        this.next = 1 - this.next;
+      }
+      s.ready = false;
+      this.record(s, s.own, back);
+      s.frag.a = back ? 0 : Math.round(SKIP * this.sr) + this.pre;
+      this.pend = s;
+      return;
+    }
     const ch = this.next;
     this.next = 1 - ch;
     if (voice >= SWELL_A) {
       this.swT = 0;
       this.swCh = ch;
-      return;
-    }
-    if (voice === GLITCH_B) {
+    } else if (voice === GLITCH_B) {
       // Envelope Time is how often a note is taken: rarely at 0, always at ∞
       if (rand() < Math.min(1, 0.05 + 0.95 * (this.kv.etime / 0.8) ** 1.5)) this.interrupt(ch, trig, false);
-      return;
-    }
-    if (voice === GLITCH_A) {
+    } else {
       const s = this.start(ch, LOOP, trig);
       this.record(s, s.own, 0);
+      s.fresh = true;
+    }
+  }
+
+  /** A waiting note takes its place once there is enough of it (or, if it has ended, whatever there is). */
+  private arm(s: Sound, trig: number, now: boolean): void {
+    const f = s.frag, got = (f.n - f.a) / this.sr;
+    if (got < ENOUGH && !(got > 0.02 && (now || f.n >= f.max))) {
+      if (f.n >= f.max && !now) {
+        s.on = false;
+        this.pend = null;
+      }
       return;
     }
-    // sampled once enough of it has gone by after the attack; one still waiting is taken as it is
-    if (this.wait > this.skip + this.N1 / 2) this.take(voice, this.waitCh, this.lastTrig);
-    this.refine = null;
-    this.wait = 0;
-    this.waitCh = ch;
+    s.ready = true;
+    this.pend = null;
+    this.replace(s, trig);
   }
 
   /** The A and B jacks are the footswitches: high is down. */
@@ -616,9 +729,17 @@ class JetsMod extends Mod {
       s.held = true;
       this.record(s, s.own, Math.round(GLITCH_LENGTHS[this.lengthAt()] * this.sr));
     } else {
-      this.analyse(1);
-      const s = this.load(null, voice, ch, trig);
-      if (s) s.held = true;
+      const sr = this.sr;
+      const back = Math.round(clamp((this.clock - this.began) / sr - SKIP, 0.09, SPAN) * sr);
+      let e = 0;
+      for (let i = 1; i <= back; i++) e += this.ring[(this.w - i) & this.RM] ** 2;
+      if (e / back < 1e-5) return;
+      const s = this.start(ch, kindOf(voice), trig);
+      this.record(s, s.own, back);
+      s.frag.a = 0;
+      // pressed right on the note: go on listening
+      if (back > 0.15 * sr) s.frag.max = s.frag.n;
+      s.held = true;
     }
   }
 
@@ -627,194 +748,47 @@ class JetsMod extends Mod {
     if (s.rt >= 0) return;
     const z = this.zone;
     const decays = z === 0 || z === 1 || z === 3 || z === RANDOM;
-    const long = this.T === Infinity ? INF_FADE : this.T > 0 && !replaced ? this.T : 0;
+    const long = this.T === Infinity ? INF_FADE : this.T > 0 ? this.T : 0;
     s.rt = 0;
     s.relFrom = s.env;
-    s.relCurve = decays && long > 0;
-    s.relT = s.relCurve ? Math.max(0.012, z === 1 || z === 3 ? long / 2 : long) : this.T < 0 ? 0.05 : 0.012;
-    if (this.refine === s) this.refine = null;
+    s.relCurve = decays && long > 0 && !replaced;
+    // a replaced note melts into the next, the longer it has been held the slower; a loop makes way at once
+    if (replaced) s.relT = s.kind === BLUR ? clamp(0.35 * s.t, 0.06, 0.4) : s.kind === SYNTH ? clamp(0.25 * s.t, 0.03, 0.15) : 0.012;
+    else s.relT = s.relCurve ? Math.max(0.05, z === 1 || z === 3 ? long / 2 : long) : [0.15, 0.05, 0.012][s.kind];
   }
 
-  /** A free voice for a new note on a channel, letting go of what it replaces. */
+  /** A voice for a new note on a channel, letting go of what it replaces. */
   private start(ch: number, kind: number, trig: number): Sound {
-    const both = trig === MONO || (kind === LOOP && this.lastVoice === GLITCH_B && trig !== MANUAL);
-    let s: Sound | null = null;
-    for (const o of this.pool) {
-      if (o.on && (both || o.ch === ch)) this.cut(o, true);
-      if (!o.on) s = o;
-    }
-    if (!s) {
-      // every voice busy: the quietest one that was let go
-      for (const o of this.pool) if (o.rt >= 0 && (!s || o.g < s.g)) s = o;
-      s ??= this.pool[0];
-    }
-    s.on = true;
+    const s = this.free(ch, kind);
+    this.replace(s, trig);
+    return s;
+  }
+
+  private replace(s: Sound, trig: number): void {
+    const both = trig === MONO || (s.kind === LOOP && this.lastVoice === GLITCH_B && trig !== MANUAL);
+    for (const o of this.pool) if (o.on && o !== s && o.ready && (both || o.ch === s.ch)) this.cut(o, true);
+  }
+
+  private free(ch: number, kind: number): Sound {
+    let s = this.pool.find((o) => !o.on) ?? null;
+    // every voice busy: the quietest one that was let go
+    if (!s) for (const o of this.pool) if (o.rt >= 0 && (!s || o.g < s.g)) s = o;
+    s ??= this.pool[0];
+    s.on = s.ready = true;
     s.ch = ch;
     s.kind = kind;
     s.t = 0;
     s.rt = -1;
-    s.held = false;
+    s.held = s.fresh = false;
     s.dur = 0;
-    s.env = s.g = 0;
-    s.x = 1;
+    s.env = s.g = s.lp = s.dc = 0;
+    for (const c of s.cloud) c.clear();
     s.rnd = rand();
     s.rndT = 0;
     return s;
   }
 
   // ------------------------------------------------------------- sampling
-
-  /** Sample a waiting note once its attack is past, and again with a longer, sharper look if it is still going. */
-  private capture(n: number, voice: number): void {
-    if (this.wait >= 0) {
-      this.wait += n;
-      if (this.wait >= this.skip + this.N1) {
-        const s = this.take(voice, this.waitCh, this.lastTrig);
-        this.refine = s;
-        this.refAt = this.wait;
-        this.wait = -1;
-      }
-    } else if (this.refine) {
-      this.refAt += n;
-      if (this.refAt >= this.skip + this.N2) {
-        const s = this.refine;
-        this.refine = null;
-        if (s.on && s.rt < 0 && this.analyse(1)) this.load(s, voice, s.ch, this.lastTrig);
-      }
-    }
-  }
-
-  private take(voice: number, ch: number, trig: number): Sound | null {
-    this.analyse(0);
-    return this.load(null, voice, ch, trig);
-  }
-
-  /**
-   * The strongest peaks of the last N1 or N2 samples' spectrum, as frequencies and levels
-   * (into pf, pa). Levels are set by the loudest quarter, so a plucked note is held as loud
-   * as it was struck. False if the sound had died away before the end.
-   */
-  private analyse(which: 0 | 1): boolean {
-    const N = which ? this.N2 : this.N1, F = this.N2, sr = this.sr;
-    const { re, im, ring, RM } = this;
-    const win = this.win[which];
-    re.fill(0);
-    im.fill(0);
-    const q = [0, 0, 0, 0];
-    const Q = N >> 2;
-    for (let i = 0; i < N; i++) {
-      const x = ring[(this.w - N + i) & RM];
-      q[(i / Q) | 0] += x * x;
-      re[i] = x * win[i];
-    }
-    const loud = Math.max(...q);
-    this.pn = 0;
-    if (loud / Q < 1e-5) return false;
-    fft(re, im);
-    const half = F >> 1, scale = 2 / this.winSum[which];
-    // magnitudes in place
-    let top = 0;
-    for (let k = 0; k <= half; k++) {
-      re[k] = Math.hypot(re[k], im[k]) * scale;
-      if (k > 2 && re[k] > top) top = re[k];
-    }
-    const lo = Math.max(3, Math.ceil((30 * F) / sr)), hi = Math.min(half - 1, Math.floor((11000 * F) / sr));
-    const floor = top * 0.0032; // −50 dB
-    const { pf, pa } = this;
-    let m = 0;
-    for (let k = lo; k < hi; k++) {
-      const v = re[k];
-      if (v < floor || v <= re[k - 1] || v < re[k + 1]) continue;
-      // keep the strongest, ordered loud to quiet
-      if (m === PARTIALS && v <= pa[m - 1]) continue;
-      const a = Math.log(re[k - 1] + 1e-12), b = Math.log(v), c = Math.log(re[k + 1] + 1e-12);
-      const off = (0.5 * (a - c)) / (a - 2 * b + c || -1);
-      let j = m < PARTIALS ? m++ : m - 1;
-      while (j > 0 && pa[j - 1] < v) {
-        pa[j] = pa[j - 1];
-        pf[j] = pf[j - 1];
-        j--;
-      }
-      pa[j] = v;
-      pf[j] = ((k + clamp(off, -0.5, 0.5)) * sr) / F;
-    }
-    this.pn = m;
-    let e = 0;
-    for (let k = 0; k < m; k++) e += pa[k] * pa[k] * 0.5;
-    const g = e > 0 ? Math.min(6, 0.8 * Math.sqrt(loud / Q / e)) : 0;
-    for (let k = 0; k < m; k++) pa[k] *= g;
-    return m > 0 && q[3] > 0.02 * loud;
-  }
-
-  /** The notes behind the partials (into nf, na): the fundamental that explains most, take its harmonics away, and again. */
-  private findNotes(): void {
-    const { pf, pa, pn, nf, na } = this;
-    const left = pa.slice(0, pn);
-    let rms = 0;
-    for (let k = 0; k < pn; k++) rms += (pa[k] * pa[k]) / 2;
-    rms = Math.sqrt(rms);
-    this.nn = 0;
-    let first = 0, a0 = 0;
-    const near = (f: number, h: number): number => {
-      let best = -1, bd = 0.02;
-      for (let j = 0; j < pn; j++) {
-        const d = Math.abs(pf[j] / (f * h) - 1);
-        if (d < bd) (bd = d), (best = j);
-      }
-      return best;
-    };
-    while (this.nn < NOTES) {
-      let bi = -1, bs = 0;
-      for (let k = 0; k < Math.min(pn, 28); k++) {
-        if (pf[k] < 32 || pf[k] > 2600 || left[k] < 0.12 * a0 || left[k] <= 0) continue;
-        let s = 0;
-        for (let h = 1; h <= 10; h++) {
-          const j = h === 1 ? k : near(pf[k], h);
-          if (j >= 0) s += Math.sqrt(left[j]) * 0.84 ** (h - 1);
-        }
-        if (s > bs) (bs = s), (bi = k);
-      }
-      if (bi < 0 || bs < 0.3 * first) break;
-      const f = pf[bi], a = left[bi];
-      if (!this.nn) (first = bs), (a0 = a);
-      // the pitch, averaged over its harmonics
-      let fs = 0, ws = 0;
-      for (let h = 1; h <= 14; h++) {
-        const j = h === 1 ? bi : near(f, h);
-        if (j < 0) continue;
-        if (h <= 6 && left[j] > 0) {
-          fs += (pf[j] / h) * left[j];
-          ws += left[j];
-        }
-        left[j] = h === 1 ? 0 : Math.max(0, left[j] - (1.4 * a) / Math.sqrt(h));
-      }
-      nf[this.nn] = ws > 0 ? fs / ws : f;
-      na[this.nn++] = Math.sqrt(a);
-    }
-    let s2 = 0;
-    for (let k = 0; k < this.nn; k++) s2 += na[k] * na[k];
-    for (let k = 0; k < this.nn; k++) na[k] *= (rms * 1.35) / Math.sqrt(s2);
-  }
-
-  /** What was just analysed, as a new sound, or into one already playing (cross-fading). */
-  private load(s: Sound | null, voice: number, ch: number, trig: number): Sound | null {
-    if (!this.pn) return null;
-    const kind = kindOf(voice);
-    if (kind === SYNTH) {
-      this.findNotes();
-      if (!this.nn) return null;
-    }
-    if (s) {
-      if (s.kind !== kind) return null;
-      s.cur = 1 - s.cur;
-      s.x = 0;
-    } else s = this.start(ch, kind, trig);
-    if (kind === SYNTH) s.osc[s.cur].set(this.nn, this.nf, this.na);
-    else s.bank[s.cur].set(this.pn, this.pf, this.pa, this.sr);
-    return s;
-  }
-
-  // -------------------------------------------------------------- glitch
 
   private lengthAt(): number {
     return Math.min(3, Math.floor(this.rawDim * 4));
@@ -827,27 +801,41 @@ class JetsMod extends Mod {
     for (let i = 0; i < n; i++) f.d[i] = this.ring[(this.w - n + i) & this.RM];
     f.n = n;
     f.L = 0;
+    f.a = 0;
+    f.pk = this.fast;
+    f.loud = 0;
     f.at = this.clock;
     s.frag = f;
     s.pos = s.q = s.xq = 0;
   }
 
-  private feed(f: Fragment, n: number): void {
-    if (f.at === this.clock) return;
+  private feed(s: Sound, n: number): void {
+    const f = s.frag;
+    if (f.at === this.clock || f.n >= f.max) return;
     f.at = this.clock;
     for (let i = 0; i < n && f.n < f.max; i++) f.d[f.n++] = this.inb[i];
+    if (s.kind === LOOP) return;
+    // a note that has been let go: the silence after it is no part of it
+    if (this.fast > f.pk) f.pk = this.fast;
+    else if (this.fast < 0.22 * f.pk) this.stop(f, 0.07 * this.sr);
+  }
+
+  /** No more into a fragment, and take off its last few samples. */
+  private stop(f: Fragment, trim: number): void {
+    if (f.n >= f.max) return;
+    f.n = f.max = Math.round(Math.max(Math.min(f.n, f.a + 0.022 * this.sr), f.n - trim));
   }
 
   /** Glitch B: a note goes into one of the six blocks at random, and loops for a while. */
   private interrupt(ch: number, trig: number, held: boolean): void {
     const s = this.start(ch, LOOP, trig);
     const b = Math.floor(rand() * 6);
-    const L = Math.round((0.05 + 0.22 * rand() ** 1.5) * this.sr);
+    const L = Math.round((1 + Math.floor(rand() * 5)) * (GRAIN / 2) * this.sr);
     this.record(s, this.blocks[b], held ? L : 0);
     s.frag.L = L;
     s.frag.max = Math.min(s.frag.d.length, Math.max(s.frag.n, L + this.xf + 8));
     s.held = held;
-    s.dur = clamp((L / this.sr) * (3 + Math.floor(rand() * 6)), 0.3, 1.6);
+    s.dur = clamp((L / this.sr) * (3 + Math.floor(rand() * 4)), 0.26, 1.4);
   }
 
   /** Glitch B: moving Dimension plays the block it lands on. */
@@ -905,7 +893,7 @@ class JetsMod extends Mod {
   private sound(s: Sound, out: Float64Array, n: number, voice: number, trig: number): void {
     const lv = this.level(s, n / this.sr, trig);
     if (lv >= 0) s.env = lv;
-    const to = lv < 0 ? 0 : lv;
+    let to = lv < 0 ? 0 : lv;
     if (lv < 0 && s.g < 1e-3) {
       s.on = false;
       return;
@@ -913,28 +901,15 @@ class JetsMod extends Mod {
     const one = this.one;
     one.fill(0);
     if (s.kind === LOOP) this.loop(s, one, n, voice);
-    else {
-      const c = s.cur;
-      const play = (k: number, buf: Float64Array) => {
-        if (s.kind === SYNTH) s.osc[k].render(buf, n, voice === SYNTH_B, this.sr);
-        else s.bank[k].render(buf, n, this.oct[0], this.oct[1], this.oct[2]);
-      };
-      if (s.kind === BLUR && voice < SYNTH_A) for (let k = 0; k < 3; k++) this.oct[k] += (OCTAVES[voice][k] - this.oct[k]) * 0.02;
-      play(c, one);
-      if (s.x < 1) {
-        // refined: the first quick sample hands over to the better one
-        const old = this.old;
-        old.fill(0);
-        play(1 - c, old);
-        const d = 1 / (0.05 * this.sr);
-        for (let i = 0; i < n; i++) {
-          const x = Math.min(1, s.x + i * d);
-          one[i] = one[i] * Math.sin((x * Math.PI) / 2) + old[i] * Math.cos((x * Math.PI) / 2);
-        }
-        s.x = Math.min(1, s.x + n * d);
+    else if (s.kind === BLUR) {
+      for (let k = 0; k < 3; k++) {
+        if (voice < SYNTH_A) this.oct[k] += (OCTAVES[voice][k] - this.oct[k]) * 0.02;
+        if (this.oct[k] > 0.004) s.cloud[k].render(s.frag, one, n, this.oct[k], BLUR_SIZE * this.sr, false, this.sr);
       }
-    }
-    const sm = 1 - Math.exp(-1 / (0.0015 * this.sr));
+      // it gathers behind the note rather than starting with it
+      to *= Math.min(1, s.t / 0.1) ** 1.5;
+    } else this.synth(s, one, n, voice === SYNTH_B);
+    const sm = 1 - Math.exp(-1 / ([0.012, 0.006, 0.0015][s.kind] * this.sr));
     let g = s.g;
     for (let i = 0; i < n; i++) {
       g += (to - g) * sm;
@@ -943,23 +918,40 @@ class JetsMod extends Mod {
     s.g = g;
   }
 
+  /** Synth: one short grain of the note round and round, levelled, softened and shaped: hard and bright, or nearly round. */
+  private synth(s: Sound, one: Float64Array, n: number, soft: boolean): void {
+    s.cloud[0].render(s.frag, one, n, 1, (GRAIN / (1 - EDGE)) * this.sr, true, this.sr);
+    const loud = Math.max(1e-3, s.frag.loud);
+    const lp = onePole(soft ? 1000 : 700, this.sr), dc = 1 - Math.exp((-TAU * 12) / this.sr);
+    const g = (soft ? 1.4 : 3.2) / loud, lean = soft ? 0.25 : 0.3, amp = (soft ? 0.7 : 0.72) * loud;
+    for (let i = 0; i < n; i++) {
+      s.lp += (one[i] - s.lp) * lp;
+      const y = ftanh(g * s.lp + lean);
+      s.dc += (y - s.dc) * dc;
+      one[i] = amp * (y - s.dc);
+    }
+  }
+
   /** A fragment going round; the head cross-fades where it jumps back. */
   private loop(s: Sound, out: Float64Array, n: number, voice: number): void {
     const f = s.frag, XF = this.xf;
     const L = voice === GLITCH_A || !f.L ? Math.round(GLITCH_LENGTHS[this.lengthAt()] * this.sr) : f.L;
+    // the first time round it doubles the note itself, so as much as you hear of that, it waits
+    const g0 = s.fresh ? 1 - Math.min(1, 2 * this.kv.dry) : 1;
     const rd = (at: number): number => (at < f.n ? f.d[at] : 0);
     for (let i = 0; i < n; i++) {
       if (s.pos >= L) {
         s.q = s.pos;
         s.xq = XF;
         s.pos %= L;
+        s.fresh = false;
       }
       let v = rd(s.pos++);
       if (s.xq > 0) {
         const x = s.xq-- / XF;
         v += (rd(s.q++) - v) * x;
       }
-      out[i] += v;
+      out[i] += 0.8 * v * (s.fresh ? g0 : 1);
     }
   }
 
@@ -982,7 +974,7 @@ class JetsMod extends Mod {
       else if (T === Infinity) to = this.swT > 1e8 ? 0 : attackAt(z, x, this.swRnd);
       else to = x >= 1 ? 0 : shapeAt(z, x, this.swRnd);
     }
-    const sm = 1 - Math.exp(-1 / (0.003 * this.sr));
+    const sm = 1 - Math.exp(-1 / (0.01 * this.sr));
     const fuzz = voice === SWELL_B;
     const rel = Math.exp(-1 / (0.06 * this.sr)), lp = onePole(3800, this.sr);
     const gate = 0.06 * this.p.level;
@@ -996,7 +988,7 @@ class JetsMod extends Mod {
         const k = this.fz / (this.fz + gate);
         const y = ftanh((7 * x) / (this.fz + gate * 0.5));
         this.fzLp += (y - this.fzLp) * lp;
-        x = 3.6 * this.fzLp * k * k;
+        x = 1.7 * this.fzLp * k * k;
       }
       g += (to - g) * sm;
       out[i] += x * g;
@@ -1010,8 +1002,8 @@ class JetsMod extends Mod {
   private filter(out: Float64Array, n: number, voice: number, live: boolean): void {
     const sr = this.sr, st = this.s1;
     const soft = voice === SYNTH_B;
-    const g = Math.tan((Math.PI * Math.min(sr * 0.42, 110 * (15000 / 110) ** this.dim)) / sr);
-    const k = soft ? 1.15 : 0.55;
+    const g = Math.tan((Math.PI * Math.min(sr * 0.42, 160 * (12000 / 160) ** this.dim)) / sr);
+    const k = soft ? 0.3 : 0.5; // on the recordings a sweep rings out clearly at its cutoff
     const a1 = 1 / (1 + g * (g + k)), a2 = g * a1, a3 = g * a2;
     const b1 = 1 / (1 + g * (g + 1.8)), b2 = g * b1, b3 = g * b2;
     let e = 0;
@@ -1050,8 +1042,8 @@ class JetsMod extends Mod {
 
   private ap(k: number, x: number): number {
     const b = this.apb[k], j = this.api[k];
-    const d = b[j], y = d - 0.55 * x;
-    b[j] = x + 0.55 * y;
+    const d = b[j], y = d - 0.6 * x;
+    b[j] = x + 0.6 * y;
     this.api[k] = j + 1 === b.length ? 0 : j + 1;
     return y;
   }
@@ -1059,16 +1051,19 @@ class JetsMod extends Mod {
   /**
    * Dimension in Blur and Swell: a delay whose time, feedback and damping grow together,
    * from a millisecond (flanging) to more than half a second (a dark, smeared space; twice
-   * that in Blur ±1). The time glides like tape, so moving it bends the pitch.
+   * that in Blur ±1). Its time drifts a little, and glides like tape, so moving it bends the pitch.
    */
   private space(out: Float64Array, n: number, voice: number): void {
     const sr = this.sr, M = this.line.length - 1, line = this.line;
     const on = voice < SYNTH_A || voice >= SWELL_A;
     const d = this.dim;
-    const T = Math.min(M - 8, (0.001 + (voice === 3 ? 1.2 : 0.6) * d * d) * sr);
-    const fb = 0.9 * d ** 0.8;
-    const lp = onePole(14000 * (2200 / 14000) ** d, sr);
-    const wet = 0.85 * Math.min(1, d * 6);
+    this.lm += (0.55 * n) / sr;
+    this.lm -= Math.floor(this.lm);
+    const base = 0.001 + (voice === 3 ? 1.1 : 0.58) * d ** 1.6;
+    const T = Math.min(M - 8, base * (1 + Math.min(0.25, (voice >= SWELL_A ? 0.0018 : 0.0009) / base) * Math.sin(TAU * this.lm)) * sr);
+    const fb = 0.86 * d ** 0.7;
+    const lp = onePole(9000 * (2400 / 9000) ** d, sr);
+    const wet = 0.9 * Math.min(1, d * 4);
     const kT = 1 / (0.07 * sr);
     for (let i = 0; i < n; i++) {
       const x = on ? out[i] : 0;
@@ -1078,10 +1073,11 @@ class JetsMod extends Mod {
       const p = line[j & M];
       const v = p + (line[(j + 1) & M] - p) * (at - j);
       this.lz += (v - this.lz) * lp;
-      const back = this.ap(1, this.ap(0, this.lz)) * fb;
-      line[this.lw] = x + 8 * ftanh(back / 8);
+      let y = this.lz;
+      for (let k = 0; k < 4; k++) y = this.ap(k, y);
+      line[this.lw] = x + 8 * ftanh((y * fb) / 8);
       this.lw = (this.lw + 1) & M;
-      out[i] = out[i] - 0.5 * wet * x + this.lz * wet;
+      out[i] += wet * (y - 0.4 * x);
     }
   }
 

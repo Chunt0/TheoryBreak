@@ -348,7 +348,7 @@ RACK_PRESETS.push(
     notes: 'Plucked chords into INFINITE JETS’ Blur +1: each one is frozen without its attack, an octave shimmering on top, and fades into the next. Turn Dimension for more space, change Voice to hear the same chords as a synth, or set Trigger to Poly to stack them.',
     patch: rack('FROZEN JETS', [
       ['midi', 'midi', { voices: 2 }], ['vco', 'vco', { pw: 0.35 }], ['flt', 'vcf', { cutoff: 1500, res: 0.2, cv: 0.4 }], ['env', 'adsr', { a: 0.003, d: 0.5, s: 0.3, r: 0.3 }],
-      ['vca', 'vca'], ['ij', 'jets', { voice: 1, shape: 0.25, etime: 0.85, dim: 0.45, dry: 0.3 }], ['out', 'out', { level: 0.5 }],
+      ['vca', 'vca'], ['ij', 'jets', { voice: 1, shape: 0.25, etime: 0.85, dim: 0.5, dry: 0.5 }], ['out', 'out', { level: 0.5 }],
     ], [
       ['midi.voct', 'vco.voct'], ['vco.saw', 'flt.in'], ['midi.gate', 'env.gate'], ['env.env', 'flt.cv'], ['flt.lp', 'vca.in'], ['env.env', 'vca.cv'],
       ['vca.out', 'ij.in'], ['ij.out', 'out.l'],
@@ -359,7 +359,7 @@ RACK_PRESETS.push(
     patch: rack('JET LOOPS', [
       ['clk', 'clock', { bpm: 92 }], ['seq', 'seq', { s0: 0, s1: 3, s2: 7, s3: 10, s4: 12, s5: 7, s6: 5, s7: 3, g3: 0, g6: 0, len: 8 }], ['q', 'quant', { root: 9, scale: 2 }],
       ['vco', 'vco'], ['flt', 'vcf', { cutoff: 1100, res: 0.35, cv: 0.4 }], ['env', 'adsr', { a: 0.002, d: 0.2, s: 0, r: 0.12 }], ['vca', 'vca', { resp: 1 }],
-      ['ij', 'jets', { voice: 6, trig: 0, shape: 0.08, etime: 0.6, dim: 0.5, ldep: 0.9, lfreq: 0.35, lshape: 5, dry: 0.4 }], ['out', 'out', { level: 0.5 }],
+      ['ij', 'jets', { voice: 6, trig: 0, shape: 0.08, etime: 0.6, dim: 0.6, ldep: 0.7, lfreq: 0.35, lshape: 5, dry: 0.5 }], ['out', 'out', { level: 0.5 }],
     ], [
       ['clk.e', 'seq.clk'], ['seq.voct', 'q.in'], ['q.out', 'vco.voct'], ['vco.saw', 'flt.in'], ['seq.gate', 'env.gate'], ['env.env', 'flt.cv'],
       ['flt.lp', 'vca.in'], ['env.env', 'vca.cv'], ['vca.out', 'ij.in'], ['seq.gate', 'ij.trig'], ['ij.out', 'out.l'],

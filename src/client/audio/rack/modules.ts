@@ -476,11 +476,11 @@ const LIST: ModuleDef[] = [
   },
   {
     type: 'jets', name: 'INFINITE JETS', title: 'Resynthesizer (after the Hologram Infinite Jets)', family: 'fx', cols: 8,
-    blurb: 'Samples each note or chord as you play it and holds it as a new sound on two channels: frozen blurs with octaves, two synths, glitching loops, swells and fuzz, shaped by an envelope and a Dimension knob you can modulate or record.',
+    blurb: 'Samples each note or chord as you play it and holds it as a new sound on two channels: hazy blurs with octaves, two synths made from it, glitching loops, swells and fuzz, shaped by an envelope and a Dimension knob you can modulate or record.',
     params: [
-      knob('shape', 'Env shape', 0, 1, 2.5 / 6, 'lin', 'ijs'), knob('etime', 'Env time', 0, 1, 0.5, 'lin', 'ijt'), knob('dim', 'Dimension', 0, 1, 0, 'lin', 'pct'),
+      knob('shape', 'Env shape', 0, 1, 0.5 / 6, 'lin', 'ijs'), knob('etime', 'Env time', 0, 1, 0.65, 'lin', 'ijt'), knob('dim', 'Dimension', 0, 1, 0.35, 'lin', 'pct'),
       choice('voice', 'Voice', JETS_VOICES, 0), choice('trig', 'Trigger', JETS_TRIGS, 1),
-      knob('drive', 'Drive', 0, 1, 0, 'lin', 'pct'), knob('tone', 'Tone', 0, 1, 1, 'lin', 'pct'), knob('dry', 'Dry', 0, 1, 0, 'lin', 'pct'),
+      knob('drive', 'Drive', 0, 1, 0, 'lin', 'pct'), knob('tone', 'Tone', 0, 1, 1, 'lin', 'pct'), knob('dry', 'Dry', 0, 1, 0.5, 'lin', 'pct'),
       choice('lshape', 'LFO shape', JETS_SHAPES, 3), knob('lfreq', 'LFO freq', 0.05, 20, 0.5, 'exp', 'hz'), knob('ldep', 'LFO depth', 0, 1, 0, 'lin', 'pct'),
       choice('lmode', 'LFO mode', ['LFO', 'Envelope'], 0), choice('foot', 'A/B mode', JETS_FEET, 0),
       knob('vol', 'Volume', 0, 1.5, 1, 'lin', 'pct'), knob('level', 'Calibrate', 0.1, 10, 2.5, 'exp', 'v'), choice('exp', 'EXP to', JETS_EXP, 0),
