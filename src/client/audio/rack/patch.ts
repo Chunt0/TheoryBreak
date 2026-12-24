@@ -1,7 +1,7 @@
 // A modular patch: modules left to right along the rack, and the cables
 // between their jacks. Plus the factory racks.
 
-import { MODULES, type ModuleType } from './modules';
+import { JETS_MOVES, MODULES, MOVE_MAX, MOVE_RATE, type ModuleType } from './modules';
 
 export interface RackModule {
   id: string;
@@ -9,6 +9,8 @@ export interface RackModule {
   params: Record<string, number>;
   /** which row of a two-row case (unset on every module = sorted by family) */
   row?: 1 | 2;
+  /** recorded knob movements that play back in a loop: param id → its values, MOVE_RATE a second (INFINITE JETS) */
+  moves?: Record<string, number[]>;
 }
 
 export interface Jack {
@@ -41,6 +43,27 @@ export function newModule(type: ModuleType, id = uid(type)): RackModule {
 
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
 
+/**
+ * A knob's movement, as [seconds, value] points as they came in, made into even steps of
+ * MOVE_RATE a second. It starts where the knob first moved; `end` = when recording stopped.
+ */
+export function recordedMove(points: [number, number][], end: number): number[] | null {
+  if (points.length < 2) return null;
+  const t0 = points[0][0];
+  const n = Math.round(Math.min(MOVE_MAX, end - t0) * MOVE_RATE);
+  if (n < 2) return null;
+  const out: number[] = [];
+  let j = 0;
+  for (let i = 0; i <= n; i++) {
+    const t = t0 + i / MOVE_RATE;
+    while (j + 1 < points.length && points[j + 1][0] <= t) j++;
+    const [ta, a] = points[j];
+    const [tb, b] = points[Math.min(j + 1, points.length - 1)];
+    out.push(Math.round((tb > ta ? a + ((b - a) * Math.max(0, t - ta)) / (tb - ta) : a) * 1000) / 1000);
+  }
+  return out;
+}
+
 /** Defensive copy of stored data: unknown modules, params and dangling cables are dropped. */
 export function normalizeRack(raw: unknown): RackPatch | null {
   if (!raw || typeof raw !== 'object') return null;
@@ -56,6 +79,14 @@ export function normalizeRack(raw: unknown): RackPatch | null {
       if (typeof v === 'number' && Number.isFinite(v)) base.params[p.id] = clamp(v, p.min, p.max);
     }
     if (m.row === 1 || m.row === 2) base.row = m.row;
+    if (m.type === 'jets' && m.moves && typeof m.moves === 'object') {
+      const moves: Record<string, number[]> = {};
+      for (const k of JETS_MOVES) {
+        const v = m.moves[k];
+        if (Array.isArray(v) && v.length > 1 && v.length <= MOVE_RATE * MOVE_MAX + 1 && v.every(Number.isFinite)) moves[k] = v.map((x) => clamp(x, 0, 1));
+      }
+      if (Object.keys(moves).length) base.moves = moves;
+    }
     modules.push(base);
     seen.add(m.id);
   }
@@ -311,6 +342,27 @@ RACK_PRESETS.push(
     ], [
       ['clk.e', 'seq.clk'], ['seq.voct', 'q.in'], ['q.out', 'vco.voct'], ['vco.saw', 'flt.in'], ['seq.gate', 'env.gate'], ['env.env', 'flt.cv'],
       ['flt.lp', 'vca.in'], ['env.env', 'vca.cv'], ['vca.out', 'md.l'], ['md.l', 'out.l'], ['md.r', 'out.r'],
+    ]),
+  },
+  {
+    notes: 'Plucked chords into INFINITE JETS’ Blur +1: each one is frozen without its attack, an octave shimmering on top, and fades into the next. Turn Dimension for more space, change Voice to hear the same chords as a synth, or set Trigger to Poly to stack them.',
+    patch: rack('FROZEN JETS', [
+      ['midi', 'midi', { voices: 2 }], ['vco', 'vco', { pw: 0.35 }], ['flt', 'vcf', { cutoff: 1500, res: 0.2, cv: 0.4 }], ['env', 'adsr', { a: 0.003, d: 0.5, s: 0.3, r: 0.3 }],
+      ['vca', 'vca'], ['ij', 'jets', { voice: 1, shape: 0.25, etime: 0.85, dim: 0.45, dry: 0.3 }], ['out', 'out', { level: 0.5 }],
+    ], [
+      ['midi.voct', 'vco.voct'], ['vco.saw', 'flt.in'], ['midi.gate', 'env.gate'], ['env.env', 'flt.cv'], ['flt.lp', 'vca.in'], ['env.env', 'vca.cv'],
+      ['vca.out', 'ij.in'], ['ij.out', 'out.l'],
+    ]),
+  },
+  {
+    notes: 'A clocked minor line into INFINITE JETS’ Glitch A in Poly: every note becomes a short loop that fades under the next, while an LFO steps Dimension through the four loop lengths. Try Glitch B, where Env time is how often it cuts in.',
+    patch: rack('JET LOOPS', [
+      ['clk', 'clock', { bpm: 92 }], ['seq', 'seq', { s0: 0, s1: 3, s2: 7, s3: 10, s4: 12, s5: 7, s6: 5, s7: 3, g3: 0, g6: 0, len: 8 }], ['q', 'quant', { root: 9, scale: 2 }],
+      ['vco', 'vco'], ['flt', 'vcf', { cutoff: 1100, res: 0.35, cv: 0.4 }], ['env', 'adsr', { a: 0.002, d: 0.2, s: 0, r: 0.12 }], ['vca', 'vca', { resp: 1 }],
+      ['ij', 'jets', { voice: 6, trig: 0, shape: 0.08, etime: 0.6, dim: 0.5, ldep: 0.9, lfreq: 0.35, lshape: 5, dry: 0.4 }], ['out', 'out', { level: 0.5 }],
+    ], [
+      ['clk.e', 'seq.clk'], ['seq.voct', 'q.in'], ['q.out', 'vco.voct'], ['vco.saw', 'flt.in'], ['seq.gate', 'env.gate'], ['env.env', 'flt.cv'],
+      ['flt.lp', 'vca.in'], ['env.env', 'vca.cv'], ['vca.out', 'ij.in'], ['seq.gate', 'ij.trig'], ['ij.out', 'out.l'],
     ]),
   },
 );

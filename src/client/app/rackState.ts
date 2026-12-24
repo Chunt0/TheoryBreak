@@ -3,8 +3,8 @@
 // send the whole patch to the worklet; knob turns send just the value.
 
 import { audio } from '../audio/engine';
-import { MODULES, fromNorm, toNorm, type ModuleType } from '../audio/rack/modules';
-import { CABLE_COLORS, newModule, normalizeRack, uid, type Jack, type RackModule, type RackPatch } from '../audio/rack/patch';
+import { JETS_MOVES, MODULES, MOVE_MAX, fromNorm, toNorm, type ModuleType } from '../audio/rack/modules';
+import { CABLE_COLORS, newModule, normalizeRack, recordedMove, uid, type Jack, type RackModule, type RackPatch } from '../audio/rack/patch';
 import { createStore } from './createStore';
 import { store, updateSettings } from './store';
 
@@ -66,9 +66,57 @@ export function setRackParam(mod: string, key: string, value: number): void {
   const cur = rack.get().patch;
   const m = cur.modules.find((x) => x.id === mod);
   if (!m || m.params[key] === value) return;
-  const next: RackPatch = { ...cur, modules: cur.modules.map((x) => (x.id === mod ? { ...x, params: { ...x.params, [key]: value } } : x)) };
-  commit(next, `${mod}.${key}`, false);
-  audio.setRackParam(next, mod, key, value);
+  track(m, key, value);
+  // turning a knob that is playing back a recorded movement takes it over again
+  const { [key]: played, ...moves } = m.moves ?? {};
+  const next: RackPatch = { ...cur, modules: cur.modules.map((x) => (x.id === mod ? { ...x, params: { ...x.params, [key]: value }, ...(played ? { moves } : {}) } : x)) };
+  commit(next, `${mod}.${key}`, !!played);
+  if (!played) audio.setRackParam(next, mod, key, value);
+}
+
+// ------------------------------------------------------- recorded knob movements
+
+/** The module whose knob movements are being recorded, and since when the knob has moved (ms, 0 = not yet). */
+export const moveRec = createStore<{ mod: string | null; since: number }>({ mod: null, since: 0 });
+let points: Record<string, [number, number][]> = {};
+let moveTimer: ReturnType<typeof setTimeout> | null = null;
+
+function track(m: RackModule, key: string, value: number): void {
+  const rec = moveRec.get();
+  if (rec.mod !== m.id || !JETS_MOVES.includes(key)) return;
+  const now = performance.now();
+  if (!rec.since) {
+    moveRec.set({ mod: m.id, since: now });
+    moveTimer = setTimeout(() => endMove(true), MOVE_MAX * 1000);
+  }
+  (points[key] ??= [[now / 1000, m.params[key]]]).push([now / 1000, value]);
+}
+
+/** Record how the module's knobs move from here on. */
+export function startMove(mod: string): void {
+  endMove(false);
+  points = {};
+  moveRec.set({ mod, since: 0 });
+}
+
+/** Stop recording and loop what was recorded: up to now (`hold`), or only up to the knob's last movement. */
+export function endMove(hold: boolean): void {
+  const { mod } = moveRec.get();
+  if (moveTimer) clearTimeout(moveTimer);
+  moveTimer = null;
+  moveRec.set({ mod: null, since: 0 });
+  if (!mod) return;
+  const now = performance.now() / 1000;
+  const got: Record<string, number[]> = {};
+  for (const [k, pts] of Object.entries(points)) {
+    const move = recordedMove(pts, hold ? now : pts[pts.length - 1][0]);
+    if (move) got[k] = move;
+  }
+  points = {};
+  if (Object.keys(got).length) editRack((p) => {
+    const m = p.modules.find((x) => x.id === mod);
+    if (m) m.moves = { ...m.moves, ...got };
+  });
 }
 
 let commandSeq = 0;

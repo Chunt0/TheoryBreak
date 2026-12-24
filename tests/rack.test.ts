@@ -1,13 +1,14 @@
-import { describe, expect, test } from 'bun:test';
+import { afterAll, beforeEach, describe, expect, test } from 'bun:test';
 import { BLOCK, Rack } from '../src/client/audio/rack/dsp';
-import { MODULES, MODULE_LIST, formatParam, fromNorm, moodRate, toNorm } from '../src/client/audio/rack/modules';
-import { RACK_PRESETS, newModule, normalizeRack, type RackPatch } from '../src/client/audio/rack/patch';
+import { MODULES, MODULE_LIST, formatParam, fromNorm, jetsShape, jetsTime, moodRate, toNorm } from '../src/client/audio/rack/modules';
+import { RACK_PRESETS, newModule, normalizeRack, recordedMove, type RackPatch } from '../src/client/audio/rack/patch';
 import { GUIDE } from '../src/client/audio/rack/guide';
 import { buildChord } from '../src/client/audio/rack/chords';
 import { euclid } from '../src/client/audio/rack/more';
 import { SONO_ROWS, SPECTRUM_POINTS, detectPitch, spectrumHz } from '../src/client/audio/rack/visual';
 import { seedRand, type RackView } from '../src/client/audio/rack/base';
 import { CMD_DOWN, CMD_REC, CMD_STOP, CMD_UNDO, CMD_UP, LOOP_PLAY, LOOP_REC, LOOP_STOP } from '../src/client/audio/rack/cosm';
+import { GLITCH_LENGTHS, J_A, J_A_UP, J_B, J_CAL } from '../src/client/audio/rack/jets';
 import { MOOD_RING, M_LOOP, M_LOOP_HOLD, M_LOOP_LET, M_WET, M_WET_HOLD, M_WET_LET, delayTime } from '../src/client/audio/rack/mood';
 
 const SR = 48000;
@@ -1278,6 +1279,388 @@ describe('two-channel micro-looper', () => {
       runs++;
     }
     // 9 runs of 2.5 s: well under a fifth of real time
+    expect(performance.now() - t0).toBeLessThan(runs * 2500 * 0.2);
+  });
+});
+
+describe('resynthesizer', () => {
+  const SQUARE = 2.5 / 6, INF = 0.85, REPEAT = 1;
+  const hz = (m: number) => 440 * 2 ** ((m - 69) / 12);
+  /** Env time for a length in seconds */
+  const secs = (s: number) => (0.8 * Math.log(s / 0.05)) / Math.log(200);
+  // phases, drift and Glitch B are random: seeded, so a run is the same every time
+  beforeEach(() => seedRand(Number(process.env.JETS_SEED ?? 5)));
+  afterAll(() => seedRand(null));
+  /** The keys, a VCO and a plucky VCA into INFINITE JETS (effect only), into OUT. */
+  function jets(params: Record<string, number>, { wave = 'saw', env = {}, extra = [], wires = [] }: { wave?: string; env?: Record<string, number>; extra?: [string, string, Record<string, number>?][]; wires?: [string, string][] } = {}): Rack {
+    const rack = new Rack(SR);
+    rack.setPatch(patch(
+      [['m', 'midi', { voices: 2 }], ['v', 'vco'], ['e', 'adsr', { a: 0.003, d: 0.4, s: 0.4, r: 0.05, ...env }], ['a', 'vca'], ['j', 'jets', params], ['o', 'out', { level: 0.25 }], ...extra],
+      [['m.voct', 'v.voct'], [`v.${wave}`, 'a.in'], ['m.gate', 'e.gate'], ['e.env', 'a.cv'], ['a.out', 'j.in'], ['j.out', 'o.l'], ...wires],
+    ));
+    return rack;
+  }
+  const rmsOf = (b: Float32Array, from: number, to: number) => {
+    let s = 0;
+    for (let i = Math.round(from * SR); i < Math.round(to * SR); i++) s += b[i] * b[i];
+    return Math.sqrt(s / (Math.round(to * SR) - Math.round(from * SR)));
+  };
+  /** How much of a MIDI note there is in a stretch of sound (Hann-windowed). */
+  const mag = (b: Float32Array, note: number, from: number, to: number) => {
+    const a = Math.round(from * SR), e = Math.round(to * SR), w = (2 * Math.PI * hz(note)) / SR;
+    let re = 0, im = 0;
+    for (let i = a; i < e; i++) {
+      const g = 0.5 - 0.5 * Math.cos((2 * Math.PI * (i - a)) / (e - a));
+      re += g * b[i] * Math.cos(w * i);
+      im += g * b[i] * Math.sin(w * i);
+    }
+    return (4 * Math.hypot(re, im)) / (e - a);
+  };
+  /** Play notes for `len` seconds, let go, and listen for `rest` more. */
+  const play = (rack: Rack, notes: number[], len: number, rest: number) => {
+    for (const n of notes) rack.noteOn(n, 100);
+    const a = render(rack, len).L;
+    for (const n of notes) rack.noteOff(n);
+    return { a, b: render(rack, rest).L };
+  };
+  let seq = 0;
+  const press = (rack: Rack, cmd: number) => rack.setParam('j', 'cmd', ++seq * 8 + cmd);
+  const st = (rack: Rack) => view(rack, 'j', 'jets');
+
+  test('the knobs read as on the pedal: six shapes; seconds, then ∞, then Repeat', () => {
+    const def = (id: string) => MODULES.jets.params.find((p) => p.id === id)!;
+    expect([0, 0.2, 0.4, 0.6, 0.8, 1].map((v) => formatParam(def('shape'), v))).toEqual(['Ramp down', 'Triangle', 'Square', 'Sine', 'Ramp up', 'Random']);
+    expect(jetsShape(SQUARE)).toEqual({ zone: 2, pos: 0.5 });
+    expect(jetsTime(0)).toBeCloseTo(0.05, 6);
+    expect(jetsTime(0.7999)).toBeCloseTo(10, 1);
+    expect(['∞', 'Repeat']).toEqual([INF, REPEAT].map((v) => formatParam(def('etime'), v)));
+  });
+
+  test('Blur freezes a chord for good on ∞, and mixes in octaves', () => {
+    const held = [48, 52, 55];
+    for (const [voice, up, down] of [[0, 0, 0], [1, 1, 0], [2, 0, 1], [3, 1, 1]]) {
+      const { b } = play(jets({ voice, etime: INF }, { wave: 'sin' }), held, 0.5, 6);
+      for (const [from, to] of [[1, 2], [5, 6]]) {
+        for (const n of held) expect(mag(b, n, from, to)).toBeGreaterThan(0.04);
+        expect(mag(b, 60, from, to) > 0.02).toBe(!!up);
+        expect(mag(b, 36, from, to) > 0.02).toBe(!!down);
+        // nothing between the notes (but what the output limiter adds)
+        expect(mag(b, 50, from, to)).toBeLessThan(0.008);
+      }
+      expect(rmsOf(b, 5, 6) / rmsOf(b, 1, 2)).toBeCloseTo(1, 0);
+    }
+  });
+
+  test('Envelope Time sets how long a note lasts, Shape its contour', () => {
+    const sq = play(jets({ shape: SQUARE, etime: secs(1) }), [60], 0.3, 1.5);
+    expect(rmsOf(sq.b, 0.5, 0.7)).toBeGreaterThan(0.05);
+    expect(rmsOf(sq.b, 1, 1.4)).toBeLessThan(1e-3);
+    // ramp down gets quieter, ramp up louder, from 0.1 to 1.1 s after the note
+    const ends = (shape: number) => {
+      const { b } = play(jets({ shape, etime: secs(1) }), [60], 0.25, 1);
+      return rmsOf(b, 0.05, 0.15) / rmsOf(b, 0.6, 0.7);
+    };
+    expect(ends(0.05)).toBeGreaterThan(2);
+    expect(ends(0.75)).toBeLessThan(0.5);
+  });
+
+  test('Mono plays one note at a time; Poly holds two, and a third replaces the first', () => {
+    const stack = (trig: number) => {
+      const rack = jets({ trig, etime: INF }, { wave: 'sin' });
+      for (const n of [48, 55]) play(rack, [n], 0.4, 0.2);
+      const two = render(rack, 1).L;
+      play(rack, [64], 0.4, 0.2);
+      const three = render(rack, 1).L;
+      return [two, three].map((b) => [48, 55, 64].filter((n) => mag(b, n, 0, 1) > 0.03));
+    };
+    expect(stack(1)).toEqual([[55], [64]]);
+    expect(stack(0)).toEqual([[48, 55], [55, 64]]);
+  });
+
+  test('a held chord triggers once, however it beats; a melody triggers every note', () => {
+    // each new note swaps channels, so with Poly on ∞ the lights show how many there were
+    const rack = jets({ trig: 0, etime: INF }, { env: { s: 1 } });
+    for (const n of [36, 38, 41]) rack.noteOn(n, 100);
+    render(rack, 4);
+    expect(st(rack).a).toBeGreaterThan(0.5);
+    expect(st(rack).b).toBe(0);
+    const line = jets({ trig: 1, etime: INF }, { wave: 'sin' });
+    for (const n of [60, 67, 63, 70, 58]) {
+      const { a, b } = play(line, [n], 0.3, 0.1);
+      expect(mag(a, n, 0.2, 0.3)).toBeGreaterThan(0.05);
+      expect(mag(b, n, 0, 0.1)).toBeGreaterThan(0.05);
+    }
+    // the Trig jack takes over from listening: no triggers, no notes
+    const wired = jets({ etime: INF }, { extra: [['k', 'util', { o2: 0 }]], wires: [['k.out2', 'j.trig']] });
+    expect(rmsOf(play(wired, [60], 0.5, 0.5).b, 0, 0.5)).toBeLessThan(1e-3);
+    wired.noteOn(60, 100);
+    render(wired, 0.1);
+    wired.setParam('k', 'o2', 5);
+    expect(rmsOf(render(wired, 0.5).L, 0.2, 0.5)).toBeGreaterThan(0.03);
+  });
+
+  test('Synth finds the notes of a chord and plays them; Dimension is the filter', () => {
+    for (const voice of [4, 5]) for (const chord of [[45], [48, 52, 55], [53, 57, 60, 64]]) {
+      const { b } = play(jets({ voice, etime: INF, dim: 0.6 }), chord, 0.5, 2);
+      for (const n of chord) expect(mag(b, n, 0.5, 2)).toBeGreaterThan(0.012);
+      for (const n of [47, 50, 54, 58]) expect(mag(b, n, 0.5, 2)).toBeLessThan(0.008);
+    }
+    // a sine in, a bright synth out, unless the filter is down
+    const bright = (dim: number) => mag(play(jets({ voice: 4, etime: INF, dim }, { wave: 'sin' }), [48], 0.4, 1).b, 48 + 19, 0, 1);
+    expect(bright(0.9)).toBeGreaterThan(0.015);
+    expect(bright(0.05)).toBeLessThan(0.005);
+  });
+
+  test('Glitch A loops the first moments of a note at one of four lengths', () => {
+    for (let k = 0; k < 4; k++) {
+      const L = Math.round(GLITCH_LENGTHS[k] * SR);
+      const { b } = play(jets({ voice: 6, etime: INF, dim: (k + 0.5) / 4 }, { env: { s: 0, d: 0.3 } }), [57], 0.6, 1.5);
+      let d = 0, e = 0, d2 = 0;
+      for (let i = 0; i < SR / 2; i++) {
+        d += (b[i] - b[i + L]) ** 2;
+        d2 += (b[i] - b[i + Math.round(L * 0.63)]) ** 2;
+        e += b[i] ** 2;
+      }
+      expect(d / e).toBeLessThan(1e-3);
+      expect(d2 / e).toBeGreaterThan(0.1);
+    }
+  });
+
+  test('Glitch B: Envelope Time is how often a note is taken, and with Dry down the loops cut out the dry sound', () => {
+    const taken = (etime: number) => {
+      const rack = jets({ voice: 7, etime });
+      let n = 0;
+      for (let i = 0; i < 24; i++) {
+        play(rack, [48 + (i % 5) * 3], 0.1, 0.05);
+        const v = st(rack);
+        if (v.a > 0.5 || v.b > 0.5) n++;
+        render(rack, 1.7);
+      }
+      return n;
+    };
+    expect(taken(INF)).toBe(24);
+    expect(taken(0)).toBeLessThan(6);
+    // nothing taken yet: only the dry sound, untouched
+    const rack = jets({ voice: 7, etime: 0, trig: 2 });
+    rack.noteOn(60, 100);
+    const dry = render(rack, 0.3).L;
+    expect(rmsOf(dry, 0.1, 0.3)).toBeGreaterThan(0.05);
+    // a loop held in Manual carries on after the note, in its place
+    press(rack, J_A);
+    render(rack, 0.2);
+    rack.noteOff(60);
+    expect(rmsOf(render(rack, 1).L, 0.5, 1)).toBeGreaterThan(0.02);
+  });
+
+  test('Swell shapes the sound itself: Poly the whole contour, Mono only its attack, Manual a gate', () => {
+    const swell = (trig: number, voice = 8) => {
+      const rack = jets({ voice, trig, shape: 0.25, etime: secs(1) }, { env: { s: 1 } });
+      rack.noteOn(60, 100);
+      return render(rack, 1.6).L;
+    };
+    for (const L of [swell(0), swell(1), swell(1, 9)]) expect(rmsOf(L, 0, 0.05)).toBeLessThan(0.3 * rmsOf(L, 0.45, 0.5));
+    expect(rmsOf(swell(0), 1.2, 1.6)).toBeLessThan(1e-3);
+    expect(rmsOf(swell(1), 1.2, 1.6)).toBeGreaterThan(0.05);
+    const rack = jets({ voice: 8, trig: 2 }, { env: { s: 1 } });
+    rack.noteOn(60, 100);
+    expect(rmsOf(render(rack, 0.3).L, 0.1, 0.3)).toBeLessThan(1e-3);
+    press(rack, J_A);
+    expect(rmsOf(render(rack, 0.3).L, 0.1, 0.3)).toBeGreaterThan(0.05);
+    press(rack, J_A_UP);
+    expect(rmsOf(render(rack, 0.3).L, 0.1, 0.3)).toBeLessThan(1e-3);
+  });
+
+  test('Repeat Waveform is a tremolo; in Poly the channels alternate', () => {
+    // square, slow: half a cycle on, half off
+    const rack = jets({ trig: 0, shape: (2 + 0.36) / 6, etime: REPEAT }, { wave: 'sin' });
+    for (const n of [48, 55]) play(rack, [n], 0.4, 0.2);
+    let both = 0, a = 0, b = 0;
+    for (let i = 0; i < 100; i++) {
+      render(rack, 0.02);
+      const v = st(rack);
+      if (v.a > 0.9 && v.b > 0.9) both++;
+      if (v.a > 0.9) a++;
+      if (v.b > 0.9) b++;
+    }
+    expect(both).toBe(0);
+    expect(a).toBeGreaterThan(30);
+    expect(b).toBeGreaterThan(30);
+  });
+
+  test('Manual: A and B sample what is sounding, as Toggle, Latching or Momentary', () => {
+    const start = (foot: number) => {
+      const rack = jets({ trig: 2, foot, etime: secs(0.2), shape: 0.05 }, { wave: 'sin' });
+      rack.noteOn(48, 100);
+      expect(rmsOf(render(rack, 0.4).L, 0, 0.4)).toBeLessThan(1e-3);
+      press(rack, J_A);
+      render(rack, 0.05);
+      rack.noteOff(48);
+      return rack;
+    };
+    const heard = (rack: Rack, note: number) => mag(render(rack, 0.6).L, note, 0.3, 0.6) > 0.03;
+    // toggle: letting go does nothing, the next press clears; B is its own channel
+    let rack = start(0);
+    press(rack, J_A_UP);
+    render(rack, 0.5);
+    expect(heard(rack, 48)).toBe(true);
+    rack.noteOn(55, 100);
+    render(rack, 0.3);
+    press(rack, J_B);
+    render(rack, 0.05);
+    rack.noteOff(55);
+    const both = render(rack, 0.6).L;
+    expect(mag(both, 48, 0.2, 0.6)).toBeGreaterThan(0.03);
+    expect(mag(both, 55, 0.2, 0.6)).toBeGreaterThan(0.03);
+    press(rack, J_A);
+    expect(heard(rack, 48)).toBe(false);
+    // latching: the next press samples again
+    rack = start(1);
+    press(rack, J_A_UP);
+    rack.noteOn(55, 100);
+    render(rack, 0.5);
+    press(rack, J_A);
+    render(rack, 0.05);
+    rack.noteOff(55);
+    render(rack, 0.3);
+    const next = render(rack, 0.6).L;
+    expect(mag(next, 55, 0, 0.6)).toBeGreaterThan(0.03);
+    expect(mag(next, 48, 0, 0.6)).toBeLessThan(0.01);
+    press(rack, J_A);
+    render(rack, 0.1);
+    press(rack, J_A);
+    expect(heard(rack, 55)).toBe(false);
+    // a tap too quick for the audio thread to see both halves of still counts
+    rack = jets({ trig: 2, etime: INF }, { wave: 'sin' });
+    rack.noteOn(48, 100);
+    render(rack, 0.3);
+    press(rack, J_A);
+    press(rack, J_A_UP);
+    render(rack, 0.05);
+    rack.noteOff(48);
+    expect(heard(rack, 48)).toBe(true);
+    // momentary: until let go
+    rack = start(2);
+    render(rack, 0.5);
+    expect(heard(rack, 48)).toBe(true);
+    press(rack, J_A_UP);
+    expect(heard(rack, 48)).toBe(false);
+    // the A jack is the same switch
+    rack = jets({ trig: 2, foot: 2, etime: secs(0.2) }, { extra: [['k', 'util', { o2: 0 }]], wires: [['k.out2', 'j.a']] });
+    rack.noteOn(48, 100);
+    render(rack, 0.4);
+    rack.setParam('k', 'o2', 5);
+    render(rack, 0.5);
+    expect(st(rack).a).toBeGreaterThan(0.5);
+    rack.setParam('k', 'o2', 0);
+    render(rack, 0.5);
+    expect(st(rack).a).toBe(0);
+  });
+
+  test('Dimension moves by the LFO, by the envelope once per note, by EXP, and by a recorded movement', () => {
+    const range = (rack: Rack, s: number) => {
+      const v: number[] = [];
+      for (let i = 0; i < s / 0.02; i++) {
+        render(rack, 0.02);
+        v.push(st(rack).mod);
+      }
+      return [Math.min(...v), Math.max(...v)];
+    };
+    // depth 20% around 50%: 40% to 60%, as the manual has it
+    const [lo, hi] = range(jets({ dim: 0.5, ldep: 0.2, lfreq: 2 }), 1);
+    expect(lo).toBeCloseTo(0.4, 1);
+    expect(hi).toBeCloseTo(0.6, 1);
+    const eg = jets({ dim: 0.2, ldep: 0.6, lfreq: 2, lmode: 1, lshape: 0 });
+    expect(range(eg, 0.5)).toEqual([0.2, 0.2]);
+    eg.noteOn(60, 100);
+    expect(range(eg, 0.3)[1]).toBeGreaterThan(0.7);
+    render(eg, 0.4);
+    expect(range(eg, 0.5)).toEqual([0.2, 0.2]);
+    const ex = jets({ dim: 0.2 }, { extra: [['k', 'util', { o2: 5 }]], wires: [['k.out2', 'j.exp']] });
+    render(ex, 0.3);
+    expect(st(ex).mod).toBeCloseTo(0.7, 2);
+
+    // a recording: even steps from uneven points, starting where the knob first moved
+    const move = recordedMove([[3, 0], [3, 0.1], [3.5, 0.9]], 4)!;
+    expect(move.length).toBe(51);
+    expect(move[25]).toBeCloseTo(0.9, 6);
+    expect(move[50]).toBe(0.9);
+    expect(recordedMove([[0, 0]], 5)).toBeNull();
+    const p = patch([['j', 'jets', { dim: 0 }], ['o', 'out']], [['j.out', 'o.l']]);
+    p.modules[0].moves = { dim: move, drive: [0, 9], bogus: [1, 2] } as never;
+    const q = normalizeRack(JSON.parse(JSON.stringify(p)))!;
+    expect(q.modules[0].moves).toEqual({ dim: move, drive: [0, 1] });
+    const rack = new Rack(SR);
+    rack.setPatch(q);
+    const [a, b] = range(rack, 1.1);
+    expect(a).toBeLessThan(0.35);
+    expect(b).toBeCloseTo(0.9, 1);
+    delete q.modules[0].moves;
+    rack.setPatch(q);
+    render(rack, 0.2);
+    expect(st(rack).mod).toBe(0);
+  });
+
+  test('moving Dimension in Blur bends the pitch; space rings on after the note', () => {
+    const rack = jets({ etime: INF, dim: 0.9 }, { wave: 'sin' });
+    play(rack, [60], 0.4, 1.5);
+    rack.setParam('j', 'dim', 0.3);
+    // the delay shortens as fast as it can glide, 0.6 s a second: its echo plays 1.6 times as high until it is there
+    const high = 60 + 12 * Math.log2(1.6);
+    expect(mag(render(rack, 0.5).L, high, 0.1, 0.5)).toBeGreaterThan(0.03);
+    render(rack, 1);
+    expect(mag(render(rack, 0.5).L, high, 0.1, 0.5)).toBeLessThan(0.008);
+    const tail = (dim: number) => rmsOf(play(jets({ etime: secs(0.2), dim }), [60], 0.3, 1).b, 0.5, 1);
+    expect(tail(0)).toBeLessThan(1e-3);
+    expect(tail(0.8)).toBeGreaterThan(0.005);
+  });
+
+  test('Drive keeps its loudness with Gain comp, Tone darkens, and Dry balances as on the pedal', () => {
+    // (from 0.4 s after the note is let go, when its own release has gone)
+    const level = (params: Record<string, number>) => rmsOf(play(jets({ etime: INF, ...params }, { wave: 'sin' }), [57], 0.4, 1.4).b, 0.4, 1.4);
+    const clean = level({});
+    expect(level({ drive: 1 }) / clean).toBeGreaterThan(0.6);
+    expect(level({ drive: 1 }) / clean).toBeLessThan(1.6);
+    expect(level({ drive: 1, comp: 0 }) / clean).toBeGreaterThan(1.4);
+    const third = (params: Record<string, number>) => mag(play(jets({ etime: INF, ...params }, { wave: 'sin' }), [57], 0.4, 1).b, 57 + 19, 0, 1);
+    expect(third({ drive: 1 })).toBeGreaterThan(5 * third({}));
+    expect(third({ drive: 1, tone: 0 })).toBeLessThan(0.4 * third({ drive: 1 }));
+    // the note let go, only the effect is left: whole up to 75%, gone at 100%
+    expect(level({ dry: 0.7 }) / clean).toBeCloseTo(1, 0);
+    expect(level({ dry: 1 })).toBeLessThan(1e-3);
+    // before anything is sampled, only the dry
+    expect(rmsOf(play(jets({ dry: 1 }), [60], 0.4, 0).a, 0.05, 0.09)).toBeGreaterThan(0.05);
+  });
+
+  test('Calibrate learns how loud you play', () => {
+    const rack = jets({ etime: INF }, { env: { s: 0, d: 0.2 }, extra: [], wires: [] });
+    rack.setParam('a', 'level', 0.1);
+    // far too quiet for the default level
+    play(rack, [60], 0.2, 0.3);
+    expect(st(rack).a + st(rack).b).toBe(0);
+    press(rack, J_CAL);
+    render(rack, 0.01);
+    expect(st(rack).cal).toBe(true);
+    for (const n of [60, 62, 64, 65]) play(rack, [n], 0.2, 0.3);
+    const v = st(rack);
+    expect(v.cal).toBe(false);
+    expect(v.level).toBeLessThan(1);
+    play(rack, [60], 0.2, 0.3);
+    expect(st(rack).a + st(rack).b).toBeGreaterThan(0.5);
+  });
+
+  test('every voice and trigger mode stays finite and fits in the CPU', () => {
+    const t0 = performance.now();
+    let runs = 0;
+    for (let voice = 0; voice < 10; voice++) for (let trig = 0; trig < 3; trig++) {
+      const rack = jets({ voice, trig, shape: (voice + 0.5) / 10, etime: trig ? INF : REPEAT, dim: 0.95, ldep: 1, lfreq: 9, lshape: voice % 6, lmode: voice & 1, drive: 0.8, dry: 0.5, tone: 0.6 });
+      for (let k = 0; k < 5; k++) {
+        press(rack, k & 1 ? J_B : J_A);
+        const L = play(rack, [40 + k * 5, 47 + k * 5, 52 + k * 5], 0.3, 0.2).a;
+        expect({ voice, trig, ok: finite(L) && peak(L) < 6 && rmsOf(L, 0, 0.3) > 0.005 }).toEqual({ voice, trig, ok: true });
+      }
+      runs++;
+    }
+    // 30 runs of 2.5 s: well under a fifth of real time
     expect(performance.now() - t0).toBeLessThan(runs * 2500 * 0.2);
   });
 });

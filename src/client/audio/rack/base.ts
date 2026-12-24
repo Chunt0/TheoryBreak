@@ -35,7 +35,10 @@ export type RackView =
   | { k: 'cosm'; bpm: number; beat: number; loop: number; pos: number; len: number; frozen: boolean; dub: boolean; clk: boolean }
   /** the two-channel micro-looper: channels on, Freeze and overdub held, the sample rate (Hz), loop length s,
    *  position in it 0–1 (while listening, how far the recording has come round), Env hearing the input */
-  | { k: 'mood'; wet: boolean; loop: boolean; frz: boolean; dub: boolean; rate: number; len: number; pos: number; det: boolean };
+  | { k: 'mood'; wet: boolean; loop: boolean; frz: boolean; dub: boolean; rate: number; len: number; pos: number; det: boolean }
+  /** the resynthesizer: each channel's volume, the input's, Dimension after modulation (all 0–1), calibrating
+   *  (and notes heard so far), and the playing level it is calibrated to (V) */
+  | { k: 'jets'; a: number; b: number; in: number; mod: number; cal: boolean; notes: number; level: number };
 
 export class Port {
   readonly buf = new Float32Array(MAX_CH * BLOCK);
@@ -101,6 +104,8 @@ export abstract class Mod {
   readonly p: Record<string, number> = {};
   readonly inList: Input[] = [];
   readonly outList: Port[] = [];
+  /** recorded knob movements, by knob (see RackModule) */
+  moves: Record<string, number[]> | undefined;
   /** voices this module ran last block */
   ch = 1;
 

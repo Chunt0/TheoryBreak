@@ -1,17 +1,18 @@
 // The screens on the rack's display modules: oscilloscope, spectrum, spectrogram,
-// XY, tuner, keyboard, piano roll and voltmeter; and the panels of the granular looper and the micro-looper. Each reads its module's view from
+// XY, tuner, keyboard, piano roll and voltmeter; and the panels of the granular looper, the micro-looper and the resynthesizer. Each reads its module's view from
 // the status the worklet sends ~20× a second (see RackView in audio/rack/base.ts).
 
-import { useEffect, useRef, type KeyboardEvent, type PointerEvent, type ReactElement } from 'react';
+import { useEffect, useRef, type CSSProperties, type KeyboardEvent, type PointerEvent, type ReactElement } from 'react';
 import type { RackStatus } from '../../audio/rack/dsp';
 import type { RackView } from '../../audio/rack/base';
-import { COSM_EFFECTS, COSM_FAMILIES, COSM_SUBS, MOOD_LOOPS, MOOD_ROUTES, MOOD_WET, NOTE_NAMES } from '../../audio/rack/modules';
+import { COSM_EFFECTS, COSM_FAMILIES, COSM_SUBS, JETS_DIMS, JETS_TRIGS, JETS_VOICES, formatParam, jetsRate, jetsShape, jetsTime, MODULES, MOOD_LOOPS, MOOD_ROUTES, MOOD_WET, NOTE_NAMES } from '../../audio/rack/modules';
 import { CMD_DOWN, CMD_ERASE, CMD_REC, CMD_STOP, CMD_TAP, CMD_UNDO, CMD_UP, LOOP_DUB, LOOP_EMPTY, LOOP_FADE, LOOP_PLAY, LOOP_REC } from '../../audio/rack/cosm';
 import { M_LOOP, M_LOOP_HOLD, M_LOOP_LET, M_WET, M_WET_HOLD, M_WET_LET } from '../../audio/rack/mood';
+import { J_A, J_A_UP, J_B, J_B_UP, J_CAL } from '../../audio/rack/jets';
 import type { RackModule } from '../../audio/rack/patch';
 import { SONO_COLS, SONO_HI, SONO_LO, SONO_ROWS, SPECTRUM_HI, SPECTRUM_LO, SPECTRUM_POINTS } from '../../audio/rack/visual';
 import { createStore, useMini } from '../../app/createStore';
-import { rackCommand, setRackParam } from '../../app/rackState';
+import { endMove, moveRec, rackCommand, setRackParam, startMove } from '../../app/rackState';
 import { detectChord } from '../../theory/chords';
 
 /** Jack lights, panel numbers and screens, refreshed ~20× a second while the rack is on screen. */
@@ -37,6 +38,7 @@ export function ModuleScreen({ m }: { m: RackModule }) {
     case 'volts': return <VoltsScreen id={m.id} range={[1, 5, 10][Math.round(m.params.range)] ?? 10} />;
     case 'cosm': return <CosmScreen m={m} />;
     case 'mood': return <MoodScreen m={m} />;
+    case 'jets': return <JetsScreen m={m} />;
     default: return null;
   }
 }
@@ -588,6 +590,129 @@ function MoodScreen({ m }: { m: RackModule }) {
             <button key={id} type="button" className={on(id) ? 'on' : ''} aria-pressed={on(id)} onClick={() => flip(id)} title={title}>{label}</button>
           ))}
         </span>
+      </div>
+    </div>
+  );
+}
+
+// -------------------------------------------------------------- resynthesizer
+
+/** Press and release handlers for a button that acts while it is held, by pointer or key. */
+function useHeld(down: () => void, up: () => void) {
+  const on = useRef(false);
+  const press = () => {
+    if (on.current) return;
+    on.current = true;
+    down();
+  };
+  const release = () => {
+    if (!on.current) return;
+    on.current = false;
+    up();
+  };
+  const last = useRef(release);
+  last.current = release;
+  // disabled or taken off the screen while held: let go
+  useEffect(() => () => last.current(), []);
+  return {
+    onPointerDown: (e: PointerEvent<HTMLButtonElement>) => {
+      e.currentTarget.setPointerCapture(e.pointerId);
+      press();
+    },
+    onPointerUp: release,
+    onPointerCancel: release,
+    onBlur: release,
+    onKeyDown: (e: KeyboardEvent<HTMLButtonElement>) => {
+      if (!isPressKey(e)) return;
+      e.preventDefault();
+      if (!e.repeat) press();
+    },
+    onKeyUp: (e: KeyboardEvent<HTMLButtonElement>) => {
+      if (isPressKey(e)) release();
+    },
+  };
+}
+
+const JETS_DIM = MODULES.jets.params.find((p) => p.id === 'dim')!;
+const JETS_TIME = MODULES.jets.params.find((p) => p.id === 'etime')!;
+
+/** What Dimension is set to, in the voice's own terms. */
+function dimText(voice: number, d: number): string {
+  if (voice === 6) return `${Math.min(3, Math.floor(d * 4)) + 1} of 4`;
+  if (voice === 7) return `${Math.min(5, Math.floor(d * 6)) + 1} of 6`;
+  return formatParam(JETS_DIM, d);
+}
+
+function JetsScreen({ m }: { m: RackModule }) {
+  const v = useView(m.id, 'jets');
+  const rec = useMini(moveRec, (r) => r.mod === m.id);
+  const moving = useMini(moveRec, (r) => r.mod === m.id && r.since > 0);
+  const voice = Math.round(m.params.voice ?? 0);
+  const trig = Math.round(m.params.trig ?? 1);
+  const manual = trig === 2;
+  const comp = (m.params.comp ?? 1) >= 0.5;
+  const a = useHeld(() => rackCommand(m.id, 'cmd', J_A), () => rackCommand(m.id, 'cmd', J_A_UP));
+  const b = useHeld(() => rackCommand(m.id, 'cmd', J_B), () => rackCommand(m.id, 'cmd', J_B_UP));
+
+  // ● Move: a click starts and another stops (one mouse has to let go to reach the knob); held, it records until let go
+  const armed = useRef(false);
+  const downAt = useRef(0);
+  const move = useHeld(
+    () => {
+      downAt.current = performance.now();
+      armed.current = !rec;
+      if (rec) endMove(false);
+      else startMove(m.id);
+    },
+    () => {
+      if (armed.current && performance.now() - downAt.current > HOLD_MS) endMove(true);
+    },
+  );
+  useEffect(() => () => {
+    if (moveRec.get().mod === m.id) endMove(false);
+  }, [m.id]);
+
+  // the level calibration found becomes the knob's, so it is saved with the patch
+  const was = useRef(false);
+  const cal = v?.cal ?? false;
+  const level = v?.level;
+  useEffect(() => {
+    if (was.current && !cal && level !== undefined) setRackParam(m.id, 'level', level);
+    was.current = cal;
+  }, [cal, level, m.id]);
+
+  const shape = jetsShape(m.params.shape);
+  const T = jetsTime(m.params.etime);
+  const env = voice === 7 ? `${m.params.etime >= 0.8 ? 'every note' : 'some notes'}` : T < 0 ? `${jetsRate(shape.pos).toFixed(1)} Hz` : formatParam(JETS_TIME, m.params.etime);
+  const loops = Object.keys(m.moves ?? {});
+  const mod = v?.mod ?? m.params.dim;
+  const light = (x: number) => ({ '--lv': x.toFixed(2) }) as CSSProperties;
+  return (
+    <div className="rk-screen rk-cosm rk-jets">
+      <div className="rk-cz">
+        <span className="rk-cn">{JETS_VOICES[voice]}</span>
+        <span className="rk-cf">{JETS_TRIGS[trig]} · {env}</span>
+        {loops.includes('dim') ? <b title="Dimension plays back a recorded movement: turn it to stop">Dim ⟳</b> : null}
+        {loops.includes('drive') ? <b title="Drive plays back a recorded movement: turn it to stop">Drive ⟳</b> : null}
+        <span className="rk-mr">{JETS_DIMS[voice]} {dimText(voice, mod)}</span>
+      </div>
+      <div className="rk-cl rk-jl" aria-hidden="true">
+        <span className="rk-jt">A</span><i className="lt a" style={light(v?.a ?? 0)} />
+        <i className="lt in" style={light(v?.in ?? 0)} />
+        <i className="lt b" style={light(v?.b ?? 0)} /><span className="rk-jt">B</span>
+        <span className="rk-jt">Mod</span>
+        <span className="rk-lbar"><i style={{ width: `${mod * 100}%` }} /></span>
+      </div>
+      <div className="rk-cl">
+        <button type="button" className={`rk-fs ${manual && (v?.a ?? 0) > 0.02 ? 'on' : ''}`} disabled={!manual} title={manual ? 'Footswitch A: sample and hold what is sounding' : 'Footswitch A: set Trigger to Manual to use it'} {...a}><i />A</button>
+        <button type="button" className={`rec ${rec ? 's1' : ''}`} aria-pressed={rec} title="Record how Dimension or Drive moves, then loop it: click, turn the knob, click again (or hold while you turn). Ten seconds at most." {...move}>
+          ● {rec ? (moving ? 'Loop it' : 'Turn a knob') : 'Move'}
+        </button>
+        <button type="button" className={cal ? 'on' : ''} aria-pressed={cal} onClick={() => rackCommand(m.id, 'cmd', J_CAL)} title="Calibrate: click, then play four notes as loud as you usually do">
+          {cal ? `Play ${Math.max(1, 4 - (v?.notes ?? 0))} more` : 'Calibrate'}
+        </button>
+        <button type="button" className={comp ? 'on' : ''} aria-pressed={comp} onClick={() => setRackParam(m.id, 'comp', comp ? 0 : 1)} title="Gain comp: Drive keeps the loudness even">Gain comp</button>
+        <button type="button" className={`rk-fs ${manual && (v?.b ?? 0) > 0.02 ? 'on' : ''}`} disabled={!manual} title={manual ? 'Footswitch B: sample and hold what is sounding' : 'Footswitch B: set Trigger to Manual to use it'} {...b}><i />B</button>
       </div>
     </div>
   );

@@ -8,6 +8,7 @@ import { BLOCK, C4, HIGH, Input, MAX_CH, Mod, Port, TAU, blep, ftanh, rand, type
 import { MORE_CLASSES } from './more';
 import { COSM_CLASSES } from './cosm';
 import { MOOD_CLASSES } from './mood';
+import { JETS_CLASSES } from './jets';
 import { VIEW_CLASSES } from './visual';
 import { MODULES, QUANT_SCALES, SEQ_LEN, VOICE_COUNTS, type ModuleType } from './modules';
 import type { RackPatch } from './patch';
@@ -734,6 +735,7 @@ const CLASSES = {
   ...VIEW_CLASSES,
   ...COSM_CLASSES,
   ...MOOD_CLASSES,
+  ...JETS_CLASSES,
 } as Record<ModuleType, new (id: string, type: ModuleType, sr: number) => Mod>;
 
 // ----------------------------------------------------------------------- rack
@@ -773,6 +775,7 @@ export class Rack {
       let inst = this.mods.get(m.id);
       if (!inst || inst.type !== m.type) inst = new CLASSES[m.type](m.id, m.type, this.sr);
       for (const [k, v] of Object.entries(m.params)) if (k in inst.p && Number.isFinite(v)) inst.p[k] = v;
+      inst.moves = m.moves;
       next.set(m.id, inst);
     }
     for (const inst of next.values()) {
